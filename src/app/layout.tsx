@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   description:
     "Plataforma en español especializada en timbres inteligentes, videoporteros de 2 hilos, mirillas digitales e intercomunicadores. Selector interactivo y comparativas reales de Amazon.",
   robots: { index: true, follow: true },
+  other: {
+    "google-adsense-account": ADSENSE_CLIENT,
+  },
 };
 
 export default function RootLayout({
