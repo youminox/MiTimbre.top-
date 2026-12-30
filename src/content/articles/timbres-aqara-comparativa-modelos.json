@@ -1,0 +1,216 @@
+{
+  "id": 252,
+  "slug": "timbres-aqara-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Timbres Aqara para HomeKit: Guía de Gamas y Hubs",
+  "metaDescription": "Cómo elegir un timbre inteligente Aqara para Apple HomeKit Secure Video, reconocimiento facial local y automatizaciones Matter.",
+  "primaryKeyword": "timbres aqara comparativa homekit",
+  "secondaryKeywords": [
+    "timbres aqara comparativa homekit amazon",
+    "cual elegir aqara g4"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Aqara G4",
+    "Aqara G410"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "6 pilas AA / 12–24V AC o 8–24V DC",
+    "connectivitySpec": "WiFi + Zigbee / Thread / Matter",
+    "storageSpec": "microSD 512 GB (en Chime) + HKSV",
+    "installSpec": "Hogares Apple HomeKit y Matter"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1453,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aqara domina la categoría de videotimbres para Apple HomeKit Secure Video gracias a dos modelos muy claros: el Aqara G4 (79–119 €, 1080p, 162°, microSD en el Chime-Repeater y 7 días de nube gratis) es la opción económica perfecta si ya tienes un hub domótico aparte. El Aqara Doorbell Camera Hub G410 (119–149 €) da un salto técnico enorme al sumar sensor 2K (2048×1536) de 175° en formato 4:3, radar de presencia mmWave, soporte RTSP cableado y un concentrador completo Matter/Thread/Zigbee integrado en su campanilla interior.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Aqara Video Doorbell G4 frente a Aqara Doorbell Camera Hub G410",
+    "headers": [
+      "Especificación",
+      "Aqara G4",
+      "Aqara G410 (Camera Hub)"
+    ],
+    "rows": [
+      [
+        "Resolución y ángulo",
+        "1080p Full HD · 162° diag.",
+        "2K (2048×1536) 4:3 · 175° diag."
+      ],
+      [
+        "Detección de presencia",
+        "Sensor PIR + IA facial local",
+        "Radar mmWave + IA facial local"
+      ],
+      [
+        "Hub domótico integrado",
+        "No (solo repetidor chime)",
+        "Sí: Matter + Thread + Zigbee"
+      ],
+      [
+        "WiFi del Chime-Repeater",
+        "2,4 GHz",
+        "Doble banda 2,4 / 5 GHz"
+      ],
+      [
+        "Alimentación exterior",
+        "6×AA LR6 o 12–24V AC / 8–24V DC",
+        "6×AA LR6 o 12–24V AC / 8–24V DC"
+      ],
+      [
+        "Almacenamiento local",
+        "microSD hasta 512 GB (en chime)",
+        "microSD hasta 512 GB (en chime)"
+      ],
+      [
+        "Soporte RTSP",
+        "No nativo",
+        "Sí (con alimentación cableada)"
+      ],
+      [
+        "Protección climática",
+        "IPX3 (montar bajo alero)",
+        "IPX3 (montar bajo alero)"
+      ],
+      [
+        "Precio habitual",
+        "79–119 € / 89–119 $",
+        "119–149 € / 119–149 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Video Doorbell G4",
+      "badge": "Mejor Precio HomeKit",
+      "bestFor": "Usuarios de iPhone, Apple TV y HomePod que buscan HKSV nativo sin gastar más de 120 €",
+      "powerSpec": "6 pilas AA LR6 o 12–24V AC / 8–24V DC",
+      "connectivitySpec": "WiFi 2.4 GHz (enlace vía Chime-Repeater)",
+      "storageSpec": "microSD hasta 512 GB en repetidor + 7 días nube gratis",
+      "priceRange": "79–119 € / 89–119 $",
+      "keySpecs": [
+        "1080p Full HD con 162° de ángulo diagonal",
+        "Apple HomeKit Secure Video nativo + Alexa y Google",
+        "Reconocimiento facial local en IA para rutinas",
+        "Chime-Repeater USB-C de 95 dB incluido"
+      ],
+      "pros": [
+        "Imbatible en precio dentro de los timbres nativos para HomeKit Secure Video",
+        "La tarjeta microSD reside dentro de casa en el repetidor USB-C (inmune al robo)",
+        "Reconoce caras en local para activar escenas sin depender de nubes caras",
+        "Admite 7 días de clips de eventos en la nube gratuita de Aqara"
+      ],
+      "cons": [
+        "Resolución 1080p horizontal superada por el sensor 2K 4:3 del G410",
+        "Protección IPX3 limitada frente a lluvia lateral directa",
+        "No incluye radar mmWave ni funciones de hub Zigbee/Thread"
+      ],
+      "analysis": "El Aqara G4 abrió la puerta de Apple HomeKit Secure Video a presupuestos realistas. Por alrededor de 90–100 € en ofertas de Amazon te llevas timbre exterior, repetidor interior con altavoz de 95 dB, ranura microSD escondida dentro de la vivienda y compatibilidad directa con HomePod y Apple TV para mostrar el aviso Picture-in-Picture en la tele al sonar el botón. Aunque su sucesor G410 es más completo, el G4 sigue teniendo todo el sentido si ya cuentas con un hub domótico aparte y prefieres ahorrar 30–40 €.",
+      "queryES": "Aqara Video Doorbell G4 HomeKit",
+      "queryUS": "Aqara Smart Video Doorbell G4"
+    },
+    {
+      "name": "Aqara Doorbell Camera Hub G410",
+      "badge": "Más Completo y Futuro",
+      "bestFor": "Hogares con HomeKit, Matter o Home Assistant que quieren 2K, radar mmWave y hub Zigbee/Thread todo en uno",
+      "powerSpec": "6 pilas AA LR6 (hasta 5 meses) o 12–24V AC / 8–24V DC",
+      "connectivitySpec": "WiFi 2.4/5 GHz (hub) + Zigbee/Thread/Matter",
+      "storageSpec": "microSD hasta 512 GB en repetidor + HKSV",
+      "priceRange": "119–149 € / 119–149 $",
+      "keySpecs": [
+        "Vídeo 2K (2048×1536) en formato 4:3 con 175° diag.",
+        "Radar de ondas milimétricas (mmWave) anti falsas alertas",
+        "Controlador Matter, puente Matter y Thread Border Router",
+        "Soporte RTSP cuando se alimenta por cable",
+        "Chime-Repeater de 2 W (95 dB) por USB-C 5V 1A"
+      ],
+      "pros": [
+        "Óptica 4:3 mucho más alta que muestra mejor los paquetes cerca de la puerta",
+        "Ahorra comprar un hub Zigbee/Thread separado para sensores Aqara",
+        "El radar mmWave reduce drásticamente las alertas falsas por viento o sombras",
+        "Flujo RTSP opcional en modo cableado para NVR o Home Assistant"
+      ],
+      "cons": [
+        "Mantiene resistencia IPX3: no es apto para lluvia fuerte sin marquesina",
+        "En Apple HomeKit Secure Video la grabación en iCloud+ sigue limitada a 1080p",
+        "Autonomía con 6 pilas AA sensible a entradas muy transitadas"
+      ],
+      "analysis": "El Aqara G410 redefine lo que puede hacer la campanilla de enchufe interior de un timbre. Además de mejorar de forma evidente la cámara —subiendo a 2K 2048×1536 con relación 4:3 y 175° diagonales que ganan mucha visión vertical—, convierte el Chime-Repeater USB-C en un verdadero centro domótico: hub Zigbee para sensores de puerta y temperatura Aqara, controlador y puente Matter avanzado, y router de frontera Thread. Si además lo cableas a 12–24V AC o 8–24V DC desbloqueas RTSP para integrarlo en grabadores locales o Home Assistant.",
+      "queryES": "Aqara Doorbell Camera Hub G410",
+      "queryUS": "Aqara Doorbell Camera Hub G410"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-chime-repeater",
+      "heading": "La ventaja oculta de Aqara: el Chime-Repeater interior hace todo el trabajo duro",
+      "paragraphs": [
+        "A diferencia de la mayoría de timbres a batería, ni el G4 ni el G410 conectan la placa exterior directamente al router doméstico por internet. La unidad de la calle se enlaza a un repetidor-campanilla USB-C (Chime-Repeater) colocado cerca de la puerta por dentro, y es ese módulo el que gestiona la red doméstica, suena a 95 dB y aloja la tarjeta microSD de hasta 512 GB.",
+        "Este diseño aporta dos ventajas enormes: alarga la batería de las seis pilas AA porque la transmisión inalámbrica al interior consume menos potencia, y protege todas tus grabaciones locales dentro de casa aunque alguien arranque la placa de la calle con un destornillador."
+      ]
+    },
+    {
+      "id": "2k-4-3-y-radar-mmwave",
+      "heading": "Qué cambia en la práctica entre 1080p/PIR (G4) y 2K 4:3/mmWave (G410)",
+      "paragraphs": [
+        "El sensor horizontal del G4 dejaba un punto ciego justo delante de la puerta cuando los repartidores dejaban cajas pequeñas pegadas al rodapié. El G410 resuelve gran parte de ese defecto pasando a relación 4:3 y 175° diagonales en 2K, aunque conviene tener clara una regla de Apple: cuando grabas en iCloud+ mediante HomeKit Secure Video, la propia plataforma de Apple recodifica la señal a 1080p; disfrutas del 2K nativo únicamente dentro de la app de Aqara, en la microSD o por RTSP cableado.",
+        "Donde el salto se nota desde el primer día en cualquier ecosistema es en la precisión del disparo: el radar mmWave del G410 distingue cuerpos humanos reales frente a cambios de luz solar, ramas moviéndose o faros de coches, evitando falsas alarmas que consumen las pilas en cuestión de semanas."
+      ]
+    },
+    {
+      "id": "matter-hub-zigbee-y-rtsp",
+      "heading": "Hub Matter, Thread Border Router y RTSP: el ecosistema alrededor del timbre",
+      "paragraphs": [
+        "Si estás empezando tu casa inteligente desde cero con cerraduras inteligentes, sensores de apertura en ventanas o bombillas Thread, el G410 suele salir prácticamente gratis si descuentas los 40–60 € que cuesta un hub Aqara M3 o M2 por separado. Su Chime-Repeater incorpora WiFi de doble banda (2,4/5 GHz), Bluetooth y radio 802.15.4 para Zigbee y Thread, actuando como puente Matter hacia Apple Home, Google Home, Alexa y SmartThings.",
+        "Los usuarios avanzados de domótica local valoran también una función ausente en el G4 original: el G410 ofrece flujo RTSP cuando detecta alimentación cableada externa (12–24V AC o 8–24V DC), desactivándolo en modo solo pilas para no drenar las seis AA en días."
+      ],
+      "callout": {
+        "label": "Precaución climática IPX3",
+        "text": "Tanto el Aqara G4 como el G410 declaran certificación IPX3 (lluvia ligera inclinada), bastante inferior al IP65 de Reolink, Tapo o Ezviz. Si tu puerta está totalmente a la intemperie sin alero ni porche, añade siempre una visera protectora superior."
+      }
+    },
+    {
+      "id": "pilas-aa-vs-cableado-cuñas",
+      "heading": "Seis pilas AA frente a cableado 8–24V y cómo elegir la energía",
+      "paragraphs": [
+        "Ambos modelos utilizan seis pilas AA alcalinas estándar (o recargables de buena calidad teniendo en cuenta el ligero cambio de voltaje nominal) con autonomías típicas de 3 a 5 meses según tráfico, evitando baterías selladas propietarias. Sin embargo, si tienes cables del timbre antiguo de 12–24V AC (o una fuente de 8–24V DC), conectarlos te permite olvidarte de recargas, usar el flujo continuo RTSP en el G410 y grabar sin interrupción en la microSD."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué timbre Aqara comprar para tu instalación Apple o Matter",
+    "paragraphs": [
+      "Compra el Aqara G4 si buscas el billete más barato y estable para Apple HomeKit Secure Video con reconocimiento facial local, ya tienes otros hubs domóticos funcionando en casa y tu fachada está protegida por un portal o marquesina.",
+      "Compra el Aqara Doorbell Camera Hub G410 si vas a montar sensores Zigbee/Thread, quieres menor tasa de falsas alertas gracias al radar mmWave, necesitas mayor encuadre vertical 4:3 para paquetería o planeas cablearlo para integrar el flujo RTSP en Home Assistant o tu NVR local."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito suscripción mensual para usar el Aqara G4 o G410 con HomeKit?",
+      "answer": "Con la app de Aqara no necesitas suscripción gracias a la tarjeta microSD de hasta 512 GB en el repetidor interior. Para usar HomeKit Secure Video sí necesitas un HomePod o Apple TV y un plan iCloud+ (50 GB para 1 cámara, 200 GB hasta 5 cámaras, o 2 TB+ ilimitadas), aunque las grabaciones no descuentan espacio de tu nube."
+    },
+    {
+      "question": "¿Puedo usar pilas AA recargables NiMH en los timbres Aqara?",
+      "answer": "Pueden funcionar en modelos recientes, pero las pilas NiMH entregan 1,2V frente a 1,5V de las alcalinas/litio, por lo que el indicador de batería puede mostrar un porcentaje bajo prematuramente y reducir autonomía. Aqara recomienda pilas alcalinas LR6 o litio 1,5V de calidad."
+    },
+    {
+      "question": "¿El Aqara G410 activa un timbre mecánico de pared existente?",
+      "answer": "No directamente en el mismo esquema que Ring o Nest; ambos modelos Aqara emplean su propio Chime-Repeater interior de 95 dB y opcionalmente altavoces HomePod, Echo o Nest para emitir los tonos de llamada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

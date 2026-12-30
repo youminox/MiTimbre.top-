@@ -1,0 +1,165 @@
+{
+  "id": 51,
+  "slug": "por-que-no-llega-la-senal-de-mi-timbre-inalambrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Alcance Real de Timbres RF tras Muros y Verjas",
+  "metaDescription": "Guía práctica sobre timbre inalambrico no llega señal solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre inalambrico no llega señal solucion",
+  "secondaryKeywords": [
+    "alcance real timbre inalambrico 300 metros",
+    "timbre inalambrico no atraviesa muro hormigon",
+    "433 mhz vs 868 mhz timbre exterior"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre inalambrico no llega señal solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pila A23/CR2032 o cinético",
+    "connectivitySpec": "RF 433 / 868 MHz (sin WiFi)",
+    "storageSpec": "No aplica (solo aviso)",
+    "installSpec": "Optimización alcance exterior"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un timbre inalámbrico anuncia 300 o 400 metros de alcance pero falla a los 20 metros, el culpable suele ser la atenuación física de la radiofrecuencia al atravesar verjas metálicas, muros de hormigón armado y pilas del pulsador agotadas por el frío. Para recuperar señal sin cambiar toda la instalación conviene separar el pulsador de superficies metálicas con un calzo plástico, acercar un receptor al lado más próximo a la fachada o pasar a un modelo de 868 MHz / largo alcance.",
+  "products": [
+    {
+      "name": "Honeywell Home Series 9 (RDWL917AX)",
+      "badge": "Referencia largo alcance 868 MHz",
+      "bestFor": "Chalets grandes, fincas con muro grueso y verjas separadas de la vivienda principal",
+      "powerSpec": "Pulsador pila CR2032 + receptor portátil/enchufe",
+      "connectivitySpec": "RF 868 MHz (ActivLink)",
+      "storageSpec": "No aplica (aviso acústico + LED)",
+      "priceRange": "55–79 € / 59–79 $",
+      "keySpecs": [
+        "Protocolo 868 MHz con alcance nominal hasta 200 m reales",
+        "Enlace repetidor entre dos unidades Honeywell Series 9",
+        "Resistencia IP55 exterior y modo silencio/visual"
+      ],
+      "pros": [
+        "Mucha menor saturación de interferencias que los timbres baratos de 433 MHz",
+        "Permite encadenar dos campanillas para ampliar la cobertura en chalets largos"
+      ],
+      "cons": [
+        "Precio notablemente superior a un kit genérico de 18 €"
+      ],
+      "analysis": "Cuando un timbre económico de 433 MHz deja de llegar por culpa del muro perimetral o el ruido eléctrico del vecindario, migrar a una plataforma de 868 MHz con buena sensibilidad de recepción como Honeywell Series 9 resuelve los falsos silencios de raíz.",
+      "queryES": "Honeywell Home Series 9 timbre inalambrico",
+      "queryUS": "Honeywell Home Series 9 wireless doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-300-metros-son-un-mito",
+      "heading": "Por qué un timbre de 300 metros falla a 25 metros de tu casa",
+      "paragraphs": [
+        "Los fabricantes miden el alcance anunciado en línea de vista despejada: un llano abierto, sin árboles, con ambos equipos a metro y medio del suelo y baterías recién salidas de fábrica. En el momento en que la onda de radio choca con un muro de cierre exterior, un forjado o una hoja metálica, parte de la energía se absorbe y otra rebota creando zonas muertas.",
+        "Esta tabla orientativa muestra cuánta pérdida aproximada de señal introducen los materiales más habituales en una entrada residencial frente a un espacio libre:"
+      ],
+      "table": {
+        "caption": "Pérdida estimada de potencia RF según el obstáculo entre pulsador y receptor",
+        "headers": [
+          "Material / obstáculo",
+          "Atenuación orientativa",
+          "Impacto práctico en alcance RF",
+          "Recomendación rápida"
+        ],
+        "rows": [
+          [
+            "Tabique de yeso o madera",
+            "2–4 dB",
+            "Bajo (pierde 10–20 %)",
+            "Sin medidas especiales"
+          ],
+          [
+            "Pared de ladrillo hueco / adobe",
+            "6–10 dB",
+            "Moderado (divide el alcance)",
+            "Ubica el receptor en línea directa"
+          ],
+          [
+            "Hormigón armado / bloque relleno",
+            "12–18 dB",
+            "Alto (pierde 60–80 %)",
+            "Añade receptor puente cerca de ventana"
+          ],
+          [
+            "Puerta blindada / pilar acero",
+            "15–25 dB",
+            "Crítico (efecto jaula Faraday)",
+            "Separa el pulsador 15–20 mm del metal"
+          ],
+          [
+            "Vidrio doble con capa bajo emisiva",
+            "8–15 dB",
+            "Alto e inesperado",
+            "Evita ocultar receptor tras ventanales tintados"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "efecto-metal-y-bateria-baja",
+      "heading": "Los dos fallos invisibles: pegar el pulsador al metal y pilas débiles en invierno",
+      "paragraphs": [
+        "El error número uno en jardines y verjas es atornillar o pegar con cinta de doble cara el transmisor directamente sobre el tubo de hierro de la cancela o el marco de aluminio de la puerta. El metal actúa como pantalla y desafina la pequeña antena interna impresa en la placa del botón, reduciendo el alcance efectivo hasta en un 70 %.",
+        "El segundo culpable es la caída de voltaje de las pilas botón (CR2032) o A23 de 12V. Cuando la batería cae apenas un 15 % por debajo de su tensión nominal —algo habitual en madrugadas frías—, el LED frontal del pulsador sigue parpadeando con normalidad pero el transmisor pierde potencia suficiente para cruzar dos tabiques."
+      ]
+    },
+    {
+      "id": "433-mhz-vs-868-mhz-y-ruido",
+      "heading": "Saturación en 433 MHz frente a 868 MHz (y los timbres cinéticos)",
+      "paragraphs": [
+        "La inmensa mayoría de timbres económicos en Amazon operan en la banda libre de 433,92 MHz (o 315 MHz en parte de América), el mismo tramo que utilizan mandos de garaje, estaciones meteorológicas, sensores de alarma baratos y portones automáticos. Si un equipo cercano se queda emitiendo ruido continuo o tienes un transformador defectuoso en el cuadro eléctrico, el receptor se queda sordo.",
+        "Los sistemas en 868 MHz (en Europa) o 915 MHz (en América) disfrutan de un espectro mucho más limpio y suelen ofrecer protocolos digitales de doble comprobación. En cambio, si el timbre es cinético sin pilas, recuerda que el pulso mecánico genera energía para una única ráfaga ultracorta: si la pared absorbe esa ráfaga, no existe margen extra de potencia."
+      ]
+    },
+    {
+      "id": "checklist-soluciones-sin-obra",
+      "heading": "Pasos ordenados para recuperar la señal de tu timbre antes de devolverlo",
+      "paragraphs": [
+        "Antes de gastar dinero en cableado o sustituir el kit entero, aplica estas comprobaciones en orden de menor a mayor coste:"
+      ],
+      "bullets": [
+        "Separa el pulsador de la verja metálica colocando detrás una cuña de madera barnizada o un bloque de plástico ABS de 1,5 a 2 cm de espesor.",
+        "Reemplaza la pila del transmisor por una alcalina o de litio de marca reconocida aunque el piloto luminoso siga encendiéndose.",
+        "Reubica el receptor de enchufe en la pared interior más cercana a la puerta o cerca de una ventana estándar, alejado al menos 1 metro de routers, televisores, neveras y fuentes de PC.",
+        "Gira el receptor o pruébalo en una toma a mayor altura (los enchufes a ras de suelo pierden alcance por muebles y rodapiés).",
+        "Si la distancia supera los 40 metros con varios muros, usa un sistema con función repetidora o un kit de 868 MHz / cable de dos hilos en la misma zanja de luz del porche."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 1 minuto",
+        "text": "Despega provisionalmente el pulsador del pilar metálico y sostenlo en la mano a 30 cm del hierro mientras otra persona pulsa dentro. Si el timbre suena al instante, el problema era exclusivamente el blindaje metálico y un separador plástico lo arregla."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi timbre inalámbrico suena solo de vez en cuando o a distintas horas?",
+      "answer": "Suele deberse a estar justo en el umbral límite de señal: una pila algo descargada por el frío, una puerta metálica cerrada o el encendido puntual de un electrodoméstico o mando cercano bastan para cruzar el límite de recepción."
+    },
+    {
+      "question": "¿Funcionan los timbres inalámbricos sin pilas (cinéticos) tras muros gruesos?",
+      "answer": "Son excelentes en pisos y fachadas de ladrillo fino, pero tienen menos margen ante muros pesados de hormigón o cancelas alejadas porque la energía generada al presionar el botón es muy limitada frente a una pila o batería dedicada."
+    },
+    {
+      "question": "¿Sirve un repetidor WiFi para ampliar la señal de un timbre RF normal?",
+      "answer": "No. Un repetidor WiFi únicamente amplifica señales en 2.4 y 5 GHz. Los timbres RF operan en 433, 868 o 915 MHz y solo pueden ampliarse con un receptor-repetidor compatible del propio fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": 187,
+  "slug": "como-reemplazar-un-cerradero-electrico-de-12v-quemado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Cómo Cambiar un Cerradero Eléctrico 12V Quemado",
+  "metaDescription": "Guía práctica sobre cambiar cerradero electrico 12v quemado: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cambiar cerradero electrico 12v quemado",
+  "secondaryKeywords": [
+    "guia cambiar cerradero electrico 12v quemado",
+    "cambiar cerradero electrico 12v quemado paso a paso",
+    "solucion cambiar cerradero electrico 12v quemado"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cambiar cerradero electrico 12v quemado, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "12V AC / 12V DC (250–650 mA)",
+    "connectivitySpec": "2 hilos desde placa o fuente",
+    "storageSpec": "No aplica (herraje electromecánico)",
+    "installSpec": "Marco metálico o madera en portales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar un cerradero eléctrico de 12V quemado debes cortar primero la alimentación, comprobar con multímetro la bobina vieja (una sana marca entre 10 y 35 ohmios; si da circuito abierto o cortocircuito está quemada), confirmar si el sistema entrega 12V AC o 12V DC, elegir un repuesto simétrico reversible del mismo tamaño y tipo (normal o automático), conectar los dos bornes y verificar la holgura del pestillo sin forzar.",
+  "products": [
+    {
+      "name": "Jis / Cisa / Fermax Abrepuertas Eléctrico 12V Universal Simétrico",
+      "badge": "Repuesto estándar",
+      "bestFor": "Sustituir cerraderos empotrados quemados en puertas peatonales de vivienda o portal",
+      "powerSpec": "12V AC / DC según variante (revisar bobina)",
+      "connectivitySpec": "2 bornes de tornillo sin polaridad (en AC o bobina básica)",
+      "storageSpec": "No aplica",
+      "priceRange": "19–35 € / 22–40 $",
+      "keySpecs": [
+        "Cuerpo simétrico reversible (mano derecha o izquierda)",
+        "Pestillo radial regulable en profundidad hasta 3–4 mm",
+        "Versiones de desbloqueo estándar (Fail-Secure) o automático"
+      ],
+      "pros": [
+        "Formato compacto que encaja en la mayoría de frentes metálicos antiguos",
+        "Precio económico y disponibilidad inmediata en Amazon y ferreterías"
+      ],
+      "cons": [
+        "Si el portero entrega 12V DC y eliges bobina solo AC puedes quemarla de nuevo"
+      ],
+      "analysis": "Antes de comprar cualquier abrepuertas de sustitución, desmonta el frente existente para medir la distancia entre tornillos y revisar el tipo de tensión en la placa de calle. Un modelo simétrico con pestillo regulable evita tener que limar el marco cuando la puerta ha cedido unos milímetros con los años.",
+      "queryES": "cerradero electrico 12v universal simetrico",
+      "queryUS": "12V electric door strike fail secure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-bobina-quemada",
+      "heading": "Cómo confirmar si el cerradero está realmente quemado o falla la línea",
+      "paragraphs": [
+        "Antes de comprar un abrepuertas nuevo conviene separar dos averías que producen el mismo síntoma (la puerta no destraba al pulsar el botón del monitor): una bobina quemada y una caída de tensión o cable cortado en el paso de la bisagra. Un olor a barniz quemado en el marco suele delatar la primera, pero la confirmación definitiva la da un multímetro.",
+        "Desconecta al menos uno de los dos hilos del cerradero para no falsear la lectura con la placa exterior. Coloca el polímetro en escala de ohmios (200 Ω) y toca ambos terminales de la bobina: un cerradero típico de 12V AC mide entre 10 Ω y 22 Ω, mientras que las bobinas de bajo consumo en 12V DC suelen moverse entre 25 Ω y 45 Ω (algunas modernas de servicio continuo suben de 50 Ω). Si la pantalla indica OL (circuito abierto) o menos de 2 Ω, el bobinado está dañado y requiere sustitución."
+      ]
+    },
+    {
+      "id": "por-que-se-quema-12v",
+      "heading": "Por qué se quema una bobina de 12V (y cómo evitar que se repita)",
+      "paragraphs": [
+        "El motivo número uno es mantener la excitación activada durante más tiempo del admitido por una bobina estándar intermitente. Un abrepuertas común de 12V AC está pensado para pulsos de 1 a 5 segundos; si un pulsador de telefonillo se queda atascado o alguien programa un relé durante varios minutos, la bobina se recalienta y funde el esmalte del hilo de cobre.",
+        "La segunda causa frecuente ocurre al actualizar el videoportero antiguo de 4+N (que solía entregar 12V AC con zumbido) por un kit moderno de 2 hilos (Ezviz, Fermax Way-Fi Plus, Hikvision) cuya salida de placa entrega 12V DC limitados a 250–350 mA. Reutilizar una bobina vieja de alto consumo en AC provoca caídas bruscas de voltaje o calentamiento si carece de diodo de protección."
+      ],
+      "table": {
+        "caption": "Tabla rápida de verificación para elegir el cerradero de sustitución correcto",
+        "headers": [
+          "Parámetro",
+          "Alternativa estándar AC",
+          "Alternativa bajo consumo DC / Universal",
+          "Qué comprobar antes de pedir"
+        ],
+        "rows": [
+          [
+            "Tensión de alimentación",
+            "12V AC (8–12V AC)",
+            "12V DC (10–24V AC/DC en gama alta)",
+            "Medir salida en bornes S+/S- o relé al pulsar"
+          ],
+          [
+            "Resistencia / consumo típico",
+            "~12–20 Ω (600–900 mA)",
+            "~30–48 Ω (250–400 mA)",
+            "No superar el límite en mA de la placa exterior"
+          ],
+          [
+            "Seguridad (corte de luz)",
+            "Fail-Secure (cerrado sin luz)",
+            "Fail-Secure o Fail-Safe según uso",
+            "Viviendas siempre Fail-Secure salvo salida evacuación"
+          ],
+          [
+            "Modo de liberación",
+            "Estándar (abre mientras pulsas)",
+            "Automático (memoria) o palanca mecánica",
+            "Útil si no hay tiempo de llegar al portal"
+          ],
+          [
+            "Geometría del cuerpo",
+            "Simétrico reversible",
+            "Simétrico con pestillo radial",
+            "Medir ancho, fondo del cajeado y distancia tornillos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sustitucion-paso-a-paso",
+      "heading": "Paso a paso para desmontar el averiado y montar el nuevo",
+      "paragraphs": [
+        "1. Corta la alimentación eléctrica del alimentador del portero o baja el magnetotérmico correspondiente. 2. Retira los dos tornillos del frente metálico (la pletina alargada visible en el marco) y conserva la placa si tiene una medida especial. 3. Extrae el cuerpo del cerradero tirando con suavidad para no arrancar los cables cortos dentro de la cavidad.",
+        "4. Fotografía los bornes y comprueba la integridad de los últimos cinco centímetros de cobre: si están oscurecidos o sulfatados por humedad, corta un tramo pequeño, pela 6 mm y usa terminales estancos o regleta de calidad. 5. Atornilla el nuevo cuerpo sobre el frente, conecta los dos hilos apretando firmemente los tornillos y, antes de encajarlo definitivamente, realiza dos pruebas de apertura comprobando que el pestillo gira con libertad sin rozar el resbalón de la puerta."
+      ],
+      "callout": {
+        "label": "Prueba del resbalón sin presión",
+        "text": "Un cerradero eléctrico nuevo puede fallar en la primera prueba simplemente porque la goma de estanqueidad o el viento empujan la hoja contra el pestillo radial. Ajusta la tolerancia del pestillo 1 o 2 mm hacia dentro para que destrabe suave incluso con viento."
+      }
+    },
+    {
+      "id": "diodo-supresor-y-vida-util",
+      "heading": "Proteger la placa exterior con varistor o diodo y mantenimiento anual",
+      "paragraphs": [
+        "Al desconectar una bobina electromagnética de 12V se produce un pico inductivo inverso que, con el paso de los años, castiga el relé interno de los videoporteros modernos. Si tu sistema trabaja en corriente continua (12V DC), coloca un diodo flyback (como el económico 1N4007) en paralelo con los bornes del cerradero, con la banda plateada apuntando al positivo (+). Si trabaja en corriente alterna (12V AC), usa un varistor MOV adecuado (por ejemplo de 18–24V AC) y nunca un diodo simple porque provocarías un cortocircuito en medio ciclo.",
+        "Para alargar la vida útil del herraje, jamás apliques grasa espesa ni aceites pegajosos dentro de la cavidad del pestillo: atrapan polvo y acaban frenando el muelle interno en invierno. Basta una pulverización anual mínima de grafito en polvo o lubricante seco de silicona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir un cerradero de 12V AC quemado por uno de 12V DC?",
+      "answer": "Solo si tu fuente o placa de calle entrega corriente continua (DC) o si el cerradero nuevo está certificado específicamente como bobina universal 12V AC/DC. Conectar una bobina diseñada exclusivamente para 12V DC a un transformador de 12V AC provoca zumbido fuerte, vibración y daño térmico rápido."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cerradero normal y automático con memoria?",
+      "answer": "El normal solo mantiene liberado el pestillo mientras el usuario pulsa el botón del monitor (o durante los segundos programados por el relé). El automático queda desbloqueado tras un único pulso corto hasta que alguien abre y vuelve a cerrar físicamente la puerta, resultando mucho más cómodo en portales alejados."
+    },
+    {
+      "question": "¿Qué significa que mi cerradero nuevo haga clic pero la puerta no se abra?",
+      "answer": "Si escuchas el chasquido metálico nítido pero la hoja no cede, casi siempre existe precarga mecánica: el resbalón de la cerradura presiona el pestillo radial del cerradero por un mal ajuste del marco o burlete nuevo, impidiendo que se libere hasta que empujes la puerta hacia dentro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": 183,
+  "slug": "diferencia-entre-tarjeta-rfid-125khz-em-y-13-56mhz-mifare",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "RFID 125 kHz vs Mifare 13.56 MHz en Porteros",
+  "metaDescription": "Guía práctica sobre rfid 125khz vs mifare 13.56mhz: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "rfid 125khz vs mifare 13.56mhz",
+  "secondaryKeywords": [
+    "guia rfid 125khz vs mifare 13.56mhz",
+    "rfid 125khz vs mifare 13.56mhz paso a paso",
+    "solucion rfid 125khz vs mifare 13.56mhz"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre rfid 125khz vs mifare 13.56mhz, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pasivas (sin pila interna)",
+    "connectivitySpec": "LF 125 kHz vs HF 13,56 MHz (NFC)",
+    "storageSpec": "Solo UID (EM) vs Sectores cifrados (MF)",
+    "installSpec": "Videoporteros y control de acceso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 942,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tarjetas y llaveros de 125 kHz (EM4100/TK4100) solo transmiten un número de serie fijo en texto plano sin cifrado, resultando muy baratas pero triviales de clonar en segundos. La tecnología de 13,56 MHz (Mifare / ISO 14443A) trabaja en alta frecuencia, ofrece memoria estructurada, compatibilidad física con NFC de smartphones y —especialmente en variantes DESFire— cifrado robusto recomendado para oficinas, portales modernos y negocios.",
+  "products": [
+    {
+      "name": "Akuvox R20K (Videoportero IP Dual 125 kHz + 13,56 MHz / NFC)",
+      "badge": "Lector Doble Frecuencia",
+      "bestFor": "Oficinas y comunidades en transición que necesitan leer tarjetas antiguas EM y nuevos tags Mifare/NFC",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet RJ45 (SIP/ONVIF) + Wiegand/RS485",
+      "storageSpec": "Hasta 5.000 tarjetas/PIN locales",
+      "priceRange": "249–329 € / 269–349 $",
+      "keySpecs": [
+        "Lee simultáneamente EM 125 kHz y Mifare 13,56 MHz + NFC",
+        "Teclado numérico físico retroiluminado (PIN)",
+        "Cámara 2 MP IP65/IK08 con doble relé de puerta"
+      ],
+      "pros": [
+        "Evita tirar a la basura las llaves antiguas mientras migras a credenciales seguras",
+        "Integración abierta con centralitas SIP y grabadores ONVIF"
+      ],
+      "cons": [
+        "Precio profesional superior al de lectores autónomos sin vídeo"
+      ],
+      "analysis": "Si vas a actualizar un portero antiguo en una empresa o edificio y no quieres sustituir cien llaveros el primer día, un videoportero dual como el Akuvox R20K lee ambas bandas desde la misma placa y permite jubilar 125 kHz progresivamente.",
+      "queryES": "Akuvox R20K videoportero IP RFID",
+      "queryUS": "Akuvox R20K SIP video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tecnica-125khz-vs-1356mhz",
+      "heading": "Comparativa de radiofrecuencia, seguridad y compatibilidad NFC",
+      "paragraphs": [
+        "Visualmente una tarjeta blanca de 125 kHz y una tarjeta Mifare de 13,56 MHz son idénticas: ambas miden 85,6 × 54 mm (formato ISO CR80) y funcionan por inducción electromagnética sin pila. La diferencia vive en la antena de cobre grabada dentro del PVC y en el protocolo de chip integrado.",
+        "En un videoportero, elegir mal la frecuencia significa comprar un lote de cincuenta llaveros en Amazon que el lector sencillamente ignora al acercarlos. Esta tabla resume cómo distinguirlas y para qué entorno encaja cada estándar:"
+      ],
+      "table": {
+        "caption": "Diferencias esenciales entre RFID 125 kHz (EM) y 13,56 MHz (Mifare / NFC)",
+        "headers": [
+          "Parámetro",
+          "EM 125 kHz (Baja frecuencia - LF)",
+          "Mifare 13,56 MHz (Alta frecuencia - HF)"
+        ],
+        "rows": [
+          [
+            "Estándar / chips típicos",
+            "EM4100 / EM4200 / TK4100",
+            "ISO 14443A · Mifare Classic 1K / DESFire EV2/EV3"
+          ],
+          [
+            "Seguridad y cifrado",
+            "Ninguno (ID único en texto plano)",
+            "Media (Classic) a Muy Alta AES-128 (DESFire)"
+          ],
+          [
+            "Riesgo de clonación",
+            "Muy alto (copiadora portátil barata)",
+            "Bajo en DESFire / Alto si solo se lee el CSN/UID"
+          ],
+          [
+            "Memoria útil",
+            "Solo lectura (64 bits ID)",
+            "1 KB a 8 KB+ con sectores y claves"
+          ],
+          [
+            "Lectura con móvil NFC",
+            "No (los smartphones no leen 125 kHz)",
+            "Sí (compatible hardware NFC)"
+          ],
+          [
+            "Distancia típica",
+            "3–10 cm (buena tolerancia con metal)",
+            "2–7 cm (mayor tasa de transferencia)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-clonar-125khz-es-tan-facil",
+      "heading": "El riesgo de clonación: la trampa oculta de leer solo el UID en Mifare",
+      "paragraphs": [
+        "Cualquier llavero EM4100 de 125 kHz grita su número identificador en abierto en cuanto detecta un campo magnético, sin pedir contraseña ni validar al lector. Con un duplicador de bolsillo de quince euros, alguien puede copiar la llave de un edificio en dos segundos.",
+        "Ahora bien, en 13,56 MHz existe un matiz técnico que pocos vendedores explican: los videoporteros básicos compatibles con «Mifare» leen únicamente el número de serie público (CSN o UID) de la tarjeta, sin comprobar sectores cifrados. Aunque es mejor que nada, una tarjeta Mifare Classic leída solo por UID también puede emularse con tarjetas regrabables; para seguridad corporativa auténtica conviene exigir lectores y credenciales Mifare DESFire EV2/EV3 con autenticación AES-128."
+      ]
+    },
+    {
+      "id": "como-saber-que-tarjeta-tengo",
+      "heading": "Cómo identificar en 10 segundos si tu llave actual es 125 kHz o 13,56 MHz",
+      "paragraphs": [
+        "La prueba más rápida consiste en usar tu teléfono móvil con NFC activado (y una app gratuita como NFC Tools). Acerca el llavero o tarjeta a la zona trasera del smartphone: si el teléfono vibra y lee un código hexadecimal o tipo «ISO 14443-3A / Mifare», es indudablemente de 13,56 MHz. Si no reacciona en absoluto, suele tratarse de 125 kHz EM (o una tecnología propietaria como HID Prox).",
+        "También puedes mirar a contraluz con la linterna del móvil en las tarjetas blancas: las bobinas circulares gruesas de muchas vueltas suelen delatar 125 kHz, mientras que las pistas rectangulares planas con pocas espiras perimetrales corresponden normalmente a 13,56 MHz."
+      ],
+      "callout": {
+        "label": "No confundas compatibilidad de portero",
+        "text": "Un Grandstream GDS3710 estándar lee 125 kHz EM; un Hikvision DS-K1T341AMF lee 13,56 MHz Mifare; mientras que un Akuvox R20K o Ezviz específicos pueden requerir verificar exactamente la banda antes de encargar llaveros extra."
+      }
+    },
+    {
+      "id": "que-elegir-hoy-en-vivienda-y-oficina",
+      "heading": "Recomendación práctica: cuándo vale 125 kHz y cuándo exigir 13,56 MHz",
+      "paragraphs": [
+        "Para un chalet particular donde los llaveros solo evitan sacar la llave física cuando llegas cargado de bolsas y además cuentas con cámara grabando en el portero, 125 kHz o Mifare por UID cumplen con creces a un coste mínimo por tag (menos de 1 € cada uno en lotes).",
+        "En oficinas, coworkings, gimnasios o edificios con alta rotación de personal —especialmente si planeas abrir puertas acercando el móvil por NFC o integrar control horario—, apuesta directamente por 13,56 MHz (idealmente DESFire si gestionas accesos críticos) o un lector de doble frecuencia que proteja tu inversión futura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar mis llaveros azules de 125 kHz en un videoportero Hikvision o Ezviz Mifare?",
+      "answer": "No. Las antenas sintonizadas a 125 kHz y 13,56 MHz son físicamente incompatibles salvo que el fabricante indique explícitamente que el equipo incluye un lector dual EM + Mifare."
+    },
+    {
+      "question": "¿Sirve copiar mi tarjeta del portal al móvil Android o iPhone mediante NFC?",
+      "answer": "Solo si el sistema usa 13,56 MHz compatible con credenciales móviles oficiales o emulación autorizada. Los smartphones no transmiten en 125 kHz y por seguridad bloquean la clonación libre de tarjetas bancarias o cifradas."
+    },
+    {
+      "question": "¿Por qué las tarjetas Mifare suelen costar casi igual que las EM hoy en día?",
+      "answer": "El coste de producción del chip Mifare Classic 1K o compatible en lotes industriales ha caído al nivel del EM4100. Solo las tarjetas Mifare DESFire EV2/EV3 con cifrado bancario AES mantienen un sobreprecio notable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

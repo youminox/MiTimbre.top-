@@ -1,0 +1,256 @@
+{
+  "id": 131,
+  "slug": "mirillas-digitales-yale-ayr-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mirillas Digitales Yale y AYR: Comparativa de Modelos",
+  "metaDescription": "Comparativa de mirillas electrónicas estándar, con grabación y WiFi de Yale y AYR para puertas blindadas de 35 a 110 mm.",
+  "primaryKeyword": "mirillas digitales yale ayr comparativa",
+  "secondaryKeywords": [
+    "mirillas digitales yale ayr comparativa amazon",
+    "cual elegir yale digital door viewer"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Yale Digital Door Viewer",
+    "AYR 752",
+    "AYR 760 WiFi"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pilas AAA/AA o batería litio",
+    "connectivitySpec": "Local sin WiFi o WiFi 2.4 GHz",
+    "storageSpec": "Sin registro / microSD / App",
+    "installSpec": "Agujero 14 mm · Puertas 38–110 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas una mirilla digital sencilla, discreta y sin WiFi para sustituir la mirilla óptica en un piso, tanto la Yale Standard (serie 500) como la AYR 752 comparten casi el mismo ADN técnico: pantalla LCD de 3,2\", ángulo de 105°, encaje en agujero de 14 mm y puertas de 38 a 110 mm. Si necesitas detección de movimiento, visión nocturna y recibir la llamada en el móvil desde fuera de casa, la AYR 760 WiFi gana frente a los modelos básicos, aunque una Ezviz DP2C ofrece mucha mayor nitidez 1080p.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre mirillas electrónicas Yale, AYR y referencia Full HD",
+    "headers": [
+      "Modelo",
+      "Pantalla interior",
+      "Cámara / Ángulo",
+      "Grosor puerta",
+      "Alimentación",
+      "WiFi / Grabación"
+    ],
+    "rows": [
+      [
+        "Yale Standard (Serie 500)",
+        "3,2\" LCD",
+        "0,3 MP · 105°",
+        "38–110 mm (14 mm)",
+        "2 pilas AAA",
+        "No / No"
+      ],
+      [
+        "Yale Recording (Serie 5000)",
+        "3,2\"–3,5\" LCD",
+        "0,3 MP + IR · 105°–110°",
+        "38–110 mm (según var.)",
+        "4 pilas AA",
+        "No / Sí (tarjeta/interna)"
+      ],
+      [
+        "AYR 752 Face",
+        "3,2\" LCD TFT (320×240)",
+        "0,3 MP CMOS · 105°",
+        "38–110 mm (14 mm)",
+        "2 pilas AAA",
+        "No / No"
+      ],
+      [
+        "AYR 760 WiFi",
+        "2,8\" LCD TFT (320×240)",
+        "160° gran angular + IR",
+        "38–110 mm (según kit)",
+        "Batería recargable",
+        "Sí (2.4 GHz) + PIR"
+      ],
+      [
+        "Ezviz DP2C (Referencia HD)",
+        "4,3\" LCD color",
+        "1080p · 155° + IR",
+        "35–105 mm",
+        "Litio 4.600 mAh",
+        "Sí (WiFi) + microSD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yale Digital Door Viewer (Standard / Recording)",
+      "badge": "Más fiable sin WiFi",
+      "bestFor": "Personas mayores, inquilinos y comunidades estrictas que solo quieren ver claro sin app ni grabaciones polémicas",
+      "powerSpec": "2×AAA (Standard) o 4×AA (Recording)",
+      "connectivitySpec": "Autónoma (sin WiFi)",
+      "storageSpec": "Sin grabación en Standard / interna en Recording",
+      "priceRange": "49–99 € / 55–109 $",
+      "keySpecs": [
+        "Encaje en mirilla estándar de 14 mm",
+        "Válida para puertas de 38–110 mm (Standard)",
+        "Pantalla 3,2\" con botón único frontal",
+        "Dimensiones 125 × 68 × 15 mm (210 g)"
+      ],
+      "pros": [
+        "Construcción muy cuidada y marca histórica con recambios fáciles de hallar",
+        "Cero problemas de privacidad comunitaria en la versión Standard (solo vista directa)",
+        "Instalación en cinco minutos sin taladrar ni tirar cables"
+      ],
+      "cons": [
+        "Resolución básica (0,3 MP) que sufre en rellanos sin luz natural",
+        "La variante Recording 40–70 mm no siempre cubre puertas acorazadas de más de 80 mm"
+      ],
+      "analysis": "La serie Yale Standard (500) apuesta por simplicidad absoluta: un botón frontal bajo la pantalla de 3,2\" que se apaga solo para alargar meses las dos pilas AAA. Su cámara de 0,3 MP y 105° basta en rellanos bien iluminados e impide que espíen desde fuera. En la versión Recording con infrarrojos, verifica el grosor exacto de la hoja porque algunas cajas cubren 40–70 mm y otras 38–110 mm.",
+      "queryES": "Yale Digital Door Viewer mirilla digital",
+      "queryUS": "Yale Digital Door Viewer"
+    },
+    {
+      "name": "AYR 752 (Face / Zebra)",
+      "badge": "Mejor económica ferretera",
+      "bestFor": "Puertas blindadas de 38–110 mm que priorizan precio bajo y acabados metálicos",
+      "powerSpec": "2 pilas alcalinas AAA",
+      "connectivitySpec": "Autónoma (sin WiFi)",
+      "storageSpec": "No graba (solo visión instantánea)",
+      "priceRange": "39–55 € / 42–59 $",
+      "keySpecs": [
+        "Pantalla LCD TFT 3,2\" (320×240 px)",
+        "Ángulo de 105° · Cámara 32 mm",
+        "Acabados níquel, latón y negro cromado"
+      ],
+      "pros": [
+        "10–20 € más barata que Yale con especificaciones casi idénticas",
+        "Amplia gama de acabados para puertas de madera, PVC o blindadas"
+      ],
+      "cons": [
+        "Sin infrarrojos nocturnos ni sensor de movimiento"
+      ],
+      "analysis": "La AYR 752 es el clásico de ferretería en España: mismo formato de 125 × 68 × 15 mm, panel de 320 × 240 y encaje de 14 mm (38–110 mm) que la Yale Standard, destacando por coste inferior y variedad de acabados exteriores.",
+      "queryES": "AYR 752 mirilla digital",
+      "queryUS": "AYR 752 digital peephole"
+    },
+    {
+      "name": "AYR 760 WiFi",
+      "badge": "AYR conectada compacta",
+      "bestFor": "Alertas al móvil, timbre integrado y gran angular de 160° en formato clásico",
+      "powerSpec": "Batería recargable integrada",
+      "connectivitySpec": "WiFi 2.4 GHz + App móvil",
+      "storageSpec": "Grabación automática de eventos",
+      "priceRange": "99–139 € / 109–149 $",
+      "keySpecs": [
+        "Pantalla 2,8\" TFT (320×240)",
+        "Óptica de 160° con visión nocturna IR",
+        "PIR, timbre y audio bidireccional"
+      ],
+      "pros": [
+        "Salto claro de ángulo frente a los 105° de AYR 752 y Yale 500",
+        "Permite responder desde el móvil fuera de casa"
+      ],
+      "cons": [
+        "Pantalla de 2,8\" pequeña y recargas más frecuentes por el WiFi"
+      ],
+      "analysis": "La 760 WiFi suma sensor de movimiento, infrarrojos, timbre y app móvil sin abultar en exceso fuera de la puerta. Su principal concesión es la pantalla interior reducida a 2,8\" frente a rivales más modernos.",
+      "queryES": "AYR 760 mirilla digital WiFi",
+      "queryUS": "AYR 760 WiFi door viewer"
+    },
+    {
+      "name": "Ezviz DP2C Mirilla Digital 1080p",
+      "badge": "Alternativa Full HD 4,3\"",
+      "bestFor": "Vídeo 1080p real, pantalla de 4,3\" y grabación en microSD sin cuota",
+      "powerSpec": "Batería litio 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz + App Ezviz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "119–159 € / 129–169 $",
+      "keySpecs": [
+        "Full HD 1080p · 155° + IR",
+        "Monitor interior de 4,3\"",
+        "Detección humana PIR"
+      ],
+      "pros": [
+        "Nitidez diurna y nocturna muy superior a sensores de 0,3 MP",
+        "Pantalla de 4,3\" mucho más legible"
+      ],
+      "cons": [
+        "Pieza exterior más voluminosa que una mirilla convencional"
+      ],
+      "analysis": "Por un precio similar a la AYR 760 WiFi, la Ezviz DP2C entrega vídeo 1080p, detección humana real y una pantalla mucho más cómoda.",
+      "queryES": "Ezviz DP2C mirilla digital WiFi",
+      "queryUS": "Ezviz DP2C peephole camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-yale-vs-ayr-basicas",
+      "heading": "Yale Standard frente a AYR 752: similitudes reales",
+      "paragraphs": [
+        "Tanto la Yale Standard (serie 500) como la AYR 752 comparten pantalla de 3,2\" (320 × 240), sensor de 0,3 MP, ángulo de 105° y compatibilidad con orificios de 14 mm en hojas de 38 a 110 mm. Sin WiFi ni PIR, dos pilas AAA duran entre seis y doce meses con uso normal.",
+        "AYR suele ganar en precio y variedad de acabados metálicos en España (latón satinado, níquel mate y negro cromado), mientras que Yale aporta mayor respaldo global, un chasis muy consistente y su variante intermedia Recording con memoria interna y LED infrarrojo."
+      ]
+    },
+    {
+      "id": "salto-a-wifi-y-privacidad-vecinal",
+      "heading": "AYR 760 WiFi y privacidad en comunidades",
+      "paragraphs": [
+        "El salto a la AYR 760 WiFi añade timbre exterior, infrarrojos, 160° de visión, detección de movimiento y llamadas al smartphone mediante app. Además permite saber si alguien intentó llamar cuando estabas trabajando o fuera de casa.",
+        "Antes de habilitar grabación automática por movimiento en un rellano compartido, conviene revisar la normativa de privacidad vecinal y evitar registrar de forma continua la puerta de enfrente o el tránsito habitual del ascensor; los modelos pasivos como Yale 500 o AYR 752, que solo muestran imagen en vivo al pulsar dentro de casa, ahorran conflictos con la junta de propietarios."
+      ]
+    },
+    {
+      "id": "compatibilidad-grosor-y-cilindro",
+      "heading": "Grosor de puerta, diámetro del orificio y puertas acorazadas",
+      "paragraphs": [
+        "Casi todas las mirillas ópticas tradicionales miden entre 14 y 16 mm de diámetro. Antes de comprar, retira la mirilla antigua o mide el espesor exacto con regla incluyendo molduras decorativas, chapas metálicas y el burlete interior. En puertas acorazadas de 80 a 105 mm conviene revisar si el kit incluye tornillos largos para ese tramo, ya que ciertas ediciones cortas de Yale Recording se limitan a 40–70 mm.",
+        "Si el orificio tiene 16 o 18 mm heredados de un visor ancho antiguo, utiliza una arandela de centrado para evitar que la cámara exterior gire con el tiempo o deje holgura estética alrededor de la campana metálica."
+      ],
+      "callout": {
+        "label": "Evita daños en el cable flex",
+        "text": "Nunca gires la cámara exterior mientras sujetas la pantalla interior: el cable plano flexible puede rasgarse dentro del cilindro metálico. Enrosca siempre el tubo roscado con la mirilla sujeta fija y alinea la pantalla al final."
+      }
+    },
+    {
+      "id": "autonomia-e-iluminacion-rellano",
+      "heading": "Luz en el descansillo, reflejos infrarrojos y duración de baterías",
+      "paragraphs": [
+        "Sin infrarrojos (Yale 500 y AYR 752), los sensores de 0,3 MP dependen por completo de la luz comunitaria: en rellanos oscuros antes de que salte el temporizador apenas se distingue la silueta, pero con iluminación LED normal se identifica con facilidad a cualquier visita a un metro de distancia.",
+        "En las mirillas con visión nocturna (Yale Recording, AYR 760 WiFi o Ezviz DP2C), evita dejar marcos metálicos brillantes u hojas de puerta perpendiculares muy próximas a la lente: el rebote del LED infrarrojo quema la cara del visitante. En cuanto a autonomía, con WiFi y PIR activos asume recargas cada 4 a 8 semanas si tu rellano registra mucho paso diario de vecinos y repartidores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mirilla Yale o AYR elegir según tu puerta y presupuesto",
+    "paragraphs": [
+      "Elige AYR 752 por precio mínimo o Yale Standard (serie 500) por respaldo internacional si tu descansillo tiene buena luz y solo quieres sustituir la mirilla óptica sin apps ni grabaciones conflictivas. Para añadir historial local sin depender del router, la Yale Recording sigue siendo una apuesta fiable si confirmas el rango de grosor de tu puerta.",
+      "Si priorizas alertas al móvil, timbre integrado y visión nocturna para un rellano oscuro, valora si la discreción exterior de la AYR 760 WiFi compensa su pequeña pantalla de 2,8\" o si te conviene subir ligeramente de presupuesto hasta una Ezviz DP2C 1080p con monitor de 4,3\" y detección humana real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las mirillas Yale y AYR para puertas blindadas y acorazadas?",
+      "answer": "Sí, siempre que el orificio existente tenga al menos 14 mm de diámetro y el grosor total de la hoja no supere los 110 mm (o los 70 mm en ciertas variantes Yale Recording cortas). Conviene medir la puerta completa incluidos los moldurados."
+    },
+    {
+      "question": "¿Se puede ver hacia dentro de casa desde el pasillo con una mirilla digital?",
+      "answer": "No. A diferencia de una mirilla óptica de cristal tradicional, el sistema digital no permite la visión inversa desde el exterior ni deja pasar luz interior que delate si hay alguien en casa."
+    },
+    {
+      "question": "¿Es legal instalar la AYR 760 WiFi en una comunidad de vecinos?",
+      "answer": "La visión puntual al pulsar el timbre no suele dar problemas, pero la grabación automática continua orientada hacia puertas vecinas puede vulnerar normativa de privacidad. En España se recomienda desactivar la grabación por movimiento hacia terceros o consultar antes en junta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

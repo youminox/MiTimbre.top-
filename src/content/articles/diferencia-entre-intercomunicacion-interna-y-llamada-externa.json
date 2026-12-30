@@ -1,0 +1,154 @@
+{
+  "id": 225,
+  "slug": "diferencia-entre-intercomunicacion-interna-y-llamada-externa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Usar la Intercomunicación Entre Plantas",
+  "metaDescription": "Guía práctica sobre intercomunicacion interna entre monitores: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "intercomunicacion interna entre monitores",
+  "secondaryKeywords": [
+    "guia intercomunicacion interna entre monitores",
+    "intercomunicacion interna entre monitores paso a paso",
+    "solucion intercomunicacion interna entre monitores"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre intercomunicacion interna entre monitores, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos / PoE SIP",
+    "connectivitySpec": "Audio interno entre pantallas",
+    "storageSpec": "Sin coste ni nube",
+    "installSpec": "Chalets y casas de varias plantas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La llamada externa enlaza la placa de la calle con los monitores y la app móvil para identificar al visitante y accionar el cerradero de la puerta. La intercomunicación interna enlaza exclusivamente dos pantallas dentro de la vivienda (por ejemplo, cocina ↔ buhardilla) sin activar la cámara exterior, sin encender el altavoz de la calle y sin riesgo de abrir el portal por error.",
+  "products": [
+    {
+      "name": "Fermax Way-Fi Plus Kit 1571 (ampliable con 1572)",
+      "badge": "Intercomunicación fiable",
+      "bestFor": "Casas de dos o tres plantas que buscan llamadas claras entre monitores por 2 hilos no polarizados",
+      "powerSpec": "Alimentación bus 2 hilos",
+      "connectivitySpec": "2 hilos + WiFi en monitor",
+      "storageSpec": "Foto/vídeo local sin cuota",
+      "priceRange": "260–320 € (kit base) / N/A US",
+      "keySpecs": [
+        "Llamada directa monitor a monitor desde icono en pantalla de 7\"",
+        "Prioridad automática si alguien llama desde la calle",
+        "Bus de 2 hilos sin polaridad con función No molestar",
+        "Desvío a app móvil + Alexa y Google Home"
+      ],
+      "pros": [
+        "No requiere internet ni servidor WiFi para hablar entre plantas",
+        "Excelente aislamiento acústico entre la conversación interior y la placa exterior"
+      ],
+      "cons": [
+        "Cada pantalla secundaria (ref. 1572) se compra aparte para ampliar el kit base"
+      ],
+      "analysis": "En sistemas profesionales como Fermax Way-Fi Plus, la intercomunicación interna opera nativamente sobre el propio cable de dos hilos aunque se caiga el router de casa. Basta tocar el icono de llamada interna en la pantalla del salón para avisar en la planta alta sin despertar a los vecinos ni abrir el micrófono de la calle.",
+      "queryES": "Fermax Way-Fi Plus 1571",
+      "queryUS": "Fermax Way-Fi Plus video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-interna-vs-externa",
+      "heading": "Diferencias técnicas entre intercomunicación interna y llamada externa",
+      "paragraphs": [
+        "Aunque ambos procesos comparten exactamente el mismo par de hilos (o red Ethernet en videoporteros IP/SIP) y el mismo altavoz de la pantalla, la lógica de conmutación interna cambia por completo según el origen de la llamada.",
+        "Esta tabla resume qué ocurre en el equipo durante cada tipo de comunicación:"
+      ],
+      "table": {
+        "caption": "Comportamiento eléctrico y de privacidad según el tipo de llamada",
+        "headers": [
+          "Aspecto técnico",
+          "Llamada externa (calle → casa)",
+          "Intercomunicación interna (monitor ↔ monitor)"
+        ],
+        "rows": [
+          [
+            "Activación de cámara y audio exterior",
+            "Sí (vídeo y altavoz en fachada)",
+            "No (placa exterior aislada y en reposo)"
+          ],
+          [
+            "Riesgo de apertura accidental",
+            "Sí (habilita icono de cerradero)",
+            "No (relés de puerta bloqueados)"
+          ],
+          [
+            "Prioridad en bus de 2 hilos",
+            "Alta (interrumpe conversación interna)",
+            "Media (cede paso si tocan el timbre)"
+          ],
+          [
+            "Reenvío simultáneo al móvil",
+            "Sí (vía WiFi / app)",
+            "Solo en modelos avanzados con modo app-a-casa"
+          ],
+          [
+            "Consumo eléctrico instantáneo",
+            "Alto (cámara + LED + monitores)",
+            "Bajo–medio (solo audio/pantalla interior)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-transferencia-y-broadcast",
+      "heading": "Llamada selectiva, transferencia de visita y modo aviso general",
+      "paragraphs": [
+        "Al instalar dos o tres pantallas dentro de un adosado o clínica, conviene distinguir los tres modos de intercomunicación que ofrecen los equipos actuales. El más común es la llamada selectiva punto a punto: desde el monitor de entrada eliges \"Monitor 2\" (por ejemplo, el despacho) para hablar sin hacer sonar el dormitorio del bebé.",
+        "El segundo modo es la transferencia de llamada externa: respondes en la planta baja a un repartidor o cliente y, en lugar de gritar por la escalera, transfieres la conversación con vídeo al monitor de la planta alta para que allí pulsen el botón de apertura. Por último, algunos sistemas IP o kits de 2 hilos incorporan aviso general (broadcast) que reproduce un mensaje en todas las habitaciones simultáneamente. En una casa grande o despacho con tres plantas, este ajuste ahorra subidas innecesarias y agiliza la recepción de paquetes; únicamente conviene revisar en el manual que la fuente de alimentación de 24–30 V tenga holgura para iluminar varias pantallas de 7 pulgadas al mismo tiempo sin caídas de imagen."
+      ]
+    },
+    {
+      "id": "prioridad-y-privacidad-calle",
+      "heading": "Qué ocurre si alguien toca desde la calle mientras hablas entre plantas",
+      "paragraphs": [
+        "Los buses digitales de 2 hilos trabajan en régimen compartido con prioridad absoluta para la seguridad del acceso. Si dos familiares están charlando por intercomunicación interna y un visitante pulsa la placa de calle, el sistema emite un pitido de llamada entrante (o corta el canal interno automáticamente) para dar paso a la imagen de la entrada.",
+        "En materia de privacidad, un diseño bien ejecutado asegura que el micrófono y el altavoz del exterior permanezcan desconectados físicamente durante el diálogo entre monitores. Así evitas que un desconocido apoyado en la verja escuche conversaciones familiares, horarios de salida o códigos de alarma."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-configuracion",
+      "heading": "Errores habituales que impiden la intercomunicación interna",
+      "paragraphs": [
+        "El fallo clásico en instalaciones nuevas ocurre al dejar los microinterruptores (DIP switches) o el ID de software con la misma dirección en ambas pantallas. Cuando ocurre esa duplicidad, los monitores reciben la llamada externa con normalidad, pero el botón de llamada interna falla o devuelve tono de ocupado porque el equipo intenta llamarse a sí mismo.",
+        "El segundo error pasa desapercibido: activar el modo \"No molestar\" (silencio nocturno) en el monitor secundario suele bloquear tanto el timbre de la calle como los avisos internos de otros monitores. Comprueba en los ajustes del menú si existe una opción independiente para permitir intercomunicación prioritaria aun estando silenciado para visitas exteriores."
+      ],
+      "callout": {
+        "label": "Prueba rápida de direccionamiento",
+        "text": "Asigna siempre ID 0 o Maestro (Master) al monitor principal junto a la puerta de entrada (suele alojar el enlace WiFi) e ID 1 / Esclavo (Slave) a la planta alta antes de probar el icono de intercomunicación."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona la intercomunicación interna si se cae el WiFi o no hay internet?",
+      "answer": "Sí en sistemas cableados de 2 hilos o PoE locales. El audio entre monitores viaja directamente por el cableado de la vivienda sin depender de servidores externos."
+    },
+    {
+      "question": "¿Se puede escuchar lo que ocurre en otra habitación como un vigilabebés?",
+      "answer": "Algunos videoporteros de 2 hilos ofrecen función de monitorización silenciosa entre pantallas, aunque la mayoría exigen descolgar o emitir un tono breve en la estancia llamada por motivos de privacidad."
+    },
+    {
+      "question": "¿Puedo hablar entre un monitor interior y la app móvil desde fuera de casa?",
+      "answer": "Algunos ecosistemas modernos (como Fermax Way-Fi Plus en su función \"llamada desde app a casa\") permiten abrir audio hacia el monitor principal del salón directamente desde el teléfono sin necesidad de que nadie pulse la calle."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

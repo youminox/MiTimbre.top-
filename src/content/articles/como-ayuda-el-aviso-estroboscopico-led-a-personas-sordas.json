@@ -1,0 +1,158 @@
+{
+  "id": 181,
+  "slug": "como-ayuda-el-aviso-estroboscopico-led-a-personas-sordas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Timbres con Luz Flash para Hipoacusia y Sordera",
+  "metaDescription": "Guía práctica sobre timbre luminoso para personas sordas: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre luminoso para personas sordas",
+  "secondaryKeywords": [
+    "guia timbre luminoso para personas sordas",
+    "timbre luminoso para personas sordas paso a paso",
+    "solucion timbre luminoso para personas sordas"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre luminoso para personas sordas, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe AC / Pilas AA o CR2032",
+    "connectivitySpec": "RF 433 / 868 MHz (sin depender de WiFi)",
+    "storageSpec": "Flash estroboscópico + Halo LED",
+    "installSpec": "Varias estancias + modo silencio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 930,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aviso estroboscópico LED transforma la señal acústica del timbre en destellos intensos de alto contraste capaces de captarse con la visión periférica incluso si la persona no mira directamente al receptor o lleva audífonos quitados. A diferencia de una pequeña luz indicadora decorativa, un flash estroboscópico efectivo pulsa con frecuencia rítmica (2 a 4 Hz), rebota sobre paredes claras y puede combinarse con receptores portátiles, colores diferenciados por puerta o alertas por vibración.",
+  "products": [
+    {
+      "name": "Honeywell Home DC915N (Serie 9 Halo + Flash)",
+      "badge": "Estándar de Accesibilidad",
+      "bestFor": "Hogares con hipoacusia leve a severa que buscan luz Halo de 7 colores, estrobo LED blanco y alcance de 200 m",
+      "powerSpec": "4 pilas LR14 (C) receptor / CR2032 pulsador",
+      "connectivitySpec": "RF ActivLink 868 MHz (extensible a 400 m)",
+      "storageSpec": "No aplica (aviso óptico + 90 dB)",
+      "priceRange": "49–69 € / 55–79 $",
+      "keySpecs": [
+        "Anillo Halo multicolor + flash LED estroboscópico blanco",
+        "Diferencia visualmente puerta delantera y trasera por color",
+        "Receptor portátil para llevar al jardín o dormitorio",
+        "Modo reposo y silencio (solo luz)"
+      ],
+      "pros": [
+        "Iluminación perimetral mucho más visible de día que los diminutos LEDs de timbres baratos",
+        "Radio de 868 MHz sumamente fiable sin depender de internet ni routers"
+      ],
+      "cons": [
+        "Utiliza pilas tipo C algo menos comunes que AA, aunque ofrecen gran duración"
+      ],
+      "analysis": "La serie 9 de Honeywell Home combina fiabilidad de radiofrecuencia de largo alcance con un sistema de doble señal visual (halo cromático y estrobo frontal blanco), convirtiéndola en la opción doméstica más sólida sin llegar a equipos médicos de coste elevado.",
+      "queryES": "Honeywell Home DC915N timbre flash",
+      "queryUS": "Honeywell Home Series 9 DC915 doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-el-estrobo-led",
+      "heading": "Fisiología de la alerta visual: por qué no basta un LED piloto pequeño",
+      "paragraphs": [
+        "El ojo humano no es igual de sensible al color y al movimiento en toda la retina. En la visión periférica —cuando cocinas, lees o ves la televisión— los bastones detectan con enorme rapidez los cambios bruscos de luminancia (destellos intermitentes de alto contraste). Por ese motivo, una luz azul fija y diminuta de 3 milímetros en un timbre estándar pasa totalmente desapercibida a pleno día.",
+        "Un buen aviso estroboscópico LED supera esa limitación generando pulsos breves pero potentes de luz blanca o ámbar que iluminan ligeramente la pared o el techo cercano. Ese rebote ambiental alerta a la persona aunque esté de espaldas al enchufe, y resulta especialmente valioso durante la noche o para quienes se retiran los audífonos o implantes cocleares al llegar a casa."
+      ],
+      "table": {
+        "caption": "Tipos de señalización accesible para timbres según grado de pérdida auditiva",
+        "headers": [
+          "Tipo de aviso",
+          "Visibilidad de día",
+          "Eficacia dormido",
+          "Grado recomendado",
+          "Nota práctica"
+        ],
+        "rows": [
+          [
+            "LED piloto pequeño (3–5 mm)",
+            "Baja",
+            "Nula",
+            "Hipoacusia muy leve",
+            "Solo ayuda mirando al receptor"
+          ],
+          [
+            "Halo LED multicolor + flash frontal",
+            "Media-Alta",
+            "Baja-Media",
+            "Hipoacusia leve a severa",
+            "Permite asignar color por puerta"
+          ],
+          [
+            "Estrobo LED de alta intensidad (tipo xenón/cob)",
+            "Alta",
+            "Media",
+            "Sordera profunda (vigilia)",
+            "Rebota en paredes; evitar >5 Hz"
+          ],
+          [
+            "Vibrador de almohada o pulsera háptica",
+            "No aplica",
+            "Muy Alta",
+            "Sordera profunda (noche)",
+            "Imprescindible en el dormitorio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "codificacion-por-color-y-habitaciones",
+      "heading": "Diferenciar puerta principal, trasera o teléfono mediante colores",
+      "paragraphs": [
+        "En viviendas donde conviven personas oyentes y sordas, los sistemas con anillo luminoso multicolor (como Honeywell ActivLink o kits asistenciales) aportan una capa extra de autonomía: permiten asignar luz azul a la puerta de entrada, luz verde al patio trasero o luz ámbar a un sensor de apertura. Así el usuario identifica qué ocurre en un solo vistazo sin necesitar distinguir melodías.",
+        "Además, el modo silencio con solo flash mantiene la alerta visual activa en la habitación del bebé o en el salón por la noche sin despertar al resto de la familia con sirenas de 90 o 110 decibelios."
+      ]
+    },
+    {
+      "id": "frecuencia-segura-y-fotosensibilidad",
+      "heading": "Ubicación correcta en casa y precaución frente a fotosensibilidad",
+      "paragraphs": [
+        "La altura de montaje determina el éxito real del sistema: si enchufas el receptor en una toma baja escondida detrás del sofá o una cortina, el destello quedará bloqueado. Conviene situar los receptores a la altura de los ojos o frente a una pared blanca opuesta al sofá, colocando al menos una unidad por cada estancia donde se pase tiempo (cocina, salón, estudio y dormitorio).",
+        "También importa el ritmo del parpadeo: la mayoría de timbres comerciales seguros parpadean entre 1 y 4 veces por segundo (Hz) durante unos segundos. En hogares donde convive una persona con epilepsia fotosensible, deben evitarse estrobos de alta potencia entre 10 y 30 Hz y optar preferiblemente por luz suave pulsante combinada con vibración háptica o avisos en reloj inteligente."
+      ],
+      "callout": {
+        "label": "Complemento para cuando no miras el salón",
+        "text": "Un videotimbre inteligente con notificaciones en reloj inteligente (Apple Watch, Wear OS) convierte cada llamada al timbre en una vibración en la muñeca, complementando perfectamente al flash LED fijo de pared."
+      }
+    },
+    {
+      "id": "combinar-flash-con-radio-y-vibracion",
+      "heading": "Por qué los sistemas RF autónomos siguen ganando en accesibilidad crítica",
+      "paragraphs": [
+        "Cuando una alerta visual sustituye por completo al oído, la fiabilidad no admite retrasos de nube ni caídas de router. Los timbres inalámbricos por radiofrecuencia directa (868 MHz o 433 MHz) responden en milisegundos incluso sin internet y admiten vincular un solo pulsador exterior con tres o cuatro receptores luminosos repartidos por toda la casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un timbre con flash LED sirve si la persona sorda está dormida?",
+      "answer": "En personas con sueño profundo o de espaldas a la luz, un flash pequeño no siempre basta. Para el dormitorio conviene complementar el receptor luminoso con una unidad vibradora bajo la almohada o un reloj inteligente que vibre en la muñeca."
+    },
+    {
+      "question": "¿Cuántos receptores luminosos necesito en un piso o chalet estándar?",
+      "answer": "La regla práctica es uno por cada zona cerrada donde se permanece habitualmente: habitualmente cocina, salón y dormitorio principal (y un portátil o unidad extra si hay estudio, sótano o jardín)."
+    },
+    {
+      "question": "¿Los timbres estroboscópicos para sordos molestan a las personas con fotosensibilidad?",
+      "answer": "Los modelos domésticos de halo LED suave o parpadeo lento (1–3 Hz) suelen ser bien tolerados, pero ante antecedentes de migraña visual o epilepsia fotosensible conviene usar aviso háptico (vibración) o iluminación gradual continua en lugar de destellos rápidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

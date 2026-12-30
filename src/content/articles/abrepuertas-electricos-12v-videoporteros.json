@@ -1,0 +1,220 @@
+{
+  "id": 171,
+  "slug": "abrepuertas-electricos-12v-videoporteros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Mejores Abrepuertas Eléctricos 12V para Porteros",
+  "metaDescription": "Comparativa de abrepuertas electrico 12v videoportero en Amazon: analizamos Dorcas Serie 45 y Cisa Cerradero 12V con tabla técnica y guía de compra.",
+  "primaryKeyword": "abrepuertas electrico 12v videoportero",
+  "secondaryKeywords": [
+    "abrepuertas electrico 12v videoportero amazon",
+    "mejores opciones dorcas serie 45"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Dorcas Serie 45",
+    "Cisa Cerradero 12V",
+    "BFT Contacto Seco"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "12V AC/DC (280–320 mA típ.)",
+    "connectivitySpec": "2 hilos / Relé NO-COM-NC",
+    "storageSpec": "Mecanismo Fail-Secure o Fail-Safe",
+    "installSpec": "Marco puerta peatonal / Cancela"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de videoporteros domésticos de 2 hilos o IP, un cerradero simétrico reversible de 12V AC/DC de bajo consumo (entre 250 y 350 mA) como el Dorcas Serie 45 evita caídas de tensión y recalentamientos de bobina. En verjas metálicas o accesos comunitarios intensivos destaca el Cisa Cerradero 12V por su tolerancia mecánica y función antirrepetidor. Si necesitas accionar un motor de portón o una placa electrónica BFT sin inyectar voltaje erróneo, debes intercalar un módulo relé de contacto seco.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de abrepuertas eléctricos de 12V y módulo relé de contacto seco",
+    "headers": [
+      "Modelo / Tipo",
+      "Alimentación y consumo",
+      "Modo de seguridad",
+      "Formato de montaje",
+      "Antirrepetidor / Desbloqueo",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Dorcas Serie 45",
+        "10–24V AC/DC · 280 mA (12V)",
+        "Fail-Secure (o Fail-Safe 512)",
+        "Embutir simétrico reversible",
+        "Sí en variantes A/AF y palanca D",
+        "Puertas de madera/aluminio en viviendas"
+      ],
+      [
+        "Cisa Cerradero 12V (15010/15110)",
+        "12V AC/DC (según variante)",
+        "Fail-Secure estándar",
+        "Embutir / compatible sobreponer",
+        "Sí en ref. 15100 (con cierre día)",
+        "Portales comunitarios y puertas pesadas"
+      ],
+      [
+        "Relé Contacto Seco 12V/24V (BFT)",
+        "Bobina 12V/24V AC/DC (<80 mA)",
+        "Contacto libre NO/COM/NC",
+        "Carril DIN o caja estanca",
+        "Pulso momentáneo aislado",
+        "Motores BFT y cancelas automáticas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dorcas Serie 45 (10–24V AC/DC)",
+      "badge": "Más Polivalente",
+      "bestFor": "Viviendas unifamiliares y pisos con videoporteros Ezviz, Fermax, Tegui o IP",
+      "powerSpec": "10–24V AC/DC Fail-Secure (280 mA a 12V) / opc. 12V DC 320 mA",
+      "connectivitySpec": "Dos bornes sin polaridad en AC",
+      "storageSpec": "Cuerpo 67 × 74,8 × 21 mm",
+      "priceRange": "18–34 € / 22–39 $",
+      "keySpecs": [
+        "Cuerpo simétrico reversible (izquierda/derecha)",
+        "Pestillo radial o regulable flex",
+        "Opciones con desbloqueo manual (D) y automático (A)",
+        "Placa corta o larga de acero inoxidable"
+      ],
+      "pros": [
+        "Su consumo de 280 mA a 12V evita sobrecargar la salida de videoporteros 2 hilos",
+        "Geometría simétrica válida para reposiciones sin dudas sobre la mano de apertura",
+        "Bobina multivoltaje tolerante ante caídas en tiradas largas"
+      ],
+      "cons": [
+        "Requiere elegir correctamente la pletina frontal según el marco",
+        "Fail-Secure estándar no admite corriente continua permanente durante horas"
+      ],
+      "analysis": "La Serie 45 de Dorcas es un estándar en cerrajería residencial. Mientras los cerraderos genéricos baratos superan los 800 mA en alterna y reinician el monitor al pulsar abrir, su bobina multivoltaje 10–24V AC/DC consume solo 280 mA a 12V (570 mA a 24V). También existen las variantes 412 en 12V DC silencioso (320 mA) y 512 Fail-Safe (200 mA) para salidas de evacuación.",
+      "queryES": "Dorcas Serie 45 abrepuertas electrico 12V",
+      "queryUS": "Dorcas 45 series electric strike 12V"
+    },
+    {
+      "name": "Cisa Cerradero 12V (Series 15000 / 15100)",
+      "badge": "Uso Intensivo",
+      "bestFor": "Comunidades, despachos con alto tránsito y cerraduras Cisa",
+      "powerSpec": "12V AC / AC-DC según submodelo",
+      "connectivitySpec": "Bornero de tornillo estándar 2 hilos",
+      "storageSpec": "Acero tratado / frente regulable",
+      "priceRange": "28–55 € / 35–65 $",
+      "keySpecs": [
+        "Ref. 15100 con antirrepetidor y cierre día",
+        "Ref. 15110 AC/DC sin palanca",
+        "Alta resistencia al desgaste del picaporte",
+        "Ajuste fino frente a holguras"
+      ],
+      "pros": [
+        "Gran durabilidad en portales comunitarios intensivos",
+        "El antirrepetidor permite abrir con un pulso corto de 1 segundo",
+        "Encaje preciso con cerraduras Cisa series 43000/44000"
+      ],
+      "cons": [
+        "Verificar si la referencia admite AC/DC o solo AC",
+        "Algo voluminoso para perfiles de aluminio muy estrechos"
+      ],
+      "analysis": "En puertas metálicas comunitarias con decenas de aperturas diarias, los cerraderos económicos ceden rápido. La serie 15000/15100 de Cisa emplea herrajes robustos y un antirrepetidor fiable: un pulso de 12V deja el pestillo destrabado hasta que la visita empuja y vuelve a cerrar. La variante con palanca de cierre día habilita paso libre en horario comercial sin puentear la bobina.",
+      "queryES": "Cisa cerradero electrico 12V 15100",
+      "queryUS": "Cisa electric strike lock 12V"
+    },
+    {
+      "name": "Módulo Relé de Contacto Seco 12V/24V (Interfaz Portones BFT)",
+      "badge": "Para Cancelas y Motores",
+      "bestFor": "Adaptar la salida de 12V del portero a centrales BFT, FAAC o Came",
+      "powerSpec": "Excitación 12V o 24V AC/DC (<80 mA)",
+      "connectivitySpec": "Bornes aislados COM / NO / NC",
+      "storageSpec": "Carril DIN o caja estanca IP65",
+      "priceRange": "12–28 € / 14–32 $",
+      "keySpecs": [
+        "Aislamiento galvánico portero–motor",
+        "Conmutación típica 5–10 A (250V AC / 30V DC)",
+        "Protección frente a picos inductivos",
+        "LED de estado de activación"
+      ],
+      "pros": [
+        "Evita quemar entradas OPEN/START de placas BFT (Deimos, Phobos, Venere)",
+        "Permite abrir garajes desde el monitor o la app por poco dinero"
+      ],
+      "cons": [
+        "No acciona pestillos por sí solo; es un puente aislado",
+        "Exige caja estanca en exteriores"
+      ],
+      "analysis": "Conectar directamente una salida de 12V de videoportero a las bornas de mando de un motor BFT suele dañar la tarjeta del portón, porque esta espera un puente momentáneo sin tensión (contacto seco NO-COM). Intercalar un relé auxiliar resuelve la interfaz con aislamiento completo: los 12V excitan su bobina y sus bornas libres simulan la pulsación de un botón de pared.",
+      "queryES": "modulo rele contacto seco 12V videoportero porton",
+      "queryUS": "12V dry contact relay module gate intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ac-vs-dc-y-zumbido",
+      "heading": "Diferencia real entre 12V AC (alterna) y 12V DC (continua) en la bobina",
+      "paragraphs": [
+        "El clásico zumbido vibrante de un portal antiguo aparece porque una bobina AC de 50/60 Hz atrae y suelta el núcleo cien o ciento veinte veces por segundo. En 12V DC, el cerradero emite solo un clic seco inicial y permanece silencioso.",
+        "Las bobinas solo-AC tienen baja resistencia (8–17 Ω); alimentarlas en DC continuo dispara la corriente y las quema. Los modelos multivoltaje AC/DC añaden mayor impedancia o rectificación para trabajar de forma segura entre 280 y 320 mA."
+      ]
+    },
+    {
+      "id": "fail-secure-vs-fail-safe",
+      "heading": "Fail-Secure (estándar) frente a Fail-Safe (evacuación)",
+      "paragraphs": [
+        "La mayoría de viviendas usa abrepuertas Fail-Secure (emisión de corriente): si se corta la luz, la puerta permanece cerrada y se abre con llave física o manilla interior.",
+        "Los Fail-Safe (ruptura de corriente) reciben tensión continua para mantenerse bloqueados y liberan el pestillo al perder energía. Son habituales en salidas de emergencia y exigen fuentes dimensionadas junto a bobinas con «duty cycle 100 %»."
+      ]
+    },
+    {
+      "id": "diodo-flyback-y-caida-de-tension",
+      "heading": "Cómo proteger la placa y evitar el fallo «clac débil»",
+      "paragraphs": [
+        "Al desconectar una bobina DC se genera un pico de voltaje inverso capaz de dañar el relé del videoportero. Colocar un diodo flyback (1N4007) en antiparalelo sobre los bornes absorbe ese pico; en AC nunca debe montarse un diodo simple.",
+        "Por otro lado, un hilo de 0,25 mm² en 25 metros con una bobina de 1 A pierde más de 3 V, dejando el pestillo sin fuerza. Usar cable de 0,75–1 mm² o un cerradero de 280 mA elimina este problema."
+      ],
+      "callout": {
+        "label": "Prueba rápida de precarga mecánica",
+        "text": "Si el cerradero suena pero la puerta no libera, empuja ligeramente la hoja hacia dentro mientras pulsas abrir: si entonces suelta, la goma del marco presiona demasiado el resbalón."
+      }
+    },
+    {
+      "id": "conexion-a-videoportero-ezviz-fermax-ip",
+      "heading": "Cableado directo vs fuente independiente para el cerradero",
+      "paragraphs": [
+        "Videoporteros como Ezviz HP7 o HP5 ofrecen una salida directa de 12V DC para cerraderos de bajo consumo (hasta ~1 A). Si instalas una electrocerradura pesada de sobreponer (como Cisa Elettrika, con picos de 1,5–3 A), añade una fuente dedicada de 12V junto a la puerta y utiliza los bornes de relé (NO/COM) del portero solo como interruptor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación antes de pedir tu abrepuertas en Amazon",
+    "paragraphs": [
+      "Mide alto de la pletina frontal, ancho de caja y distancia entre tornillos en tu marco actual. Decide si prefieres apertura automática (desbloqueo tras un toque de un segundo) o simple (abierto solo mientras pulsas).",
+      "Por último, verifica si tu placa entrega 12V DC, 12V AC o contacto seco. Elegir un modelo multivoltaje reversible de Dorcas o Cisa evita devoluciones y asegura compatibilidad con futuras ampliaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un abrepuertas de 12V directamente a un videoportero con salida de 12V?",
+      "answer": "Sí, siempre que el consumo del cerradero no supere la corriente máxima indicada por el fabricante de la placa (normalmente 0,5 A a 1 A). Para cerraduras de sobreponer de alto consumo o tiradas largas conviene usar fuente de 12V separada y el relé interno del portero."
+    },
+    {
+      "question": "¿Qué significa que un cerradero tenga «cierre día» o «palanca de desbloqueo»?",
+      "answer": "Incorpora una pequeña leva mecánica en el lateral del frontal que, al deslizarla, mantiene el pestillo libre de forma indefinida sin gastar electricidad. Es muy útil en tiendas, oficinas o mudanzas para entrar y salir sin pulsar el portero."
+    },
+    {
+      "question": "¿Por qué hace un ruido distinto mi cerradero nuevo o no abre a la primera?",
+      "answer": "Si suena más suave o silencioso, probablemente lo estás alimentando con 12V DC en lugar de alterna, lo cual es normal y más silencioso. Si no libera el resbalón, comprueba tanto la sección del cable por si hay caída de voltaje como la presión mecánica de la junta del marco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

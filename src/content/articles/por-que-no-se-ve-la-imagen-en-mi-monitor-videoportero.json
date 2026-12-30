@@ -1,0 +1,156 @@
+{
+  "id": 98,
+  "slug": "por-que-no-se-ve-la-imagen-en-mi-monitor-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Monitor de Videoportero en Negro: Cómo Revisarlo",
+  "metaDescription": "Guía práctica sobre monitor videoportero sin imagen solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "monitor videoportero sin imagen solucion",
+  "secondaryKeywords": [
+    "guia monitor videoportero sin imagen solucion",
+    "monitor videoportero sin imagen solucion paso a paso",
+    "solucion monitor videoportero sin imagen solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre monitor videoportero sin imagen solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos / 12–24V DC",
+    "connectivitySpec": "Señal de vídeo / Coaxial / IP",
+    "storageSpec": "Diagnóstico con multímetro",
+    "installSpec": "Fermax, Tegui, Golmar y 2 hilos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1103,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un monitor de videoportero suena y permite hablar pero deja la pantalla en negro (o sin señal), el fallo suele venir de cuatro puntos concretos: microinterruptor de terminación de línea (75 Ω / fin de línea) mal colocado, caída de tensión en el bus por cable demasiado fino o empalme sulfatado, polaridad invertida en sistemas coaxiales/4 hilos o cámara exterior bloqueada/empañada. Medir la tensión en bornes con el equipo en reposo y durante la llamada permite aislar la avería en minutos antes de comprar un monitor nuevo.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Reemplazo completo recomendado",
+      "bestFor": "Viviendas unifamiliares cuya placa y monitor antiguos ya sufren averías recurrentes en el bus",
+      "powerSpec": "2 hilos 24V DC (fuente incluida)",
+      "connectivitySpec": "WiFi doble banda 2.4/5 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "259–329 € / 279–349 $",
+      "keySpecs": [
+        "Monitor táctil de 7 pulgadas",
+        "Placa exterior 2K resistente IP65",
+        "Reutiliza cableado de 2 hilos existente"
+      ],
+      "pros": [
+        "Renueva cámara, pantalla y control por app en un único kit cerrado",
+        "Incluye fuente de alimentación optimizada para tiradas domésticas"
+      ],
+      "cons": [
+        "No compatible para sustituir un piso suelto en una comunidad de vecinos"
+      ],
+      "analysis": "Si tras revisar bornes y fuente confirmas que la cámara de la calle está dañada en una casa unifamiliar, suele salir más rentable instalar un kit moderno de 2 hilos como el Ezviz HP7 que pagar un repuesto antiguo descatalogado.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-diagnostico-rapido",
+      "heading": "Identifica el síntoma exacto antes de abrir el monitor",
+      "paragraphs": [
+        "No es lo mismo una pantalla completamente apagada sin luz de fondo que un panel iluminado en azul o negro que muestra un icono de cámara tachada o líneas horizontales. Observar si el audio funciona y si el abrepuertas responde ahorra desmontajes innecesarios.",
+        "En comunidades de vecinos conviene preguntar primero al rellano o a la vivienda superior: si nadie ve vídeo, la avería está en la placa de la calle, en el alimentador central o en un distribuidor del cuarto de telecomunicaciones; si solo falla tu piso, el foco se estrecha a tu monitor, su base de conexión o el tramo de derivación."
+      ],
+      "table": {
+        "caption": "Guía rápida de fallos según el comportamiento de la pantalla",
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Primera comprobación"
+        ],
+        "rows": [
+          [
+            "Suena, habla y abre, pero pantalla negra con retroiluminación",
+            "Fallo de señal de vídeo, fin de línea o polaridad invertida",
+            "Verificar DIP/jumper de terminación y continuidad del par"
+          ],
+          [
+            "Pantalla totalmente muerta, sin sonido ni LED",
+            "Ausencia de alimentación DC en bornes o fusible abierto",
+            "Medir voltaje DC con multímetro entre bornes de entrada"
+          ],
+          [
+            "Imagen gris, lluviosa o parpadeando al hablar",
+            "Caída de tensión por empalme oxidado o cable de poca sección",
+            "Medir tensión bajo carga (mientras la pantalla está activa)"
+          ],
+          [
+            "Solo se ve blanco/negro o halo difuso de noche",
+            "Agua condensada en lente exterior o LED IR dañado",
+            "Inspeccionar junta de goma de la placa de la calle"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "terminacion-linea-y-voltaje",
+      "heading": "Revisa la terminación de línea (75 Ω / jumper) y la tensión real del bus",
+      "paragraphs": [
+        "En sistemas de 2 hilos digitales (Fermax DUOX, Tegui/BTicino SCS, Golmar G2+ o Comelit Simplebus) la señal de vídeo viaja modulada en alta frecuencia sobre los mismos dos conductores que la corriente continua. Si el último monitor de la rama no lleva activo el interruptor de terminación (ON / 75 Ω / End-of-Line) —o si por error hay varios activos en cascada— las reflexiones de señal cancelan la imagen aunque el audio siga pasando.",
+        "Con el multímetro en corriente continua (DC), mide la tensión entre los bornes del bus en reposo y pide a alguien que pulse el botón desde la calle. En buses de 18–27V DC (como BTicino/Tegui) o 24–28V DC (como kits de 2 hilos domésticos), una caída de más de 4–5V al encender la pantalla delata un transformador fatigado, un cable demasiado fino (0,25 mm² en tiradas de 40 m) o una regleta floja."
+      ]
+    },
+    {
+      "id": "reinicio-fisico-y-limpieza-bornes",
+      "heading": "Reinicia la placa exterior y verifica el conector trasero",
+      "paragraphs": [
+        "A veces el sensor CMOS de la placa exterior entra en un bloqueo lógico tras una tormenta eléctrica o microcorte de red. Desconecta el magnetotérmico o el fusible del alimentador durante dos minutos y vuelve a energizarlo; muchos procesadores DSP se recuperan por completo tras el arranque en frío.",
+        "Desacopla también el monitor de su soporte mural y revisa que los pines metálicos o la regleta enchufable no tengan óxido verde ni patillas dobladas. Una capa fina de humedad en viviendas costeras o pintura acumulada tras reformar el pasillo basta para interrumpir el contacto de vídeo manteniendo un contacto precario de alimentación."
+      ],
+      "callout": {
+        "label": "Cuidado al tocar el bus en comunidades",
+        "text": "Nunca cortocircuites los bornes del bus general en un edificio mientras buscas un cable suelto: puedes tumbar la fuente comunitaria o dejar sin servicio a toda la escalera. Trabaja siempre con terminales aislados."
+      }
+    },
+    {
+      "id": "cables-y-secciones-recomendadas",
+      "heading": "Cuando el culpable es el cableado: par trenzado vs hilo paralelo antiguo",
+      "paragraphs": [
+        "En instalaciones heredadas con más de 20 años es habitual reutilizar cables paralelos sin trenzar junto a líneas de 230V AC. Si tras encender un motor cercano o luces LED económicas aparecen rayas y se apaga la imagen, estás sufriendo acoplamiento electromagnético.",
+        "Para distancias de 25 a 80 metros, los fabricantes recomiendan cable paralelo trenzado específico de 2 × 0,75 mm² o 2 × 1 mm² (o cable Cat5e/Cat6 exterior empleando un par trenzado por línea según manual), evitando empalmes enrollados a mano con cinta aislante y sustituyéndolos por clemas de gel estancas."
+      ]
+    },
+    {
+      "id": "reparar-o-sustituir",
+      "heading": "Cuándo llamar al mantenedor y cuándo renovar el equipo completo",
+      "paragraphs": [
+        "En una comunidad de vecinos el cableado vertical y la placa del portal pertenecen al seguro o empresa mantenedora; manipúlalo únicamente si el diagnóstico confirma que el problema está en tu propio monitor interior y asegúrate de respetar la codificación DIP o los configuradores de dirección.",
+        "En una casa unifamiliar sin mantenimiento externo, si el monitor marca el voltaje correcto en reposo y aun así ni tras reiniciar la placa aparece imagen en una prueba directa con cable corto de 2 metros al lado del alimentador, la cámara exterior o el módulo de vídeo del monitor han llegado al final de su vida útil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la pantalla se ve negra pero sí escucho a quien llama y puedo abrir la puerta?",
+      "answer": "El canal de audio y la trama de datos requieren mucha menos calidad de señal que el flujo de vídeo. Suele indicar terminación de línea desajustada, atenuación por cable oxidado o avería exclusiva en la cámara/pantalla."
+    },
+    {
+      "question": "¿Puede el modo 'No molestar' o 'Privacidad' dejar el monitor sin imagen?",
+      "answer": "Normalmente solo silencia el timbre, aunque en algunos modelos desactiva el autoencendido hasta volver a desactivar el icono de campana tachada o reiniciar la unidad."
+    },
+    {
+      "question": "¿Sirve probar el monitor con un cable corto directamente junto a la placa?",
+      "answer": "Sí, es la prueba definitiva en chalets: si con un cable limpio de 1–2 metros la imagen regresa al instante, la electrónica está sana y la avería reside en el tramo de cable subterráneo o en sus empalmes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

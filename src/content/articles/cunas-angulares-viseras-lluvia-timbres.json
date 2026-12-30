@@ -1,0 +1,256 @@
+{
+  "id": 155,
+  "slug": "cunas-angulares-viseras-lluvia-timbres",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Mejores Cuñas Angulares y Viseras de Lluvia Timbres",
+  "metaDescription": "Guía de cunas angulares visera lluvia timbre en Amazon: tabla técnica, compatibilidad y modelos destacados como Cuña 15-45 grados Ring/Eufy.",
+  "primaryKeyword": "cunas angulares visera lluvia timbre",
+  "secondaryKeywords": [
+    "cunas angulares visera lluvia timbre amazon",
+    "mejores opciones cuña 15-45 grados ring/eufy"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Cuña 15-45 grados Ring/Eufy",
+    "Visera Impermeable IP65"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Accesorio mecánico pasivo",
+    "connectivitySpec": "Compatible Ring, Eufy, Blink, Tapo",
+    "storageSpec": "No aplica (óptica y estanqueidad)",
+    "installSpec": "Tornillos sobre pared o marco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1401,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un videotimbre apunta al muro lateral o recibe lluvia frontal, combinar una cuña angular regulable de 15° a 45° con una visera impermeable metálica o de policarbonato corrige el campo visual y prolonga la vida útil del pulsador. Las cuñas multigrado compatibles con Ring y Eufy solucionan encuadres sesgados sin recalibrar la obra, mientras que las viseras IP65 frenan gotas sobre la lente y reflejos del sol de mediodía.",
+  "comparisonTable": {
+    "caption": "Comparativa de cuñas angulares y viseras protectoras más habituales en Amazon",
+    "headers": [
+      "Accesorio",
+      "Función principal",
+      "Ángulo / Cobertura",
+      "Material",
+      "Compatibilidad",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Cuña 15–45° Ring/Eufy",
+        "Orientar cámara lateralmente",
+        "15°, 30° o 45° (izq./der.)",
+        "ABS tratado UV",
+        "Ring Battery, Eufy, Blink",
+        "12–22 € / 12–24 $"
+      ],
+      [
+        "Visera Impermeable IP65",
+        "Escudo superior y lateral",
+        "Techo inclinado 14–16 cm",
+        "Acero galvanizado / PC",
+        "Timbres 45–80 mm ancho",
+        "14–26 € / 15–28 $"
+      ],
+      [
+        "Cuña vertical 5°–10°",
+        "Inclinar lente hacia paquetes",
+        "5° a 15° arriba/abajo",
+        "Policarbonato rígido",
+        "Ring Wired, Reolink, Nest",
+        "10–18 € / 10–19 $"
+      ],
+      [
+        "Funda silicona con visera",
+        "Sombra solar y lluvia fina",
+        "Visera integrada 2–3 cm",
+        "Silicona antideslizante",
+        "Modelo exacto (Ring/Blink)",
+        "9–16 € / 10–17 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuña Angular Ajustable 15°–45° para Ring / Eufy",
+      "badge": "Mejor para Encuadres Laterales",
+      "bestFor": "Portales estrechos o entradas perpendiculares donde la cámara muestra media pared en vez de la acera",
+      "powerSpec": "Pasivo (no consume energía)",
+      "connectivitySpec": "Paso trasero libre para cables 8–24V",
+      "storageSpec": "No aplica",
+      "priceRange": "12–22 € / 12–24 $",
+      "keySpecs": [
+        "Giro regulable de 15°, 30° y 45° hacia izquierda o derecha",
+        "Plástico ABS resistente a radiación UV y heladas",
+        "Orificio central amplio para transformador o cable Cat6",
+        "Incluye tornillería inoxidable y llave hexagonal"
+      ],
+      "pros": [
+        "Permite probar tres ángulos antes de fijar definitivamente el timbre",
+        "Mejora drásticamente la detección PIR al centrar la zona de paso",
+        "Mantiene accesible el tornillo antirrobo inferior"
+      ],
+      "cons": [
+        "Aumenta el grosor total del conjunto entre 25 y 45 mm según el grado",
+        "Conviene comprobar si la plantilla coincide con los tornillos exactos de tu generación"
+      ],
+      "analysis": "La mayoría de los videotimbres traen una cuña fija de apenas 15° insuficiente cuando el punto nace en una pared perpendicular. Los kits ajustables de 15° a 45° para Ring, Eufy y Blink corrigen ese encuadre sin suplementos caseros y mejoran la detección PIR al centrar el paso lateral del visitante.",
+      "queryES": "cuna angular 15 45 grados Ring Eufy timbre",
+      "queryUS": "adjustable angle wedge mount 15 45 degree Ring Eufy doorbell"
+    },
+    {
+      "name": "Visera Impermeable IP65 Universal Metálica para Timbres",
+      "badge": "Mejor Protección Climática",
+      "bestFor": "Fachadas expuestas a lluvia batiente y sol directo",
+      "powerSpec": "Pasivo",
+      "connectivitySpec": "Diseño abierto inferior para audio y WiFi",
+      "storageSpec": "No aplica",
+      "priceRange": "14–26 € / 15–28 $",
+      "keySpecs": [
+        "Acero galvanizado o aluminio negro mate",
+        "Laterales tipo túnel contra reflejos diagonales",
+        "Labio superior inclinado para desviar agua",
+        "Apta para timbres, teclados RFID y pulsadores"
+      ],
+      "pros": [
+        "Evita gotas sobre la lente que ciegan el infrarrojo nocturno",
+        "Reduce la temperatura superficial bajo sol de tarde"
+      ],
+      "cons": [
+        "En lentes de 160°+ puede recortar esquinas si sobresale demasiado",
+        "El acero cerrado atenúa señales WiFi débiles"
+      ],
+      "analysis": "Aunque un equipo sea IP54 o IP65, ninguna certificación impide que una gota pegada en la lente rebote el IR y blanquee la imagen nocturna. Una visera rígida desvía el agua y frena el sobrecalentamiento solar en baterías de litio Ring y Nest.",
+      "queryES": "visera impermeable lluvia timbre exterior IP65 metal",
+      "queryUS": "outdoor doorbell rain cover weather shield IP65"
+    },
+    {
+      "name": "Kit de Cuña Vertical 5°–10° Apilable",
+      "badge": "Mejor para Paquetes y Desniveles",
+      "bestFor": "Timbres altos (>1,40 m) donde se pierde el suelo",
+      "powerSpec": "Pasivo",
+      "connectivitySpec": "Paso trasero libre",
+      "storageSpec": "No aplica",
+      "priceRange": "10–18 € / 10–19 $",
+      "keySpecs": [
+        "Dos placas apilables (5° o 10°)",
+        "Inclinación hacia abajo o arriba",
+        "Junta trasera EPDM antihumedad"
+      ],
+      "pros": [
+        "Recupera el felpudo sin mover la caja eléctrica",
+        "Perfil discreto que reutiliza anclajes originales"
+      ],
+      "cons": [
+        "No corrige ángulos laterales por sí sola"
+      ],
+      "analysis": "Si el pulsador antiguo quedó demasiado alto, apilar dos placas de 5° inclina el eje 10° hacia abajo y baja el encuadre unos 40 cm a un metro de la puerta, recuperando paquetes sin obras.",
+      "queryES": "cuna vertical inclinacion timbre inteligente 5 10 grados",
+      "queryUS": "vertical tilt wedge mount 5 10 degree video doorbell"
+    },
+    {
+      "name": "Funda de Silicona UV con Visera Integrada",
+      "badge": "Opción Rápida sin Taladrar",
+      "bestFor": "Inquilinos que buscan sombra rápida sin tornillos",
+      "powerSpec": "Pasivo",
+      "connectivitySpec": "Sin bloqueo RF/WiFi",
+      "storageSpec": "No aplica",
+      "priceRange": "9–16 € / 10–17 $",
+      "keySpecs": [
+        "Silicona elástica específica por modelo",
+        "Recortes para micro, altavoz y botón",
+        "Montaje a presión en segundos"
+      ],
+      "pros": [
+        "Cero herramientas ni perforaciones",
+        "Protege el policarbonato de los rayos UV"
+      ],
+      "cons": [
+        "Alero corto (~2 cm): justo ante lluvia con viento"
+      ],
+      "analysis": "Una funda a medida protege contra sol cenital y polvo cuando no puedes taladrar la fachada, aunque no iguala a un techo metálico en porches muy expuestos.",
+      "queryES": "funda silicona protector solar timbre Ring Blink Eufy",
+      "queryUS": "silicone weather cover sun shade Ring Blink Eufy doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-angulo-cuna",
+      "heading": "Cómo calcular los grados exactos de tu cuña angular sin equivocarte",
+      "paragraphs": [
+        "Antes de comprar, apoya el móvil o abre la vista en directo junto al punto de montaje: si un tercio del encuadre es pared muerta, basta una cuña de 15° a 20°.",
+        "En jambas perpendiculares a la acera necesitarás entre 30° y 45°. Ten en cuenta que lentes de 160° a 180° rara vez piden más de 35° para no perder el lado opuesto del umbral."
+      ]
+    },
+    {
+      "id": "visera-metalica-vs-policarbonato",
+      "heading": "Visera metálica o de policarbonato: impacto real en el WiFi y el audio",
+      "paragraphs": [
+        "Aluminio y acero galvanizado aguantan décadas bajo el sol, pero atenúan la banda de 2,4 y 5 GHz si envuelven por completo los laterales del equipo.",
+        "Con cobertura justa (debajo de -70 dBm), prioriza policarbonato UV o capuchas metálicas abiertas y vigila que el borde inferior no tape la rejilla del altavoz."
+      ],
+      "callout": {
+        "label": "Evita el viñeteado en lentes 180°",
+        "text": "Con lentes gran angular (Reolink D340P, Tapo D235 o Ring Battery Plus), revisa la vista en directo antes de apretar: ver sombras en las esquinas superiores obliga a subir la visera 1–2 cm."
+      }
+    },
+    {
+      "id": "estanqueidad-trasera-y-silicona",
+      "heading": "El fallo silencioso: agua filtrándose por detrás del soporte",
+      "paragraphs": [
+        "Incluso con una visera frontal bien dimensionada, la lluvia que escurre por el revoco o el ladrillo caravista puede filtrarse por la parte trasera de la cuña hacia los bornes eléctricos o el conector RJ45. Para evitar sulfataciones y cortocircuitos en un par de inviernos, aplica un cordón de silicona neutra exterior en forma de U invertida alrededor del perímetro superior y lateral.",
+        "Deja siempre libre el borde inferior de la junta trasera para que cualquier condensación interna provocada por cambios bruscos de temperatura entre el día y la noche pueda drenar por gravedad en vez de acumularse junto a la placa."
+      ]
+    },
+    {
+      "id": "combinar-cuna-y-visera",
+      "heading": "Cómo montar juntos cuña angular y visera sin que choquen",
+      "paragraphs": [
+        "El orden físico evita taladros repetidos: fija primero la cuña angular pasando el par de cables o manguera Cat6 por su hueco central, atornilla después la placa base del timbre sobre la cuña y presenta por último la visera superior midiendo su vuelo real sobre la óptica ya inclinada.",
+        "Al girar el timbre 45° hacia la calle su arista frontal sobresale entre 3 y 4 centímetros más que en montaje plano. Una visera corta diseñada solo para montaje a ras de pared dejará la lente al descubierto bajo la lluvia vertical. Para fijar ambos accesorios sobre ladrillo hueco o piedra, usa tacos de nylon de expansión de 6 mm y tornillería de acero inoxidable A2 que no oxide la fachada; sobre marcos de PVC o aluminio bastan tornillos autorroscantes cortos con arandela de goma."
+      ]
+    },
+    {
+      "id": "incompatibilidad-soportes-antirrobo",
+      "heading": "Ojo si ya usas un soporte antirrobo de pinza sin taladrar",
+      "paragraphs": [
+        "Quienes viven de alquiler y utilizan una pinza antirrobo abrazada al canto de la puerta no pueden interponer directamente una cuña estándar de 45° salvo que el propio soporte incorpore carriles orientables. Verifica siempre en las medidas del vendedor si la visera superior deja espacio suficiente para abrir la hoja sin golpear el marco interior o el burlete de la puerta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de añadir tu cuña o visera al carrito",
+    "paragraphs": [
+      "Mide con cinta métrica el ancho real de la base del timbre, la distancia vertical entre tornillos y la profundidad extra que añade la cuña previa. Una visera estrecha de 60 mm interiores suele rozar en chasis anchos como el Eufy E340 o el Ring Battery Video Doorbell Plus, obligando a devolver el accesorio.",
+      "En entradas sin alero ni porche, prioriza policarbonato con filtro UV o acero lacado con labio inclinado hacia abajo. Si la fachada recibe sol directo de poniente, combina la visera con un pequeño giro lateral de la cuña para que la lente nunca apunte directamente al disco solar en el atardecer."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una cuña angular reduce el alcance de la detección de movimiento?",
+      "answer": "Al contrario: bien orientada suele mejorarla. Los sensores PIR detectan mejor los desplazamientos que cruzan lateralmente el campo de visión que los que avanzan de frente, por lo que girar el timbre hacia el pasillo o escalera reduce avisos tardíos."
+    },
+    {
+      "question": "¿Sirve la misma visera impermeable para un timbre inalámbrico sin cámara?",
+      "answer": "Sí, en la mayoría de casos. De hecho, los pulsadores de radiofrecuencia IP44 o IP55 agradecen mucho un techo rígido en exterior porque evita que el agua entre en la junta de la pila CR2032 o que el botón se atasque con hielo."
+    },
+    {
+      "question": "¿Puedo atornillar una visera metálica sobre el marco metálico de una puerta?",
+      "answer": "Sí usando tornillos autorroscantes para chapa, aunque conviene interponer arandelas de goma para frenar vibraciones al cerrar de golpe y comprobar antes que el marco no actúe como jaula que debilite la señal WiFi o 433 MHz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

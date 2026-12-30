@@ -1,0 +1,155 @@
+{
+  "id": 24,
+  "slug": "como-conectar-apertura-puerta-peatonal-y-cancela-garaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Conectar Cerradero 12V y Motor de Cancela",
+  "metaDescription": "Guía práctica sobre conectar cancela garaje videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "conectar cancela garaje videoportero",
+  "secondaryKeywords": [
+    "guia conectar cancela garaje videoportero",
+    "conectar cancela garaje videoportero paso a paso",
+    "solucion conectar cancela garaje videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre conectar cancela garaje videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cerradero 12V DC / Contacto seco NO-COM",
+    "connectivitySpec": "Placa exterior 2 hilos o IP",
+    "storageSpec": "Esquema doble relé independiente",
+    "installSpec": "Puerta peatonal + cancela motorizada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1011,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cerradero eléctrico peatonal se alimenta a 12V DC/AC con consumo limitado (habitualmente hasta 1 A), mientras que el motor de una cancela o portón de garaje exige exclusivamente una señal de contacto seco libre de tensión (bornes NO y COM). Nunca inyectes 12V en la placa de control del motor porque quemarás el circuito electrónico.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi (2 hilos)",
+      "badge": "Doble Apertura Integrada",
+      "bestFor": "Casas unifamiliares que desean abrir puerta peatonal y cancela de vehículos desde el monitor y el móvil",
+      "powerSpec": "Bus 2 hilos + fuente 24V DC incluida",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB en monitor",
+      "priceRange": "249–329 € / 259–349 $",
+      "keySpecs": [
+        "Control independiente para puerta peatonal y portón",
+        "Monitor táctil interior de 7 pulgadas",
+        "Llaves RFID para apertura física desde la calle"
+      ],
+      "pros": [
+        "Reutiliza solo dos cables entre la calle y la vivienda",
+        "Permite disparar cerradero y cancela sin añadir relés externos complejos en muchos kits"
+      ],
+      "cons": [
+        "El consumo máximo de la cerradura eléctrica exige verificar si requiere fuente auxiliar"
+      ],
+      "analysis": "El Ezviz HP7 resuelve la instalación clásica de chalet: placa exterior robusta con lluvia, pantalla de 7 pulgadas dentro y dos botones separados en la app para soltar la verja peatonal o accionar el portón de garaje.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-electrica-cerradero-vs-motor",
+      "heading": "Diferencia eléctrica crítica: tensión de 12V frente a contacto seco",
+      "paragraphs": [
+        "La confusión más cara al cablear un videoportero de casa consiste en tratar los dos accesos como si funcionaran igual. El resbalón eléctrico de la puerta peatonal contiene una bobina electromagnética que necesita recibir corriente (normalmente 12V DC o 12V AC) durante uno o tres segundos para liberar el pestillo.",
+        "Por el contrario, la centralita electrónica de un motor corredero, batiente o seccional de garaje ya tiene su propia alimentación de 230V/120V. Sus bornes de pulsador externo (llamados START, SBS, OPEN, PP o PED) esperan únicamente que un interruptor sin voltaje cierre el circuito durante un segundo: eso es exactamente un relé de contacto seco (bornes COM y NO)."
+      ],
+      "table": {
+        "caption": "Esquema eléctrico correcto según tipo de cerradura o automatismo exterior",
+        "headers": [
+          "Elemento a accionar",
+          "Tipo de salida en placa",
+          "¿Lleva voltaje?",
+          "Sección de cable recomendada",
+          "Riesgo si conectas mal"
+        ],
+        "rows": [
+          [
+            "Cerradero eléctrico peatonal",
+            "LOCK+ / LOCK− (o relé + fuente 12V)",
+            "Sí (12V DC/AC, ≤1 A)",
+            "1,0–1,5 mm² (tirada corta <15 m)",
+            "Zumbido o falta de fuerza si cae tensión"
+          ],
+          [
+            "Cerradura magnética (electroimán)",
+            "Relé NC / COM + fuente externa 12V",
+            "Sí (corte de energía al abrir)",
+            "1,5 mm² con batería opcional",
+            "No suelta o queda siempre abierta"
+          ],
+          [
+            "Motor de cancela / portón garaje",
+            "GATE / COM + NO (contacto seco)",
+            "No (0 V libre de tensión)",
+            "0,5–0,75 mm² (par trenzado)",
+            "Placa electrónica del motor destruida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-usar-fuente-auxiliar",
+      "heading": "Cuándo necesitas fuente auxiliar de 12V para el cerradero peatonal",
+      "paragraphs": [
+        "Muchos videoporteros de dos hilos entregan en la placa exterior entre 12V DC y 500–800 mA como máximo para alimentar el cerradero sin cable adicional. Esto basta para cerraderos modernos de bajo consumo o inversión electrónica, pero se queda corto en cerraduras antiguas de pistón, electroimanes o tiradas largas de cable fino.",
+        "Si al pulsar «Abrir» la pantalla interior parpadea, la placa exterior se reinicia o el resbalón solo vibra sin destrabar, la solución limpia es instalar una fuente de alimentación independiente de 12V DC (2 A o 3 A) en carril DIN y hacer pasar uno de sus cables por los bornes COM y NO del relé de la placa exterior."
+      ],
+      "bullets": [
+        "Añade un diodo 1N4007 en paralelo antiparalelo sobre cerraderos 12V DC (cátodo al positivo) para absorber picos inductivos.",
+        "Verifica si tu cerradero es de tipo FAIL-SECURE (mantiene cerrado sin luz) antes de energizarlo."
+      ]
+    },
+    {
+      "id": "cableado-cancela-garaje",
+      "heading": "Pasos para cablear la cancela motorizada sin dañar la centralita",
+      "paragraphs": [
+        "Antes de tocar un solo borne, corta el magnetotérmico del motor y del videoportero. Localiza en el manual de tu automatismo (FAAC, Nice, Came, Somfy, Motorline o BFT) la entrada de pulsador de llave o paso a paso: suele corresponder a los bornes denominados OPEN, SBS, PP o 1-2 junto a un borne común GND/COM.",
+        "Lleva un cable de dos hilos desde esa entrada hasta los bornes libres de tensión (COM y NO) de la segunda salida de tu placa de calle. Comprueba con un multímetro en modo voltaje (antes de conectar) que los bornes de la placa del videoportero no entregan 12V ni 24V; si hubiera tensión presente, intercala un pequeño relé auxiliar de bobina 12V DC para aislar ambos circuitos por completo."
+      ],
+      "callout": {
+        "label": "Configuración de pulso en la app",
+        "text": "Para motores de portón configura el tiempo de activación del relé en 0,5 o 1 segundo (pulso corto). Un pulso sostenido de 5 segundos puede mantener bloqueada la entrada START y desactivar la detección de fotocélulas o el cierre automático."
+      }
+    },
+    {
+      "id": "proteccion-exterior-y-mantenimiento",
+      "heading": "Separación de canalizaciones y prueba final de seguridad",
+      "paragraphs": [
+        "Nunca compartas el mismo tubo corrugado para cables de 230V de alimentación del motor y los hilos de baja señal del videoportero o del contacto seco: la inducción electromagnética al arrancar el motor provoca ruido en el audio, parpadeos de imagen y aperturas fantasma. Respeta tubos independientes o usa cable apantallado conectado a tierra en un único extremo.",
+        "Una vez cerrada la tapa estanca y restablecida la electricidad, prueba tres escenarios: apertura peatonal con llamada activa, apertura de cancela desde la app con datos móviles (fuera del WiFi) y verificación de que el mando RF original del garaje sigue respondiendo sin bloqueos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un cerradero de 12V directamente a un timbre Ring, Tapo o Reolink?",
+      "answer": "No. Esos videotimbres residenciales carecen de relé de apertura y de salida de potencia para cerraduras. Si ya tienes uno instalado y quieres abrir la puerta desde el móvil, necesitarás un módulo relé WiFi independiente (como Shelly Plus 1 en modo contacto seco o alimentando un cerradero auxiliar)."
+    },
+    {
+      "question": "¿Qué ocurre si mi placa de videoportero solo tiene una salida de relé?",
+      "answer": "Puedes añadir un relé WiFi de contacto seco conectado a tu red doméstica para accionar la cancela desde el móvil, o elegir un modelo de videoportero específico de doble salida (una para cerradero peatonal y otra para portón)."
+    },
+    {
+      "question": "¿Se puede abrir el portón desde la calle usando el mismo videoportero?",
+      "answer": "Sí, en placas que incluyen lector RFID, teclado PIN o Bluetooth (como Ezviz HP7 o equipos IP de control de acceso). Solo asegúrate de configurar qué credencial acciona cada relé para no abrir ambos accesos simultáneamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

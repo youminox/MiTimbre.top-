@@ -1,0 +1,159 @@
+{
+  "id": 147,
+  "slug": "como-instalar-una-mirilla-digital-en-puerta-metalica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Instalar Mirilla Digital en Puerta Blindada",
+  "metaDescription": "Guía práctica sobre instalar mirilla digital puerta blindada: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "instalar mirilla digital puerta blindada",
+  "secondaryKeywords": [
+    "guia instalar mirilla digital puerta blindada",
+    "instalar mirilla digital puerta blindada paso a paso",
+    "solucion instalar mirilla digital puerta blindada"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre instalar mirilla digital puerta blindada, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería interna (sin cablear)",
+    "connectivitySpec": "Ojo con atenuación WiFi en acero",
+    "storageSpec": "microSD dentro de casa",
+    "installSpec": "Hojas metálicas 35–110 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar una mirilla digital en una puerta blindada o acorazada no requiere taladrar el acero siempre que exista un orificio óptico de entre 14 y 50 mm y el grosor total de la hoja quede dentro del rango del fabricante (normalmente 35–105 mm o hasta 110 mm). La clave técnica reside en medir el espesor con pie de rey, no aplastar el cable plano (FPC) contra las aristas cortantes de la chapa y comprobar que la lámina metálica no mate la señal WiFi de la pantalla interior.",
+  "products": [
+    {
+      "name": "Ezviz DP2C Mirilla Digital WiFi",
+      "badge": "Estándar puertas gruesas",
+      "bestFor": "Puertas blindadas y acorazadas de 35 a 105 mm con orificio existente de 16,5–50 mm",
+      "powerSpec": "Batería litio 4.600 mAh recargable",
+      "connectivitySpec": "WiFi 2.4 GHz (antena en cara interior)",
+      "storageSpec": "microSD hasta 256/512 GB interior",
+      "priceRange": "99–125 € / 109–139 $",
+      "keySpecs": [
+        "Monitor LCD interior de 4,3 pulgadas",
+        "Cámara 1080p 155° + IR 5 m",
+        "Incluye varios juegos de tornillos según grosor"
+      ],
+      "pros": [
+        "Al ir el chip WiFi dentro del monitor interior, la chapa metálica no bloquea el router",
+        "Reversible al 100 % usando el agujero original sin taladrar"
+      ],
+      "cons": [
+        "El orificio mínimo es de 16,5 mm; en mirillas de 14 mm toca elegir HP2/CP4 o ensanchar"
+      ],
+      "analysis": "A diferencia de los videotimbres exteriores, una mirilla digital coloca la antena WiFi dentro de tu recibidor, al mismo lado que el router. Por eso funciona mucho mejor en puertas blindadas gruesas y rellanos con señal escasa.",
+      "queryES": "Ezviz DP2C mirilla digital",
+      "queryUS": "EZVIZ DP2C Peephole Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-antes-de-desmontar",
+      "heading": "Qué medir con exactitud antes de quitar la mirilla tradicional",
+      "paragraphs": [
+        "Una puerta blindada típica combina dos paneles de madera decorativa sobre un alma de chapa de acero de 1 a 2 mm, sumando habitualmente entre 55 y 85 mm de espesor. Las puertas acorazadas de grado 4 o 5 con omegas de acero y doble tablero superan con facilidad los 90–105 mm.",
+        "Desenrosca primero el tubo óptico clásico (necesitarás sujetar la lente exterior con un paño o destornillador plano ancho en su ranura mientras giras la parte interior en sentido antihorario) y anota tres datos críticos antes de sacar herramientas:"
+      ],
+      "table": {
+        "caption": "Puntos de verificación mecánica en puertas blindadas o metálicas",
+        "headers": [
+          "Parámetro",
+          "Cómo medirlo",
+          "Valor típico blindada",
+          "Riesgo si no coincide"
+        ],
+        "rows": [
+          [
+            "Grosor total de hoja",
+            "Regla o pie de rey en el canto (con tableros)",
+            "55 – 85 mm (acorazada 85–110 mm)",
+            "Los tornillos no llegan a roscar o sobran"
+          ],
+          [
+            "Diámetro libre interior",
+            "Medir el orificio sin tubo óptico",
+            "14 – 16 mm (estándar europeo)",
+            "El cilindro de cámara 16,5 mm no entra"
+          ],
+          [
+            "Alineación interna",
+            "Mirar con linterna a través del tubo",
+            "Hueco recto entre chapas",
+            "Cable FPC pellizcado por chapa desplazada"
+          ],
+          [
+            "Textura exterior / moldura",
+            "Comprobar relieve o cuarterón",
+            "Plana o con moldura decorativa",
+            "La base adhesiva queda desnivelada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-montaje-sin-danar-fpc",
+      "heading": "Montaje paso a paso protegiendo la cinta flexible (FPC) del borde metálico",
+      "paragraphs": [
+        "El componente más delicado de cualquier mirilla digital es el cable plano naranja que conecta el sensor exterior con la pantalla interior. Las hojas de chapa estampada esconden rebabas microscópicas capaces de cortar una pista de cobre en cuanto tiras con fuerza o giras el cabezal exterior:",
+        "Sigue este orden para asegurar un montaje limpio en menos de quince minutos:"
+      ],
+      "bullets": [
+        "Limpia el reborde exterior e interior con alcohol isopropílico para eliminar polvo metálico y grasa antes de descubrir el adhesivo de posición.",
+        "Si notas bordes afilados de chapa en el agujero, enrolla una sola vuelta de cinta aislante fina alrededor de la zona de paso o usa el casquillo plástico protector incluido (sin pasarte de grosor para que entre el cable).",
+        "Elige el tornillo largo exacto para tu rango de milímetros: en puertas de 70–105 mm necesitarás el juego más largo de la bolsa; enrosca antes dos vueltas en vacío con el cabezal exterior sobre la mesa para confirmar qué paso de rosca lleva.",
+        "Pasa el cable plano ligeramente enrollado (nunca doblado en ángulo recto de 90°) de fuera hacia dentro, presenta la placa soporte interior, alinea la vertical con un nivel pequeño y aprieta sin forzar para no arquear la chapa.",
+        "Engancha el conector del cable FPC hasta notar el clic seco en la parte trasera del monitor y cuelga la pantalla."
+      ]
+    },
+    {
+      "id": "por-que-no-debes-taladrar-puerta-metalica",
+      "heading": "Precauciones si tu agujero es de 14 mm y la cámara pide 16,5 mm",
+      "paragraphs": [
+        "Muchos usuarios en España y Latinoamérica se encuentran con una mirilla clásica europea de 14 mm al comprar una DP2C que pide un mínimo de 16,5 mm. Antes de sacar el taladro con broca escalonada HSS o fresa para metal, evalúa dos alternativas: cambiar a una mirilla nativa de 14 mm (como Ezviz HP2, Ezviz CP4 Type-C o AYR 760) o comprobar que el hueco está lejos de las barras internas del sistema antibumping o varillas de cierre multipunto.",
+        "Si decides agrandar dos milímetros la madera y la chapa, marca el tope de profundidad con cinta de pintor en la broca, usa gafas protectoras, baja la velocidad del taladro para no quemar el esmalte del tablero y aspira todas las virutas metálicas antes de insertar el conector de la cámara."
+      ],
+      "callout": {
+        "label": "Ventaja oculta en puertas metálicas",
+        "text": "Una puerta acorazada atenúa entre 15 y 25 dB la señal WiFi de 2,4 GHz. En una mirilla digital, el transmisor WiFi y la antena residen dentro del monitor interior, por lo que mantienen velocidad plena incluso cuando un timbre pegado por fuera pierde conexión constantemente."
+      }
+    },
+    {
+      "id": "trucos-calibracion-y-antigiro",
+      "heading": "Cómo evitar que giren la cámara desde el rellano y cuidar el ángulo",
+      "paragraphs": [
+        "El último ajuste marca la calidad de uso diario: tras apretar el tornillo pasante que une la placa interior con el cilindro exterior, empuja suavemente la cámara exterior desde fuera para verificar que no gira ni baila. Algunas unidades añaden una junta dentada antirrotación y pegatina 3M trasera; recuerda retirar el papel protector solo cuando la horizontalidad de la imagen en pantalla ya esté confirmada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Instalar una mirilla digital anula la seguridad certificada de una puerta acorazada?",
+      "answer": "Si únicamente sustituyes la mirilla existente sin taladrar nuevos orificios ni cortar refuerzos o varillas de cierre, mantienes intacta la resistencia estructural del marco y la cerradura. La cámara exterior no permite empujar fácilmente un útil metálico hacia el interior."
+    },
+    {
+      "question": "¿Qué hago si mi puerta blindada mide 115 mm de grosor?",
+      "answer": "La mayoría de mirillas comerciales estándar llegan hasta 105–110 mm. Si superas esa cifra, busca modelos de largo alcance como la AYR 762 (hasta 120 mm) o consulta un tornillo prolongador M4/M5 compatible con el paso de rosca del cabezal exterior."
+    },
+    {
+      "question": "¿Las molduras decorativas de la cara exterior impiden el montaje?",
+      "answer": "Si la moldura justo rodea la mirilla de forma irregular, la base del cabezal exterior puede apoyarse inclinada dejando rendijas de luz. En ese caso añade una arandela separadora de goma negra o elige una mirilla con diámetro exterior compacto que asiente en el tramo plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

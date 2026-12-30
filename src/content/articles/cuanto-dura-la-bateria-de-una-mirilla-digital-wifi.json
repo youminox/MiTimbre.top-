@@ -1,0 +1,165 @@
+{
+  "id": 100,
+  "slug": "cuanto-dura-la-bateria-de-una-mirilla-digital-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Cuánto Dura la Batería en una Mirilla Digital WiFi",
+  "metaDescription": "Guía práctica sobre duracion bateria mirilla digital wifi: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "duracion bateria mirilla digital wifi",
+  "secondaryKeywords": [
+    "guia duracion bateria mirilla digital wifi",
+    "duracion bateria mirilla digital wifi paso a paso",
+    "solucion duracion bateria mirilla digital wifi"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre duracion bateria mirilla digital wifi, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Baterías Li-ion 2.000–5.000 mAh",
+    "connectivitySpec": "WiFi 2.4 GHz (impacto RSSI)",
+    "storageSpec": "microSD local vs nube",
+    "installSpec": "Optimización en pisos y rellanos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La batería de una mirilla digital WiFi dura de media entre 3 y 10 semanas en uso real doméstico, aunque los folletos comerciales anuncien hasta 3 o 4 meses en laboratorio. La cifra exacta depende principalmente de cuatro variables: la capacidad de la celda (entre 2.000 y 5.000 mAh), el tráfico diario del rellano que despierta el sensor PIR, la fuerza de la señal WiFi que atraviesa la puerta blindada y el tiempo dedicado a abrir el vídeo en directo o la pantalla interior.",
+  "products": [
+    {
+      "name": "Ezviz DP2C Mirilla Digital",
+      "badge": "Equilibrio autonomía/precio",
+      "bestFor": "Pisos que buscan buena autonomía (4.600 mAh) combinada con pantalla de 4,3 pulgadas y vídeo 1080p",
+      "powerSpec": "Batería recargable 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz + PIR humano",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "99–125 € / 109–139 $",
+      "keySpecs": [
+        "Batería de 4.600 mAh con gestión de reposo profundo",
+        "Filtro de detección de silueta humana",
+        "Modo ahorro de energía ajustable desde app"
+      ],
+      "pros": [
+        "Fácil desmontaje del monitor interior para recargar sin herramientas",
+        "Resuelve bien rellanos con luz artificial gracias a un sensor eficiente"
+      ],
+      "cons": [
+        "Usa conector Micro-USB en lugar de USB-C"
+      ],
+      "analysis": "Al combinar 4.600 mAh con detección PIR humana bien afinada, la DP2C aguanta alrededor de seis a nueve semanas en un rellano de pocos vecinos, y resulta muy cómoda de recargar porque basta deslizar el monitor interior fuera de su pletina.",
+      "queryES": "Ezviz DP2C mirilla digital",
+      "queryUS": "Ezviz DP2C peephole camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-real-por-escenario",
+      "heading": "Autonomía real según capacidad de batería y tráfico del rellano",
+      "paragraphs": [
+        "En pruebas de laboratorio los fabricantes asumen entre 3 y 5 minutos de actividad total al día con señal WiFi fuerte y temperatura interior de 20 °C. En un rellano real donde pasa el ascensor, los vecinos sacan la basura o hay varios repartos diarios, el número de despertares se triplica y el consumo real sube en proporción directa.",
+        "La siguiente tabla refleja estimaciones realistas para una batería media de entre 4.300 y 5.000 mAh comparada frente a mirillas económicas de 2.000 mAh:"
+      ],
+      "table": {
+        "caption": "Duración estimada por carga según actividad diaria y cobertura WiFi",
+        "headers": [
+          "Escenario del rellano",
+          "Activaciones PIR / día",
+          "Mirilla 2.000 mAh",
+          "Mirilla 4.600 mAh"
+        ],
+        "rows": [
+          [
+            "Piso último, muy tranquilo",
+            "2–5 eventos/día",
+            "3–4 semanas",
+            "8–12 semanas"
+          ],
+          [
+            "Comunidad estándar (2–4 vecinos/planta)",
+            "10–20 eventos/día",
+            "1,5–2 semanas",
+            "4–7 semanas"
+          ],
+          [
+            "Frente a ascensor o escalera concurrida",
+            "35–60 eventos/día",
+            "4–8 días",
+            "2–3 semanas"
+          ],
+          [
+            "WiFi débil (< −75 dBm) tras puerta acorazada",
+            "Cualquier escenario",
+            "−35 % a −50 %",
+            "−35 % a −50 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ladrones-silenciosos-energia",
+      "heading": "Por qué se agota antes de tiempo: la señal WiFi y el sensor PIR",
+      "paragraphs": [
+        "El mayor consumidor energético oculto en una mirilla conectada no es siempre la pantalla LCD, sino la radio WiFi intentando sostener el enlace a través del blindaje metálico de la puerta y un tabique de hormigón. Cuando la intensidad cae por debajo de −72 dBm, el chip retransmite paquetes a máxima potencia y mantiene el procesador despierto más tiempo en cada evento.",
+        "El segundo drenaje silencioso ocurre en las mirillas que no filtran silueta humana y reaccionan únicamente a cambios térmicos o de luz: cada vez que se enciende el fluorescente del rellano o se abre la puerta del ascensor, la cámara despierta, enciende los LEDs infrarrojos, graba 15 segundos y sube el clip al servidor."
+      ]
+    },
+    {
+      "id": "ajustes-duplicar-duracion",
+      "heading": "Ajustes prácticos que duplican las semanas entre recargas",
+      "paragraphs": [
+        "Si sientes que vives enchufando el cable cada diez días, aplicar cuatro cambios en la aplicación suele duplicar la autonomía sin perder seguridad real:"
+      ],
+      "bullets": [
+        "Reduce la distancia de detección PIR a 1,5–2 metros para ignorar a quien pasa camino del ascensor o del piso de enfrente.",
+        "Acorta la duración máxima del clip grabado a 10–15 segundos y añade un periodo de enfriamiento (cooldown) de 30–60 segundos entre alertas seguidas.",
+        "Coloca un nodo mesh o repetidor WiFi en el recibidor cerca de la puerta para subir la señal por encima de −60 dBm.",
+        "Activa únicamente el modo de aviso de llamada o baja la sensibilidad de movimiento si tu portal es muy transitado y solo te importa ver a quien realmente llama."
+      ],
+      "callout": {
+        "label": "Nota sobre alimentación continua",
+        "text": "Evita dejar la mirilla conectada permanentemente a un cargador USB barato si el fabricante no especifica soporte passthrough: en puertas que se abren y cierran a diario el cable sufre fatiga mecánica y puede degradar la celda Li-ion antes de tiempo."
+      }
+    },
+    {
+      "id": "diferencia-con-mirillas-sin-wifi",
+      "heading": "Mirilla con WiFi vs mirilla digital sin WiFi: salto drástico en autonomía",
+      "paragraphs": [
+        "Conviene entender por qué una mirilla tradicional sin WiFi (como la AYR 759 HD o modelos sencillos a pilas AA) aguanta fácilmente entre 5 y 10 meses mientras una conectada raramente pasa de dos. Un equipo desconectado apaga por completo la electrónica cuando no tocas el botón; una mirilla WiFi debe mantener vivo el módulo de red en espera DTIM para responder a llamadas remotas desde tu móvil.",
+        "Si descubres que casi nunca miras el móvil cuando llaman y únicamente usas el visor para comprobar desde dentro antes de abrir, desactivar el WiFi o elegir un modelo offline te ahorrará decenas de ciclos de carga al año."
+      ]
+    },
+    {
+      "id": "buenos-habitos-recarga-litio",
+      "heading": "Cómo cuidar la batería interna para que no pierda capacidad en dos años",
+      "paragraphs": [
+        "La mayoría de mirillas modernas usan baterías de litio-ion o polímero de litio selladas con entre 300 y 500 ciclos completos. Recargarla al llegar al 15–20 % —sin esperar a que se apague del todo a 0 % durante semanas— y utilizar un cargador de 5V / 2A de buena calidad reduce el desgaste químico y evita bloqueos del circuito de protección."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en cargarse al 100 % una mirilla digital WiFi de 4.600 mAh?",
+      "answer": "Con un adaptador estándar de 5V / 2A tarda entre 4 y 6 horas aproximadamente. No conviene usar cargadores rápidos de portátil que no negocien correctamente los 5V básicos."
+    },
+    {
+      "question": "¿Se pierde el vídeo o la configuración WiFi mientras la desmonto para cargar?",
+      "answer": "No. Tanto los ajustes de red como las grabaciones almacenadas en la tarjeta microSD permanecen guardados en memoria no volátil mientras el monitor interior está en el enchufe."
+    },
+    {
+      "question": "¿Afecta el frío del rellano a la batería de la mirilla?",
+      "answer": "Mucho menos que en un timbre de calle, porque la batería de casi todas las mirillas reside en la pantalla interior dentro de la vivienda climatizada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

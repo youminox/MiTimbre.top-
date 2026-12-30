@@ -1,0 +1,153 @@
+{
+  "id": 265,
+  "slug": "como-usar-la-funcion-no-molestar-sin-perder-grabaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Modo No Molestar en Timbres Sin Perder Grabaciones",
+  "metaDescription": "Guía práctica sobre modo no molestar timbre sin perder video: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "modo no molestar timbre sin perder video",
+  "secondaryKeywords": [
+    "guia modo no molestar timbre sin perder video",
+    "modo no molestar timbre sin perder video paso a paso",
+    "solucion modo no molestar timbre sin perder video"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre modo no molestar timbre sin perder video, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Chime / Monitor / App móvil",
+    "connectivitySpec": "WiFi / RF + avisos push",
+    "storageSpec": "Grabación activa en silencio",
+    "installSpec": "Descanso, bebés y teletrabajo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para silenciar un timbre inteligente sin perder ninguna grabación ni el historial de movimiento, utiliza el modo No Molestar o el snooze de alertas y del receptor acústico (chime), nunca la desactivación del sensor PIR ni el modo privacidad de cámara. Silenciar solo desacopla el altavoz interior y las notificaciones push del móvil; el procesador exterior y la memoria microSD o nube continúan capturando clips con total normalidad.",
+  "products": [
+    {
+      "name": "TP-Link Tapo D235 + Tapo Chime",
+      "badge": "Control de Silencio Independiente",
+      "bestFor": "Familias con bebés o teletrabajadores que quieren programar horarios de silencio en la campanilla sin apagar el vídeo",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz + RF chime",
+      "storageSpec": "microSD hasta 512 GB local",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Campanilla enchufable con botón lateral de silencio rápido",
+        "Horarios independientes para alertas push y sonido del chime",
+        "Grabación local intacta 24/7 (cableado) o por evento",
+        "Respuesta rápida pregrabada cuando no puedes atender"
+      ],
+      "pros": [
+        "Permite apagar la melodía de la casa en un segundo manteniendo la seguridad activa",
+        "No requiere cuotas mensuales para consultar clips ocurridos durante la siesta"
+      ],
+      "cons": [
+        "Solo funciona en banda WiFi de 2.4 GHz"
+      ],
+      "analysis": "El kit del Tapo D235 facilita especialmente separar el silencio acústico de la vigilancia: puedes silenciar la campanilla enchufable o posponer las notificaciones móviles durante una reunión mientras la cámara 2K sigue archivando cada visita en la tarjeta microSD.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-capas-silencio-vs-desactivar",
+      "heading": "Tres capas distintas: no es lo mismo silenciar el aviso que apagar la cámara",
+      "paragraphs": [
+        "Uno de los sustos más comunes después de una noche en modo descanso o de la siesta de un bebé es descubrir por la mañana que alguien tocó el timbre y no existe ningún clip guardado. Casi siempre ocurre porque el usuario pulsó un control equivocado: en las apps de videotimbres existen tres capas separadas que conviene distinguir con precisión.",
+        "La primera capa es la detección y grabación (sensor PIR, análisis de imagen y escritura en microSD, eMMC o nube). La segunda son las notificaciones push en tu teléfono. La tercera es la salida acústica física: la campanilla enchufable (chime), los altavoces Alexa/Google o el timbre mecánico de pared. El modo No Molestar correcto apaga únicamente la segunda y la tercera capa, dejando la primera grabando en segundo plano."
+      ]
+    },
+    {
+      "id": "tabla-modos-por-fabricante",
+      "heading": "Qué botón usar en cada marca para seguir grabando en silencio",
+      "paragraphs": [
+        "Cada fabricante bautiza estas funciones con nombres ligeramente distintos, y confundir 'Snooze de alertas' con 'Modo Privacidad' o 'Desarmar' puede dejarte ciego justo cuando ocurre una incidencia en la entrada. Comprueba el ajuste exacto antes de programarlo:"
+      ],
+      "table": {
+        "caption": "Configuración de silencio seguro sin detener la grabación de vídeo",
+        "headers": [
+          "Plataforma",
+          "Opción que SÍ sigue grabando",
+          "Opción peligrosa (NO usar si quieres vídeo)",
+          "Silencia chime / altavoz"
+        ],
+        "rows": [
+          [
+            "Ring",
+            "Posponer alertas de movimiento (Snooze) y modo en Chime",
+            "Desactivar Motion Detection o Modo En Casa sin grabación",
+            "Sí (Chime Snooze + Echo Do Not Disturb)"
+          ],
+          [
+            "TP-Link Tapo",
+            "Modo No Molestar / silenciar notificaciones y chime",
+            "Modo Privacidad (cierra transmisión y grabación)",
+            "Sí (desde app o botón físico en chime)"
+          ],
+          [
+            "Eufy Security",
+            "Desactivar avisos en modo seguridad manteniendo 'Grabar vídeo'",
+            "Desmarcar casilla 'Grabar vídeo' en la pestaña Seguridad",
+            "Sí (ajuste de tono en HomeBase / timbre)"
+          ],
+          [
+            "Google Nest",
+            "Horas de silencio o desactivar 'Timbre interior'",
+            "Apagar cámara desde el interruptor principal de la app",
+            "Sí (silencia Nest Mini/Hub sin cortar historial)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "silenciar-chime-mecanico-y-altavoces",
+      "heading": "Cómo callar campanillas mecánicas clásicas y altavoces inteligentes",
+      "paragraphs": [
+        "Si conservas un timbre ding-dong tradicional en la pared alimentado en serie con tu videotimbre cableado, desactivar las alertas en el móvil no evitará el golpe metálico cuando el cartero pulse el botón. La solución limpia en modelos compatibles (Ring, Nest, Tapo cableado o Reolink según esquema) consiste en abrir la configuración de 'Campanilla interior' dentro de la aplicación y desactivar el disparo del relé mecánico durante la franja horaria deseada.",
+        "Cuando usas un altavoz inteligente como campana (Echo Dot, Echo Show o Nest Mini), aplica el comando o programación de No Molestar en el propio altavoz del dormitorio o del despacho. Recuerda que esa regla actúa únicamente sobre ese altavoz concreto: el resto de la casa y la línea temporal de grabaciones no se alteran en absoluto."
+      ],
+      "callout": {
+        "label": "Tip para quienes trabajan con videollamadas",
+        "text": "Combina el modo silencio del chime con un mensaje de respuesta rápida en la app o una notificación silenciosa tipo banner en tu móvil: sabrás que hay un repartidor en la esquina de la pantalla sin que un tono estridente interrumpa la reunión."
+      }
+    },
+    {
+      "id": "verificacion-nocturna-y-falsos-errores",
+      "heading": "Cómo comprobar que la grabación sigue activa antes de acostarte",
+      "paragraphs": [
+        "Tras crear tus horarios automáticos de descanso (por ejemplo, de 22:30 a 07:30 todos los días), realiza una comprobación real de un minuto en lugar de fiarte de la etiqueta del menú. Activa el silencio programado manualmente, camina frente a la puerta exterior y pulsa el botón del timbre. El resultado correcto es claro: ni tu móvil ni la campanilla interior deben sonar, pero al abrir el historial cinco minutos después el clip de vídeo completo debe aparecer guardado con marca de tiempo.",
+        "Presta atención también al ajuste global 'No Molestar' de iOS y Android: este filtro del sistema operativo nunca detiene la cámara exterior ni las copias en la nube, aunque sí oculta el sonido push. Si necesitas que un familiar o una alarma de intrusión siga sonando durante la noche mientras callas las visitas normales, añade una excepción de app únicamente para la alerta de manipulación (tamper) o la pulsación del pulsador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El modo Snooze de Ring borra o pausa las grabaciones en la nube?",
+      "answer": "No. El pospuesto de alertas (Snooze) en Ring silencia únicamente los avisos push en tu teléfono y el sonido del Chime durante la duración elegida. Si tienes una suscripción Ring Home activa, todos los eventos de movimiento y pulsaciones se siguen grabando normalmente."
+    },
+    {
+      "question": "¿Puedo silenciar el timbre exterior para que el repartidor no oiga el pitido al pulsar?",
+      "answer": "En la mayoría de videotimbres (Tapo, Eufy, Ring o Nest) es posible bajar al mínimo o apagar el sonido del altavoz exterior de confirmación en los ajustes de volumen del dispositivo, aunque no conviene dejarlo totalmente mudo de día porque las visitas pueden pulsar varias veces pensando que no funciona."
+    },
+    {
+      "question": "¿Por qué en Eufy se dejó de grabar vídeo cuando puse el modo 'En Casa'?",
+      "answer": "Porque en Eufy Security cada modo (En Casa, Ausente, Desarmado) tiene casillas independientes para 'Grabar vídeo' y 'Notificación'. Entra en Seguridad, edita el modo En Casa y asegúrate de dejar marcada 'Grabar vídeo' mientras desmarcas únicamente 'Notificación' o 'Alarma de HomeBase'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

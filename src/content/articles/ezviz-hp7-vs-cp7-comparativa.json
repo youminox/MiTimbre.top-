@@ -1,0 +1,238 @@
+{
+  "id": 246,
+  "slug": "ezviz-hp7-vs-cp7-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Ezviz HP7 vs CP7: Diferencias entre Videoporteros",
+  "metaDescription": "Duelo directo entre Ezviz HP7 y Ezviz CP7: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "ezviz hp7 vs cp7",
+  "secondaryKeywords": [
+    "diferencias ezviz hp7 vs cp7",
+    "ezviz hp7 o ezviz cp7"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Ezviz HP7 y Ezviz CP7.",
+  "amazonBrandsModels": [
+    "Ezviz HP7",
+    "Ezviz CP7"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos (24V DC desde monitor)",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+    "storageSpec": "microSD hasta 512 GB + CloudPlay",
+    "installSpec": "Viviendas unifamiliares y chalets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1502,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ezviz HP7 y el Ezviz CP7 comparten casi todo el hardware interno: sensor 2K (2048×1296) de 162°, monitor táctil de 7 pulgadas, WiFi doble banda 2,4/5 GHz, bus de 2 hilos a 24V DC, apertura dual de puerta y portón, desbloqueo RFID y ranura microSD de hasta 512 GB. La diferencia práctica se limita a acabado estético del frontal, canal comercial de distribución y un sobreprecio habitual de 20–40 € en el HP7, por lo que conviene comprar el CP7 cuando sale más barato en Amazon.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico entre Ezviz HP7 y Ezviz CP7",
+    "headers": [
+      "Parámetro",
+      "Ezviz HP7",
+      "Ezviz CP7"
+    ],
+    "rows": [
+      [
+        "Sensor exterior",
+        "2K 3 MP (2048×1296) · 162° diag.",
+        "2K 3 MP CMOS 1/2,7\" (2048×1296) · 162°"
+      ],
+      [
+        "Visión nocturna",
+        "Infrarrojo hasta 5 m",
+        "Infrarrojo hasta 5 m"
+      ],
+      [
+        "Pantalla interior",
+        "Táctil a color 7 pulgadas",
+        "Táctil a color 7 pulgadas"
+      ],
+      [
+        "Cableado y energía",
+        "2 hilos desde monitor (24V DC)",
+        "2 hilos desde monitor (24V DC)"
+      ],
+      [
+        "WiFi del monitor",
+        "Doble banda 2,4 / 5 GHz",
+        "Doble banda 2,4 / 5 GHz"
+      ],
+      [
+        "Apertura y RFID",
+        "Cerradero 12V + portón + llaveros RFID",
+        "Cerradero 12V + portón + llaveros RFID"
+      ],
+      [
+        "Almacenamiento local",
+        "microSD hasta 512 GB (sin cuota)",
+        "microSD hasta 512 GB (sin cuota)"
+      ],
+      [
+        "Protección placa calle",
+        "IP65 exterior (-30 °C a 60 °C)",
+        "IP65 exterior (-30 °C a 60 °C)"
+      ],
+      [
+        "Precio habitual",
+        "219–279 € / 249–299 $",
+        "189–239 € / 199–259 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Más Popular en Tiendas",
+      "bestFor": "Quienes prefieren el modelo principal de catálogo con acabado ligeramente más sobrio y mayor stock de repuestos",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Óptica 2K (3 MP) con 162° y detección humana",
+        "Monitor táctil de 7 pulgadas con compresión H.265",
+        "Control independiente de cerradero 12V y portón",
+        "Llaveros RFID y apertura remota desde la app"
+      ],
+      "pros": [
+        "Imagen muy nítida de cabeza a pies con buen ángulo para jardines",
+        "Cero cuotas mensuales si insertas tarjeta microSD Endurance",
+        "WiFi de 5 GHz en el monitor interior para videollamadas estables",
+        "Mayor disponibilidad de documentación, soportes y ofertas de terceros"
+      ],
+      "cons": [
+        "Suele costar entre 20 y 40 € más que el CP7 sin ventajas técnicas críticas",
+        "El adaptador de 24V DC se conecta al monitor interior, no en carril DIN"
+      ],
+      "analysis": "El HP7 popularizó la combinación de vídeo 2K, pantalla táctil de 7 pulgadas y llaveros RFID por debajo de 300 €. Frente al CP7 juega el posicionamiento de escaparate: misma electrónica, mismo bus de 2 hilos e idéntica app con modificador de voz. Solo compensa su sobreprecio cuando baja en oferta o priorizas el acabado del frontal de tienda física.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 Video Doorphone 2K"
+    },
+    {
+      "name": "Ezviz CP7 2K",
+      "badge": "Mejor Compra Inteligente",
+      "bestFor": "Compradores de Amazon que quieren las mismas prestaciones 2K del HP7 pagando menos",
+      "powerSpec": "24V DC en monitor (bus de 2 hilos a placa)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "189–239 € / 199–259 $",
+      "keySpecs": [
+        "Sensor 2K CMOS 1/2,7\" (2048×1296)",
+        "Óptica ultra gran angular de 162°",
+        "Placa exterior IP65 (-30 °C a 60 °C)",
+        "Monitor táctil 7\" con codificación H.265",
+        "Control dual de puerta peatonal y cancela"
+      ],
+      "pros": [
+        "Ahorro real de 20–40 € manteniendo exactamente la misma calidad de vídeo 2K",
+        "Reutiliza cableado de 2 hilos existente hasta unos 100 m con sección adecuada",
+        "Misma compatibilidad con tarjetas RFID, app Ezviz y microSD de 512 GB"
+      ],
+      "cons": [
+        "El número de llaveros o extras de caja puede variar según lote de vendedor",
+        "Sin compatibilidad nativa con Apple HomeKit ni RTSP/ONVIF abierto"
+      ],
+      "analysis": "El Ezviz CP7 es el gemelo técnico del HP7 orientado a canal online. Comparte sensor 2048×1296, lente de 162°, rango térmico (-30 °C a 60 °C), compresión H.265, relés de apertura y firmware base. Si aparece por debajo de 210 € en Amazon, pagar más por el HP7 no aporta mejora real.",
+      "queryES": "Ezviz CP7 Videoportero 2K",
+      "queryUS": "Ezviz CP7 Video Doorphone 2K"
+    },
+    {
+      "name": "Ezviz HP5 Videoportero 2 Hilos",
+      "badge": "Alternativa Económica 1080p",
+      "bestFor": "Presupuestos ajustados que no necesitan resolución 2K ni 162° de ángulo",
+      "powerSpec": "2 hilos (24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "159–199 € / 169–209 $",
+      "keySpecs": [
+        "Cámara 1080p Full HD con 134°",
+        "Monitor táctil de 7 pulgadas",
+        "Apertura puerta + portón + RFID"
+      ],
+      "pros": [
+        "Precio notablemente más bajo conservando monitor táctil de 7\"",
+        "Mantiene microSD de 512 GB y bus digital de 2 hilos"
+      ],
+      "cons": [
+        "Menor nitidez a distancia y ángulo más cerrado que HP7 y CP7"
+      ],
+      "analysis": "Si comparas HP7 y CP7 buscando ahorrar, revisa también el Ezviz HP5: baja a 1080p y 134° conservando pantalla táctil de 7\", RFID y apertura dual.",
+      "queryES": "Ezviz HP5 Videoportero WiFi",
+      "queryUS": "Ezviz HP5 Video Doorphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-hp7-y-cp7",
+      "heading": "Por qué Ezviz vende dos videoporteros 2K casi idénticos",
+      "paragraphs": [
+        "La confusión entre HP7 y CP7 nace de la estrategia de canales habitual en Ezviz (y su matriz Hikvision): asignar códigos distintos a plataformas equivalentes según el tipo de distribuidor (retail físico, mayoristas de seguridad o e-commerce). Incluso en las guías oficiales de soporte y restablecimiento de fábrica, Ezviz agrupa literalmente las series HP7, CP7 y EP7 bajo el mismo procedimiento técnico.",
+        "Visualmente el HP7 apuesta por un frontal muy pulido de línea insignia, mientras que el CP7 introduce ligeras diferencias en el bisel de la placa exterior, el empaquetado comercial y, en determinadas regiones, el recuento de etiquetas RFID o visera incluidas. Conviene comprobar siempre la foto del contenido de la caja del vendedor de Amazon antes de cerrar el pedido."
+      ]
+    },
+    {
+      "id": "video-2k-y-audio-nocturno",
+      "heading": "Calidad de vídeo 2K, visión nocturna y audio bidireccional",
+      "paragraphs": [
+        "En condiciones reales de fachada no vas a notar diferencia alguna en nitidez ni en rango dinámico entre un HP7 y un CP7 bien orientados. Ambos graban a 2048×1296 píxeles con óptica gran angular de 162° en diagonal, suficiente para ver a una persona alta desde los hombros hasta las rodillas e identificar cajas apoyadas cerca del umbral. La codificación H.265 reduce el peso de los clips en la microSD y mejora la fluidez al abrir el directo desde datos móviles 4G o 5G.",
+        "Por la noche ambos activan LED infrarrojos en blanco y negro con alcance efectivo de unos 5 metros. No ofrecen iluminación blanca continua a color en la placa calle, lo cual evita deslumbrar a los vecinos y mantiene un consumo contenido por el par de cobre. En audio bidireccional permiten ajustar tonos, añadir respuestas rápidas y activar el modificador de voz si alguien llama estando menores solos en casa."
+      ]
+    },
+    {
+      "id": "instalacion-2-hilos-y-voltaje",
+      "heading": "Cableado de 2 hilos, tiradas largas y apertura de portón",
+      "paragraphs": [
+        "Un punto decisivo que comparten HP7 y CP7 —y que conviene planificar antes de taladrar— es la arquitectura de energía: el alimentador de 24V DC se conecta al monitor táctil interior de 7 pulgadas, y desde ahí baja un par de hilos digital hacia la placa de la calle. No sirven para sustituir directamente un monitor en un edificio comunitario de Fermax o Tegui; son kits cerrados para vivienda unifamiliar o chalet independiente.",
+        "En distancias cortas de hasta 30 metros funciona con cable antiguo de 0,5 mm² si está en buen estado, pero en recorridos largos de 50 a 100 metros hasta el muro de parcela conviene instalar par trenzado de 1,0 a 1,5 mm² para evitar caídas de tensión al activar el cerradero eléctrico de 12V o los infrarrojos nocturnos. Ambos modelos gestionan por separado la puerta peatonal y un portón motorizado mediante contacto seco."
+      ],
+      "callout": {
+        "label": "No confundir con el HP7 Pro",
+        "text": "Comprueba siempre el nombre exacto en el título de Amazon: el HP7 Pro es una gama superior diferente (con mayor resolución y biometría avanzada) y un precio sensiblemente más alto que el HP7 y el CP7 estándar."
+      }
+    },
+    {
+      "id": "rfid-almacenamiento-y-app",
+      "heading": "Gestión de llaveros RFID, microSD de 512 GB y app sin cuotas",
+      "paragraphs": [
+        "Ambos kits incluyen el lector RFID integrado en la placa exterior. Desde la pantalla de 7 pulgadas o la aplicación Ezviz puedes asignar un nombre propio a cada llavero (por ejemplo «Hijo mayor» o «Limpieza»), recibir notificaciones de quién abrió y revocar un tag extraviado en segundos sin necesidad de reprogramar toda la placa con tarjetas maestras físicas.",
+        "En almacenamiento, la ranura microSD del monitor admite tarjetas High Endurance de hasta 512 GB cifradas, permitiendo meses de clips por evento o detección humana sin pagar suscripción CloudPlay. Al residir la memoria dentro del monitor interior —y no en la placa de la calle—, aunque un vándalo arrancara la cámara exterior las grabaciones del suceso seguirían a salvo dentro de la casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar en Amazon según el precio del día",
+    "paragraphs": [
+      "Como imagen, audio, WiFi y apertura dual son prácticamente idénticos, decide mirando tres datos en la ficha: precio final, garantía gestionada por Amazon y contenido de la caja (fuente de 24V, soporte angular y llaveros RFID).",
+      "Si la brecha es menor de 15 €, elige el HP7. Si el CP7 sale 25–40 € más barato, llévate el CP7 e invierte el ahorro en una microSD High Endurance de 128 GB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ezviz HP7 y el CP7 usan los mismos accesorios y la misma aplicación?",
+      "answer": "Sí. Ambos se configuran desde la app oficial de Ezviz, admiten las mismas tarjetas microSD hasta 512 GB y gestionan llaves RFID de forma idéntica con los mismos menús."
+    },
+    {
+      "question": "¿Puedo conectar el HP7 o el CP7 al telefonillo comunitario de mi edificio?",
+      "answer": "No. Son sistemas digitales propietarios de 2 hilos diseñados para viviendas unifamiliares, chalets o locales con acceso independiente, no compatibles con verticales comunitarias de Fermax, Golmar o Tegui."
+    },
+    {
+      "question": "¿Cuál de los dos es mejor si el WiFi llega justo al pasillo?",
+      "answer": "Empatan exactamente: tanto el HP7 como el CP7 conectan el monitor interior por WiFi de doble banda (2,4 GHz y 5 GHz), y la placa calle se comunica siempre por cable de cobre, evitando cortes por muros gruesos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

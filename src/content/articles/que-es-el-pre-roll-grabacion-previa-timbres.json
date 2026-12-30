@@ -1,0 +1,162 @@
+{
+  "id": 63,
+  "slug": "que-es-el-pre-roll-grabacion-previa-timbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Qué es el Pre-Roll en Timbres Cableados y PoE",
+  "metaDescription": "Guía práctica sobre que es pre-roll timbre inteligente: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "que es pre-roll timbre inteligente",
+  "secondaryKeywords": [
+    "grabacion previa pre-roll videotimbre",
+    "diferencia pre-roll bateria vs cableado poe",
+    "timbre graba tarde cuando ya se fue el repartidor"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre que es pre-roll timbre inteligente, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cableado AC/DC o PoE continuo",
+    "connectivitySpec": "Búfer circular local en RAM",
+    "storageSpec": "3 a 6 segundos previos al evento",
+    "installSpec": "Ajuste nativo en app / NVR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pre-Roll (o grabación previa al evento) es un búfer circular en la memoria interna del videotimbre que graba constantemente los últimos 3 a 6 segundos en bucle y los pega al inicio de cada clip cuando salta el movimiento o pulsan el botón. Sirve para ver exactamente cómo llegó el repartidor o quién se acercó a la puerta antes de que se active la alerta, una ventaja casi exclusiva de timbres cableados y PoE porque los modelos a batería duermen el sensor para ahorrar energía.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Pre-Roll nativo sin cuota",
+      "bestFor": "Conseguir hasta 6 segundos previos al evento en 2K+ y grabación 24/7 sin suscripción mensual",
+      "powerSpec": "PoE IEEE 802.3af (48V continuo)",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps",
+      "storageSpec": "microSD hasta 256 GB + NVR / RTSP",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Pre-Motion Recording de hasta 6 segundos en memoria RAM",
+        "Compatible también con grabación continua 24/7",
+        "Soporte local RTSP / ONVIF sin pagos mensuales"
+      ],
+      "pros": [
+        "Nunca corta el principio del vídeo ni se pierde la llegada de paquetes rápidos",
+        "Sin depender de planes cloud como Ring Home para conservar el pre-roll"
+      ],
+      "cons": [
+        "Requiere cable de red Ethernet hasta el marco de entrada"
+      ],
+      "analysis": "Si alguna vez revisaste la grabación de un timbre de batería y solo viste la espalda del repartidor alejándose, el pre-roll continuo en un equipo cableado como el Reolink D340P soluciona ese fallo de raíz sin pagar cuotas.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-bufer-circular-ram",
+      "heading": "Cómo funciona técnicamente el búfer circular en memoria RAM",
+      "paragraphs": [
+        "A diferencia de una grabación continua 24/7 que desgasta la tarjeta microSD escribiendo gigabytes cada hora, el Pre-Roll mantiene el sensor de imagen encendido guardando los últimos segundos de vídeo dentro de un búfer temporal en la memoria RAM volátil. Como un anillo circular, cada fotograma nuevo sobrescribe al más antiguo de hace 4 o 6 segundos sin desgastar la memoria flash.",
+        "En el preciso instante en que una persona cruza la zona de detección o toca el pulsador, el procesador congela esos segundos almacenados en RAM y los concatena delante del clip definitivo que sí guarda en la tarjeta microSD, en el NVR o en la nube."
+      ],
+      "table": {
+        "caption": "Comportamiento habitual del Pre-Roll según el tipo de alimentación del timbre",
+        "headers": [
+          "Tipo de timbre",
+          "Duración típica Pre-Roll",
+          "Calidad del tramo previo",
+          "Ejemplo representativo",
+          "¿Exige suscripción?"
+        ],
+        "rows": [
+          [
+            "Batería pura",
+            "0 s (sin pre-roll real)",
+            "Empieza tras despertar",
+            "Tapo D210 / Blink",
+            "Según marca"
+          ],
+          [
+            "Batería avanzada*",
+            "Hasta 4 s (baja luz/resolución)",
+            "Limitado para ahorrar pila",
+            "Ring Battery Pro (cámara aux.)",
+            "Sí (Ring Home)"
+          ],
+          [
+            "Cableado WiFi AC/DC",
+            "3–6 segundos completos",
+            "Resolución normal o HD",
+            "Reolink D340W / Ring Wired",
+            "No en Reolink / Sí en Ring"
+          ],
+          [
+            "PoE Ethernet cableado",
+            "Hasta 6 s o grabación 24/7",
+            "2K+ / 5 MP íntegros",
+            "Reolink D340P / G4 Pro",
+            "No (local)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-los-timbres-bateria-llegan-tarde",
+      "heading": "Por qué los modelos de batería suelen grabar solo la espalda del visitante",
+      "paragraphs": [
+        "Un videotimbre inalámbrico a batería permanece en sueño profundo el 99 % del tiempo para estirar sus 6.000–10.000 mAh durante meses. Solo mantiene activo un pequeño detector infrarrojo pasivo (PIR) de microvatios. Cuando alguien pasa rápido frente a la puerta o deja un paquete en 3 segundos, primero salta el PIR, luego arranca el procesador principal, después se inicializa el sensor CMOS y el enlace WiFi, y para cuando empieza el archivo ya se ha perdido la acción decisiva.",
+        "Con el Pre-Roll activo en un equipo conectado a corriente continua (AC/DC o PoE), ese tiempo muerto desaparece porque el flujo de imagen ya se encontraba codificado en memoria antes de que existiera el aviso."
+      ]
+    },
+    {
+      "id": "diferencia-pre-roll-vs-24-7",
+      "heading": "Pre-Roll por eventos frente a grabación continua 24/7",
+      "paragraphs": [
+        "Muchas personas confunden ambas funciones, pero resuelven necesidades complementarias. La grabación continua 24/7 registra todo el día incluso si no pasa nadie (muy útil en comercios o calles conflictivas, aunque exige tarjetas High Endurance de 128–256 GB o disco duro en un NVR). El Pre-Roll, en cambio, ahorra mucho espacio porque solo vuelca a disco los eventos reales —pero añadiendo ese contexto crucial de 4 a 6 segundos anteriores—.",
+        "En timbres como Reolink D340P/D340W puedes incluso combinar ambas estrategias: guardar grabación continua en tu NVR interior mientras marcas únicamente alertas de personas con Pre-Roll dentro de la línea temporal de la aplicación."
+      ]
+    },
+    {
+      "id": "cuando-te-hace-falta-de-verdad",
+      "heading": "En qué tipo de puertas resulta imprescindible activar el Pre-Roll",
+      "paragraphs": [
+        "No todas las viviendas sufren igual la falta de grabación previa. En una finca con un jardín delantero de 15 metros, la cámara detecta al visitante mucho antes de llegar al porche y un modelo de batería suele bastar. En cambio, el Pre-Roll marca una diferencia abismal en estos escenarios:"
+      ],
+      "bullets": [
+        "Puertas que dan directamente a la acera o a un rellano estrecho donde la gente entra en escena a menos de un metro del objetivo.",
+        "Portales con mensajeros rápidos que dejan el paquete y salen corriendo antes de los 3 segundos de despertar de un timbre de pilas.",
+        "Accesos comunitarios o negocios con vandalismo puntual (permite ver desde qué lado se aproximó la persona antes de tapar la lente)."
+      ],
+      "callout": {
+        "label": "Nota sobre Ring Wired y suscripción",
+        "text": "Algunos timbres económicos cableados como el Ring Video Doorbell Wired incluyen Advanced Pre-Roll (hasta 6 segundos en HD/blanco y negro o color según modelo), pero recuerda que Ring solo entrega los vídeos grabados si mantienes activo el plan Ring Home."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Pre-Roll estropea más rápido la tarjeta microSD del timbre?",
+      "answer": "No si el fabricante implementa el búfer correctamente en la memoria RAM interna. Solo escribe en la tarjeta microSD cuando efectivamente ocurre un evento de movimiento o pulsación, alargando años la vida útil del almacenamiento."
+    },
+    {
+      "question": "¿Puedo activar Pre-Roll en mi timbre a batería si lo conecto a un panel solar?",
+      "answer": "En la gran mayoría de modelos no. Aunque tengas panel solar, el firmware del timbre sigue gestionando el hardware como un dispositivo de bajo consumo con sensor dormido para evitar descargas en días nublados."
+    },
+    {
+      "question": "¿Necesita mucha velocidad de internet el Pre-Roll?",
+      "answer": "El búfer temporal ocurre íntegramente en la memoria del timbre sin consumir subida. Únicamente sube el clip completo (con esos 4–6 segundos añadidos) cuando se dispara una alerta hacia la nube."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

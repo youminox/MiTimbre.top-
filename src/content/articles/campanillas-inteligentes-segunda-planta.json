@@ -1,0 +1,256 @@
+{
+  "id": 153,
+  "slug": "campanillas-inteligentes-segunda-planta",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Mejores Campanillas para Escuchar el Timbre Arriba",
+  "metaDescription": "Comparativa de campanilla timbre segunda planta chalet en Amazon: analizamos Ring Chime 3a Gen y Eufy Minibase Chime con tabla técnica y guía de compra.",
+  "primaryKeyword": "campanilla timbre segunda planta chalet",
+  "secondaryKeywords": [
+    "campanilla timbre segunda planta chalet amazon",
+    "mejores opciones ring chime 3a gen"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Ring Chime 3a Gen",
+    "Eufy Minibase Chime",
+    "Reolink Chime V2"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe interior 100–240V AC",
+    "connectivitySpec": "WiFi 6 / WiFi 2.4 / RF dedicada",
+    "storageSpec": "Solo audio o microSD (Eufy)",
+    "installSpec": "Segunda planta, buhardilla o sótano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las campanillas enchufables son exclusivas de cada marca, por lo que debes elegir la compatible con tu timbre exterior: si tienes Ring y buena señal WiFi arriba, el Ring Chime (3.ª Gen) suma WiFi 6 y alertas instantáneas (o el Ring Chime Pro si además necesitas ampliar el WiFi hacia la puerta); en el ecosistema Eufy (E340/C30), el Eufy Minibase Chime (T8023) suena en el piso superior y guarda hasta 128 GB en microSD; y para Reolink, el Reolink Chime V2 / Plus añade tonos distintos por tipo de detección.",
+  "comparisonTable": {
+    "caption": "Comparativa de campanillas inteligentes para segunda planta y chalets",
+    "headers": [
+      "Modelo",
+      "Ecosistema compatible",
+      "Conectividad",
+      "Almacenamiento local",
+      "Repetidor WiFi / Luz",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ring Chime (3.ª Gen)",
+        "Solo timbres/cámaras Ring",
+        "WiFi 6 (2.4 GHz) + BLE",
+        "No",
+        "No (modo No molestar)",
+        "Dormitorio / despacho arriba"
+      ],
+      [
+        "Ring Chime Pro",
+        "Solo timbres/cámaras Ring",
+        "WiFi 2.4 / 5 GHz (extender)",
+        "No",
+        "Sí (repetidor + luz nocturna)",
+        "Puerta con WiFi débil + planta alta"
+      ],
+      [
+        "Eufy Minibase Chime (T8023)",
+        "Eufy E340, C30 y compatibles*",
+        "WiFi 2.4 GHz (red hogar)",
+        "Sí (microSD hasta 128 GB)",
+        "No",
+        "Timbre arriba + backup sin cuota"
+      ],
+      [
+        "Reolink Chime V2 / Plus",
+        "Videotimbres Reolink",
+        "RF propia directa",
+        "No",
+        "No (10 tonos por evento)",
+        "Reolink D340P/D340W sin lag WiFi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Chime (3.ª Gen)",
+      "badge": "Mejor para Usuarios Ring",
+      "bestFor": "Viviendas de dos o tres plantas con videotimbre o cámaras Ring y red WiFi estable",
+      "powerSpec": "Enchufe pared 100–240V AC (50/60 Hz)",
+      "connectivitySpec": "WiFi 6 (802.11ax) 2.4 GHz + Bluetooth LE",
+      "storageSpec": "No aplica (solo alertas de audio)",
+      "priceRange": "35–45 € / 35–45 $",
+      "keySpecs": [
+        "Alertas en tiempo real para timbres y cámaras Ring",
+        "Emparejamiento rápido por Bluetooth Low Energy",
+        "Tonos personalizables + control de volumen",
+        "Modo Snooze (No molestar) desde la app"
+      ],
+      "pros": [
+        "Compatible con WiFi 6 moderno y configuración guiada en un minuto",
+        "Diseño compacto blanco que no bloquea el enchufe contiguo en regletas",
+        "Permite asignar un sonido distinto a la llamada y a la detección de movimiento",
+        "Admite emparejar varias unidades (sótano, buhardilla, garaje) en la misma casa"
+      ],
+      "cons": [
+        "No funciona con timbres de otras marcas (Eufy, Reolink, Nest o Tapo)",
+        "No repite ni amplía la señal WiFi del router hacia el exterior"
+      ],
+      "analysis": "En un chalet donde el timbre mecánico de la entrada queda dos tramos de escalera por debajo del dormitorio principal o del estudio de teletrabajo, repartir uno o dos Ring Chime (3.ª Gen) evita depender de llevar el móvil encima. La revisión de tercera generación actualiza la radio a WiFi 6 (2,4 GHz) con Bluetooth LE para mejorar la estabilidad y la velocidad de enlace inicial. Si tienes siesta infantil o reuniones de trabajo, la función Snooze permite silenciar únicamente la campanilla de la planta superior sin apagar las demás ni perder la grabación en la app.",
+      "queryES": "Ring Chime 3a generacion",
+      "queryUS": "Ring Chime 3rd Gen"
+    },
+    {
+      "name": "Eufy Minibase Chime (T8023)",
+      "badge": "Mejor con Grabación Local",
+      "bestFor": "Propietarios de Eufy E340 o C30 que quieren oír arriba y sacar los vídeos fuera del timbre",
+      "powerSpec": "Enchufe directo 100–240V AC",
+      "connectivitySpec": "WiFi 2.4 GHz (red local Eufy)",
+      "storageSpec": "Ranura microSD hasta 128 GB (Clase 10+)",
+      "priceRange": "39–49 € / 39–49 $",
+      "keySpecs": [
+        "Campanilla interior + base de almacenamiento local",
+        "Compatible con Eufy Video Doorbell E340 y C30",
+        "Tonos configurables y volumen ajustable",
+        "Cero cuotas mensuales de almacenamiento"
+      ],
+      "pros": [
+        "Doble función brillante: suena fuerte arriba y resguarda tus clips dentro de casa",
+        "Alternativa muy barata frente a comprar una HomeBase S380 completa",
+        "Fácil ampliación colocando una segunda unidad en el sótano o cocina"
+      ],
+      "cons": [
+        "Incompatible con los antiguos timbres WiFi de primera generación Eufy",
+        "Exige revisar en la app la pestaña Wi-Fi para seleccionar el guardado en microSD"
+      ],
+      "analysis": "Eufy diseñó el Minibase Chime (T8023 y su evolución Chime 2 T8026) con un enfoque muy inteligente: en lugar de vender solo un altavoz de enchufe, incluye una ranura microSD de hasta 128 GB en el interior de la vivienda. Así logras dos objetivos de una sola vez: escuchar cada entrega desde la segunda planta y evitar que te roben las grabaciones si alguien arranca el Eufy E340 de la fachada. Verifica siempre la lista de compatibilidad oficial antes de comprar si posees un modelo antiguo de Eufy con HomeBase 2.",
+      "queryES": "Eufy Minibase Chime T8023",
+      "queryUS": "eufy Security Minibase Chime"
+    },
+    {
+      "name": "Reolink Chime V2 / Plus",
+      "badge": "Mejor Enlace RF Directo",
+      "bestFor": "Instalaciones Reolink (D340P, D340W y batería) que quieren alerta sin depender del router",
+      "powerSpec": "Enchufe AC de pared (sin pilas)",
+      "connectivitySpec": "Radiofrecuencia directa timbre ↔ chime",
+      "storageSpec": "No aplica (solo sonido configurable)",
+      "priceRange": "19–29 € / 20–30 $",
+      "keySpecs": [
+        "Hasta 10 melodías configurables por tipo de aviso",
+        "Volumen regulable potente para habitaciones amplias",
+        "Botón físico lateral de volumen y modo silencio",
+        "Soporte multi-chime en un mismo timbre"
+      ],
+      "pros": [
+        "Sigue sonando incluso si se cae la conexión a internet o el router se reinicia",
+        "Permite distinguir por el tono si alguien pulsó el botón o si solo pasó una persona",
+        "Precio económico ideal para comprar dos unidades adicionales"
+      ],
+      "cons": [
+        "La señal RF directa atraviesa bien madera y ladrillo, pero cae tras dos losas densas",
+        "Atención a la versión: Chime antiguo vs Plus según generación de timbre Reolink"
+      ],
+      "analysis": "Dado que los timbres cableados PoE/WiFi de Reolink no disparan el ding-dong clásico de pared, el Reolink Chime enchufable es imprescindible. En chalets de dos o tres plantas puedes emparejar unidades extra en el pasillo superior o el taller; al comunicarse por radiofrecuencia propia con el timbre exterior en lugar de rebotar por servidores cloud, el retraso entre la pulsación en la calle y el sonido en el dormitorio es prácticamente nulo. Antes de elegir, confirma la compatibilidad entre tu generación de D340P/D340W y la revisión del chime (V2/Plus).",
+      "queryES": "Reolink Chime V2 timbre",
+      "queryUS": "Reolink Chime V2"
+    },
+    {
+      "name": "Ring Chime Pro",
+      "badge": "Si También Falta WiFi",
+      "bestFor": "Casas grandes donde el timbre Ring sufre desconexiones además de no oírse arriba",
+      "powerSpec": "Enchufe interior 100–240V AC",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz con modo repetidor",
+      "storageSpec": "No aplica (luz nocturna integrada)",
+      "priceRange": "59–79 € / 59–79 $",
+      "keySpecs": [
+        "Extensor de señal WiFi dedicado para dispositivos Ring",
+        "Luz nocturna LED automática en pasillos oscuros",
+        "Alertas de voz y melodías personalizables"
+      ],
+      "pros": [
+        "Soluciona de golpe dos problemas: cobertura en la puerta y sonido interior",
+        "Útil para conectar también cámaras Ring en el jardín o garaje"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Ring Chime estándar y resulta redundante si ya tienes WiFi Mesh"
+      ],
+      "analysis": "Si ya posees un sistema WiFi Mesh (TP-Link Deco, Eero o Ubiquiti) cerca de la entrada, ahorra dinero comprando el Ring Chime (3.ª Gen) normal. El Chime Pro solo justifica su sobreprecio cuando el timbre exterior se desconecta o tarda en abrir vídeo por mala cobertura en la fachada.",
+      "queryES": "Ring Chime Pro repetidor wifi",
+      "queryUS": "Ring Chime Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-marcas-no-mezclar",
+      "heading": "No mezcles campanillas entre marcas distintas",
+      "paragraphs": [
+        "Cada fabricante usa protocolos propios: un Ring Chime nunca sonará con un timbre Tapo, Nest o Eufy.",
+        "La alternativa universal multimarca es usar altavoces inteligentes (Echo Dot, Nest Mini o HomePod mini) con rutinas de aviso por voz."
+      ]
+    },
+    {
+      "id": "chime-wifi-vs-chime-rf-en-forjados",
+      "heading": "Chime WiFi frente a RF tras losas de hormigón",
+      "paragraphs": [
+        "Tras dos o tres forjados armados, la RF directa pierde paquetes. Un chime WiFi (Ring Chime 3.ª Gen o Eufy Minibase Chime) aprovecha tu red Mesh en cada planta sin depender de la distancia a la calle."
+      ],
+      "callout": {
+        "label": "Ahorra hardware si tienes altavoces",
+        "text": "Un Echo Dot o Nest Mini en la mesilla anuncia las visitas en toda la red WiFi sin comprar chimes adicionales."
+      }
+    },
+    {
+      "id": "ubicacion-ideal-en-segunda-planta",
+      "heading": "Dónde enchufar el chime arriba",
+      "paragraphs": [
+        "Evita esconderlo tras cortinas o sofás: los agudos (2–4 kHz) se absorben rápido. Colócalo despejado en el distribuidor central entre dormitorios o dentro del estudio."
+      ]
+    },
+    {
+      "id": "rutinas-horarias-y-modo-no-molestar",
+      "heading": "Silencio nocturno y alertas selectivas",
+      "paragraphs": [
+        "En la planta superior desactiva alertas de «Movimiento» y deja solo «Pulsación de timbre». Programa el modo No molestar para siestas sin silenciar el salón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Elección rápida en dos pasos",
+    "paragraphs": [
+      "Ring → Ring Chime (3.ª Gen) o Pro si falta WiFi; Eufy E340/C30 → Minibase Chime T8023; Reolink → Chime V2/Plus compatible.",
+      "Con Google Nest Doorbell elige directamente un Google Nest Mini."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas campanillas puedo emparejar con un solo timbre inteligente?",
+      "answer": "En Ring y Eufy puedes vincular múltiples chimes sin límite práctico doméstico (por ejemplo, cocina, pasillo de segunda planta, garaje y buhardilla). En Reolink se recomienda consultar el manual de la generación exacta (habitualmente hasta varios chimes por timbre en rango RF)."
+    },
+    {
+      "question": "¿El Eufy Minibase Chime funciona con un timbre Ring o Tapo?",
+      "answer": "No. Cada chime funciona exclusivamente dentro del ecosistema de su propio fabricante y, en el caso de Eufy, únicamente con modelos compatibles como la serie E340 o C30 (no con modelos cableados antiguos)."
+    },
+    {
+      "question": "¿Si se corta internet en casa, sigue sonando la campanilla de la segunda planta?",
+      "answer": "En sistemas de enlace directo RF como el Reolink Chime V2 (o los Honeywell ActivLink sin WiFi) sí sigue sonando con total normalidad. En campanillas que dependen del WiFi y la nube (como Ring Chime), requieren conexión activa al router e internet para recibir la orden."
+    },
+    {
+      "question": "¿Sirve un Ring Chime normal como repetidor de WiFi para el timbre?",
+      "answer": "No. El Ring Chime (3.ª Gen) únicamente reproduce sonido. Si necesitas reforzar la cobertura inalámbrica entre el router y la puerta de calle dentro del ecosistema Ring, necesitas el modelo Ring Chime Pro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

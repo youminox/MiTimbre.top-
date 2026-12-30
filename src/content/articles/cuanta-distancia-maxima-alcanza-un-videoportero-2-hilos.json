@@ -1,0 +1,158 @@
+{
+  "id": 161,
+  "slug": "cuanta-distancia-maxima-alcanza-un-videoportero-2-hilos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Distancia Máxima en Videoporteros de 2 Hilos",
+  "metaDescription": "Guía práctica sobre distancia maxima videoportero 2 hilos: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "distancia maxima videoportero 2 hilos",
+  "secondaryKeywords": [
+    "guia distancia maxima videoportero 2 hilos",
+    "distancia maxima videoportero 2 hilos paso a paso",
+    "solucion distancia maxima videoportero 2 hilos"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre distancia maxima videoportero 2 hilos, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 24–48V DC según fabricante",
+    "connectivitySpec": "2 hilos no polarizados",
+    "storageSpec": "Depende del monitor interior",
+    "installSpec": "50 m a 200 m según sección mm²"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1027,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un videoportero digital de 2 hilos alcanza entre 50 y 100 metros con cable de 0,5 a 1,0 mm², y puede llegar a 150–200 metros si usas manguera de 1,5 mm² (o par trenzado certificado del fabricante) entre la placa exterior y el monitor más lejano. El factor que corta la distancia antes de tiempo no suele ser la señal de vídeo, sino la caída de tensión al abrir un cerradero eléctrico.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi (2 Hilos)",
+      "badge": "Referencia Vivienda Unifamiliar",
+      "bestFor": "Casas y chalets con cableado existente de 2 hilos hasta unos 80–120 metros según sección de cobre",
+      "powerSpec": "Bus 2 hilos con fuente 24V DC",
+      "connectivitySpec": "2 hilos + WiFi 2,4/5 GHz en monitor",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "249–299 € / 249–329 $",
+      "keySpecs": [
+        "Monitor táctil interior de 7 pulgadas",
+        "Resolución 2K (3 MP) con ángulo 162°",
+        "Doble salida para puerta peatonal y cancela"
+      ],
+      "pros": [
+        "Reutiliza tiradas largas de dos hilos existentes sin pasar cable Cat6",
+        "Llaves RFID incluidas y apertura remota sin suscripción obligatoria"
+      ],
+      "cons": [
+        "En tiradas muy largas (>100 m) exige cable de buena sección para evitar reinicios"
+      ],
+      "analysis": "En chalets con cancela exterior alejada de la vivienda, el Ezviz HP7 permite sustituir un porterillo antiguo conservando los dos conductores enterrados, siempre que respetes la sección de cobre recomendada para el tramo total.",
+      "queryES": "Ezviz HP7 videoportero 2K 2 hilos",
+      "queryUS": "Ezviz HP7 2-wire video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-limita-la-seccion-cable",
+      "heading": "La física detrás de la distancia: resistencia óhmica y caída de tensión",
+      "paragraphs": [
+        "En un videoportero moderno de 2 hilos (bus no polarizado), por el mismo par de cobre viajan simultáneamente la corriente continua que alimenta la placa exterior, el audio bidireccional, la imagen digital modulada y las órdenes de apertura de puerta. Cuanto más largo y fino sea el cable, mayor es su resistencia eléctrica total (ida y vuelta).",
+        "Mientras la placa está en reposo consume muy pocos miliamperios y puede parecer que todo funciona incluso a 120 metros con hilo telefónico fino. El problema salta al pulsar la llamada, encender los LED infrarrojos nocturnos o disparar la bobina de un abrepuertas eléctrico de 12V: el pico de consumo provoca una caída brusca de voltaje que reinicia el monitor o deja la pantalla en negro."
+      ],
+      "table": {
+        "caption": "Distancias máximas orientativas desde placa exterior hasta monitor más lejano en bus 2 hilos",
+        "headers": [
+          "Tipo y sección de cable",
+          "Resistencia bucle (aprox./100 m)",
+          "Sistemas residenciales (Ezviz / Legrand)",
+          "Sistemas pro (Golmar G2+ / Fermax)",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Hilo telefónico 0,22 mm²",
+            "~15–16 Ω",
+            "20–35 m",
+            "Hasta 40–50 m",
+            "Insuficiente para chalets"
+          ],
+          [
+            "Manguera paralela 0,5 mm²",
+            "~7 Ω",
+            "50–70 m",
+            "Hasta 80–100 m",
+            "Válido para pisos y adosados"
+          ],
+          [
+            "Cobre 1,0 mm² (o par trenzado)",
+            "~3,5 Ω",
+            "80–120 m",
+            "Hasta 120–160 m",
+            "Equilibrio ideal hasta 100 m"
+          ],
+          [
+            "Manguera cobre 1,5 mm²",
+            "~2,3 Ω",
+            "120–150 m",
+            "Hasta 180–200 m",
+            "Cancela alejada y fincas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cable-trenzado-vs-paralelo",
+      "heading": "Cable trenzado o paralelo: qué ocurre con las interferencias",
+      "paragraphs": [
+        "Si el tramo entre el portón del jardín y la vivienda supera los 50 metros o discurre cerca de una línea de iluminación exterior o motores de cancela a 230V, un par paralelo sin trenzar capta ruido electromagnético con facilidad. En sistemas digitales eso se traduce en microcortes de imagen, nieve digital o llamadas fantasma.",
+        "Cuando vayas a renovar la tirada subterránea, emplea manguera específica de 2 × 1 mm² o 2 × 1,5 mm² trenzada con pantalla UV/antihumedad (por ejemplo cable RAP de fabricantes europeos o manguera de cobre puro de exterior). Y jamás mezcles en el mismo conducto los dos hilos del bus con la acometida eléctrica del motor de la puerta corredera."
+      ]
+    },
+    {
+      "id": "trampa-cerradero-larga-distancia",
+      "heading": "El truco para ganar 50 metros extra: separar la alimentación del abrepuertas",
+      "paragraphs": [
+        "Muchos técnicos cometen el error de hacer que el bus de 2 hilos cargue también con los 500–800 mA que reclama el cerradero eléctrico en el instante de apertura. Si el portón está a 90 metros de casa, esa corriente adicional multiplica la caída de tensión justo al pulsar el botón de la llave.",
+        "La solución limpia consiste en instalar una pequeña fuente de alimentación de 12V DC / 12V AC local dentro de la arqueta o pilar junto a la verja, dejando que el relé de contacto seco de la placa exterior únicamente actúe como interruptor. De este modo el bus queda liberado para vídeo y voz, ganando estabilidad y distancia útil de inmediato."
+      ],
+      "callout": {
+        "label": "No juntes varios pares de un Cat6 sin comprobar",
+        "text": "En reformas algunos usuarios aprovechan un cable Cat6 sobrante usando 2 hilos para el videoportero. Al ser sección ~0,25 mm² (23 AWG), para distancias mayores a 40 m conviene agrupar 3 o 4 conductores en paralelo para cada polo (blanco+color) y así multiplicar la sección efectiva de cobre."
+      }
+    },
+    {
+      "id": "multiples-monitores-y-empalmes",
+      "heading": "Cómo afectan los empalmes húmedos y añadir un segundo o tercer monitor",
+      "paragraphs": [
+        "Cada monitor adicional en la misma vivienda eleva el consumo de reposo del bus y acorta ligeramente el presupuesto de distancia total desde la fuente de alimentación. Además, conectarlos en estrella pura con cables largos desde una caja de reparto suele generar reflexiones en la señal de vídeo; lo correcto es seguir el esquema en cascada (entrada/salida) o usar los distribuidores de planta recomendados por la marca.",
+        "Por último, revisa las arquetas del jardín antes de culpar al videoportero. Un empalme hecho con simple cinta aislante bajo tierra se sulfata en dos inviernos, añade decenas de ohmios de resistencia parasitaria y convierte una tirada válida de 80 metros en un circuito inestable. Usa siempre manguitos termorretráctiles con adhesivo interior o cajas estancas rellenas de gel dieléctrico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir con multímetro si mis cables antiguos soportan un videoportero a 100 metros?",
+      "answer": "Sí. Desconecta ambos extremos, une los dos hilos en el portón exterior y mide resistencia en ohmios (Ω) desde casa. Si obtienes menos de 4–6 Ω de bucle, la tirada está sana y con buena sección; si marca más de 15–20 Ω hay cable demasiado fino o empalmes sulfatados."
+    },
+    {
+      "question": "¿Qué hago si mi finca supera los 200 metros entre la cancela y la casa?",
+      "answer": "A partir de 150–200 metros los buses residenciales de 2 hilos llegan a su límite físico. Las alternativas fiables son un enlace punto a punto de fibra óptica/WiFi direccional con videoportero IP, un modelo GSM/4G con tarjeta SIM o un amplificador/regenerador específico en marcas profesionales como Fermax, Tegui o Golmar."
+    },
+    {
+      "question": "¿Afecta la polaridad al conectar los dos hilos?",
+      "answer": "En sistemas modernos de bus digital de 2 hilos (como Golmar G2+, BTicino 2-wire o Ezviz HP7) no existe polaridad: puedes intercambiar los dos cables en la placa o el monitor sin dañar los equipos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

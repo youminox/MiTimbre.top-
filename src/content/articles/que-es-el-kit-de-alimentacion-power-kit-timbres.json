@@ -1,0 +1,171 @@
+{
+  "id": 144,
+  "slug": "que-es-el-kit-de-alimentacion-power-kit-timbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Para Qué Sirve el Power Kit en Timbres Cableados",
+  "metaDescription": "Guía práctica sobre para que sirve power kit timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "para que sirve power kit timbre",
+  "secondaryKeywords": [
+    "guia para que sirve power kit timbre",
+    "para que sirve power kit timbre paso a paso",
+    "solucion para que sirve power kit timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre para que sirve power kit timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Circuitos 8–24V AC (chime)",
+    "connectivitySpec": "No afecta WiFi (módulo bypass)",
+    "storageSpec": "Módulo eléctrico en campanilla",
+    "installSpec": "En paralelo en bornes TRANS/FRONT"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Power Kit (también llamado Pro Power Kit, Chime Connector o módulo de derivación) es una pequeña caja electrónica que se conecta en paralelo dentro de la campanilla mecánica interior. Su función es permitir que el videotimbre cableado tome corriente continua de 8–24V AC para funcionar 24/7 sin activar por error el martillo del ding-dong, y derivar momentáneamente toda la intensidad hacia la bobina únicamente cuando alguien pulsa el botón.",
+  "products": [
+    {
+      "name": "Netatmo Smart Video Doorbell (incluye módulo)",
+      "badge": "Incluye conector 8–24V / 230V",
+      "bestFor": "Sustituir un pulsador clásico conservando la campanilla mecánica de pared sin zumbidos",
+      "powerSpec": "8–24V AC y 230V AC (mín. 8 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz + HomeKit",
+      "storageSpec": "microSD local 8 GB (máx. 32 GB)",
+      "priceRange": "249–299 € / 259–299 $",
+      "keySpecs": [
+        "Módulo de campanilla incluido en caja",
+        "Cero suscripción mensual",
+        "Compatible con 8–24V AC y 230V AC"
+      ],
+      "pros": [
+        "Evita instalar resistencias manuales o transformadores extra",
+        "Conserva tu timbre mecánico original dentro de la vivienda"
+      ],
+      "cons": [
+        "Exige obligatoriamente una campanilla física dentro del circuito"
+      ],
+      "analysis": "Muchos compradores subestiman por qué Netatmo, Ring Pro o Eufy Wired incluyen ese pequeño bloque de cables con clip. En viviendas con campanilla mecánica, ese módulo marca la diferencia entre un sistema silencioso y una bobina quemada.",
+      "queryES": "Netatmo Smart Video Doorbell",
+      "queryUS": "Ring Pro Power Kit v2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-problema-ding-dong",
+      "heading": "Por qué un timbre inteligente necesita un Power Kit en un circuito clásico",
+      "paragraphs": [
+        "Un pulsador de pared tradicional es un simple interruptor abierto. Mientras nadie toca el botón, no circula corriente por la bobina de la campanilla mecánica; al pulsarlo, se cierra el circuito durante medio segundo, el electroimán golpea la lámina metálica y suena el ding-dong.",
+        "Un videotimbre WiFi rompe esa lógica porque su cámara, su procesador y su radio necesitan energía sin interrupción las 24 horas. Como la corriente pasa en serie a través de la propia bobina del timbre interior, en cuanto conectas el aparato sin Power Kit suceden dos síntomas típicos: el martillo vibra emitiendo un zumbido constante (hum) o se activa solo cada pocos minutos; y cuando alguien pulsa, el voltaje cae tanto que el videotimbre se reinicia justo antes de grabar la llamada."
+      ]
+    },
+    {
+      "id": "tabla-nombres-power-kit-marcas",
+      "heading": "Cómo llama cada fabricante a su módulo y qué ocurre si lo omites",
+      "paragraphs": [
+        "Aunque la electrónica varía ligeramente (algunos incorporan fusible rearmable, conmutador mecánico/electrónico o pequeña batería tampón), la finalidad es idéntica. Consulta esta guía antes de abrir la tapa de tu campanilla:"
+      ],
+      "table": {
+        "caption": "Equivalencia de módulos Power Kit según ecosistema y síntomas sin instalarlo",
+        "headers": [
+          "Fabricante / Modelo",
+          "Nombre del módulo",
+          "¿Obligatorio con chime mecánico?",
+          "¿Cuándo puedes omitirlo?",
+          "Síntoma si falta"
+        ],
+        "rows": [
+          [
+            "Ring Wired Pro / Plus",
+            "Pro Power Kit (v2/v3)",
+            "Sí",
+            "Solo usando modo bypass sin chime*",
+            "Zumbido, reinicios o bobina caliente"
+          ],
+          [
+            "Google Nest (Cableado / 2ª gen)",
+            "Nest Chime Connector",
+            "Sí",
+            "Cableado directo a enchufe 24V sin chime",
+            "Repique fantasma y corte en llamada"
+          ],
+          [
+            "Eufy Wired 2K / S330",
+            "Jumper cable (puente)",
+            "Sí (anula chime)",
+            "Nunca si hay bobina vieja en serie",
+            "Apagado al pulsar o falta de potencia"
+          ],
+          [
+            "Netatmo Video Doorbell",
+            "Chime Module",
+            "Sí (8–24V y 230V)",
+            "No permite omitirlo",
+            "Inestabilidad grave o avería eléctrica"
+          ],
+          [
+            "Reolink D340P / D340W",
+            "No aplica",
+            "No usa chime pared",
+            "Siempre (chime enchufable RF propio)",
+            "No compatible con bobina mecánica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-conectar-power-kit-correctamente",
+      "heading": "Conexión paso a paso dentro de la caja de la campanilla interior",
+      "paragraphs": [
+        "El Power Kit nunca se instala fuera, junto a la cámara de la calle. Siempre va alojado dentro de la carcasa de la campanilla interior o pegado en su lateral mediante la tira adhesiva incluida:",
+        "En una campanilla mecánica estándar de dos hilos con bornes etiquetados como «TRANS» (cable que llega del transformador) y «FRONT» (cable que sube hacia el botón exterior), sigue esta secuencia segura:"
+      ],
+      "bullets": [
+        "Baja el automático (interruptor magnetotérmico) del circuito y comprueba con multímetro en AC que los bornes marcan 0 V.",
+        "Haz una foto clara del cableado original antes de aflojar ningún tornillo.",
+        "Conecta las dos patillas o cables del Power Kit en paralelo: una al borne TRANS y otra al borne FRONT, sin retirar los cables existentes de cobre que van hacia la pared (salvo que uses un puente de anulación tipo Eufy).",
+        "Acomoda el módulo y los cables con cinta o adhesivo de forma que nunca rocen los pistones móviles ni los platos metálicos del ding-dong.",
+        "Sube la luz, espera a que arranque el videotimbre y realiza tres pulsaciones de prueba comprobando que la cámara no se apaga ni el timbre zumba."
+      ]
+    },
+    {
+      "id": "errores-peligrosos-y-timbres-digitales",
+      "heading": "Por qué NO debes conectar un timbre digital con melodías sin verificar",
+      "paragraphs": [
+        "Muchos pisos modernos sustituyeron el ding-dong de placas metálicas por una campanilla electrónica con altavoz y circuito integrado. Estas unidades suelen exigir un diodo rectificador específico o directamente no son compatibles con el paso continuo de corriente de un Power Kit, pudiendo reproducir una melodía infinita o bloquear el arranque del timbre inteligente.",
+        "Además, recuerda que el Power Kit no sustituye un transformador infradimensionado. Si tu fuente de cuadro solo entrega 8V AC y 5 VA (habitual en pisos antiguos de los años ochenta), añadir un Power Kit no multiplicará la potencia disponible: seguirás necesitando actualizar el transformador de carril DIN a 16–24V AC con al menos 20–30 VA para que la cámara, el IR nocturno y el WiFi funcionen con holgura."
+      ],
+      "callout": {
+        "label": "Si tu instalación tiene 2 hilos sin campanilla física",
+        "text": "Cuando conectas el videotimbre directamente a un adaptador de enchufe o transformador nuevo sin bobina mecánica en medio, no pongas un Power Kit en paralelo (provocarías un cortocircuito directo sobre el secundario); consulta si el fabricante exige un cable fusible o una resistencia en serie."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Power Kit va en la calle detrás del timbre o dentro de casa?",
+      "answer": "Siempre dentro de casa, conectado en los bornes de la campanilla interior (TRANS y FRONT o 0 y 1). No es impermeable ni cabe detrás del soporte exterior."
+    },
+    {
+      "question": "¿Qué ocurre si mi casa tiene dos puertas (delantera y trasera) con una sola campanilla?",
+      "answer": "En la campanilla de tres bornes (FRONT, TRANS, REAR), si solo cambias una puerta conectas el Power Kit entre TRANS y el borne correspondiente (FRONT). Si instalas dos videotimbres inteligentes, necesitarás un Power Kit en cada borne y un transformador más potente (24V AC, 40 VA)."
+    },
+    {
+      "question": "¿Se calienta mucho un Power Kit funcionando todo el día?",
+      "answer": "No debería pasar de ligeramente tibio al tacto. Si está muy caliente, emite olor a plástico o la bobina del ding-dong vibra de forma audible, corta la corriente inmediatamente: suele indicar un cable suelto, modo equivocado (bypass vs chime) o voltaje incompatible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

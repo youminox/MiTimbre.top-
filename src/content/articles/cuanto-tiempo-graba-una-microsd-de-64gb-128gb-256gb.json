@@ -1,0 +1,166 @@
+{
+  "id": 172,
+  "slug": "cuanto-tiempo-graba-una-microsd-de-64gb-128gb-256gb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Cuántos Días Graba una microSD de 64, 128 o 256 GB",
+  "metaDescription": "Guía práctica sobre cuantas horas graba microsd 128gb timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cuantas horas graba microsd 128gb timbre",
+  "secondaryKeywords": [
+    "guia cuantas horas graba microsd 128gb timbre",
+    "cuantas horas graba microsd 128gb timbre paso a paso",
+    "solucion cuantas horas graba microsd 128gb timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cuantas horas graba microsd 128gb timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Grabación 24/7 o por eventos",
+    "connectivitySpec": "Local en timbre o Hub interior",
+    "storageSpec": "64 / 128 / 256 GB High Endurance",
+    "installSpec": "H.264 / H.265 · 1080p a 2K+"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En grabación continua 24/7 con un bitrate típico de 2 a 4 Mbps (timbre Full HD 1080p o 2K en H.264/H.265), una microSD de 128 GB almacena entre 3 y 6 días completos (72 a 140 horas). Una de 64 GB retiene de 1,5 a 3 días y una de 256 GB entre 6 y 12 días. Si configuras grabación solo por movimiento o personas (unos 20–40 clips diarios), una tarjeta de 128 GB supera fácilmente los 2 a 4 meses de historial.",
+  "products": [
+    {
+      "name": "SanDisk High Endurance microSDXC 128 GB (V30 / U3)",
+      "badge": "Estándar Recomendado",
+      "bestFor": "Timbres cableados 24/7 (Reolink, Tapo, Ezviz, Amcrest) sometidos a escritura cíclica constante",
+      "powerSpec": "N/A (almacenamiento pasivo)",
+      "connectivitySpec": "microSDXC UHS-I (V30 / Clase 10)",
+      "storageSpec": "128 GB · Hasta 10.000 h de vídeo",
+      "priceRange": "18–26 € / 19–28 $",
+      "keySpecs": [
+        "Diseñada para grabación continua en bucle",
+        "Rango térmico ampliado (-25 °C a 85 °C)",
+        "Resistente a humedad, golpes y rayos X",
+        "Incluye adaptador SD para lectura en PC"
+      ],
+      "pros": [
+        "Soporta miles de ciclos de sobrescritura donde una microSD estándar se corrompe en meses",
+        "Rinde bien bajo sol directo de fachada o heladas invernales"
+      ],
+      "cons": [
+        "Ligeramente más cara por gigabyte que las tarjetas de consumo para fotos"
+      ],
+      "analysis": "En videotimbres que sobreescriben la memoria sin descanso, el cuello de botella rara vez es la velocidad de lectura sino la durabilidad de las celdas flash. Una tarjeta High Endurance evita errores silenciosos justo cuando necesitas revisar un evento importante.",
+      "queryES": "SanDisk High Endurance microSD 128GB",
+      "queryUS": "SanDisk High Endurance 128GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-y-tabla-horas-gb",
+      "heading": "Tabla real de autonomía: bitrate, códec y capacidad útil formateada",
+      "paragraphs": [
+        "La pregunta sobre cuántas horas graba una microSD de 128 GB en un timbre no tiene un número único porque la memoria no mide tiempo, sino megabits por segundo (Mbps). La fórmula rápida que usan los instaladores consiste en dividir la capacidad útil formateada —unos 59,5 GB reales en una tarjeta de 64 GB, 119 GB en una de 128 GB y 238 GB en una de 256 GB— por el consumo horario del flujo de vídeo (un bitrate de 1 Mbps consume exactamente 0,45 GB por hora).",
+        "Por tanto, un timbre 2K+ como el Reolink D340P configurado a 4 Mbps constantes gasta cerca de 1,8 GB cada hora (43,2 GB al día). En cambio, un videoportero Ezviz que emplea compresión H.265 eficiente a 1,5 Mbps reduce el gasto a unos 0,68 GB por hora (16,2 GB diarios), multiplicando por más de dos veces la retención en la misma tarjeta."
+      ],
+      "table": {
+        "caption": "Días y horas aproximadas de grabación continua 24/7 según bitrate y capacidad",
+        "headers": [
+          "Calidad y bitrate medio",
+          "Consumo / día",
+          "microSD 64 GB (~59 GB)",
+          "microSD 128 GB (~119 GB)",
+          "microSD 256 GB (~238 GB)"
+        ],
+        "rows": [
+          [
+            "1080p H.265 eficiente (1,0 Mbps)",
+            "10,8 GB",
+            "5,4 días (131 h)",
+            "11 días (264 h)",
+            "22 días (528 h)"
+          ],
+          [
+            "1080p H.264 estándar (2,0 Mbps)",
+            "21,6 GB",
+            "2,7 días (65 h)",
+            "5,5 días (132 h)",
+            "11 días (264 h)"
+          ],
+          [
+            "2K H.265 típico (2,5 Mbps)",
+            "27,0 GB",
+            "2,2 días (52 h)",
+            "4,4 días (105 h)",
+            "8,8 días (211 h)"
+          ],
+          [
+            "2K+ 5MP H.264 alto (4,0 Mbps)",
+            "43,2 GB",
+            "1,4 días (33 h)",
+            "2,7 días (66 h)",
+            "5,5 días (132 h)"
+          ],
+          [
+            "2K+ máximo detalle (6,0 Mbps)",
+            "64,8 GB",
+            "0,9 días (22 h)",
+            "1,8 días (44 h)",
+            "3,7 días (88 h)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "continua-vs-eventos-movimiento",
+      "heading": "Por qué los timbres por eventos multiplican los meses de retención",
+      "paragraphs": [
+        "Si utilizas un timbre a batería (Tapo D230, Ezviz DP2C, Aqara G4) o un equipo cableado configurado únicamente para guardar clips al detectar personas o pulsaciones, el consumo diario se desploma. Un vídeo típico de 20 segundos a 2,5 Mbps pesa unos 6,25 MB; incluso registrando 30 eventos diarios (muy por encima de una puerta tranquila), apenas acumulas 188 MB al día.",
+        "Con ese ritmo, una tarjeta de 64 GB supera los diez meses de histórico antes de comenzar a sobrescribir los clips más antiguos, y una de 128 GB rebasa ampliamente el año completo. En la práctica, el límite suele venir antes por políticas de borrado automático o por privacidad legal que por falta de gigabytes."
+      ]
+    },
+    {
+      "id": "porque-mueren-microsd-baratas",
+      "heading": "El error invisible: usar tarjetas microSD estándar de cámara fotográfica",
+      "paragraphs": [
+        "Una memoria pensada para fotos o música se escribe unas decenas de veces al año. En cambio, un timbre 24/7 llena y borra la tarjeta entera cada cinco días, sometiéndola a escritura constante, vibraciones y cambios bruscos de temperatura detrás de la chapa exterior en verano e invierno.",
+        "Cuando una tarjeta estándar se degrada, no siempre avisa con una alerta roja en la app: muchas entran en modo «solo lectura» y el usuario descubre que no hay grabaciones recientes justo el día en que intentaba identificar quién golpeó el coche o se llevó un paquete. Las gamas High Endurance o Max Endurance (SanDisk, Samsung PRO Endurance, WD Purple) emplean celdas preparadas para miles de horas de escritura cíclica y rangos de -25 °C a 85 °C."
+      ],
+      "callout": {
+        "label": "Hábito de mantenimiento de 30 segundos",
+        "text": "Una vez cada seis meses, entra en los ajustes de almacenamiento de tu app y comprueba que la fecha del último clip coincida con hoy. Aprovecha para revisar si el fabricante recomienda formatear la microSD tras una actualización importante de firmware."
+      }
+    },
+    {
+      "id": "formatos-y-limites-de-capacidad",
+      "heading": "Límites de firmware y formato FAT32 frente a exFAT",
+      "paragraphs": [
+        "No todas las ranuras aceptan cualquier capacidad aunque físicamente quepa la tarjeta. Modelos clásicos como el Amcrest AD410 declaran un máximo oficial de 128 GB; otros más recientes como Reolink D340P se quedan en 256 GB, mientras que los Tapo D235/H200 y las revisiones nuevas de Ezviz CP4/HP7 suben hasta 512 GB.",
+        "Formatea siempre la tarjeta nueva directamente desde el menú de la app del timbre en vez de hacerlo en el ordenador. Así te aseguras de que el equipo aplique el sistema de archivos exacto que espera (FAT32 o exFAT con tamaño de clúster óptimo) y cree su estructura de índices para la sobrescritura automática en bucle."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se detiene la grabación cuando la tarjeta microSD del timbre se llena?",
+      "answer": "No en condiciones normales. Todos los videotimbres modernos trabajan en bucle FIFO (primero en entrar, primero en salir): al llegar al 100 % borran automáticamente los clips o bloques horarios más antiguos para continuar grabando sin intervención manual."
+    },
+    {
+      "question": "¿Compensa pagar por una tarjeta de 256 GB frente a dos de 128 GB?",
+      "answer": "Para grabación 24/7 en 2K, saltar de 128 GB a 256 GB no solo duplica los días de historial (de ~4 a ~9 días típicos), sino que también reduce a la mitad el ritmo de desgaste por ciclo completo en cada celda de memoria, prolongando la vida útil de la tarjeta."
+    },
+    {
+      "question": "¿Puedo reducir el bitrate para que una microSD de 128 GB dure el doble?",
+      "answer": "Sí, en modelos avanzados como Reolink o Amcrest puedes bajar de 4 Mbps a 2 Mbps o activar H.265 en lugar de H.264. Evita bajar demasiado la tasa en escenas con mucho movimiento o lluvia, ya que aparecerá pixelado en las caras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

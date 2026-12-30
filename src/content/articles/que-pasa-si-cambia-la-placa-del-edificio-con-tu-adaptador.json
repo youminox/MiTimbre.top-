@@ -1,0 +1,176 @@
+{
+  "id": 276,
+  "slug": "que-pasa-si-cambia-la-placa-del-edificio-con-tu-adaptador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Si Cambian la Placa Comunitaria, ¿Sirve tu Módulo?",
+  "metaDescription": "Guía práctica sobre cambio placa edificio adaptador telefonillo: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cambio placa edificio adaptador telefonillo",
+  "secondaryKeywords": [
+    "guia cambio placa edificio adaptador telefonillo",
+    "cambio placa edificio adaptador telefonillo paso a paso",
+    "solucion cambio placa edificio adaptador telefonillo"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cambio placa edificio adaptador telefonillo, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / Alimentación del bus",
+    "connectivitySpec": "WiFi / Bluetooth (según módulo)",
+    "storageSpec": "Registro de aperturas en app",
+    "installSpec": "Interior del piso / Comunidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Depende de si la comunidad solo sustituye la placa exterior por otra de la misma tecnología o si moderniza todo el sistema de cableado del edificio. Si mantienen el bus actual (por ejemplo, de analógico 4+N a otra placa 4+N), tu adaptador como Ring Intercom o Nuki Opener suele seguir funcionando tras una simple recalibración. En cambio, si pasan a bus digital de 2 hilos (Duox Plus, Simplebus, SCS) o IP comunitario, perderá compatibilidad hasta reconfigurarlo o cambiar de telefonillo.",
+  "products": [
+    {
+      "name": "Ring Intercom (Audio)",
+      "badge": "Compatibilidad Modular",
+      "bestFor": "Pisos cuyo edificio mantiene telefonillo analógico 4+N o bus digital compatible",
+      "powerSpec": "Batería extraíble recargable Ring",
+      "connectivitySpec": "WiFi 2.4 GHz (802.11 b/g/n)",
+      "storageSpec": "Historial de eventos en app (sin suscripción)",
+      "priceRange": "59–99 € / 69–119 $",
+      "keySpecs": [
+        "Arnés de cables intercambiable según modelo de telefonillo",
+        "Audio bidireccional y apertura remota sin cuotas",
+        "Compatible con múltiples referencias Fermax, Tegui, Golmar y Bticino"
+      ],
+      "pros": [
+        "Instalación reversible dentro de tu vivienda sin tocar zonas comunes",
+        "Se puede trasladar a otro piso compatible pidiendo el arnés adecuado"
+      ],
+      "cons": [
+        "No gestiona vídeo si la comunidad instala monitor a color IP o 2 hilos no listado"
+      ],
+      "analysis": "Si prevés una renovación de portero en la junta de vecinos, la ventaja de Ring Intercom frente a soluciones invasivas es que se desconecta en dos minutos devolviendo el telefonillo a su estado original y permite reconfigurar el perfil en la app cuando el nuevo bus esté soportado.",
+      "queryES": "Ring Intercom",
+      "queryUS": "Ring Intercom"
+    },
+    {
+      "name": "Nuki Opener",
+      "badge": "Alternativa Bus Digital",
+      "bestFor": "Usuarios de cerradura inteligente Nuki en edificios con bus analógico o digital clásico",
+      "powerSpec": "4 pilas AAA o 5V Micro-USB",
+      "connectivitySpec": "Bluetooth 5.0 (requiere Nuki Bridge para remoto)",
+      "storageSpec": "Historial de aperturas en app Nuki",
+      "priceRange": "119–149 € / 119–149 $",
+      "keySpecs": [
+        "Regleta universal reversible sin alterar el cableado comunitario",
+        "Soporte amplio para sistemas analógicos y varios buses europeos",
+        "Modo Ring to Open programable por horarios"
+      ],
+      "pros": [
+        "No depende de arneses propietarios si cambias el modelo de telefonillo",
+        "Integración directa con cerradura motorizada en la puerta del piso"
+      ],
+      "cons": [
+        "Sin audio bidireccional en tiempo real desde el móvil"
+      ],
+      "analysis": "Ante una actualización de placa en la comunidad, el Nuki Opener resulta fácil de desconectar antes de la visita del instalador y puede recalibrarse por software si el nuevo portero sigue figurando en su base de datos de compatibilidad.",
+      "queryES": "Nuki Opener portero automatico",
+      "queryUS": "Nuki Opener smart intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-placa-vs-protocolo",
+      "heading": "Cambiar la placa exterior no siempre equivale a cambiar el protocolo",
+      "paragraphs": [
+        "En muchas comunidades de propietarios se sustituye únicamente la placa de calle envejecida por lluvia o vandalismo manteniendo los alimentadores, los amplificadores y los telefonillos de cada vivienda. En ese escenario tu adaptador inteligente suele seguir vivo, aunque puede requerir ajustar de nuevo el nivel de audio o repetir la prueba de detección de llamada si la nueva placa envía un tono de mayor volumen.",
+        "El corte real llega cuando la junta aprueba migrar de una red analógica antigua (4+N o 1+N) a un bus digital propietario de 2 hilos no polarizado (como Fermax Duox Plus, Tegui 2 Hilos, Comelit Simplebus o Bticino SCS) o a un videoportero IP comunitario. Esos sistemas mezclan alimentación continua, voz digitalizada y datos de direccionamiento en el mismo par de cobre, por lo que los puentes de impedancia del adaptador anterior dejan de leer el pulso de llamada y no pueden activar el abrepuertas."
+      ]
+    },
+    {
+      "id": "matriz-de-escenarios-migracion",
+      "heading": "Qué ocurre en cada tipo de reforma del portero comunitario",
+      "paragraphs": [
+        "Antes de alarmarte al ver el presupuesto en el tablón de la escalera, identifica qué tecnología instala la empresa mantenedora. Esta tabla resume el impacto práctico sobre tu módulo instalado en casa:"
+      ],
+      "table": {
+        "caption": "Impacto de la actualización comunitaria sobre un adaptador inteligente de telefonillo",
+        "headers": [
+          "Tipo de renovación en el edificio",
+          "¿Conserva tu telefonillo?",
+          "¿Sirve tu adaptador actual?",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Solo placa exterior nueva (mismo bus 4+N)",
+            "Sí",
+            "Sí, normalmente sin cambios",
+            "Probar timbre, voz y apertura; recalibrar ganancia si acopla"
+          ],
+          [
+            "Cambio de 4+N a bus digital 2 hilos (Fermax VDS / Duox Plus / SCS)",
+            "No, obligan a cambiarlo",
+            "Solo si el nuevo modelo figura en la lista de la marca",
+            "Desmontar antes de la obra y verificar compatibilidad antes de reconectar"
+          ],
+          [
+            "Actualización a videoportero IP SIP / WiFi comunitario",
+            "No, monitor táctil nuevo",
+            "No suele ser compatible ni necesario",
+            "Retirar el módulo y usar la app oficial de desvío de la comunidad"
+          ],
+          [
+            "Sustitución de cerradero o fuente común (12V AC → 12V DC)",
+            "Sí",
+            "Sí en la mayoría de casos",
+            "Revisar si el botón físico abre bien antes de culpar al adaptador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-antes-de-la-obra",
+      "heading": "Cómo proteger tu adaptador el día que acude el técnico del edificio",
+      "paragraphs": [
+        "Cuando una cuadrilla entra en las viviendas para sustituir los telefonillos o medir tensiones en la montante, un adaptador conectado puede provocar diagnósticos erróneos o quedarse desconectado en un cajón. Si dejas un puente hecho por terceros, el técnico tiene derecho a atribuir cualquier ruido en la línea común al accesorio no homologado por la comunidad.",
+        "Desmóntalo 24 horas antes siguiendo la secuencia inversa al montaje: corta la conexión del arnés o la regleta, deja los bornes originales tal como estaban y fotografía los cables. Una vez firmada la entrega de la obra, pregunta al instalador la marca y el código exacto del telefonillo o monitor recién montado; con ese dato podrás comprobar en el verificador de Ring o Nuki si tu adaptador es reutilizable o si conviene migrar a otro arnés."
+      ],
+      "callout": {
+        "label": "Precaución eléctrica clave",
+        "text": "Nunca conectes un módulo configurado para 4+N analógico (típicamente 12V AC en reposo) directamente sobre un bus digital de 2 hilos (18–24V DC con datos modulados) sin confirmar el esquema: podrías bloquear la comunicación de toda la planta o dañar el optoacoplador."
+      }
+    },
+    {
+      "id": "que-hacer-si-pierdes-compatibilidad",
+      "heading": "Opciones reales si el nuevo sistema comunitario ya no admite tu módulo",
+      "paragraphs": [
+        "Si la comunidad instala una plataforma digital cerrada que no aparece en la lista de compatibilidad de tu adaptador, no todo está perdido. En muchos contratos de videoportero moderno los vecinos pueden pagar una licencia opcional de desvío al móvil (como los monitores WiFi de Fermax, Tegui/Bticino o Golmar) que ofrece vídeo y apertura nativa sin inventos paralelos.",
+        "Cuando la comunidad no ofrece desvío WiFi ni admite sustituir el monitor interior, conserva tu adaptador desmontado: tiene buena salida en el mercado de segunda mano o sirve en otra vivienda, mientras en tu puerta principal puedes completar la seguridad de forma autónoma con una mirilla digital WiFi que no interviene en el cableado comunitario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cambio de placa exterior invalida la garantía de mi comunidad si tengo un adaptador?",
+      "answer": "La comunidad no suele hacerse cargo de fallos provocados por accesorios privados añadidos al bus común. Por eso conviene retirar el módulo temporalmente durante la revisión o instalación de la nueva placa exterior para evitar disputas y dejar la línea limpia."
+    },
+    {
+      "question": "¿Si cambian de telefonillo analógico a videoportero 2 hilos puedo usar la misma app?",
+      "answer": "Solo si el nuevo monitor interior es compatible con tu adaptador de audio (por ejemplo, ciertos modelos Bticino/Tegui/Fermax listados en Ring Intercom o Nuki Opener). Ten en cuenta que estos adaptadores gestionan únicamente llamada, audio y apertura, nunca la señal de vídeo del monitor."
+    },
+    {
+      "question": "¿Puedo reutilizar mi Ring Intercom si me mudo o cambian el telefonillo por otra serie?",
+      "answer": "Sí. El módulo electrónico principal es idéntico en casi todas las instalaciones; basta con seleccionar el nuevo modelo en la aplicación y, si los conectores internos varían, solicitar al fabricante el juego de cables correspondiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 77,
+  "slug": "mejorar-senal-wifi-exterior-timbre-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Cómo Mejorar la Señal WiFi en un Timbre Exterior",
+  "metaDescription": "Guía práctica sobre mejorar señal wifi timbre exterior: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "mejorar señal wifi timbre exterior",
+  "secondaryKeywords": [
+    "guia mejorar señal wifi timbre exterior",
+    "mejorar señal wifi timbre exterior paso a paso",
+    "solucion mejorar señal wifi timbre exterior"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre mejorar señal wifi timbre exterior, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería o cableado",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz · Mesh",
+    "storageSpec": "Métrica objetivo ≥ −60 dBm",
+    "installSpec": "Puerta fachada / Verja jardín"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1087,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mejorar la señal WiFi de un timbre con cámara exterior, mide primero el RSSI junto al pulsador con el móvil o la app del fabricante: si baja de −68 dBm, cambia el enlace a la banda de 2,4 GHz en un canal fijo poco congestionado (1, 6 u 11), coloca un nodo WiFi Mesh cerca de una ventana o pasillo próximo a la puerta (nunca detrás de la chapa metálica) y sube el ancho de banda de subida si aún dependes de repetidores básicos.",
+  "products": [
+    {
+      "name": "TP-Link Deco X10 / X20 Sistema WiFi 6 Mesh (Pack de 2)",
+      "badge": "Solución Definitiva",
+      "bestFor": "Casas y chalets con muros gruesos donde el router queda lejos del recibidor o la entrada",
+      "powerSpec": "Adaptador enchufable por nodo",
+      "connectivitySpec": "WiFi 6 AX1500/AX1800 doble banda + puertos Ethernet",
+      "storageSpec": "Sin cuotas · Control parental y red IoT 2,4 GHz",
+      "priceRange": "89–139 € / 89–129 $",
+      "keySpecs": [
+        "Red única (un solo SSID) con opción de red IoT dedicada a 2,4 GHz",
+        "Reduce latencia y retransmisiones que drenan la batería del timbre",
+        "Permite enlace cableado (backhaul Ethernet) para máxima estabilidad"
+      ],
+      "pros": [
+        "Resuelve el vídeo congelado y acelera el aviso push a menos de 2 segundos",
+        "Mejora de paso la señal de toda la planta baja y jardín"
+      ],
+      "cons": [
+        "Inversión superior a un simple repetidor de enchufe de 20 €"
+      ],
+      "analysis": "Un repetidor WiFi barato parte a la mitad el ancho de banda disponible y añade cortes en las llamadas bidireccionales. Un sistema WiFi Mesh de doble o triple nodo —especialmente si creas una red secundaria exclusiva de 2,4 GHz para domótica— estabiliza definitivamente cualquier videotimbre Ring, Eufy, Tapo o Nest.",
+      "queryES": "TP-Link Deco X20 WiFi 6 Mesh pack 2",
+      "queryUS": "TP-Link Deco X20 Mesh WiFi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-atenuan-los-materiales-de-la-fachada",
+      "heading": "Por qué un videotimbre pierde señal aunque esté a solo cinco metros",
+      "paragraphs": [
+        "El tamaño del timbre engaña: sus antenas internas son minúsculas comparadas con las de un portátil o un router, y se montan justo contra los peores enemigos de la radiofrecuencia. Un muro exterior de ladrillo hueco resta entre 6 y 10 dB; el hormigón armado con varilla metálica se come entre 15 y 25 dB; y una puerta blindada o buzón de chapa puede reflejar por completo la onda antes de alcanzar el exterior.",
+        "Además, las consecuencias no se limitan a cortes de imagen. Cuando un videotimbre a batería lucha por mantener enlace en −75 dBm, su chip de radio multiplica los reintentos de transmisión y puede agotar la carga en la mitad de semanas habituales."
+      ]
+    },
+    {
+      "id": "tabla-atenuacion-y-umbrales-rssi",
+      "heading": "Tabla de lectura RSSI y qué obstáculos destrozan el WiFi en la puerta",
+      "paragraphs": [
+        "Comprueba la cifra en dBm que marca la app de tu cámara (Ring, Tapo, Reolink o Eufy) y compárala con estos umbrales reales de rendimiento:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de señal WiFi exterior según valor RSSI medido",
+        "headers": [
+          "Rango RSSI",
+          "Estado de la conexión",
+          "Síntoma habitual en la app",
+          "Impacto en batería",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "−30 a −55 dBm",
+            "Excelente",
+            "Directo abre en < 1,5 s",
+            "Óptimo (mínimo gasto)",
+            "No requiere cambios"
+          ],
+          [
+            "−56 a −65 dBm",
+            "Bueno / Aceptable",
+            "Imagen estable en 1080p/2K",
+            "Normal",
+            "Fijar canal 2,4 GHz limpio"
+          ],
+          [
+            "−66 a −74 dBm",
+            "Débil / Límite",
+            "Retardo de 4–8 s y audio cortado",
+            "Drenaje acelerado (~40 % más)",
+            "Acercar nodo Mesh o Chime Pro"
+          ],
+          [
+            "Peor que −75 dBm",
+            "Crítico",
+            "Desconexiones y clips perdidos",
+            "Muy alto",
+            "Reubicar punto acceso o pasar a PoE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-gratis-en-el-router",
+      "heading": "Cuatro ajustes gratuitos en el router antes de gastar dinero",
+      "paragraphs": [
+        "Antes de comprar extensores, prueba cuatro optimizaciones que suelen recuperar entre 5 y 12 dB y limpiar microcortes:",
+        "Primero, fuerza el timbre a la red de 2,4 GHz si tu router unifica ambas bandas (Band Steering). Aunque los 5 GHz ofrecen más velocidad punta, atraviesan mucho peor ladrillo, piedra y puertas metálicas.",
+        "Segundo, fija manualmente el canal de 2,4 GHz en el 1, 6 u 11 (tras revisar con una app analizadora qué canal usan menos vecinos) y estrecha el ancho de banda de 40 MHz a 20 MHz: ganas alcance y resistencia frente a interferencias.",
+        "Tercero, evita dejar el router pegado al suelo detrás del televisor o dentro de un mueble cerrado; elevarlo a 1,5 m y alejarlo de espejos grandes cambia notablemente la propagación hacia el vestíbulo."
+      ],
+      "callout": {
+        "label": "Velocidad de subida: el dato olvidado",
+        "text": "Un videotimbre 2K envía vídeo desde casa hacia la nube o tu móvil: lo que manda es la velocidad de SUBIDA (upload), no la de bajada. Reserva al menos 3 a 5 Mbps de subida reales en la puerta para no congelar la llamada."
+      }
+    },
+    {
+      "id": "mesh-vs-repetidor-vs-plc-vs-poe",
+      "heading": "Cuándo usar Mesh, repetidor enchufable, PLC o saltar a cable PoE",
+      "paragraphs": [
+        "En chalets de varias plantas o pasillos largos, un kit WiFi Mesh con un nodo colocado junto a una ventana próxima a la entrada (donde el cristal deja salir la onda hacia el porche mejor que el hormigón) suele ser la mejora más limpia. Si no hay buena línea visual para el enlace inalámbrico entre nodos, un adaptador PLC Ethernet-WiFi enchufado en la misma fase eléctrica o un cable Cat6 hacia un punto de acceso exterior eliminan el cuello de botella.",
+        "Para puertas de parcela o cancelas situadas a 20–40 metros de la vivienda donde incluso un nodo interior llega débil, la solución técnica definitiva no es forzar más el WiFi doméstico: merece la pena instalar un videoportero de 2 hilos o un timbre PoE (como Reolink D340P) enterrando un tubo con cable Cat6 exterior."
+      ]
+    },
+    {
+      "id": "error-espejo-microondas-y-soportes",
+      "heading": "Pequeños obstáculos ocultos que arruinan la cobertura junto a la puerta",
+      "paragraphs": [
+        "No subestimes elementos cotidianos del recibidor: un armario empotrado con puertas correderas de espejo, una caja metálica de distribución eléctrica justo detrás de la pared del timbre o una carcasa antirrobo de acero inoxidable en el propio exterior pueden desplomar la señal hasta 10 dB sin que te des cuenta. Si usas un soporte antirrobo, asegúrate de que deje despejada la antena o realiza una prueba de RSSI antes de atornillarlo definitivamente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi móvil marca dos rayas de WiFi en la puerta pero el timbre no carga vídeo?",
+      "answer": "Los teléfonos incorporan antenas de mayor ganancia y potencia de transmisión que un videotimbre compacto. Además, el móvil descarga datos, mientras que el timbre necesita una subida sostenida y limpia a través del muro para emitir vídeo en directo."
+    },
+    {
+      "question": "¿Es mejor un repetidor WiFi de 20 euros o un sistema Mesh?",
+      "answer": "Un repetidor económico divide por dos el rendimiento y obliga a menudo a crear una segunda red diferente (ejemplo _EXT). Un sistema Mesh mantiene un único nombre de red, gestiona mejor el salto de señal y suele doblar la estabilidad para vídeo en tiempo real."
+    },
+    {
+      "question": "¿Puede el WiFi 5 GHz funcionar mejor que 2,4 GHz en algún timbre exterior?",
+      "answer": "Únicamente cuando tienes el router o un nodo Mesh muy cerca de la puerta con pared delgada o vidrio normal delante, y en zonas de pisos muy congestionadas donde la banda de 2,4 GHz esté saturada por decenas de redes vecinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

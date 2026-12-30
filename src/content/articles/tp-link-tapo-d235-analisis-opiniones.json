@@ -1,0 +1,224 @@
+{
+  "id": 20,
+  "slug": "tp-link-tapo-d235-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "TP-Link Tapo D235: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de TP-Link Tapo D235 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "tp-link tapo d235 analisis",
+  "secondaryKeywords": [
+    "tp-link tapo d235 opiniones",
+    "tp-link tapo d235 precio amazon",
+    "tp-link tapo d235 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (TP-Link Tapo D235) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "TP-Link Tapo D235"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz (sin hub)",
+    "storageSpec": "microSD 512 GB o Tapo Care",
+    "installSpec": "Sin cables o cableado existente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": true,
+  "image": "/images/articles/tp-link-tapo-d235-analisis-opiniones.webp",
+  "imageAlt": "Timbre inteligente TP-Link Tapo D235 con lente gran angular de 180 grados en marco de pizarra oscura",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El TP-Link Tapo D235 es el videotimbre más equilibrado para quienes desean vídeo 2K de 5 MP con cobertura vertical-diagonal de 180°, batería enorme de 10.000 mAh y cero cuotas gracias a su ranura microSD de hasta 512 GB. Admite instalación sin cables o fija a 8–24V AC para grabar 24/7. Su punto débil es que la batería va sellada y no trabaja en WiFi de 5 GHz.",
+  "comparisonTable": {
+    "caption": "TP-Link Tapo D235 frente a sus tres competidores directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Resolución y FOV",
+      "Batería",
+      "Almacenamiento",
+      "Alimentación fija",
+      "Precio habitual"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP · 180° diag.",
+        "10.000 mAh fija",
+        "microSD 512 GB en timbre",
+        "Sí (8–24V AC, 24/7)",
+        "95–129 € / 99–139 $"
+      ],
+      [
+        "TP-Link Tapo D230S1",
+        "2K 5MP · 160° diag.",
+        "6.700 mAh extraíble",
+        "microSD 512 GB en Hub H200",
+        "No",
+        "89–119 € / 89–129 $"
+      ],
+      [
+        "Eufy E340 Dual Cam",
+        "Doble 2K + 1080p",
+        "Extraíble",
+        "8 GB eMMC + HomeBase",
+        "Sí (16–24V AC)",
+        "149–179 € / 149–179 $"
+      ],
+      [
+        "Ring Battery Plus",
+        "1536p · 150°×150°",
+        "Extraíble",
+        "Solo nube (Ring Home)",
+        "Sí (8–24V AC)",
+        "119–149 € / 129–179 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Usuarios que quieren un único equipo todo en uno con 180°, batería gigante y sin pagar suscripción",
+      "powerSpec": "Batería 10.000 mAh o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB (o nube opcional)",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 5MP 2K (2560×1920) con lente 180°",
+        "Visión nocturna en color con foco LED",
+        "Grado de estanqueidad IP66",
+        "Campanilla interior chime incluida"
+      ],
+      "pros": [
+        "Gran capacidad de 10.000 mAh para reducir recargas anuales al mínimo",
+        "Doble modo real: inalámbrico puro o cableado 8–24V AC con grabación 24/7",
+        "Óptica de 180° que abarca pies y paquetes sin segundo sensor",
+        "Detección local gratuita de personas, mascotas, coches y paquetes"
+      ],
+      "cons": [
+        "Batería integrada no extraíble: exige desmontar la unidad para cargar por USB-C",
+        "Sin soporte para redes de 5 GHz",
+        "La tarjeta microSD reside en el exterior salvo que contrates nube o uses hub compatible"
+      ],
+      "analysis": "Dentro del catálogo de TP-Link, el Tapo D235 corrige el límite más claro del D230S1: añade alimentación opcional cableada de 8 a 24V AC, duplica casi la capacidad de batería hasta los 10.000 mAh y amplía el campo de visión hasta los 180° diagonales. El resultado es un timbre sumamente flexible: puedes estrenarlo sin obras en un piso de alquiler y, años después, conectarlo a los dos hilos de una vivienda propia para desbloquear grabación continua 24/7 y pre-roll. Además, incluye protección IP66 robusta frente a lluvia torrencial y trae su propia campanilla de enchufe en la caja.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    },
+    {
+      "name": "TP-Link Tapo D230S1",
+      "badge": "Alternativa con Hub Interior",
+      "bestFor": "Quienes prefieren sacar la batería sin desmontar el timbre y resguardar la microSD dentro de casa",
+      "powerSpec": "Batería extraíble 6.700 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz vía Hub Tapo H200",
+      "storageSpec": "microSD hasta 512 GB en el Hub",
+      "priceRange": "89–119 € / 89–129 $",
+      "keySpecs": [
+        "Sensor 2K 5MP con 160° diag.",
+        "Hub H200 incluido con alarma integrada",
+        "Autonomía hasta 180 días"
+      ],
+      "pros": [
+        "Los vídeos nunca se pierden si roban el timbre de la fachada",
+        "Celda desmontable muy cómoda para recargar en minutos"
+      ],
+      "cons": [
+        "No admite cableado fijo 8–24V AC",
+        "Ángulo algo más cerrado (160° frente a 180°)"
+      ],
+      "analysis": "El hermano pequeño D230S1 sigue teniendo pleno sentido si tu puerta da a una calle pública donde te preocupa que alguien manipule la cámara y se lleve la microSD. Al mover la memoria al interior mediante el hub H200 y ofrecer batería extraíble, sacrifica ángulo y cableado fijo a cambio de mayor seguridad física de los clips.",
+      "queryES": "TP-Link Tapo D230S1",
+      "queryUS": "TP-Link Tapo D230S1"
+    },
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Alternativa Doble Cámara",
+      "bestFor": "Entradas donde dejan muchos paquetes pegados al zócalo y se busca batería extraíble",
+      "powerSpec": "Batería extraíble / 16–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC + HomeBase opcional",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Cámara frontal 2K + inferior 1080p",
+        "Doble foco LED frontal",
+        "Sin cuota mensual obligatoria"
+      ],
+      "pros": [
+        "Doble perspectiva sin distorsión ojo de pez en el borde inferior",
+        "Batería de cambio rápido sin quitar el soporte"
+      ],
+      "cons": [
+        "Cuesta notablemente más que el Tapo D235",
+        "Exige 16–24V AC de 30 VA si lo cableas"
+      ],
+      "analysis": "Si quieres un paso más allá en encuadre de paquetería sin deformación lateral y prefieres batería extraíble junto con memoria eMMC interna, el Eufy E340 es el rival natural del Tapo D235, aunque su precio sube cerca de cincuenta euros.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-180-vs-doble-lente",
+      "heading": "Lente única de 180° en 5 MP frente a doble cámara: qué ves de verdad",
+      "paragraphs": [
+        "Una de las preguntas más repetidas sobre el Tapo D235 es si su único objetivo de 180° sustituye realmente a una configuración de doble lente como la del Eufy E340. En la práctica, el sensor de 5 megapíxeles (2560×1920) entrega una relación vertical generosa capaz de mostrar desde la frente de una persona situada a 50 cm hasta una caja mediana apoyada junto a la puerta.",
+        "La contrapartida física de cualquier óptica ultra gran angular es cierta curvatura tipo ojo de pez en los bordes laterales y una densidad de píxeles ligeramente inferior en el extremo inferior del suelo. Aun así, para comprobar si llegó un paquete o leer la identidad de quien toca, la claridad diurna y nocturna resulta más que solvente, con la ventaja de ahorrar un segundo módulo óptico y abaratar el precio final."
+      ]
+    },
+    {
+      "id": "bateria-10000mah-y-carga",
+      "heading": "Batería de 10.000 mAh y carga fija por cable 8–24V AC",
+      "paragraphs": [
+        "Al integrar una celda de 10.000 mAh —casi el doble que rivales como Eufy C31 o Ezviz EP3x Pro—, el D235 puede aguantar entre cuatro y ocho meses en modo inalámbrico en puertas tranquilas con detección filtrada únicamente a personas. Eso compensa en buena medida que la batería sea sellada y toque desenganchar el timbre entero con la llave incluida unas dos veces al año.",
+        "Recuerda que cargar una batería de 10.000 mAh por USB-C tarda varias horas (conviene enchufarlo por la noche con un cargador 5V/2A). Si conectas los dos bornes traseros a un transformador doméstico de 8 a 24V AC, el timbre olvida las recargas, permite grabación continua 24/7 en microSD y añade grabación previa al movimiento."
+      ],
+      "callout": {
+        "label": "Detalle importante antes de cablear",
+        "text": "Comprueba en el menú de la app Tapo que la alimentación fija quede detectada correctamente; en instalaciones con transformadores muy débiles (menos de 8–10 VA) el dispositivo puede permanecer en modo ahorro de batería durante las alertas nocturnas con foco encendido."
+      }
+    },
+    {
+      "id": "almacenamiento-y-seguridad-fisica",
+      "heading": "Ranura microSD de 512 GB, chime incluido y resistencia IP66",
+      "paragraphs": [
+        "A diferencia de otros fabricantes que venden la campanilla interior por separado, la caja del Tapo D235 incluye un chime enchufable configurable con distintas melodías y volumen suficiente para un piso medio. La tarjeta microSD (hasta 512 GB, no incluida) se inserta en una tapa sellada bajo la carcasa trasera.",
+        "Su certificación IP66 lo sitúa un escalón por encima de los IP64/IP65 habituales frente a lluvia racheada y polvo fino. Si vives en una fachada expuesta directamente al acceso peatonal y te inquieta que alguien retire la tarjeta tras arrancar el equipo, activa la alarma antimanipulación en la app o valora combinarlo con un plan Tapo Care solo para este dispositivo (o ir directamente al Tapo D230S1 con hub interior)."
+      ]
+    },
+    {
+      "id": "app-tapo-y-ecosistemas",
+      "heading": "Experiencia en la app Tapo, Alexa y Google Home",
+      "paragraphs": [
+        "La aplicación Tapo se mantiene entre las más claras y rápidas del sector: permite trazar zonas de actividad poligonales, configurar respuestas de voz pregrabadas ('Deja el paquete junto a la maceta'), activar privacidad enmascarando la puerta del vecino y consultar la línea temporal local con fluidez.",
+        "Funciona sin problemas con Amazon Alexa y Google Assistant para recibir anuncios acústicos y abrir la imagen en Echo Show o Nest Hub, aunque no ofrece soporte oficial para Apple HomeKit. El único requisito de red es que tu router mantenga activa la banda de 2.4 GHz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El TP-Link Tapo D235 necesita suscripción para grabar vídeos?",
+      "answer": "No. Puedes insertar una tarjeta microSD de hasta 512 GB y disfrutar de historial local, grabación continua (si lo cableas) y detección IA de personas, paquetes, coches y mascotas pagando 0 € al mes. Tapo Care es completamente opcional."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse la batería de 10.000 mAh del Tapo D235?",
+      "answer": "Desde un nivel bajo hasta el 100 %, un cargador estándar USB de 5V/2A tarda aproximadamente entre 7 y 9 horas debido a la gran capacidad de la celda. Por eso conviene retirarlo por la noche cuando la puerta tenga menos movimiento."
+    },
+    {
+      "question": "¿Qué diferencia clave separa al Tapo D235 del Tapo D230S1?",
+      "answer": "El D235 ofrece mayor batería (10.000 mAh frente a 6.700 mAh), ángulo más amplio (180° frente a 160°), certificación IP66 y posibilidad de cablearse a 8–24V AC. El D230S1 gana en batería extraíble y al guardar la microSD dentro de casa en el hub H200."
+    },
+    {
+      "question": "¿Sirve el Tapo D235 en puertas con mucho sol de frente?",
+      "answer": "Incorpora HDR y procesado en 5 MP capaz de equilibrar escenas luminosas razonablemente bien, pero como todo sensor óptico exterior rinde mejor con una cuña angular o pequeña visera si recibe luz solar directa prolongada al mediodía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

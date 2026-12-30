@@ -1,0 +1,154 @@
+{
+  "id": 227,
+  "slug": "como-evitar-que-la-mirilla-digital-se-mueva-o-gire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Cómo Fijar Firme una Mirilla Digital sin Holgura",
+  "metaDescription": "Guía práctica sobre mirilla digital se gira o queda suelta: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "mirilla digital se gira o queda suelta",
+  "secondaryKeywords": [
+    "guia mirilla digital se gira o queda suelta",
+    "mirilla digital se gira o queda suelta paso a paso",
+    "solucion mirilla digital se gira o queda suelta"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre mirilla digital se gira o queda suelta, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Fijación mecánica pasiva",
+    "connectivitySpec": "Protege cable plano FPC",
+    "storageSpec": "No aplica (bricolaje)",
+    "installSpec": "Puertas 35–105 mm / 14–50 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mirilla digital se gira o baila por cuatro causas concretas: un agujero demasiado ancho respecto al diámetro del cañón, tornillos que hacen tope antes de apretar la hoja, falta de fricción sobre chapa de acero barnizada o el propio golpe diario al cerrar la puerta aflojando la rosca. Se soluciona instalando una junta de silicona o EPDM antideslizante, un casquillo centrador si hay holgura, el tornillo de longitud exacta y fijatornillos azul desmontable.",
+  "products": [
+    {
+      "name": "Ezviz CP4 (CS-CP4) con placa metálica trasera",
+      "badge": "Anclaje rígido destacado",
+      "bestFor": "Sustituir mirillas económicas de plástico roscado que acaban cediendo o girándose tras los portazos",
+      "powerSpec": "Batería litio 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz + pantalla 4,3\" táctil",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "139–179 € / 149–189 $",
+      "keySpecs": [
+        "Válido para orificios de 14–50 mm y grosores de 35–105 mm",
+        "Placa trasera metálica atornillada que elimina el par de giro",
+        "Incluye juego escalonado de tornillos métricos largos",
+        "Carcasa exterior robusta con botón de timbre integrado"
+      ],
+      "pros": [
+        "La base metálica reparte la presión en puertas blindadas y acorazadas",
+        "Evita que el peso de la pantalla interior tuerza el cable plano FPC"
+      ],
+      "cons": [
+        "En puertas huecas sigue siendo obligatorio no apretar en exceso para no hundir el tablero"
+      ],
+      "analysis": "Muchos problemas de holgura vienen de origen en mirillas muy baratas cuyo cilindro es de plástico liso sin placa de reparto trasera. Modelos como el Ezviz CP4 anclan la cámara exterior mediante tornillos pasantes directos contra una chapa metálica rígida en el interior, fijando la pantalla verticalmente sin girar aunque cierres la puerta con fuerza.",
+      "queryES": "Ezviz CP4 mirilla digital wifi",
+      "queryUS": "Ezviz CP4 peephole doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "solucion-segun-tipo-puerta",
+      "heading": "Diagnóstico y solución exacta según el material de tu puerta",
+      "paragraphs": [
+        "No aprietes a ciegas con el destornillador hasta escuchar un crujido: dependiendo de si tu hoja es de madera maciza, blindada con doble chapa o acorazada hueca con espuma aislante, el exceso de par de apriete puede deformar la chapa y empeorar la holgura.",
+        "Consulta esta guía de intervención según el tipo de entrada:"
+      ],
+      "table": {
+        "caption": "Remedios mecánicos recomendados para fijar una mirilla digital sin dañarla",
+        "headers": [
+          "Tipo de puerta",
+          "Causa principal de giro/holgura",
+          "Solución correcta",
+          "Material necesario"
+        ],
+        "rows": [
+          [
+            "Chapa de acero / lacada lisa",
+            "Cero fricción entre cuerpo exterior y pintura",
+            "Añadir arandela elástica de goma o espuma EPDM",
+            "Junta EPDM 1–2 mm"
+          ],
+          [
+            "Agujero ancho (25–45 mm)",
+            "El cañón baila lateralmente en el taladro",
+            "Centrar con casquillo reductor o aro de goma",
+            "Casquillo PVC / silicona"
+          ],
+          [
+            "Puerta acorazada (70–105 mm)",
+            "Tornillo demasiado corto o haciendo tope",
+            "Sustituir por tornillo métrico exacto + Loctite azul",
+            "Tornillo M4/M5 y fijador 243"
+          ],
+          [
+            "Madera hueca de interior",
+            "Aplastamiento del panel con los portazos",
+            "Placa trasera ancha que reparta carga sin aplastar",
+            "Arandela ancha de ala grande"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-fijacion-firme",
+      "heading": "Procedimiento paso a paso para eliminar el balanceo definitivamente",
+      "paragraphs": [
+        "Primero desmonta la pantalla interior y retira con cuidado el cable plano flexible (FPC) sin tirar de la cinta naranja. Verifica si los tornillos de sujeción hacen tope en el fondo de la rosca hembra del cañón antes de presionar la puerta: si al apretar siguen girando duros pero la mirilla queda floja, significa que necesitas un juego de tornillos 10 o 15 mm más cortos (o añadir un par de arandelas de acero en la placa interior).",
+        "A continuación coloca una junta fina de goma EPDM o silicona negra mate entre el marco exterior de la cámara y la superficie de la puerta. Esa fricción elástica absorbe las vibraciones de cada portazo y multiplica el agarre contra superficies barnizadas o lacadas en blanco sin dejar manchas permanentes si vives de alquiler."
+      ]
+    },
+    {
+      "id": "fijatornillos-azul-vs-pegamento",
+      "heading": "Fijatornillos azul desmontable frente al error del adhesivo permanente",
+      "paragraphs": [
+        "En puertas que reciben decenas de cierres al día, las roscas metálicas acaban aflojándose milímetro a milímetro por vibración. La solución de taller profesional consiste en aplicar una sola gota de fijatornillos de resistencia media (fijador azul, tipo Loctite 242 o 243) en la punta de los tornillos antes de montar la placa trasera.",
+        "Evita por completo utilizar cianoacrilato (superglue), silicona de construcción o fijatornillos rojo permanente sobre el metal: cuando necesites cambiar la mirilla al mudarte o reemplazar el cable plano por avería, terminarás partiendo los tornillos dentro de la cámara exterior."
+      ],
+      "callout": {
+        "label": "Protege el cable plano FPC",
+        "text": "Un síntoma silencioso de mirilla suelta es la aparición de rayas verdes o pantalla negra intermitente. Cada vez que la cámara exterior gira 15 grados sobre el eje, retuerce y acaba partiendo las pistas de cobre del cable flex."
+      }
+    },
+    {
+      "id": "comprobacion-verticalidad-final",
+      "heading": "Cómo nivelar la óptica y evitar el peso excéntrico",
+      "paragraphs": [
+        "Antes de apretar el último cuarto de vuelta en la chapa interior, usa una app de nivel en el móvil apoyada en la parte superior de la placa trasera. Con dos personas es aún más sencillo: mientras una sujeta la cámara exterior en ángulo recto mirando la marca LED central, la otra aprieta ambos tornillos de forma alternada y progresiva (un poco el izquierdo, un poco el derecho) para que la placa no se incline hacia un lado.",
+        "Si el equipo usa una cinta adhesiva doble cara gruesa en la base interior, limpia antes la puerta con alcohol isopropílico para eliminar restos de cera o limpiamuebles que impiden el anclaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner silicona selladora alrededor del borde exterior para que no gire?",
+      "answer": "No es recomendable en puertas de madera barnizada o viviendas en alquiler, ya que cuesta mucho retirarla sin arrancar la laca y dificulta desmontar el equipo si necesitas llevarlo a garantía. Una junta plana de EPDM hace el mismo trabajo de forma limpia y reversible."
+    },
+    {
+      "question": "¿Es normal que el orificio de una puerta blindada sea más grande que la cámara nueva?",
+      "answer": "Sí ocurre si antes tenías una mirilla panorámica antigua con cañón grueso. Un casquillo reductor de plástico rígido o varios giros de cinta vulcanizada alrededor del cilindro eliminan el juego lateral sin holgura."
+    },
+    {
+      "question": "¿Con qué frecuencia conviene reapretar una mirilla digital?",
+      "answer": "Si la instalaste con junta de goma antideslizante y fijatornillos azul medio, no debería moverse durante años. Basta comprobar manualmente que no tiene juego una vez al año al desmontar la pantalla interior para limpiar polvo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

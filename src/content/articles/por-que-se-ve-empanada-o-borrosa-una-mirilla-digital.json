@@ -1,0 +1,158 @@
+{
+  "id": 164,
+  "slug": "por-que-se-ve-empanada-o-borrosa-una-mirilla-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mirilla Digital Borrosa o Empañada: Soluciones",
+  "metaDescription": "Guía práctica sobre mirilla digital borrosa empanada solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "mirilla digital borrosa empanada solucion",
+  "secondaryKeywords": [
+    "guia mirilla digital borrosa empanada solucion",
+    "mirilla digital borrosa empanada solucion paso a paso",
+    "solucion mirilla digital borrosa empanada solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre mirilla digital borrosa empanada solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Aplica a mirillas con pilas y WiFi",
+    "connectivitySpec": "Óptica frontal y sensor CMOS",
+    "storageSpec": "Mantenimiento y limpieza segura",
+    "installSpec": "Diagnóstico en 5 minutos sin obras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 941,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mirilla digital se ve borrosa o empañada por cinco causas muy concretas: película protectora de fábrica olvidada sobre la lente o pantalla, grasa/limpiadores abrasivos en el cristal exterior, condensación por contraste térmico en puertas que dan a la calle, reflejo nocturno del anillo IR contra el marco o enfoque/sensor dañado. Limpiar con microfibra seca, sellar la junta trasera y revisar el protector resuelve el 90% de los casos.",
+  "products": [
+    {
+      "name": "Ezviz DP2C Mirilla Digital WiFi 1080p",
+      "badge": "Alternativa de Alta Nitidez",
+      "bestFor": "Sustituir mirillas antiguas de 0,3 MP dañadas por humedad o con muy baja visibilidad en rellanos oscuros",
+      "powerSpec": "Batería recargable 4.600 mAh",
+      "connectivitySpec": "WiFi 2,4 GHz + pantalla interior 4,3\"",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "129–159 € / 139–169 $",
+      "keySpecs": [
+        "Sensor 1080p Full HD con óptica sellada",
+        "Visión nocturna IR hasta 5 m",
+        "Cuerpo exterior metálico compacto"
+      ],
+      "pros": [
+        "Salto drástico en nitidez frente a visores básicos de plástico",
+        "Mantiene la visión en color en interiores con poca luz"
+      ],
+      "cons": [
+        "Requiere recargar la batería periódicamente y conexión WiFi para alertas"
+      ],
+      "analysis": "Si tras descartar suciedad, plástico protector y condensación tu mirilla vieja sigue mostrando imagen lechosa por degradación interna de la lente, pasar a un modelo sellado Full HD como la Ezviz DP2C recupera visibilidad total día y noche.",
+      "queryES": "Ezviz DP2C mirilla digital WiFi",
+      "queryUS": "Ezviz DP2C digital peephole camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-sintomas",
+      "heading": "Diagnóstico rápido según cómo se ve la imagen en pantalla",
+      "paragraphs": [
+        "Antes de desmontar el casquillo metálico ni pedir un recambio, observa en qué momento exacto aparece la falta de nitidez. Una nube blanca que solo sale de noche nunca obedece al mismo fallo que un desenfoque fijo a pleno día."
+      ],
+      "table": {
+        "caption": "Guía de síntomas habituales en mirillas digitales y su causa más probable",
+        "headers": [
+          "Síntoma visual",
+          "Causa habitual",
+          "Solución directa",
+          "¿Requiere desmontar?"
+        ],
+        "rows": [
+          [
+            "Velo lechoso constante desde el día 1",
+            "Plástico protector transparente olvidado",
+            "Despegar con cuidado por la esquina",
+            "No"
+          ],
+          [
+            "Niebla blanca solo al encender infrarrojos",
+            "Rayaduras, huellas o reflejo IR en el borde",
+            "Limpiar lente con microfibra y centrar óptica",
+            "No (salvo recolocar)"
+          ],
+          [
+            "Gotitas o vaho dentro de la lente",
+            "Condensación por cambio frío/calor",
+            "Secar con aire templado y sellar junta trasera",
+            "Sí (temporalmente)"
+          ],
+          [
+            "Imagen nítida de cerca y borrosa de lejos",
+            "Sensor desencajado o cámara dañada",
+            "Comprobar apriete del tubo o sustituir",
+            "Sí"
+          ],
+          [
+            "Grano severo y pérdida de color",
+            "Falta de luz en rellano + pilas bajas",
+            "Cambiar pilas AAA o mejorar bombilla exterior",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causa-condensacion-puerta-exterior",
+      "heading": "Condensación en puertas que dan directamente a la calle o portal frío",
+      "paragraphs": [
+        "En viviendas unifamiliares, bajos o edificios con zaguán sin calefacción, la hoja de la puerta separa un interior a 21 °C de una madrugada exterior a 2 °C. Si el agujero cilíndrico deja circular aire húmedo desde casa hasta la parte trasera fría de la cámara metálica, el vapor se condensa literalmente por dentro del cristal óptico.",
+        "Para atajarlo de raíz, retira la pantalla interior y el módulo óptico en un día seco. Coloca la pieza exterior sobre una mesa templada durante unas horas (nunca uses secador muy caliente ni la entierres en arroz, que deja polvillo). Antes de reinstalarla, asegúrate de que la arandela de espuma o goma original quede bien comprimida y rellena ligeramente la holgura interior del tubo con masilla aislante o burlete fino sin tocar el cable plano flexible."
+      ]
+    },
+    {
+      "id": "errores-limpieza-que-arruinan-lente",
+      "heading": "Productos de limpieza prohibidos y rayaduras invisibles",
+      "paragraphs": [
+        "El instinto de rociar limpiacristales con amoniaco o alcohol etílico sobre el objetivo exterior cuando hay polvo suele empeorar el problema. Muchas mirillas digitales económicas montan cúpulas frontales de policarbonato o acrílico con un tratamiento antirreflejos delicado: el alcohol lo reseca y forma microfisuras (crazing) que difuminan la luz formando un halo permanente.",
+        "Limpia siempre la lente y la pantalla con una gamuza limpia de gafas (microfibra fina) ligeramente humedecida en agua destilada o jabón neutro diluido. Revisa también de cerca si la cámara llegó con un diminuto círculo de film adhesivo transparente: es sorprendentemente frecuente descubrir meses después que la «imagen borrosa» era ese plástico arañado."
+      ],
+      "callout": {
+        "label": "Cuidado con el reflejo infrarrojo nocturno",
+        "text": "Si tu mirilla tiene LEDs de visión nocturna y ves un resplandor blanco lateral al oscurecer, comprueba que la flecha de la cámara esté vertical hacia arriba y que el embellecedor metálico de la mirilla no esté torcido obstruyendo el ángulo de emisión IR."
+      }
+    },
+    {
+      "id": "cuando-reparar-o-reemplazar",
+      "heading": "Cuándo conviene intentar recuperarla y cuándo es fallo de hardware",
+      "paragraphs": [
+        "Otro detalle ignorado es el cable plano (flex) que une la cámara exterior con la pantalla interior. Al cerrar una puerta blindada de golpe durante años o si el tubo roscado pellizcó la cinta al instalarla, aparecen rayas, pérdida de contraste o una imagen permanentemente lavada. Reajustar suavemente el conector en la parte trasera del monitor suele devolver la nitidez si solo estaba flojo.",
+        "Ahora bien, si la cúpula exterior de plástico lleva años al sol directo y amarilleó, o si tras 24 horas en ambiente seco sigue apareciendo agua atrapada dentro del objetivo sellado, el pegamento óptico del fabricante ha cedido. Intentar abrir la lente a la fuerza rara vez queda estanco: compensa sustituir el conjunto completo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un antiempañante de gafas o coche en la lente exterior de la mirilla?",
+      "answer": "No es recomendable en lentes de acrílico o policarbonato porque algunos geles dejan una película aceitosa que atrae polvo y genera halos nocturnos con la luz del rellano. Es mejor eliminar la causa de humedad sellando el paso de aire desde el interior."
+    },
+    {
+      "question": "¿Por qué la imagen solo se ve borrosa cuando la puerta recibe sol de frente?",
+      "answer": "Suele tratarse de destello interno (lens flare) o contraluz extremo en sensores sin HDR. Limpiar a fondo la grasa invisible de la lente reduce enormemente ese velo blanco bajo luz intensa."
+    },
+    {
+      "question": "¿Unas pilas gastadas pueden hacer que la pantalla se vea lavada o con neblina?",
+      "answer": "Sí. Cuando cae el voltaje de las pilas AAA por debajo de 1,2V cada una, disminuye el brillo y el contraste del panel LCD y aumenta el ruido electrónico del sensor CMOS antes de que la mirilla deje de encender."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

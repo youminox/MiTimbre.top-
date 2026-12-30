@@ -1,0 +1,163 @@
+{
+  "id": 211,
+  "slug": "evitar-sanciones-rgpd-por-mirilla-con-camara-en-rellano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mirilla con Cámara y Vecinos: Qué Dice la Ley",
+  "metaDescription": "Guía práctica sobre rgpd mirilla con camara rellano vecinos: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "rgpd mirilla con camara rellano vecinos",
+  "secondaryKeywords": [
+    "guia rgpd mirilla con camara rellano vecinos",
+    "rgpd mirilla con camara rellano vecinos paso a paso",
+    "solucion rgpd mirilla con camara rellano vecinos"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre rgpd mirilla con camara rellano vecinos, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería recargable / Pilas AA",
+    "connectivitySpec": "Mirilla digital sin grabación continua",
+    "storageSpec": "Visión puntual o máscaras privacidad",
+    "installSpec": "Rellanos y pisos en comunidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1004,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España (RGPD y criterios de la AEPD) y la UE, una mirilla digital que únicamente muestra la imagen en tiempo real al pulsar el botón o mirar por la pantalla no suele vulnerar la privacidad ni requiere permiso comunitario. En cambio, si graba de forma automática el paso de vecinos por el rellano o enfoca la puerta de enfrente, sí aplica el RGPD y la Ley de Propiedad Horizontal, con riesgo de denuncias y multas elevadas si carece de acuerdo de la junta.",
+  "products": [
+    {
+      "name": "AYR 760 WiFi Mirilla Digital",
+      "badge": "Cumplimiento Más Sencillo",
+      "bestFor": "Pisos en comunidades que desean ver quién llama con opción de desactivar la grabación por movimiento",
+      "powerSpec": "Batería recargable integrada",
+      "connectivitySpec": "WiFi 2.4 GHz + pantalla interior 4,3\"",
+      "storageSpec": "microSD opcional (grabación configurable)",
+      "priceRange": "129–169 € / Solo EU",
+      "keySpecs": [
+        "Aspecto discreto similar a una mirilla tradicional",
+        "Permite desactivar detección PIR continua en rellanos",
+        "Instalación en orificio de mirilla estándar sin taladrar"
+      ],
+      "pros": [
+        "El modo de solo llamada/consulta evita grabar el paso constante de vecinos",
+        "No altera estéticamente la puerta comunitaria ni requiere obra"
+      ],
+      "cons": [
+        "Antes de activar grabación automática o aviso PIR debes revisar el permiso de tu junta"
+      ],
+      "analysis": "En edificios de viviendas la diferencia entre cumplir la ley o enfrentarse a una sanción suele estar en el modo de uso. La mirilla AYR 760 permite operar exclusivamente como sustituto digital de la mirilla óptica (mostrando imagen al pulsar o mirar), manteniendo la privacidad del rellano y una estética discreta en la hoja de madera.",
+      "queryES": "AYR 760 mirilla digital WiFi",
+      "queryUS": "digital peephole viewer camera apartment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-vision-vs-grabacion",
+      "heading": "Cuándo es legal una mirilla con cámara y cuándo exige permiso de la comunidad",
+      "paragraphs": [
+        "La pregunta clave sobre rgpd mirilla con camara rellano vecinos no depende de si la lente es pequeña o grande, sino de qué tratamiento hace con las imágenes. La Agencia Española de Protección de Datos (AEPD) y la jurisprudencia del RGPD diferencian claramente entre observar puntualmente un espacio y realizar videovigilancia persistente de zonas comunes.",
+        "Esta tabla resume los cuatro escenarios más frecuentes en un portal residencial:"
+      ],
+      "table": {
+        "caption": "Riesgo legal orientativo según el funcionamiento de la mirilla o timbre en un rellano",
+        "headers": [
+          "Configuración del equipo",
+          "¿Aplica RGPD?",
+          "¿Necesita junta (LPH)?",
+          "Riesgo de sanción",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Solo visión en directo al mirar o pulsar",
+            "No (uso doméstico)",
+            "No habitualmente",
+            "Muy bajo",
+            "Equivalente a una mirilla óptica clásica"
+          ],
+          [
+            "Graba solo al pulsar el timbre propio",
+            "Zona gris / restringido",
+            "Recomendable avisar",
+            "Bajo–Medio",
+            "No debe captar interiores de otros pisos"
+          ],
+          [
+            "Grabación automática por sensor PIR 24/7",
+            "Sí (tratamiento de datos)",
+            "Sí (mayoría 3/5 vecinos)",
+            "Alto (multas AEPD)",
+            "Afecta al paso común y rutinas vecinales"
+          ],
+          [
+            "Cámara orientada a la puerta de enfrente",
+            "Sí (infracción grave)",
+            "Ilegal incluso con mayoría",
+            "Muy alto",
+            "Vulnera intimidad del domicilio ajeno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-evitar-para-no-recibir-multas",
+      "heading": "Los cuatro errores que disparan denuncias vecinales ante la AEPD",
+      "paragraphs": [
+        "La inmensa mayoría de expedientes sancionadores en rellanos comienzan por el enfado de un vecino al sentirse vigilado cada vez que sale con la basura o abre su puerta. Suelen coincidir cuatro fallos técnicos y de sentido común:"
+      ],
+      "bullets": [
+        "Grabar audio del rellano: captar conversaciones de vecinos esperando el ascensor multiplica la gravedad de la infracción porque resulta desproporcionado para la seguridad de la puerta.",
+        "Dejar activada la grabación por movimiento en la zona del ascensor o escalera: registra horarios de entrada y salida de terceros sin base legal.",
+        "Instalar un videotimbre voluminoso de exterior con foco LED brillante o sirena que deslumbre en el pasillo común sin autorización de la junta.",
+        "Compartir capturas de un incidente en el grupo de WhatsApp de la comunidad o en redes sociales: difundir la imagen de un vecino constituye una infracción independiente."
+      ],
+      "callout": {
+        "label": "Aviso legal informativo",
+        "text": "Este artículo tiene carácter meramente divulgativo y resume criterios habituales del RGPD y la AEPD en España. Para litigios concretos en tu comunidad o legislación específica en países de Latinoamérica, consulta siempre a un abogado especializado en protección de datos."
+      }
+    },
+    {
+      "id": "ajustes-tecnicos-privacidad",
+      "heading": "Cómo configurar tu mirilla o timbre para minimizar la invasión visual",
+      "paragraphs": [
+        "Si tu comunidad autoriza el dispositivo —o mientras utilizas una mirilla digital básica en modo consulta—, aplica tres ajustes defensivos desde el primer día: desactiva la grabación continua y la detección de movimiento automática sobre el pasillo, limita el guardado únicamente a la pulsación manual del timbre con sobrescritura automática cada 48–72 horas, y dibuja zonas de privacidad negras (máscaras estáticas) cubriendo por completo la puerta del vecino de enfrente, el espejo y el hueco del ascensor.",
+        "Guarda además el acta escrita de la junta junto al manual del equipo y utiliza una cuña angular lateral si tu marco obliga a orientar la lente demasiado lejos de tu propio felpudo: demostrar diligencia técnica suele frenar de raíz cualquier malentendido antes de que llegue a una reclamación formal."
+      ]
+    },
+    {
+      "id": "que-hacer-en-latinoamerica",
+      "heading": "Panorama rápido en Latinoamérica y viviendas unifamiliares",
+      "paragraphs": [
+        "En chalets independientes la norma resulta mucho más permisiva, siempre que el ángulo capture exclusivamente tu parcela o una franja mínima imprescindible del acceso exterior. En departamentos de México, Colombia, Chile, Argentina o Perú, aunque el RGPD europeo no sea aplicable directamente, el reglamento interno de copropiedad o condominio suele prohibir dispositivos que alteren la estética del pasillo o graben áreas comunes sin autorización de la administración o asamblea de vecinos.",
+        "Si vives de alquiler en cualquiera de estos países, prioriza siempre mirillas digitales reversibles que aprovechen el orificio existente de la puerta sin taladrar la hoja ni fijar soportes adhesivos permanentes en la pared exterior comunitaria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A cuánto ascienden las multas por grabar a vecinos en el rellano sin permiso?",
+      "answer": "En España la AEPD ha impuesto sanciones muy variables según el caso: desde apercibimientos y multas de 300 a 1.500 € para particulares que retiran rápido la cámara, hasta importes superiores si existe reincidencia, grabación continua de interiores ajenos o difusión de imágenes."
+    },
+    {
+      "question": "¿Puedo poner una pegatina de «Zona Videovigilada» en mi puerta y ya es legal grabar el pasillo?",
+      "answer": "No. Colocar un cartel informativo no otorga derecho a grabar zonas comunes sin legitimación ni acuerdo de la junta de propietarios. El cartel es solo una obligación formal adicional cuando la instalación sí está legalmente autorizada."
+    },
+    {
+      "question": "¿Un vecino puede prohibirme una mirilla digital que no graba nada?",
+      "answer": "Si únicamente sustituye la mirilla óptica tradicional, no almacena imágenes ni altera la estética exterior de la puerta comunitaria, no constituye un tratamiento de datos automatizado y resulta muy difícil prohibirla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": 149,
+  "slug": "como-colocar-un-timbre-inalambrico-en-una-verja-metalica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Instalar un Timbre RF en una Reja Metálica",
+  "metaDescription": "Guía práctica sobre timbre inalambrico en reja metalica: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre inalambrico en reja metalica",
+  "secondaryKeywords": [
+    "guia timbre inalambrico en reja metalica",
+    "timbre inalambrico en reja metalica paso a paso",
+    "solucion timbre inalambrico en reja metalica"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre inalambrico en reja metalica, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pila CR2032 o cinético sin pilas",
+    "connectivitySpec": "RF 433 / 868 MHz (evitar contacto metal)",
+    "storageSpec": "No aplica (separador dieléctrico)",
+    "installSpec": "Cancelas, portones y verjas hierro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1077,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pegar un pulsador inalámbrico directamente sobre una reja o puerta metálica puede recortar su alcance real entre un 50 % y un 80 % porque el acero desafina la pequeña antena interna y actúa como pantalla electromagnética (efecto plano de masa). La solución práctica consiste en fijar primero el botón sobre el pilar de ladrillo/hormigón adyacente o, si solo dispones del hierro, intercalar un separador no metálico de madera, nylon o PVC de 15 a 30 mm junto con un equipo en banda de 868 MHz.",
+  "products": [
+    {
+      "name": "Honeywell Home DC915N (868 MHz)",
+      "badge": "Mejor alcance tras rejas",
+      "bestFor": "Fincas, chalets y cancelas metálicas situadas a 20–80 m del interior de la vivienda",
+      "powerSpec": "4 pilas C (LR14) + pulsador CR2032 IP55",
+      "connectivitySpec": "ActivLink 868 MHz (200 m / 400 m doble)",
+      "storageSpec": "No aplica (90 dB + halo LED)",
+      "priceRange": "55–79 € / 59–85 $",
+      "keySpecs": [
+        "Frecuencia 868 MHz con mayor penetración",
+        "Alcance hasta 200 m (ampliable con 2ª unidad)",
+        "Pulsador exterior IP55 con 5 años de pila"
+      ],
+      "pros": [
+        "Sobrevive mucho mejor a la atenuación de vallas y portones que un 433 MHz barato",
+        "Permite usar un segundo receptor cerca de la ventana como repetidor hacia arriba"
+      ],
+      "cons": [
+        "Sigue requiriendo taco separador plástico si se atornilla sobre chapa maciza"
+      ],
+      "analysis": "Cuando una verja de hierro se suma a una fachada de ladrillo, los timbres económicos de 15 € suelen fallar justo los días de lluvia. Partir de un enlace robusto de 868 MHz y añadir un separador de 20 mm resuelve la pérdida de alcance desde el primer día.",
+      "queryES": "Honeywell Home DC915N timbre inalambrico",
+      "queryUS": "Honeywell Home Series 9 wireless doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-metal-mata-la-senal-rf",
+      "heading": "Qué ocurre físicamente al pegar un pulsador RF contra el hierro",
+      "paragraphs": [
+        "La antena de un pulsador inalámbrico suele ser una pequeña pista de cobre impresa en la placa PCB (de apenas 2 a 4 centímetros), afinada en fábrica en el aire libre para resonar en 433,92 MHz o 868 MHz. Al apoyar su espalda a menos de 2 milímetros de un tubo cuadrado de acero o una chapa galvanizada, la proximidad del conductor altera la impedancia y absorbe gran parte de la energía radiada.",
+        "El fenómeno empeora con los pulsadores cinéticos sin pilas (que transmiten un pulso muy breve con la energía mecánica del dedo) y con las puertas de verja correderas, donde además suele pasar una doble capa de metal frente al receptor cuando el portón está abierto."
+      ]
+    },
+    {
+      "id": "tabla-perdida-alcance-separador",
+      "heading": "Impacto real del material de soporte y la frecuencia sobre la cobertura",
+      "paragraphs": [
+        "Las pruebas habituales de alcance en exterior demuestran que el soporte bajo el pulsador pesa tanto como la potencia del emisor. Esta tabla sirve de guía rápida para elegir montaje:"
+      ],
+      "table": {
+        "caption": "Estimación de atenuación según montaje en verjas metálicas y banda RF",
+        "headers": [
+          "Tipo de montaje del pulsador",
+          "Pérdida aproximada",
+          "Banda 433 MHz barata",
+          "Banda 868 MHz / LoRa",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Pegado directo sobre chapa de acero",
+            "-60 % a -80 %",
+            "Frecuentes fallos > 15 m",
+            "Alcance muy reducido",
+            "Evitar siempre"
+          ],
+          [
+            "Tubo metálico hueco + cinta doble cara",
+            "-45 % a -65 %",
+            "Inestable con lluvia",
+            "Aceptable hasta ~40 m",
+            "Usar separador"
+          ],
+          [
+            "Taco separador PVC/madera (20 mm)",
+            "-10 % a -20 %",
+            "Estable hasta 40–60 m",
+            "Estable hasta 100+ m",
+            "Solución ideal en reja"
+          ],
+          [
+            "Pilar de obra/ladrillo junto a la reja",
+            "Mínima (referencia)",
+            "Bueno con línea visual",
+            "Excelente (máx. rango)",
+            "Primera opción"
+          ],
+          [
+            "Dentro de caja de buzones metálica",
+            "-70 % a -90 %",
+            "Prácticamente nulo",
+            "Crítico / intermitente",
+            "Sacar fuera la carcasa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-montaje-en-reja",
+      "heading": "Cómo instalar el pulsador en una verja paso a paso sin perder alcance",
+      "paragraphs": [
+        "Si la normativa de tu finca o el acceso desde la acera te obligan a colocar el botón directamente en el bastidor metálico de la cancela, prepara una base aislante antes de tocar el timbre:"
+      ],
+      "bullets": [
+        "Haz una prueba real de alcance antes de fijar nada: pide a alguien que pulse el botón sosteniéndolo en la reja (con la puerta cerrada) y camina hasta el enchufe interior donde colocarás el receptor.",
+        "Fabrica un taco separador dieléctrico de entre 15 y 30 mm de espesor usando metacrilato grueso, polietileno blanco, PVC o madera tratada con barniz de exterior (el aire y el plástico devuelven la resonancia correcta a la antena).",
+        "Fija la base aislante al tubo metálico con tornillos autorroscantes de acero inoxidable o bridas negras resistentes a los rayos UV si no quieres perforar el hierro (en rejas al sol, las bridas blancas normales se cristalizan en menos de un año).",
+        "Atornilla el soporte del pulsador sobre la base aislante —nunca con tornillos largos que toquen el hierro de atrás, pues crearían un acoplamiento capacitivo innecesario.",
+        "Coloca el receptor interior lo más alto posible y orientado hacia una ventana con vista directa a la verja, lejos de cuadros eléctricos, microondas o la parte trasera de la nevera."
+      ]
+    },
+    {
+      "id": "alternativa-agua-y-frio-en-rejas",
+      "heading": "Cuidado con la humedad, las pilas de botón y el sol en la verja",
+      "paragraphs": [
+        "Una verja expuesta al aire libre combina dos factores duros: lluvia lateral que golpea el botón sin techo y temperaturas extremas del acero al sol en verano (a menudo 15 °C por encima del aire). Añade siempre una pequeña caperuza antilluvia (muchos modelos IP55/IP65 la aceptan como accesorio) y sustituye las pilas genéricas por CR2032 o A23 de marcas fiables para evitar caídas de voltaje cuando hiela en invierno.",
+        "Y si la distancia supera los 40 metros con muros de piedra gruesos por medio, evita depender de un único pulsador económico: elige un timbre de 868 MHz con repetidor integrado (como enlazar dos Honeywell DC915N) o un kit de largo alcance con modulación sub-GHz dedicada."
+      ],
+      "callout": {
+        "label": "No uses imanes de neodimio para sujetarlo",
+        "text": "Aunque es tentador pegar un pulsador RF a una puerta de hierro con imán trasero, el bloque metálico magnetizado detrás de la PCB desintoniza la radiofrecuencia tanto o más que la propia verja y puede alterar el muelle metálico interno."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona un timbre inalámbrico cinético sin pilas en una reja metálica?",
+      "answer": "Sí funciona siempre que lo separes al menos 20 mm del hierro con una placa de PVC o madera. Al no tener batería, su transmisión dura apenas milisegundos, por lo que una pérdida de señal provocada por contacto directo con el acero se nota muchísimo más que en un pulsador de pila."
+    },
+    {
+      "question": "¿De qué lado de la verja conviene poner el pulsador: en la hoja móvil o en el marco fijo?",
+      "answer": "Siempre en el poste o marco fijo junto a la cerradura. En la hoja móvil los portazos acaban soltando la base adhesiva o las pilas de botón internas y complican encontrar el botón cuando el portón está entreabierto."
+    },
+    {
+      "question": "¿Afecta igual el aluminio que el hierro o el acero galvanizado?",
+      "answer": "Sí. Aunque el aluminio no sea ferromagnético como el hierro, sigue siendo un excelente conductor eléctrico que refleja y atenúa las ondas de radio de 433 y 868 MHz; exige exactamente el mismo separador aislante de 15–30 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

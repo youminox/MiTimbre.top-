@@ -1,0 +1,227 @@
+{
+  "id": 113,
+  "slug": "philips-welcomeeye-connect-3-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Philips WelcomeEye Connect 3: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Philips WelcomeEye Connect 3 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "philips welcomeeye connect 3 analisis",
+  "secondaryKeywords": [
+    "philips welcomeeye connect 3 opiniones",
+    "philips welcomeeye connect 3 precio amazon",
+    "philips welcomeeye connect 3 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Philips WelcomeEye Connect 3) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Philips WelcomeEye Connect 3"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos (24V DC, Polarity Protect)",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz + App gratuita",
+    "storageSpec": "Memoria interna + microSD",
+    "installSpec": "Monitor táctil 7\" + RFID + QR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Philips WelcomeEye Connect 3 (ref. 531046) es un videoportero WiFi de 2 hilos pensado para viviendas unifamiliares que quieren cámara 3K (2592×1944), pantalla táctil ultrafina de 7 pulgadas, control por etiquetas RFID y creación de códigos QR temporales para visitas o repartidores. Además añade visión nocturna sin LED deslumbrante, protección IP55, WiFi de doble banda y doble apertura para puerta peatonal y cancela motorizada sin cuota mensual.",
+  "comparisonTable": {
+    "caption": "Philips WelcomeEye Connect 3 frente a otros videoporteros WiFi de 2 hilos",
+    "headers": [
+      "Modelo",
+      "Resolución placa",
+      "Monitor interior",
+      "Aperturas",
+      "Acceso sin llave",
+      "WiFi y App"
+    ],
+    "rows": [
+      [
+        "Philips WelcomeEye Connect 3",
+        "3K (2592×1944)",
+        "7\" táctil (sensor proximidad)",
+        "Puerta + cancela",
+        "RFID (20) + QR temporal",
+        "2.4/5 GHz gratis"
+      ],
+      [
+        "Ezviz HP7",
+        "2K (2048×1296)",
+        "7\" táctil",
+        "Puerta + cancela",
+        "RFID (3 tags incluidos)",
+        "2.4/5 GHz gratis"
+      ],
+      [
+        "Philips WelcomeEye Connect 2",
+        "Full HD 1080p",
+        "7\" táctil",
+        "Puerta + cancela",
+        "Solo RFID",
+        "2.4 GHz gratis"
+      ],
+      [
+        "Bticino Classe 300EOS",
+        "HD gran angular",
+        "5\" vertical + Alexa",
+        "Puerta + cancela",
+        "Por app / llave física",
+        "2.4 GHz gratis"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips WelcomeEye Connect 3 (531046)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Chalets y adosados que buscan accesos temporales por QR, óptica 3K y 2 hilos sin polaridad",
+      "powerSpec": "Sistema 2 hilos con Polarity Protect (adaptador 24V DC)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz + App Philips WelcomeEye",
+      "storageSpec": "Memoria interna + ranura microSD",
+      "priceRange": "349–449 € / 379–469 $",
+      "keySpecs": [
+        "Cámara exterior 3K (2592×1944) con ángulo >160° diagonal",
+        "Visión nocturna en color sin flash LED blanco",
+        "Monitor táctil de 7\" con sensor de proximidad y llamada de emergencia",
+        "Lector RFID (hasta 20 llaveros) + códigos QR con horario",
+        "Placa IP55 y plataforma escalable hasta 2 familias"
+      ],
+      "pros": [
+        "Salto de resolución real a 3K y WiFi doble banda frente al Connect 2",
+        "Los códigos QR temporales son comodísimos para pisos turísticos o servicios",
+        "Polarity Protect elimina el riesgo de averiar la placa si cruzas los dos cables",
+        "Compatible con asistentes de voz Alexa y Google Home y melodías MP3 propias"
+      ],
+      "cons": [
+        "Precio notablemente superior a Ezviz HP7 o gamas de entrada",
+        "La tarjeta microSD para grabaciones largas no viene incluida en el kit",
+        "No es un videoportero pensado para comunidades grandes de vecinos"
+      ],
+      "analysis": "Philips (bajo licencia Avidsen) ha dado un salto generacional serio con el WelcomeEye Connect 3 respecto al veterano Connect 2. Más allá del sensor 3K y del diseño fino del monitor de 7 pulgadas, la clave está en las funciones prácticas de acceso: poder generar desde la app un código QR válido solo durante dos horas para el fontanero o la limpieza eleva este kit por encima de muchos videoporteros tradicionales. Además, la visión nocturna en color sin encender LED blancos evita deslumbrar a las visitas en la oscuridad, y su placa exterior IP55 soporta lluvia y manguerazos mejor que las carcasas IP44 antiguas.",
+      "queryES": "Philips WelcomeEye Connect 3 531046",
+      "queryUS": "Philips WelcomeEye Connect 3"
+    },
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Alternativa Calidad-Precio",
+      "bestFor": "Viviendas unifamiliares que quieren 2 hilos, 2K y RFID gastando bastante menos",
+      "powerSpec": "2 hilos (compatible hasta 4 hilos) 24V DC",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "229–279 € / 249–299 $",
+      "keySpecs": [
+        "Resolución 2K y ángulo 162°",
+        "Monitor táctil de 7 pulgadas",
+        "3 tarjetas RFID incluidas"
+      ],
+      "pros": [
+        "Cuesta alrededor de 120–150 € menos con gran calidad de app",
+        "Admite tarjetas microSD de hasta 512 GB"
+      ],
+      "cons": [
+        "Sin códigos QR temporales ni botón de llamada de emergencia dedicado"
+      ],
+      "analysis": "El Ezviz HP7 es el gran competidor si valoras principalmente el presupuesto. Ofrece monitor de 7 pulgadas, 2 hilos y apertura doble igual que Philips, pero renuncia a los códigos QR temporales, al sensor de proximidad y a la óptica 3K.",
+      "queryES": "Ezviz HP7 Videoportero 2K",
+      "queryUS": "Ezviz HP7 2K Intercom"
+    },
+    {
+      "name": "Bticino Classe 300EOS con Netatmo",
+      "badge": "Alternativa Integración Domótica",
+      "bestFor": "Instalaciones europeas con estética eléctrica de gama alta y Alexa integrada",
+      "powerSpec": "Bus 2 hilos Bticino",
+      "connectivitySpec": "WiFi 2.4 GHz + App Home + Security",
+      "storageSpec": "Nube gratuita temporal / local",
+      "priceRange": "480–620 € / 520–650 $",
+      "keySpecs": [
+        "Pantalla vertical de 5 pulgadas",
+        "Alexa integrada en el monitor",
+        "Control de luces y persianas Netatmo"
+      ],
+      "pros": [
+        "Excelente soporte técnico y compatibilidad con placas comunitarias Bticino",
+        "Ecosistema profesional de mecanismos eléctricos"
+      ],
+      "cons": [
+        "Mucho más caro y pantalla más pequeña que las 7\" de Philips"
+      ],
+      "analysis": "Bticino juega en el terreno de las reformas integrales con electricista profesional o pisos que ya tienen bus Bticino. Si tu vivienda es un chalet independiente con dos hilos sencillos, el Philips WelcomeEye Connect 3 ofrece mejor pantalla, más resolución y apertura QR a menor coste.",
+      "queryES": "Bticino Classe 300EOS",
+      "queryUS": "Bticino Classe 300EOS Netatmo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-connect-3-frente-connect-2",
+      "heading": "Qué cambia de verdad entre WelcomeEye Connect 2 y Connect 3",
+      "paragraphs": [
+        "Quien busca este modelo en Amazon suele encontrarse con unidades en liquidación del Connect 2 unos ochenta euros más baratas. Las diferencias justifican mirar de cerca el Connect 3: el sensor sube de 1080p a 3K (2592×1944) con un ángulo horizontal de 120° y diagonal superior a 160°; el módulo WiFi incorpora por fin la banda de 5 GHz para reducir retardo en la app; y el panel exterior refuerza su estanqueidad pasando a IP55.",
+        "También aparecen cuatro extras muy pensados para la vida real: creación de códigos QR temporales con franja horaria, sensor de proximidad que enciende la pantalla al acercar la mano, botón de llamada de emergencia orientado a mayores o niños, y la posibilidad de cargar hasta dos tonos MP3 personalizados desde el móvil."
+      ]
+    },
+    {
+      "id": "acceso-rfid-qr-temporal",
+      "heading": "Lector RFID y códigos QR temporales: cómo funcionan en el día a día",
+      "paragraphs": [
+        "La placa exterior admite hasta 20 llaveros o tarjetas RFID, ideales para que la familia entre sin sacar el teléfono ni cargar con llaves mecánicas adicionales. Para accesos puntuales —mensajería recurrente, jardinero, alquiler vacacional— la aplicación Philips WelcomeEye genera códigos QR con caducidad y horario limitado que el visitante presenta directamente frente a la lente de la placa.",
+        "Al validar el código QR o la etiqueta RFID, la placa dispara el contacto de apertura de la puerta peatonal (cerradero eléctrico) o el contacto seco para el portón motorizado de vehículos. Es una función sumamente práctica, aunque conviene verificar la iluminación frontal del porche para que los códigos en pantallas de móvil con brillo bajo se lean rápido."
+      ]
+    },
+    {
+      "id": "instalacion-2-hilos-polarity-protect",
+      "heading": "Instalación a 2 hilos, Polarity Protect y alcance máximo de cableado",
+      "paragraphs": [
+        "Toda la comunicación de audio, vídeo y alimentación viaja por dos únicos cables entre el monitor interior y la placa de calle, reutilizando la canalización de cualquier portero antiguo. La función Polarity Protect evita sustos: aunque intercambies los dos conductores en la regleta trasera, el sistema no se avería ni invierte el funcionamiento.",
+        "La distancia máxima ronda los 100 metros dependiendo de la sección del conductor (0,75 mm² hasta ~30–50 metros, subiendo a 1,5 mm² si te acercas al límite de 100 metros). Además, el monitor interior incorpora una placa de anclaje que permite atornillar y cablear primero cómodamente sin tener que sostener el televisor de 7 pulgadas en el aire."
+      ],
+      "callout": {
+        "label": "Nota para dos puertas o dos viviendas",
+        "text": "El kit controla tanto un cerradero peatonal como la automatización de una cancela motorizada, y pertenece a una plataforma bifamiliar ampliable con monitores extra, segunda placa de calle o cámaras adicionales de la gama Philips."
+      }
+    },
+    {
+      "id": "monitor-7-pulgadas-vision-nocturna",
+      "heading": "Monitor de 7 pulgadas, visión nocturna sin flash LED y grabación local",
+      "paragraphs": [
+        "En interiores el monitor ultrafino de 7 pulgadas (resolución de panel 1024×600) funciona en modo manos libres con respuesta táctil y ofrece función de monitoreo continuo para comprobar la calle sin esperar a que llamen. El volumen de llamada alcanza unos 85 dB, suficiente para oírlo desde un salón contiguo.",
+        "Por la noche la cámara utiliza visión en color de alta sensibilidad sin LED blanco deslumbrante: mantiene la discreción y evita reflejos en gafas o caras cercanas, siempre que exista algo de luz residual de farola o porche. Las capturas y vídeos de visitantes se guardan en la memoria interna o en tarjeta microSD (no incluida) accesible desde la app gratuita sin cuotas."
+      ]
+    },
+    {
+      "id": "veredicto-philips-welcomeeye-3",
+      "heading": "Para quién compensa pagar el precio del Philips WelcomeEye Connect 3",
+      "paragraphs": [
+        "Este kit encaja de maravilla en chalets modernos, reformas de viviendas unifamiliares y pequeños despachos con verja exterior que necesiten abrir dos puertas, controlar quién entra mediante QR temporal y olvidarse de pagar nube mensual.",
+        "Si simplemente buscas sustituir un telefonillo de vivienda comunitaria en un edificio con muchos vecinos, descártalo: necesitas un terminal compatible con la central de la comunidad (tipo Fermax, Tegui o Golmar). Y si en tu chalet no necesitas códigos QR ni visión 3K, el Ezviz HP7 cumple el 90 % de las funciones ahorrando más de cien euros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Philips WelcomeEye Connect 3 necesita suscripción mensual para usar la app o guardar vídeos?",
+      "answer": "No. La aplicación Philips WelcomeEye es gratuita para recibir llamadas, abrir puertas y generar códigos QR. Las grabaciones se alojan en la memoria interna y en tarjeta microSD local."
+    },
+    {
+      "question": "¿Puedo instalarlo si en mi fachada solo llegan dos cables de un timbre viejo?",
+      "answer": "Sí, siempre que los dos hilos tengan continuidad y buena sección (mínimo recomendado 0,75 mm² para distancias medias) y no pertenezcan a una comunidad de vecinos multipiso."
+    },
+    {
+      "question": "¿Funciona con una cancela automática y una puerta peatonal al mismo tiempo?",
+      "answer": "Sí. Dispone de doble salida de control desde el monitor y la app: una para el cerradero eléctrico de la puerta peatonal y otra para la maniobra de un portón motorizado de garaje o entrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

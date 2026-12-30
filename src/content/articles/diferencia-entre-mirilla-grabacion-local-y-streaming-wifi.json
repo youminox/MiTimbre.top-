@@ -1,0 +1,153 @@
+{
+  "id": 179,
+  "slug": "diferencia-entre-mirilla-grabacion-local-y-streaming-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mirilla Digital con Grabación vs WiFi en Vivo",
+  "metaDescription": "Guía práctica sobre mirilla digital con o sin wifi: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "mirilla digital con o sin wifi",
+  "secondaryKeywords": [
+    "guia mirilla digital con o sin wifi",
+    "mirilla digital con o sin wifi paso a paso",
+    "solucion mirilla digital con o sin wifi"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre mirilla digital con o sin wifi, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pilas AA (sin WiFi) / Li-ion USB (WiFi)",
+    "connectivitySpec": "Autónoma local vs WiFi 2.4 GHz",
+    "storageSpec": "microSD interna vs App + Cloud",
+    "installSpec": "Puertas 35–105 mm / 14–50 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mirilla digital sin WiFi graba fotos o clips breves únicamente en su memoria interna/microSD y se consulta desde la pantalla interior de la puerta, ofreciendo autonomía de 6 a 12 meses y cero exposición a internet. Una mirilla con streaming WiFi añade alertas en tiempo real al móvil, conversación bidireccional fuera de casa y mayor ángulo/detección PIR, pero reduce la autonomía a 1,5–3 meses y requiere cuidar la cobertura inalámbrica del rellano y la privacidad vecinal.",
+  "products": [
+    {
+      "name": "Ezviz DP2C Mirilla Digital WiFi",
+      "badge": "Referencia Híbrida",
+      "bestFor": "Pisos que desean pantalla interior para ver al instante y control remoto por móvil con microSD local",
+      "powerSpec": "Batería recargable 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 256 GB (512 GB rev.) + CloudPlay",
+      "priceRange": "99–125 € / 109–139 $",
+      "keySpecs": [
+        "Cámara 1080p con visión nocturna IR 5 m",
+        "Monitor interior LCD de 4,3 pulgadas",
+        "Sensor PIR para grabación por evento"
+      ],
+      "pros": [
+        "Combina lo mejor de ambos mundos: consulta sin móvil dentro de casa y alertas remotas fuera",
+        "Sin cuotas mensuales obligatorias al usar tarjeta microSD interior"
+      ],
+      "cons": [
+        "Exige recargar la batería interior cada 6–10 semanas según el tráfico del rellano"
+      ],
+      "analysis": "Para quienes dudan entre una mirilla offline y una conectada, equipos como la Ezviz DP2C permiten apagar las alertas o usar solo la pantalla y la grabación local cuando se busca máxima discreción.",
+      "queryES": "Ezviz DP2C Mirilla Digital",
+      "queryUS": "Ezviz DP2C Peephole Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-grabacion-local-vs-wifi",
+      "heading": "Diferencias prácticas entre una mirilla autónoma local y una mirilla WiFi",
+      "paragraphs": [
+        "No todas las puertas de edificio necesitan streaming en la nube. Las mirillas digitales clásicas de marcas como AYR, Brinno o equipos offline económicos nacieron para personas mayores o viviendas donde nadie necesita hablar con un repartidor desde el trabajo: se pulsa un botón dentro de casa y la pantalla LCD muestra al instante quién está detrás sin asomar el ojo a un agujero diminuto.",
+        "Las mirillas WiFi (Ezviz DP2C, CP4, modelos Tuya) incorporan un procesador con radio de 2,4 GHz, micrófono y altavoz bidireccional en el bloque exterior. Cuando el sensor PIR capta movimiento o alguien pulsa el timbre, envían la llamada al teléfono estés en la oficina o de vacaciones, pero pagan esa conectividad con un consumo energético bastante superior."
+      ],
+      "table": {
+        "caption": "Comparación funcional: mirilla digital sin WiFi frente a mirilla WiFi en vivo",
+        "headers": [
+          "Aspecto",
+          "Mirilla grabación local (sin WiFi)",
+          "Mirilla streaming WiFi en vivo"
+        ],
+        "rows": [
+          [
+            "Autonomía típica",
+            "6 a 12 meses (pilas AA o batería)",
+            "1,5 a 3 meses (recarga USB frecuente)"
+          ],
+          [
+            "Aviso fuera de casa",
+            "No (revisión solo al llegar)",
+            "Sí (notificación push y audio en directo)"
+          ],
+          [
+            "Dependencia del router",
+            "Ninguna (funciona tras cortes de red)",
+            "Alta (si el rellano tiene mala señal, falla)"
+          ],
+          [
+            "Riesgo de privacidad comunitaria",
+            "Bajo (fotos puntuales o sin nube)",
+            "Mayor (conviene ajustar zonas PIR/máscaras)"
+          ],
+          [
+            "Precio orientativo",
+            "45–85 € / 50–90 $",
+            "95–155 € / 105–169 $"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bateria-y-latencia-en-puertas-blindadas",
+      "heading": "El efecto de la chapa metálica y la autonomía en rellanos concurridos",
+      "paragraphs": [
+        "En una mirilla sin WiFi la señal jamás atraviesa la puerta: el módulo óptico exterior se une al monitor mediante un cable plano flexible (cinta FFC) que pasa por el propio taladro cilíndrico. El encendido es instantáneo y el mantenimiento se reduce a cambiar dos o tres pilas AA una vez al año.",
+        "En una mirilla WiFi, la antena suele ir integrada en el monitor interior —una decisión acertada para que la hoja blindada no bloquee la señal—, aunque si el router está al fondo del pasillo pueden aparecer retrasos de 3 a 6 segundos al abrir el directo. Si además los vecinos pasan frente a tu puerta diez veces al día, el sensor PIR despertará la radio WiFi constantemente y desplomará la duración de la batería."
+      ]
+    },
+    {
+      "id": "privacidad-y-normativa-en-rellanos",
+      "heading": "Privacidad y convivencia vecinal: qué cambia al añadir WiFi",
+      "paragraphs": [
+        "En España y buena parte de Europa, la normativa de protección de datos y la jurisprudencia sobre comunidades de propietarios tratan con lupa cualquier cámara que grabe continuamente zonas comunes como escaleras o puertas vecinas. Una mirilla digital sin WiFi que únicamente muestra imagen en vivo al pulsar dentro de casa (sin almacenar grabaciones automáticas) rara vez genera conflicto.",
+        "Si optas por un modelo WiFi con grabación por movimiento PIR, desactiva el audio o las alertas de la puerta de enfrente si es posible, limita el rango de sensibilidad a menos de 1,5 metros y recuerda que grabar de forma permanente a los vecinos sin autorización expresa de la junta puede acarrear quejas o sanciones."
+      ],
+      "callout": {
+        "label": "Truco antes de instalar en edificios",
+        "text": "En rellanos muy estrechos donde la puerta del vecino queda a un metro enfrente, coloca un modelo sin grabación automática o configura la mirilla WiFi en modo «solo grabación al pulsar timbre»."
+      }
+    },
+    {
+      "id": "perfil-de-usuario-adecuado",
+      "heading": "Qué tipo de mirilla elegir según quién vive en el piso",
+      "paragraphs": [
+        "Para viviendas habitadas por personas mayores, segundas residencias con poca conectividad o usuarios que valoran la sencillez y la privacidad absoluta sin apps ni contraseñas, una mirilla digital local autónoma (tipo AYR o Brinno) resulta más fiable y cómoda.",
+        "Para pisos de alquiler jóvenes, familias que reciben paquetería diaria o quienes pasan muchas horas fuera y desean responder llamadas desde el móvil sin taladrar la pared, una mirilla WiFi híbrida como Ezviz DP2C o CP4 compensa con creces el hábito de recargar la batería por USB cada dos meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una mirilla WiFi sigue funcionando en la pantalla interior si se corta internet?",
+      "answer": "Sí. Modelos como Ezviz DP2C o CP4 muestran la imagen en directo sobre el monitor LCD interior a través del cable plano directo aunque no haya conexión WiFi ni acceso a internet; únicamente pierdes los avisos en el móvil."
+    },
+    {
+      "question": "¿Es legal poner una mirilla digital con cámara sin pedir permiso a la comunidad?",
+      "answer": "Depende del país y de si realiza grabaciones. Una mirilla de visualización puntual que sustituye a la óptica tradicional no suele necesitar junta; en cambio, si graba automáticamente por movimiento hacia zonas comunes o puertas vecinas, conviene consultar normativa local y contar con aprobación comunitaria."
+    },
+    {
+      "question": "¿Necesito taladrar la puerta blindada para pasar de mirilla local a mirilla WiFi?",
+      "answer": "Por regla general no, siempre que el diámetro del orificio actual esté entre 14–16,5 mm y 50 mm y el grosor de la hoja ronde los 35 a 105 mm. Basta desenroscar la mirilla óptica, pasar la cinta plana y apretar el soporte interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

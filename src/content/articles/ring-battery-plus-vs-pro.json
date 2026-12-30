@@ -1,0 +1,218 @@
+{
+  "id": 270,
+  "slug": "ring-battery-plus-vs-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Ring Battery Doorbell Plus vs Pro: Diferencias",
+  "metaDescription": "Duelo directo entre Ring Battery Plus y Ring Battery Pro: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "ring battery plus vs pro",
+  "secondaryKeywords": [
+    "diferencias ring battery plus vs pro",
+    "ring battery plus o ring battery pro"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Ring Battery Plus y Ring Battery Pro.",
+  "amazonBrandsModels": [
+    "Ring Battery Plus",
+    "Ring Battery Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería extraíble o 8–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz vs Doble Banda",
+    "storageSpec": "Solo nube (Ring Home)",
+    "installSpec": "Porches, jardines y chalets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ring Battery Doorbell Plus y el Ring Battery Doorbell Pro comparten la misma resolución cuadrada de 1536p (150°×150°), la batería extraíble y la misma suscripción Ring Home. La diferencia real que justifica pagar más por el Pro está en sus sensores de radar 3D con vista aérea (Bird's Eye View), WiFi de doble banda (2.4 y 5 GHz), pre-roll en color de hasta 4 segundos y mejor visión en penumbra (Low-Light Sight). En puertas pequeñas sin jardín basta el Plus; en chalets o accesos abiertos destaca el Pro.",
+  "comparisonTable": {
+    "caption": "Ring Battery Doorbell Plus vs Ring Battery Doorbell Pro: comparativa técnica",
+    "headers": [
+      "Especificación",
+      "Ring Battery Plus",
+      "Ring Battery Pro"
+    ],
+    "rows": [
+      [
+        "Resolución y relación",
+        "1536p HD+ (1:1)",
+        "1536p HD+ con HDR (1:1)"
+      ],
+      [
+        "Campo de visión",
+        "150° H × 150° V",
+        "150° H × 150° V"
+      ],
+      [
+        "Detección de movimiento",
+        "PIR + zonas por cámara",
+        "Radar 3D + zonas aéreas (Bird's Eye)"
+      ],
+      [
+        "Pre-Roll en color",
+        "No incluido",
+        "Sí (hasta 4 s previos sin audio)"
+      ],
+      [
+        "Visión nocturna",
+        "Color con luz ambiente",
+        "Low-Light Sight optimizada + color"
+      ],
+      [
+        "Conectividad WiFi",
+        "2.4 GHz (802.11 b/g/n)",
+        "Doble banda 2.4 y 5 GHz (b/g/n/ax)"
+      ],
+      [
+        "Audio",
+        "Bidireccional con cancelación ruido",
+        "Audio+ con cancelación avanzada"
+      ],
+      [
+        "Alimentación",
+        "Batería extraíble o 8–24V AC",
+        "Batería extraíble o 8–24V AC"
+      ],
+      [
+        "Dimensiones",
+        "128 × 62 × 28 mm",
+        "128 × 62 × 28 mm"
+      ],
+      [
+        "Precio orientativo",
+        "119–149 € / 129–149 $",
+        "199–229 € / 229 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Battery Video Doorbell Plus",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Pisos, puertas protegidas y porches cortos donde solo interesa ver quién llega al umbral",
+      "powerSpec": "Batería extraíble o 8–24V AC (máx. 40 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Solo nube (Ring Home)",
+      "priceRange": "119–149 € / 129–149 $",
+      "keySpecs": [
+        "Vídeo cuadrado 1536p HD+ de cabeza a pies (150° × 150°)",
+        "Batería de cambio rápido compatible con paneles solares Ring",
+        "Zonas de movimiento personalizables por imagen y alertas de paquetes*",
+        "Integración nativa instantánea con Alexa y Echo Show"
+      ],
+      "pros": [
+        "Misma nitidez de día y mismo encuadre 1:1 que el Pro costando ~70–80 € menos",
+        "Excelente equilibrio en puertas que dan a un rellano o pasillo corto",
+        "Admite soporte sin taladrar, cuñas y carcasas intercambiables idénticas"
+      ],
+      "cons": [
+        "Sin WiFi de 5 GHz para entornos muy saturados",
+        "No incluye radar 3D ni grabación previa (Pre-Roll) antes del disparo"
+      ],
+      "analysis": "En la inmensa mayoría de viviendas urbanas, el Ring Battery Plus entrega exactamente el 90 % de la experiencia del modelo superior por bastante menos dinero. Si tu puerta da directamente a un rellano, un zaguán o un porche de dos metros de fondo, la ausencia de radar 3D apenas se nota: el sensor de movimiento y las zonas dibujadas en pantalla filtran bien quién se aproxima. Mantiene la misma batería intercambiable, el mismo chasis de 128 × 62 × 28 mm, idéntica nitidez diurna 1536p y la integración ultrarrápida con Echo Show. Reservar esos 70 u 80 euros de diferencia cubre prácticamente año y medio de suscripción Ring Home Solo.",
+      "queryES": "Ring Battery Video Doorbell Plus",
+      "queryUS": "Ring Battery Doorbell Plus"
+    },
+    {
+      "name": "Ring Battery Video Doorbell Pro",
+      "badge": "Ganador Tecnológico",
+      "bestFor": "Chalets con jardín delantero, entradas abiertas a calle y pisos con WiFi 2.4 GHz saturado",
+      "powerSpec": "Batería extraíble o 8–24V AC (5–40 VA)",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz (Wi-Fi 6 / ax)",
+      "storageSpec": "Solo nube (Ring Home)",
+      "priceRange": "199–229 € / 229 $",
+      "keySpecs": [
+        "Radar 3D con medición de distancia y vista aérea (Bird's Eye View)",
+        "Pre-Roll en color de hasta 4 segundos previos al evento",
+        "Low-Light Sight para escenas con poca farola sin encender focos",
+        "Audio+ mejorado y doble banda WiFi 2.4/5 GHz"
+      ],
+      "pros": [
+        "Reduce drásticamente las falsas alertas de coches y peatones en jardines abiertos",
+        "Dibuja la trayectoria exacta del visitante sobre un mapa cenital",
+        "Los 4 segundos previos de Pre-Roll evitan clips donde solo se ve una espalda",
+        "Radio WiFi de doble banda más estable en viviendas con router cercano o mesh"
+      ],
+      "cons": [
+        "Cuesta notablemente más compartiendo la misma resolución 1536p que el Plus",
+        "El radar 3D apenas aporta ventaja en pasillos cerrados o puertas de piso",
+        "El consumo de batería puede subir ligeramente si el jardín tiene paso continuo"
+      ],
+      "analysis": "El Ring Battery Doorbell Pro nace para resolver un defecto crónico de los timbres a batería en viviendas unifamiliares: las notificaciones inútiles cada vez que pasa un coche por la acera o se mueve un arbusto. En lugar de fiarse únicamente de sensores infrarrojos pasivos (PIR), integra doble sensor de radar que mide la distancia real en metros hasta tu puerta. Así puedes trazar una zona aérea (Bird's Eye Zone) exacta de, por ejemplo, 4 metros desde la entrada, ignorando todo lo que ocurra fuera. Si además valoras captar cómo llegó el repartidor gracias al Pre-Roll de 4 segundos en color y aprovechar una red WiFi de 5 GHz con menor latencia hacia Echo Show, el salto al Pro cobra todo el sentido técnico.",
+      "queryES": "Ring Battery Video Doorbell Pro",
+      "queryUS": "Ring Battery Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "radar-3d-y-birds-eye-view",
+      "heading": "Radar 3D y Bird's Eye View: la verdadera razón de ser del modelo Pro",
+      "paragraphs": [
+        "Si miras únicamente las fotografías exteriores de ambos equipos, te costará distinguirlos: miden exactamente 128 × 62 × 28 mm y ofrecen el mismo encuadre cuadrado de 150° × 150°. La diferencia invisible reside bajo la carcasa del Pro, donde Ring trasladó el módulo de radar 3D estrenado previamente en el Wired Pro.",
+        "Mientras el Battery Plus solo dispara por cambio térmico en el sensor PIR y variaciones de píxeles dentro de un polígono plano, el Battery Pro triangula la posición y velocidad real del objeto. En la práctica puedes dibujar sobre el mapa satelital de tu propiedad un arco preciso frente al camino del chalet y visualizar los puntos de la ruta recorrida por cada visitante en la cronología (Bird's Eye View)."
+      ]
+    },
+    {
+      "id": "preroll-y-low-light-sight",
+      "heading": "Pre-Roll en color y visión nocturna Low-Light Sight",
+      "paragraphs": [
+        "Otro detalle decisivo en accesos rápidos es el Pre-Roll en color: el Battery Pro mantiene un pequeño búfer de memoria en baja definición (sin sonido) que añade hasta 4 segundos anteriores al disparo de movimiento. Cuando alguien corre para dejar un sobre y sale rápido del plano, el Plus suele grabarte solo la puerta vacía; el Pro captura el momento en que entró.",
+        "De noche, el sensor Low-Light Sight del Pro exprime mucho mejor el resplandor de una farola lejana o el alumbrado del porche, entregando colores menos lavados y menos grano antes de rendirse al modo infrarrojo en blanco y negro."
+      ],
+      "callout": {
+        "label": "Cuidado con las generaciones 4K recientes",
+        "text": "Revisa siempre la ficha exacta en Amazon antes de pagar: Ring comercializa tanto el Battery Doorbell Pro original de 1536p (comparado aquí frente al Plus) como revisiones más recientes con denominación 2K/4K o cableadas. Comprueba resolución exacta, batería extraíble y compatibilidad con tu soporte."
+      }
+    },
+    {
+      "id": "wifi-doble-banda-vs-24ghz",
+      "heading": "WiFi de doble banda 2.4/5 GHz frente a 2.4 GHz exclusivo",
+      "paragraphs": [
+        "En bloques de pisos densos con veinte redes vecinas pisándose en los canales de 2.4 GHz, la radio WiFi 802.11 b/g/n/ax de doble banda del Pro mejora la estabilidad del enlace siempre que tengas un nodo mesh o el router relativamente cerca del vestíbulo.",
+        "Si por el contrario el router está a quince metros al fondo de la casa atravesando dos muros de ladrillo o una puerta blindada, acabarás conectando ambos igualmente a la banda de 2.4 GHz porque penetra mejor los obstáculos físicos; en ese escenario la ventaja inalámbrica del Pro desaparece."
+      ]
+    },
+    {
+      "id": "misma-suscripcion-ring-home",
+      "heading": "La letra pequeña: misma batería y misma cuota Ring Home",
+      "paragraphs": [
+        "Un aspecto que conviene no olvidar en el duelo ring battery plus vs pro es que ninguno ofrece grabación local ni incluye ventajas gratis en la nube. Para guardar clips, revisar el mapa aéreo Bird's Eye, aprovechar los 4 segundos de Pre-Roll o recibir alertas de paquetes en cualquiera de los dos modelos necesitas pagar Ring Home (~4,99 €/mes Solo o ~9,99 €/mes multi-dispositivo). Por tanto, no elijas el Pro pensando que te ahorra suscripciones: su valor está únicamente en la precisión del radar, la luz baja y la radio WiFi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo ahorrar con el Plus y cuándo pagar extra por el Pro",
+    "paragraphs": [
+      "Elige el Ring Battery Doorbell Plus si tu timbre va colocado en un apartamento, un rellano interior o un porche pequeño de acceso directo. Obtendrás la misma nitidez 1536p, la misma batería extraíble y una experiencia Alexa idéntica ahorrando suficiente dinero para pagar más de un año de suscripción.",
+      "Da el salto al Ring Battery Doorbell Pro únicamente si tu vivienda tiene jardín frontal, camino de entrada, acera muy concurrida cerca de la puerta o poca iluminación nocturna. En ese entorno abierto, el radar 3D junto a los 4 segundos de Pre-Roll ahorran alertas falsas a diario y justifican plenamente la diferencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ring Battery Pro gasta más batería que el Plus por llevar radar 3D?",
+      "answer": "En un escenario con tráfico real similar, ambos entregan entre 2 y 4 meses por carga según clima y número de eventos. Paradójicamente, en una calle con mucho paso donde el Plus dispara decenas de falsas alertas, el radar 3D del Pro puede ahorrar batería al despertar menos veces la cámara principal."
+    },
+    {
+      "question": "¿Sirven las carcasas y baterías de repuesto del Plus en el Pro?",
+      "answer": "Sí. Ambas unidades comparten las mismas dimensiones exteriores (128 × 62 × 28 mm) y utilizan el mismo pack de batería recargable de liberación rápida de Ring."
+    },
+    {
+      "question": "¿Funciona el Bird's Eye View del Pro sin suscripción Ring Home?",
+      "answer": "No. La vista aérea grabada en la línea temporal y el guardado del Pre-Roll de 4 segundos requieren tener activo un plan Ring Home elegible. Sin suscripción ambos equipos se limitan a notificaciones básicas, vista en directo y conversación bidireccional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

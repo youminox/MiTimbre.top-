@@ -1,0 +1,166 @@
+{
+  "id": 185,
+  "slug": "como-silenciar-el-chime-en-horas-de-siesta-o-descanso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Programar Horarios de Silencio en tu Campanilla",
+  "metaDescription": "Guía práctica sobre silenciar chime programacion horas: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "silenciar chime programacion horas",
+  "secondaryKeywords": [
+    "guia silenciar chime programacion horas",
+    "silenciar chime programacion horas paso a paso",
+    "solucion silenciar chime programacion horas"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre silenciar chime programacion horas, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Chimes WiFi, RF y cableados",
+    "connectivitySpec": "App / Relé / Enchufe inteligente",
+    "storageSpec": "No aplica (gestión de alertas)",
+    "installSpec": "Dormitorios, bebés y teletrabajo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para silenciar un chime durante la siesta o la noche existen tres métodos según el hardware: programar franjas de No Molestar (Do Not Disturb) en la app para modelos WiFi como Ring Chime, Nest o Reolink; desactivar por horario los avisos en Echo Show y Nest Hub con rutinas; o intercalar un enchufe inteligente programado si usas un receptor RF sencillo de 433 MHz sin reloj interno.",
+  "products": [
+    {
+      "name": "Ring Chime 3a Gen",
+      "badge": "Mejor control por horarios",
+      "bestFor": "Usuarios de videotimbres Ring que buscan posponer (Snooze) y silenciar por franjas desde el móvil",
+      "powerSpec": "Enchufe doméstico 100–240V AC",
+      "connectivitySpec": "WiFi 6 (802.11ax) 2,4 GHz + Bluetooth LE",
+      "storageSpec": "Sin almacenamiento local",
+      "priceRange": "35–45 € / 40–45 $",
+      "keySpecs": [
+        "Modo Snooze rápido de 30 min a 12 h",
+        "Programación de horarios de silencio en la app",
+        "Avisos independientes para timbre y movimiento"
+      ],
+      "pros": [
+        "Silencia el altavoz sin cortar las grabaciones en la app",
+        "Volumen regulable al milímetro para habitaciones cercanas"
+      ],
+      "cons": [
+        "Solo funciona con videotimbres y cámaras del ecosistema Ring"
+      ],
+      "analysis": "A diferencia de las campanillas de radiofrecuencia básicas, el Ring Chime de tercera generación recibe cada evento por WiFi y permite fijar un calendario semanal exacto de silencio para no despertar al bebé ni interrumpir videollamadas, manteniendo activas las alertas silenciosas en el reloj o el móvil.",
+      "queryES": "Ring Chime 3 generacion",
+      "queryUS": "Ring Chime 3rd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-silenciar-chime-vs-timbre",
+      "heading": "Silenciar la campanilla interior no es lo mismo que apagar el timbre",
+      "paragraphs": [
+        "Cuando alguien necesita descansar entre las 14:30 y las 16:30 o trabaja de noche, el objetivo casi nunca es dejar la puerta sin vigilancia. Lo que conviene cortar es la salida acústica del receptor interior (el chime enchufable, el zumbador electromecánico o el altavoz del asistente) mientras la cámara sigue detectando visitas, guardando el clip y enviando una vibración discreta al móvil o al reloj inteligente.",
+        "Mezclar ambos conceptos provoca el error típico de desconectar el transformador de 16V AC o activar el modo privacidad de la cámara. Al hacerlo, se pierden pruebas en vídeo si un repartidor apoya un paquete y desaparece también la notificación silenciosa."
+      ]
+    },
+    {
+      "id": "metodos-por-tecnologia",
+      "heading": "Qué método funciona según el tipo de campanilla que tienes",
+      "paragraphs": [
+        "Cada tecnología gestiona el reloj y la señal acústica de forma distinta. La siguiente matriz resume la vía más limpia para silenciar por franjas sin tener que acordarte de pulsar un botón cada tarde:"
+      ],
+      "table": {
+        "caption": "Opciones de silencio programado según la arquitectura del chime",
+        "headers": [
+          "Tipo de receptor",
+          "¿Tiene calendario nativo?",
+          "Cómo programarlo",
+          "¿Mantiene alerta en móvil?"
+        ],
+        "rows": [
+          [
+            "Ring Chime / Chime Pro",
+            "Sí (Chime Snooze + alertas)",
+            "App Ring → Chime → Audio / Alertas de movimiento y timbre",
+            "Sí (configurable aparte)"
+          ],
+          [
+            "Reolink / Tapo / Eufy (hub)",
+            "Sí (horarios por app)",
+            "Ajustes del chime → Horario No Molestar o volumen 0",
+            "Sí (push normal o silencioso)"
+          ],
+          [
+            "Echo Show / Nest Hub",
+            "Sí (Rutinas / Bienestar digital)",
+            "Alexa → Rutinas o Modo No Molestar por hora",
+            "Sí (indica llamada en pantalla)"
+          ],
+          [
+            "Chime RF 433 MHz enchufable",
+            "No",
+            "Enchufe inteligente WiFi/Zigbee con horario diario",
+            "No aplica (sin cámara)"
+          ],
+          [
+            "Timbre mecánico ding-dong 8–24V",
+            "No",
+            "Relé inteligente Shelly/Zigbee en serie o modo Silencio del videotimbre",
+            "Sí (si lleva videotimbre)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-apps-populares",
+      "heading": "Configuración paso a paso en Ring, Tapo, Reolink y Google Home",
+      "paragraphs": [
+        "En Ring, abre la ficha del Chime concreto (no la del videotimbre exterior) y entra en Configuración de audio. Puedes activar el botón temporal Snooze (30 minutos, 1, 2, 4 u 8 horas) o crear un horario fijo diario en Alertas de timbre y movimiento para silenciar solo la planta de los dormitorios mientras el chime de la cocina sigue sonando con normalidad.",
+        "En TP-Link Tapo con hub H200 y en Reolink con su chime RF enlazado al D340P/D340W, el truco reside en el menú de programación semanal de notificaciones sonoras. En Google Nest, si empleas un Nest Hub o Nest Mini como campanilla, abre Bienestar Digital dentro de los ajustes de cada pantalla en Google Home y define un filtro de descanso; así los anuncios de voz quedan enmudecidos pero el móvil sigue vibrando. Con Alexa, basta fijar el modo No Molestar en cada Echo concreto y ajustar una rutina que baje el volumen al 0 % durante la siesta y lo restaure al 60 % a media tarde."
+      ],
+      "callout": {
+        "label": "Separar movimiento de pulsación",
+        "text": "Antes de silenciar por completo un chime, desactiva únicamente las alertas sonoras de movimiento y deja viva la pulsación física del botón durante unos días. En ocho de cada diez viviendas basta con eliminar los pitidos por peatones o sombras para recuperar el descanso."
+      }
+    },
+    {
+      "id": "solucion-chimes-rf-y-mecanicos",
+      "heading": "Trucos para campanillas RF sencillas y timbres mecánicos cableados",
+      "paragraphs": [
+        "En timbres inalámbricos RF de 433 MHz (Avantek, Byron o Secrui), el receptor no trae WiFi ni reloj interno, pero basta conectarlo a un enchufe inteligente programable con memoria local (Zigbee o Matter). Al cortar los 230V AC de noche y devolverlos por la mañana, recupera su melodía y volumen gracias a la memoria no volátil.",
+        "Con un videotimbre conectado a un carillón electromecánico ding-dong (8–24V AC), revisa primero si la app incluye la casilla programable «Desactivar campanilla interior» (Google Nest y Arlo la traen). Si no la ofrece, intercala un micromódulo relé de contacto seco en serie con la bobina del carillón."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-siesta",
+      "heading": "Fallos habituales al programar horarios de descanso",
+      "paragraphs": [
+        "Cuidado con el «Modo Silencio con LED» de receptores RF pensados para pérdida auditiva: aunque bajes el volumen a 0 dB, algunos continúan lanzando destellos blancos intensos en el dormitorio. Déjalo en el pasillo o atenúa el difusor.",
+        "Revisa también los ajustes tras el cambio de hora de verano o invierno para evitar desfases de una hora, y configura una excepción de llamadas familiares si cuidas a personas mayores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde el historial de vídeo cuando pongo mi Ring Chime en modo Snooze?",
+      "answer": "No. El modo Snooze y el horario de silencio únicamente apagan el altavoz interior del chime. El videotimbre exterior continúa detectando movimiento, grabando en la nube o en tarjeta local y enviando notificaciones push al teléfono según tu configuración."
+    },
+    {
+      "question": "¿Un enchufe inteligente borra la melodía guardada en un timbre inalámbrico RF al cortarle la corriente?",
+      "answer": "En modelos modernos con memoria no volátil (como AVANTEK D-3B o SECRUI), no: al recuperar la corriente mantienen el tono y el nivel de volumen. Sin embargo, los modelos muy antiguos o económicos sí vuelven a la melodía número 1 al máximo volumen tras cada reinicio eléctrico; pruébalo antes de programarlo de noche."
+    },
+    {
+      "question": "¿Puedo silenciar solo un Echo Show de un dormitorio y dejar sonando el del salón?",
+      "answer": "Sí. En la app Alexa entra en Dispositivos → Selecciona el Echo Show del dormitorio → No molestar → Programado. Así el altavoz de la habitación permanece mudo durante la siesta mientras el Echo Show de la cocina sigue anunciando cada llamada con normalidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

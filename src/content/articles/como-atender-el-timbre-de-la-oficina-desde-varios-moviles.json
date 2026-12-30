@@ -1,0 +1,153 @@
+{
+  "id": 263,
+  "slug": "como-atender-el-timbre-de-la-oficina-desde-varios-moviles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Atender Llamadas de Puerta en Varios Teléfonos",
+  "metaDescription": "Guía práctica sobre atender timbre oficina varios moviles: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "atender timbre oficina varios moviles",
+  "secondaryKeywords": [
+    "guia atender timbre oficina varios moviles",
+    "atender timbre oficina varios moviles paso a paso",
+    "solucion atender timbre oficina varios moviles"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre atender timbre oficina varios moviles, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE / 24V / Batería",
+    "connectivitySpec": "Ethernet / WiFi multiusuario",
+    "storageSpec": "Local + avisos push simultáneos",
+    "installSpec": "Oficinas, clínicas y despachos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para atender el timbre de una oficina desde varios móviles sin perder visitas ni compartir contraseñas, usa cuentas de invitado con permisos por rol (no una sola cuenta compartida) y un timbre o videoportero con notificaciones push simultáneas. Cuando llaman, todos los teléfonos autorizados suenan a la vez; el primero que descuelga atiende el audio o abre el portal y evita que los demás interrumpan la llamada.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Recomendado para Oficinas",
+      "bestFor": "Despachos, consultas y pequeñas oficinas que necesitan monitor físico y acceso compartido en varios móviles",
+      "powerSpec": "Bus 2 hilos con alimentador incluido",
+      "connectivitySpec": "WiFi 2.4/5 GHz en monitor interior",
+      "storageSpec": "microSD hasta 512 GB en monitor",
+      "priceRange": "249–299 € / 259–319 $",
+      "keySpecs": [
+        "Resolución 2K (2048×1296) con apertura de puerta o cerradero",
+        "Monitor táctil de 7 pulgadas en recepción",
+        "Compartición multiusuario mediante cuentas Ezviz independientes",
+        "Desbloqueo con llavero RFID para empleados"
+      ],
+      "pros": [
+        "Permite atender tanto desde la pantalla fija de recepción como desde varios smartphones",
+        "Incluye control de cerradura eléctrica y relé para accesos peatonales o portones"
+      ],
+      "cons": [
+        "Requiere cableado de 2 hilos entre la placa exterior y el monitor de recepción"
+      ],
+      "analysis": "En oficinas pequeñas donde a veces no hay nadie sentado en recepción, combinar una pantalla interior de 7 pulgadas con llamadas simultáneas hacia varios móviles mediante cuentas invitadas resuelve el día a día sin instalar centralitas SIP caras.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 Smart Home Video Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuenta-compartida-vs-usuarios-invitados",
+      "heading": "El error clásico de compartir la misma contraseña de administrador",
+      "paragraphs": [
+        "En muchas pymes y despachos se empieza creando una sola cuenta de correo genérica e iniciando sesión con el mismo usuario y contraseña en los móviles de todo el equipo. Aunque parece rápido el primer día, genera tres problemas serios: las sesiones se expulsan entre sí cuando la app limita el acceso simultáneo, no queda rastro de quién abrió la puerta y, cuando un empleado cambia de trabajo, resulta imposible revocar su permiso sin reconfigurar el resto de dispositivos.",
+        "La configuración profesional pasa siempre por designar un único propietario o administrador (gerencia o dirección) y dar de alta cada teléfono adicional como usuario compartido o invitado. De este modo cada empleado recibe alertas en tiempo real, conserva sus ajustes de silencio individuales y puede eliminarse en diez segundos desde el panel de gestión sin tocar la placa exterior ni cambiar claves."
+      ]
+    },
+    {
+      "id": "limites-por-plataforma-y-permisos",
+      "heading": "Cuántos móviles simultáneos admite cada sistema habitual",
+      "paragraphs": [
+        "No todas las marcas permiten el mismo número de usuarios concurrentes ni ofrecen los mismos controles de horario o apertura de puerta. Antes de implantar un timbre en una oficina compartida, conviene revisar las diferencias entre los tres enfoques más utilizados:"
+      ],
+      "table": {
+        "caption": "Capacidades multiusuario habituales en oficinas y consultas",
+        "headers": [
+          "Tipo de sistema / marca",
+          "Usuarios típicos",
+          "Gestión de permisos",
+          "Llamada simultánea"
+        ],
+        "rows": [
+          [
+            "Ring (Shared Users)",
+            "Varios usuarios invitados",
+            "Por dispositivo (sin acceso a facturación)",
+            "Sí, aviso simultáneo y audio primero que contesta"
+          ],
+          [
+            "TP-Link Tapo (Share Device)",
+            "Hasta 5 cuentas invitadas",
+            "Vista y audio; admin controla ajustes y borrado",
+            "Sí, notificación push paralela"
+          ],
+          [
+            "Ezviz / Hikvision (2 hilos o IP)",
+            "Familia/equipo con permisos por función",
+            "Control de apertura de puerta y reproducción",
+            "Sí, en monitor fijo y móviles vinculados"
+          ],
+          [
+            "Videoportero SIP / VoIP (ej. Grandstream)",
+            "Ilimitados mediante centralita PBX",
+            "Grupos de salto, horarios y extensiones",
+            "Sí, timbre en grupo o desvío escalonado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-paso-a-paso-sin-caidas",
+      "heading": "Configuración paso a paso para no perder clientes en la puerta",
+      "paragraphs": [
+        "Para garantizar que el timbre de la oficina nunca suene únicamente en el teléfono que está dentro de un cajón o en modo avión, aplica un esquema ordenado de tres capas. Primero mantén un receptor físico o tablet de recepción cableada a corriente y conectada al WiFi de la oficina para respaldo local; segundo invita a al menos tres empleados de guardia mediante sus cuentas personales en la app del fabricante; y tercero ajusta las notificaciones del sistema operativo.",
+        "En iOS y Android el mayor enemigo del timbre laboral es el ahorro agresivo de batería. Si los móviles corporativos ponen en suspensión la app del videoportero al cabo de diez minutos con la pantalla apagada, la alerta llegará cuando el mensajero ya se haya marchado. Configura la app en modo 'Sin restricciones' en Android y autoriza las notificaciones críticas o alertas con sonido propio en iOS."
+      ],
+      "callout": {
+        "label": "Evita solapamientos al contestar",
+        "text": "Establece una regla interna rápida: utiliza un grupo de timbre que notifique a la vez a recepción y a dos suplentes. Así, en cuanto uno descuelga el audio bidireccional, los demás saben que la visita está atendida y no abren la puerta por duplicado."
+      }
+    },
+    {
+      "id": "horarios-privacidad-y-desvios-ip",
+      "heading": "Privacidad fuera de horario laboral y cuándo saltar a telefonía SIP",
+      "paragraphs": [
+        "Si un equipo usa teléfonos personales para atender la puerta del despacho, desactivar las notificaciones de fin de semana resulta fundamental para respetar la desconexión digital. Muchas aplicaciones permiten programar horarios de silencio directamente en el móvil del invitado (modo No Molestar dentro de la app o modos de concentración de iOS/Android) sin detener el registro de seguridad en la tarjeta microSD del monitor.",
+        "Cuando la plantilla supera las ocho o diez personas, existen turnos rotativos o quieres que el timbre exterior llame primero a recepción y solo si nadie descuelga en 15 segundos salte a los móviles del almacén, los videotimbres domésticos se quedan cortos. En ese escenario compensa un videoportero IP con protocolo SIP conectado a una centralita en la nube o local: el salto escalonado (ring group / failover) evita molestar simultáneamente a toda la empresa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pueden dos personas hablar por el timbre a la vez desde distintos móviles?",
+      "answer": "No es recomendable y casi ningún equipo lo permite en audio bidireccional para evitar eco y acople. Habitualmente todos los móviles autorizados reciben la llamada a la vez, pero el primero que pulsa responder toma el control del micrófono mientras el resto puede observar la imagen en modo pasivo."
+    },
+    {
+      "question": "¿Es obligatorio instalar una app en cada móvil de la oficina?",
+      "answer": "En videotimbres de consumo y videoporteros WiFi (Ezviz, Ring, Tapo, Eufy), sí. La única excepción son los sistemas profesionales con desvío telefónico GSM o pasarela SIP capaz de lanzar una llamada convencional de voz o mostrar el vídeo en teléfonos IP de escritorio."
+    },
+    {
+      "question": "¿Qué ocurre si un empleado deja la empresa y tenía acceso al timbre?",
+      "answer": "Si trabajaste con usuarios invitados independientes, basta con entrar en los ajustes del administrador y revocar su correo en segundos. Si compartiste la contraseña principal, deberás cambiar la clave, desconectar todos los dispositivos y volver a vincular a cada compañero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

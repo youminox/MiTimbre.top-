@@ -1,0 +1,256 @@
+{
+  "id": 150,
+  "slug": "timbres-inalambricos-honeywell-home-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Timbres Inalámbricos Honeywell Home: Series 3, 5 y 9",
+  "metaDescription": "Diferencias reales de alcance ActivLink, halo luminoso y compatibilidad con pulsadores entre Honeywell DC313N, DW313S y DC915N.",
+  "primaryKeyword": "timbres inalambricos honeywell home",
+  "secondaryKeywords": [
+    "timbres inalambricos honeywell home amazon",
+    "cual elegir honeywell dc313n"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Honeywell DC313N",
+    "Honeywell DC915N",
+    "Honeywell DW313S"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pilas AA/C, enchufe o 8–12V AC",
+    "connectivitySpec": "ActivLink 868 MHz (sin WiFi)",
+    "storageSpec": "Solo audio + halo LED",
+    "installSpec": "Alcance 150–200 m (hasta 400 m)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1304,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todos los timbres Honeywell Home modernos (fabricados bajo Resideo) usan radiofrecuencia ActivLink en 868 MHz, mucho más estable y libre de interferencias que los timbres baratos de 433 MHz. La Serie 3 (DC313N y el cableado/híbrido DW313S) cubre pisos y casas medias con 150 m y 84 dB; la Serie 5 añade halo multicolor de 7 tonos y diseño estilizado; y la Serie 9 (DC915N) sube a 200 m (400 m enlazando dos unidades), 90 dB de volumen, 8 melodías y pilas tipo C con hasta 5 años de autonomía.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Honeywell Home Series 3, 5 y 9 (ActivLink 868 MHz)",
+    "headers": [
+      "Modelo (Serie)",
+      "Alcance RF",
+      "Volumen / Alcance sonoro",
+      "Melodías / Halo LED",
+      "Alimentación receptor",
+      "Enlace máx. transmisores"
+    ],
+    "rows": [
+      [
+        "Honeywell DC313N (Serie 3)",
+        "150 m",
+        "84 dB (80 m)",
+        "6 tonos · Estrobo LED",
+        "4 × AA (LR6)",
+        "Hasta 4"
+      ],
+      [
+        "Honeywell DW313S (Serie 3)",
+        "150 m (cableado/RF)",
+        "84 dB (80 m)",
+        "6 tonos · Estrobo LED",
+        "4 × AA u 8–12V AC",
+        "Hasta 4 + pulsador hilo"
+      ],
+      [
+        "Honeywell DC515N (Serie 5)",
+        "150 m",
+        "84 dB (80 m)",
+        "6 tonos · Halo 7 colores",
+        "4 × AA (LR6)",
+        "Hasta 4"
+      ],
+      [
+        "Honeywell DC915N (Serie 9)",
+        "200 m (400 m doble)",
+        "90 dB (100 m)",
+        "8 tonos · Halo 7 colores",
+        "4 × C (LR14) / Micro-USB",
+        "Hasta 6 + repetidor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Honeywell Home DC313N (Serie 3)",
+      "badge": "Más Vendido en Pisos",
+      "bestFor": "Pisos, apartamentos y oficinas pequeñas que buscan fiabilidad 868 MHz a precio contenido",
+      "powerSpec": "4 pilas AA LR6 (receptor) + CR2032 (pulsador)",
+      "connectivitySpec": "ActivLink 868 MHz (sin WiFi)",
+      "storageSpec": "No aplica (sonido + flash LED)",
+      "priceRange": "32–45 € / 35–49 $",
+      "keySpecs": [
+        "Alcance inalámbrico hasta 150 m en campo abierto",
+        "Volumen regulable hasta 84 dB (audible a 80 m)",
+        "6 melodías + modo silencio 3/6/9/12 h",
+        "Pulsador IP55 con luz de confianza"
+      ],
+      "pros": [
+        "Banda de 868 MHz mucho menos saturada que los timbres de 433 MHz",
+        "Receptor portátil que puedes llevarte al jardín o al dormitorio",
+        "Luz LED estroboscópica útil si escuchas música o tienes pérdida auditiva",
+        "Permite emparejar pulsadores y sensores de puerta ActivLink extra"
+      ],
+      "cons": [
+        "Las 4 pilas AA no suelen venir incluidas en la caja",
+        "Halo luminoso sencillo (no multicolor como en Series 5 y 9)"
+      ],
+      "analysis": "El DC313N es el pilar de la gama Honeywell Home para viviendas medianas. A diferencia de los timbres genéricos chinos que sufren falsos disparos con mandos de garaje vecinos en 433 MHz, el protocolo cifrado ActivLink a 868 MHz elimina por completo las llamadas fantasma. Su receptor portátil funciona con cuatro pilas AA durante aproximadamente dos años e incorpora el modo «Sleep/Mute» temporizado (3, 6, 9 o 12 horas) para la siesta del bebé sin olvidar volver a encenderlo. Si prefieres no usar pilas en el receptor, existe su hermano de enchufe DC313S.",
+      "queryES": "Honeywell Home DC313N timbre inalambrico",
+      "queryUS": "Honeywell Home Series 3 wireless doorbell"
+    },
+    {
+      "name": "Honeywell Home DC915N (Serie 9)",
+      "badge": "Tope de Gama / Chalets",
+      "bestFor": "Chalets de varias plantas, naves, talleres ruidosos y fincas con verja alejada",
+      "powerSpec": "4 pilas C (LR14) hasta 5 años o USB",
+      "connectivitySpec": "ActivLink 868 MHz con repetidor integrado",
+      "storageSpec": "No aplica (halo 7 colores + 8 tonos)",
+      "priceRange": "55–79 € / 59–85 $",
+      "keySpecs": [
+        "Alcance de 200 m (hasta 400 m enlazando 2 DC915N)",
+        "Potencia sonora de 90 dB (audible a 100 m)",
+        "Función Secret Knock (melodía distinta para familia)",
+        "Acepta hasta 6 transmisores y sensores ActivLink"
+      ],
+      "pros": [
+        "Autonomía líder en su categoría: hasta 5 años con pilas alcalinas C",
+        "Modo repetidor real que enlaza dos unidades para cubrir parcelas enormes",
+        "90 dB reales para oírlo claramente desde un piso superior o sótano",
+        "Halo LED de 7 colores configurable por cada puerta o sensor"
+      ],
+      "cons": [
+        "Chasis más grande (126 × 126 × 41,8 mm) que los compactos Serie 3",
+        "Requiere 4 pilas LR14 (tipo C), menos comunes en casa que las AA"
+      ],
+      "analysis": "Cuando un timbre normal no atraviesa dos forjados de hormigón o un jardín de 30 metros hasta la verja, el DC915N juega en otra liga. Sube la potencia acústica a 90 dB, integra un repetidor ActivLink interno capaz de doblar el alcance nominal hasta 400 metros al enlazar dos receptores y ofrece la curiosa función Secret Knock: al dar tres pulsaciones rápidas seguidas en el botón suena una melodía distinta para saber que llama alguien de confianza. El halo de 7 colores te deja asignar verde a la puerta trasera, azul a la verja principal y rojo a un sensor de ventana.",
+      "queryES": "Honeywell Home DC915N timbre inalambrico",
+      "queryUS": "Honeywell Home Series 9 wireless doorbell"
+    },
+    {
+      "name": "Honeywell Home DW313S (Serie 3 Cableado/Híbrido)",
+      "badge": "Puente Cable + Inalámbrico",
+      "bestFor": "Casas que conservan pulsador cableado en la entrada pero necesitan añadir timbres sin cables arriba",
+      "powerSpec": "4 pilas AA o transformador 8–12V AC",
+      "connectivitySpec": "Bornes cableados + receptor ActivLink 868 MHz",
+      "storageSpec": "No aplica (6 melodías + estrobo LED)",
+      "priceRange": "28–39 € / 32–45 $",
+      "keySpecs": [
+        "Sustituye campanillas mecánicas clásicas de pared",
+        "Volumen 84 dB con control y modo Sleep",
+        "Compatible con pulsadores y accesorios ActivLink"
+      ],
+      "pros": [
+        "Aprovecha tu pulsador exterior cableado de obra sin cambiarlo",
+        "Combina modo silencio y flash LED donde un ding-dong antiguo molesta",
+        "Puede alimentarse a pilas o mediante transformador de 8–12V AC"
+      ],
+      "cons": [
+        "No incluye pulsador inalámbrico en la caja (es solo unidad receptora/timbre)",
+        "Requiere verificar compatibilidad si lo usas detrás de un videotimbre WiFi"
+      ],
+      "analysis": "El DW313S suele confundir al comprar en Amazon porque aparece junto a los kits inalámbricos. En realidad es un timbre cableado inteligente (sin WiFi): sustituye al viejo zumbador de pared, puede funcionar a pilas aunque no llegue transformador de corriente, e incluye radio ActivLink 868 MHz para recibir señales adicionales de pulsadores inalámbricos o contactos de puerta Honeywell. Resulta ideal para reformas donde ya hay cable en el acceso principal pero necesitas que también suene en el jardín trasero mediante un botón sin cables.",
+      "queryES": "Honeywell Home DW313S timbre",
+      "queryUS": "Honeywell Home DW313S wired doorbell"
+    },
+    {
+      "name": "Honeywell Home DC515N (Serie 5)",
+      "badge": "Punto Intermedio con Halo",
+      "bestFor": "Usuarios que quieren el halo de 7 colores sin pagar el tamaño ni el precio de la Serie 9",
+      "powerSpec": "4 pilas AA (LR6) o variante enchufe",
+      "connectivitySpec": "ActivLink 868 MHz (150 m)",
+      "storageSpec": "No aplica (6 tonos + halo multicolor)",
+      "priceRange": "42–55 € / 45–59 $",
+      "keySpecs": [
+        "Halo luminoso configurable en 7 colores",
+        "Volumen 84 dB y 6 melodías",
+        "Modo Sleep/Mute y hasta 4 transmisores"
+      ],
+      "pros": [
+        "Estética más estilizada y halo multicolor de la Serie 9 en tamaño compacto",
+        "Usa pilas AA convencionales en lugar de formato C"
+      ],
+      "cons": [
+        "No incorpora el repetidor interno ni los 90 dB de la Serie 9"
+      ],
+      "analysis": "La Serie 5 (como el DC515N) cubre el hueco entre la austeridad visual de la Serie 3 y la potencia industrial del DC915N. Comparte exactamente alcance (150 m) y volumen (84 dB) con el DC313N, pero incorpora el halo LED de 7 colores y acabados más discretos para salones modernos.",
+      "queryES": "Honeywell Home DC515N timbre inalambrico",
+      "queryUS": "Honeywell Home Series 5 doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-activlink-868-mhz",
+      "heading": "ActivLink 868 MHz frente a timbres genéricos de 433 MHz",
+      "paragraphs": [
+        "Los kits económicos de 433,92 MHz comparten banda con mandos de garaje y alarmas, causando llamadas fantasma en ciudades densas.",
+        "Honeywell Home (Resideo) usa ActivLink en 868 MHz cifrado: mejor penetración interior, pila CR2032 de 2–5 años y enlace con sensores de puerta o movimiento."
+      ]
+    },
+    {
+      "id": "elegir-entre-dc313n-dc515n-dc915n",
+      "heading": "Diferencias reales entre Serie 3, Serie 5 y Serie 9",
+      "paragraphs": [
+        "De Serie 3 (DC313N) a Serie 5 (DC515N) cambia sobre todo el diseño y el Halo LED de 7 colores, manteniendo 84 dB y 150 m.",
+        "La Serie 9 (DC915N) sí da el salto técnico: 90 dB, 200 m (400 m enlazando dos), 8 melodías, Secret Knock y hasta 5 años con 4 pilas LR14 (C)."
+      ],
+      "callout": {
+        "label": "Sufijo N vs S en Honeywell",
+        "text": "«N» (DC313N, DC915N) suele designar receptor portátil a pilas; «P» o «S» identifica packs de enchufe o variantes de distribución. Revisa siempre la foto del conector."
+      }
+    },
+    {
+      "id": "compatibilidad-pulsadores-y-accesorios",
+      "heading": "Compatibilidad cruzada ActivLink",
+      "paragraphs": [
+        "Los pulsadores IP55 (DCP311, DCP511) y el convertidor cable-a-radio DCP917S funcionan indistintamente entre Series 3, 5 y 9. Las Series 3 y 5 admiten hasta 4 transmisores; la Serie 9 hasta 6 con tono y color distintos por puerta."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-montar-honeywell",
+      "heading": "Montaje en exterior sobre reja metálica",
+      "paragraphs": [
+        "Incluso a 868 MHz, fijar el pulsador directo sobre acero reduce el alcance. Colócalo en ladrillo o añade un separador plástico o de madera de 15–20 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo elegir en 30 segundos",
+    "paragraphs": [
+      "Piso o despacho pequeño: DC313N. Chalet, varias plantas o pérdida auditiva: DC915N (90 dB y halo de 7 colores). Pulsador cableado existente: DW313S."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un pulsador Serie 3 con un DC915N Serie 9?",
+      "answer": "Sí. Toda la familia ActivLink 868 MHz es compatible entre sí."
+    },
+    {
+      "question": "¿El DW313S funciona con videotimbres Ring o Nest?",
+      "answer": "Solo alimentado a 8–12V AC y revisando la lista oficial; los chimes digitales suelen ser más delicados que un ding-dong mecánico."
+    },
+    {
+      "question": "¿Cuánta diferencia de batería hay entre AA y C?",
+      "answer": "Con unos 5 toques diarios, el DC313N ronda 2 años (4×AA) y el DC915N alcanza hasta 5 años (4×LR14 C)."
+    },
+    {
+      "question": "¿Resisten la lluvia?",
+      "answer": "Los pulsadores exteriores son IP55; los receptores (DC313N, DC515N, DC915N, DW313S) son solo de interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

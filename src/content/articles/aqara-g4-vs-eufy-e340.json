@@ -1,0 +1,226 @@
+{
+  "id": 275,
+  "slug": "aqara-g4-vs-eufy-e340",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Aqara G4 vs Eufy E340: HomeKit vs Doble Cámara",
+  "metaDescription": "Duelo directo entre Aqara G4 y Eufy E340: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "aqara g4 vs eufy e340",
+  "secondaryKeywords": [
+    "diferencias aqara g4 vs eufy e340",
+    "aqara g4 o eufy e340"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Aqara G4 y Eufy E340.",
+  "amazonBrandsModels": [
+    "Aqara G4",
+    "Eufy E340"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "6× AA / 12–24V vs Batería / 16–24V",
+    "connectivitySpec": "WiFi 2.4 GHz (Chime vs HomeBase)",
+    "storageSpec": "microSD 512 GB + HSV vs 8 GB eMMC",
+    "installSpec": "Porche protegido vs Exterior IP65"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aqara Video Doorbell G4 gana si tu casa usa Apple HomeKit Secure Video, quieres reconocimiento facial local y prefieres guardar la microSD dentro del repetidor interior USB-C por menos de 120 €. El Eufy Video Doorbell E340 vence cuando necesitas vigilar paquetes con doble lente (2K + 1080p), visión nocturna en color con focos LED, batería extraíble y resistencia IP65 sin cuotas mensuales.",
+  "comparisonTable": {
+    "caption": "Aqara G4 frente a Eufy E340: comparativa técnica directa",
+    "headers": [
+      "Parámetro",
+      "Aqara Video Doorbell G4",
+      "Eufy Video Doorbell E340"
+    ],
+    "rows": [
+      [
+        "Resolución y óptica",
+        "1080p (16:9, 162° horiz.)",
+        "2K frontal + 1080p suelo"
+      ],
+      [
+        "Visión nocturna",
+        "Infrarroja B/N (940 nm)",
+        "Color con doble foco LED"
+      ],
+      [
+        "Sin cables",
+        "6 pilas AA LR6",
+        "Batería extraíble USB-C"
+      ],
+      [
+        "Cableado",
+        "12–24V AC o 8–24V DC",
+        "16–24V AC (30 VA)"
+      ],
+      [
+        "Almacenamiento",
+        "microSD 512 GB en Chime",
+        "8 GB eMMC + HomeBase opcional"
+      ],
+      [
+        "HomeKit (HSV)",
+        "Sí (nativo iCloud+)",
+        "No nativo"
+      ],
+      [
+        "Alexa / Google",
+        "Sí (básico)",
+        "Sí (completo)"
+      ],
+      [
+        "Protección",
+        "IPX3 (bajo techo)",
+        "IP65 (lluvia directa)"
+      ],
+      [
+        "Precio aprox.",
+        "79–119 € / 89–119 $",
+        "149–179 € / 149–179 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Video Doorbell G4",
+      "badge": "Ganador HomeKit",
+      "bestFor": "Usuarios de iPhone, HomePod y Apple TV que buscan HomeKit Secure Video y microSD interior",
+      "powerSpec": "6 pilas AA LR6 o 12–24V AC / 8–24V DC",
+      "connectivitySpec": "WiFi 2.4 GHz vía Chime-Repeater USB-C",
+      "storageSpec": "microSD 512 GB (en chime) + 7 días nube gratis",
+      "priceRange": "79–119 € / 89–119 $",
+      "keySpecs": [
+        "1080p con 162° horizontales",
+        "HomeKit Secure Video nativo",
+        "Reconocimiento facial local",
+        "Chime-Repeater 95 dB incluido"
+      ],
+      "pros": [
+        "Opción HomeKit más asequible y estable de Amazon",
+        "La microSD reside en el salón, protegida ante robos",
+        "Admite alimentación AC (12–24V) o DC (8–24V)"
+      ],
+      "cons": [
+        "IPX3 limitado: exige porche o alero",
+        "Encuadre 16:9 poco útil para paquetes en el suelo",
+        "Las seis pilas AA se agotan rápido con mucho tráfico"
+      ],
+      "analysis": "El Aqara G4 destaca por llevar HomeKit Secure Video a un precio muy contenido. Al trasladar la radio WiFi y la ranura microSD al repetidor USB-C interior, mejora el alcance tras puertas blindadas y resguarda tus clips si arrancan la placa exterior. Su punto flaco es el formato 16:9 de 1080p y una carcasa ancha que conviene resguardar de la lluvia.",
+      "queryES": "Aqara Video Doorbell G4",
+      "queryUS": "Aqara Video Doorbell G4"
+    },
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Ganador Imagen y Paquetes",
+      "bestFor": "Casas y chalets con lluvia directa y entregas frecuentes sin cuotas",
+      "powerSpec": "Batería extraíble USB-C o 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380 opcional",
+      "storageSpec": "8 GB eMMC integrada (ampliable)",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble lente: 2K + 1080p inferior",
+        "Doble foco LED nocturno a color",
+        "Batería de cambio rápido",
+        "Sellado exterior IP65"
+      ],
+      "pros": [
+        "Elimina puntos ciegos bajo el felpudo sin ojo de pez",
+        "Color nocturno nítido hasta unos cinco metros",
+        "Batería recargable y 8 GB locales sin hub obligatorio"
+      ],
+      "cons": [
+        "Sin Apple HomeKit nativo",
+        "Cableado exigente (16–24V AC, 30 VA)",
+        "Sin HomeBase, robar la unidad implica perder clips"
+      ],
+      "analysis": "En calidad óptica e intemperie, el Eufy E340 se sitúa un paso por delante. Su cámara frontal 2K identifica rostros y el segundo objetivo 1080p apunta al suelo para cajas y sobres, mientras sus dos focos LED conservan el color real de noche. Sumar después una HomeBase S380 mueve las grabaciones al interior con disco duro o SSD.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-encuadre-y-vision-nocturna",
+      "heading": "Óptica, paquetería y visión nocturna: el factor diferencial",
+      "paragraphs": [
+        "El salto real entre ambos modelos no se mide solo en píxeles, sino en encuadre. El Aqara G4 utiliza formato panorámico 16:9 con 162° horizontales, cómodo para vigilar jardines anchos o un porche abierto lateralmente, pero incapaz de mostrar una caja o sobre apoyado justo bajo el timbre. El Eufy E340 resuelve ese ángulo muerto con doble sensor independiente: cámara superior 2K para el rostro del visitante y lente inferior 1080p inclinada hacia el felpudo sin deformación ojo de pez.",
+        "De noche también siguen caminos opuestos. Aqara recurre a LED infrarrojos invisibles de 940 nm en blanco y negro —perfectos para rellanos compartidos donde no quieres deslumbrar a los vecinos al pasar—, mientras Eufy añade dos focos blancos regulables que muestran colores reales de ropa y etiquetas de mensajería hasta cinco metros (con opción en la app de volver a infrarrojo clásico si prefieres discreción total). En entradas con cielo brillante detrás del visitante, el procesado HDR de Eufy conserva mejor el detalle facial que la exposición media del G4."
+      ]
+    },
+    {
+      "id": "alimentacion-pilas-bateria-y-cableado",
+      "heading": "Pilas AA frente a batería extraíble y exigencias de transformador",
+      "paragraphs": [
+        "En uso inalámbrico, el Aqara G4 emplea seis pilas AA LR6 que duran entre dos y cuatro meses con actividad media y grabación activa en HomeKit, por lo que compensa invertir en recargables NiMH de baja autodescarga o pasarlo a cableado fijo. El Eufy E340 integra una batería de litio extraíble con carga USB-C mucho más cómoda de mantener, que se retira con un pin en segundos e incluso admite tener un segundo pack cargado para no dejar la puerta sin vigilancia.",
+        "Si vas a aprovechar los dos hilos de un timbre antiguo, Aqara ofrece mayor margen eléctrico al aceptar indistintamente 12–24V AC o 8–24V DC desde la mayoría de transformadores europeos. En cambio, Eufy exige entre 16 y 24V AC con 30 VA recomendados para sostener la carga continua sin drenar la celda en meses fríos o durante rachas de múltiples eventos."
+      ],
+      "callout": {
+        "label": "Revisa tu cuadro eléctrico",
+        "text": "Un transformador clásico de 8V AC (8 VA) se queda corto para el Eufy E340 y provoca reinicios al activar los LED nocturnos. Con Aqara G4 puedes trabajar directamente desde fuentes de 12V AC o DC muy habituales en pisos y viviendas antiguas."
+      }
+    },
+    {
+      "id": "almacenamiento-privacidad-y-costes",
+      "heading": "Almacenamiento local, robo de placa y costes reales a tres años",
+      "paragraphs": [
+        "Ninguno obliga a pagar cuota mensual del fabricante, aunque protegen las grabaciones de modo distinto. En Aqara, la ranura microSD (hasta 512 GB) vive dentro del repetidor enchufado en el interior de la vivienda, a salvo si alguien arranca el botón exterior; suma además 7 días gratis de clips de eventos en la nube de Aqara y compatibilidad con HomeKit Secure Video cifrado en iCloud+ (requiere suscripción desde 0,99 €/mes en 50 GB y un Apple TV o HomePod como central doméstica).",
+        "Eufy guarda por defecto en 8 GB eMMC cifrados dentro de la propia placa exterior: coste cerrado desde el primer día y acceso instantáneo sin pagar nube, aunque expuesto a la pérdida de vídeos si roban la unidad. Para blindar los clips igual que Aqara y sumar reconocimiento facial BionicMind junto a terabytes en disco duro o SSD, conviene emparejar el E340 con una HomeBase S380 opcional (130–170 € adicionales)."
+      ]
+    },
+    {
+      "id": "ecosistemas-y-automatizacion-domotica",
+      "heading": "Apple HomeKit frente a Alexa y Google Home en el día a día",
+      "paragraphs": [
+        "Para usuarios Apple, el Aqara G4 ofrece una experiencia muy redonda en su rango de precio: notificaciones instantáneas en iPhone y Apple Watch, ventana Picture-in-Picture rápida en Apple TV y aviso acústico en cada HomePod de casa. Además, dentro del ecosistema Aqara el reconocimiento facial local puede disparar escenas Zigbee o Matter, como encender la luz del recibidor cuando reconoce a un miembro de la familia o desactivar una alarma.",
+        "El Eufy E340 prescinde de HomeKit nativo y no entra en la app Casa de Apple sin puentes externos como Scrypted. A cambio funciona con soltura en pantallas Amazon Echo Show, Fire TV y Google Nest Hub, con respuestas de audio rápidas y alertas diferenciadas de persona y paquete en la app Eufy Security."
+      ]
+    },
+    {
+      "id": "resistencia-climatica-y-montaje",
+      "heading": "Protección IP, anchura de placa y encaje en marcos estrechos",
+      "paragraphs": [
+        "En fachadas expuestas a tormentas frontales conviene elegir Eufy: su certificación IP65 soporta lluvia directa, frente al IPX3 del Aqara G4 pensado para porches techados o con visera protectora superior. Físicamente, el Aqara es bastante ancho (alrededor de 65 mm) por el compartimento de sus seis pilas, lo que obliga a medir marcos estrechos o usar la cuña de 20° incluida, mientras el E340 encaja mejor en pilastras angostas.",
+        "Ambos equipos operan solo en WiFi de 2,4 GHz, así que conviene comprobar la señal junto a la cerradura con la puerta cerrada antes de taladrar. Ahí Aqara suma ventaja gracias a su repetidor USB-C incluido, que acorta el salto tras puertas blindadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido según tu puerta, clima y ecosistema",
+    "paragraphs": [
+      "Compra el Aqara G4 si tu hogar depende de Apple HomeKit, tienes porche o visera protectora y valoras guardar la microSD dentro de casa por menos dinero, o si cuentas con fuentes de 12V AC/DC y prefieres infrarrojo invisible de 940 nm en rellanos.",
+      "Elige el Eufy E340 si recibes paquetes a diario sin puntos ciegos, tu fachada recibe lluvia directa (IP65) o prefieres olvidar las pilas AA gracias a su batería extraíble de litio y su visión nocturna a color con focos LED."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Aqara G4 graba gratis sin suscripción a iCloud+?",
+      "answer": "Sí. Una tarjeta microSD de hasta 512 GB en el repetidor interior graba localmente sin coste, y la app incluye 7 días de eventos gratis en la nube de Aqara. iCloud+ solo hace falta para HomeKit Secure Video."
+    },
+    {
+      "question": "¿El Eufy E340 necesita HomeBase S380 para funcionar?",
+      "answer": "No. Opera por WiFi de 2,4 GHz y guarda los clips en sus 8 GB eMMC integrados. La HomeBase S380 es opcional para ampliar almacenamiento e interiorizar las grabaciones."
+    },
+    {
+      "question": "¿Cuál resiste mejor la lluvia sin alero?",
+      "answer": "El Eufy E340 gracias a su certificación IP65. El Aqara G4 es IPX3 y requiere cubierta superior o visera profunda."
+    },
+    {
+      "question": "¿Cuál se ve mejor en televisión?",
+      "answer": "Aqara G4 destaca en Apple TV vía HomeKit con apertura local inmediata. Eufy E340 funciona mejor en Fire TV y Chromecast mediante Alexa o Google Home."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

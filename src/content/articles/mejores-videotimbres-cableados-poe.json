@@ -1,0 +1,302 @@
+{
+  "id": 18,
+  "slug": "mejores-videotimbres-cableados-poe",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Mejores Videotimbres Cableados y PoE: Top Amazon",
+  "metaDescription": "Análisis de los mejores timbres inteligentes con alimentación continua 8–24V y Ethernet PoE para conexión estable 24/7 sin recargar baterías.",
+  "primaryKeyword": "mejores videotimbres cableados y poe",
+  "secondaryKeywords": [
+    "mejores videotimbres cableados y poe amazon",
+    "comparativa reolink video doorbell poe d340p",
+    "que videotimbres cableados y poe comprar"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial comparando los mejores equipos reales de Amazon para mejores videotimbres cableados y poe.",
+  "amazonBrandsModels": [
+    "Reolink Video Doorbell PoE D340P",
+    "Ring Wired Video Doorbell Pro",
+    "Ubiquiti UniFi G4 Doorbell Pro",
+    "Google Nest Doorbell Cableado",
+    "TP-Link Tapo D130"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 48V / 8–24V AC",
+    "connectivitySpec": "Ethernet RJ45 / WiFi doble banda",
+    "storageSpec": "24/7 NVR / microSD / Nube",
+    "installSpec": "Cableado existente o Cat6"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1476,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-videotimbres-cableados-poe.webp",
+  "imageAlt": "Videotimbre PoE de acabado metálico cepillado montado sobre fachada de pizarra oscura al anochecer",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si puedes llevar un cable Ethernet hasta la entrada, el Reolink Video Doorbell PoE (D340P) ofrece máxima estabilidad, grabación 24/7 y RTSP/ONVIF sin cuotas. Con solo dos hilos de 8–24V AC destaca el TP-Link Tapo D130 sin suscripción, mientras que Ring Wired Pro y Nest Cableado lideran en Alexa y Google Home.",
+  "comparisonTable": {
+    "caption": "Comparativa de videotimbres cableados (8–24V AC) y PoE en Amazon",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Red",
+      "Resolución",
+      "24/7",
+      "Cuota"
+    ],
+    "rows": [
+      [
+        "Reolink D340P",
+        "PoE 48V",
+        "Ethernet RJ45",
+        "2K+ 5MP · 180°",
+        "Sí (NVR/SD)",
+        "0 €/mes"
+      ],
+      [
+        "TP-Link Tapo D130",
+        "8–24V AC",
+        "WiFi 2.4 GHz",
+        "2K 5MP · 180°",
+        "Sí (SD 512 GB)",
+        "0 €/mes"
+      ],
+      [
+        "Ring Wired Pro",
+        "16–24V AC",
+        "WiFi doble banda",
+        "1536p · 150°×150°",
+        "No (pre-roll)",
+        "Ring Home"
+      ],
+      [
+        "Nest Cableado 2.ª",
+        "16–24V AC",
+        "WiFi doble banda",
+        "960×1280 HDR",
+        "Con Aware+",
+        "Opcional"
+      ],
+      [
+        "UniFi G4 Pro PoE",
+        "PoE 802.3af",
+        "Ethernet RJ45",
+        "Dual 5MP + 8MP*",
+        "Consola UniFi",
+        "0 €/mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Ganador PoE",
+      "bestFor": "Reformas, chalets y oficinas con cable Cat5e/Cat6 hasta la puerta",
+      "powerSpec": "PoE IEEE 802.3af (48V)",
+      "connectivitySpec": "Ethernet RJ45",
+      "storageSpec": "microSD 256 GB + NVR",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "5MP 2K+ HDR (180°)",
+        "RTSP, ONVIF y RTMP nativos",
+        "Pre-roll de 6 segundos",
+        "Chime interior incluido"
+      ],
+      "pros": [
+        "Sin caídas WiFi ni vulnerabilidad a inhibidores",
+        "Integración local con Home Assistant y NVR",
+        "Grabación 24/7 sin suscripción mensual",
+        "Cuña de 15° y chime incluidos"
+      ],
+      "cons": [
+        "No dispara campanillas mecánicas clásicas",
+        "Sin visera profunda para lluvia frontal"
+      ],
+      "analysis": "El Reolink D340P concentra prestaciones de seguridad profesional cerca de cien euros. Alimentación y vídeo viajan por un único cable de red, garantizando respuesta instantánea, pre-roll de seis segundos y control 100 % local en NVR o Home Assistant sin pasar por la nube.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "TP-Link Tapo D130",
+      "badge": "Mejor Cableado Sin Cuota",
+      "bestFor": "Entradas con dos hilos 8–24V AC sin posibilidad de pasar Ethernet",
+      "powerSpec": "Cableado 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "75–99 € / 79–99 $",
+      "keySpecs": [
+        "2K 5MP · 180° diag.",
+        "Visión nocturna color Starlight",
+        "85 × 42,5 × 32,5 mm",
+        "Chime incluido"
+      ],
+      "pros": [
+        "Grabación continua 24/7 en microSD de 512 GB",
+        "Tamaño muy compacto para marcos antiguos",
+        "Detección IA gratuita de personas y paquetes"
+      ],
+      "cons": [
+        "Solo banda WiFi 2.4 GHz",
+        "Integración RTSP menos abierta que Reolink"
+      ],
+      "analysis": "Si solo existen dos hilos de cobre del timbre antiguo, el Tapo D130 aporta 5 MP, ángulo amplio de 180°, color nocturno y grabación continua local por menos de cien euros. Su cuerpo discreto encaja en jambas estrechas donde modelos grandes no caben.",
+      "queryES": "TP-Link Tapo D130",
+      "queryUS": "TP-Link Tapo D130"
+    },
+    {
+      "name": "Ring Wired Video Doorbell Pro",
+      "badge": "Mejor Radar 3D",
+      "bestFor": "Jardines abiertos y hogares centrados en Alexa y Echo Show",
+      "powerSpec": "16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz",
+      "storageSpec": "Nube (Ring Home)",
+      "priceRange": "189–249 € / 199–249 $",
+      "keySpecs": [
+        "1536p cuadrado HDR (150°×150°)",
+        "Radar 3D y Bird's Eye View",
+        "Pre-roll en color"
+      ],
+      "pros": [
+        "El radar 3D descarta tráfico de calle con precisión",
+        "Doble banda WiFi muy estable",
+        "Experiencia sobresaliente con Echo Show"
+      ],
+      "cons": [
+        "No funciona con transformadores de 8V",
+        "Requiere cuota mensual para historial"
+      ],
+      "analysis": "El Ring Wired Pro brilla donde los sensores PIR fallan por coches o sombras: su radar mide distancia real y activa la alerta solo dentro del perímetro trazado. Conviene comprobar antes que tu transformador entregue 16–24V AC y al menos 10–30 VA.",
+      "queryES": "Ring Wired Video Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    },
+    {
+      "name": "Google Nest Doorbell Cableado (2.ª Gen)",
+      "badge": "Mejor HDR",
+      "bestFor": "Entradas con contraluz fuerte que utilizan Nest Hub y Google Home",
+      "powerSpec": "16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz",
+      "storageSpec": "3 h gratis + Nest Aware+",
+      "priceRange": "159–199 € / 149–179 $",
+      "keySpecs": [
+        "Formato vertical 3:4 (145°)",
+        "Procesado HDR superior",
+        "Respaldo interno de 1 h"
+      ],
+      "pros": [
+        "Rostros claros aunque el sol pegue detrás",
+        "Tres horas de eventos recientes sin cuota",
+        "Soporte fluido con pantallas Nest Hub"
+      ],
+      "cons": [
+        "Menor detalle 960×1280 frente a 5 MP",
+        "24/7 reservado a Nest Aware Plus"
+      ],
+      "analysis": "Aunque sus píxeles sean menores que Reolink o Tapo, el procesado HDR de Nest nivela porches oscuros con cielos brillantes mejor que nadie en su gama. Atractivo si ya pagas Nest Aware para varias cámaras de casa.",
+      "queryES": "Google Nest Doorbell Cableado",
+      "queryUS": "Google Nest Doorbell Wired 2nd Gen"
+    },
+    {
+      "name": "Ubiquiti UniFi G4 Doorbell Pro PoE",
+      "badge": "Gama Pro UniFi",
+      "bestFor": "Redes avanzadas UniFi Protect con lector NFC y doble cámara",
+      "powerSpec": "PoE IEEE 802.3af",
+      "connectivitySpec": "Ethernet RJ45",
+      "storageSpec": "Consola UniFi local",
+      "priceRange": "349–449 € / 299–399 $",
+      "keySpecs": [
+        "Doble lente (principal + paquetes)",
+        "Lector NFC y pantalla OLED",
+        "Cuña 20° incluida"
+      ],
+      "pros": [
+        "Cero cuotas con línea temporal ultrarrápida",
+        "Doble óptica más acceso NFC en un equipo",
+        "Construcción robusta de nivel oficina"
+      ],
+      "cons": [
+        "Exige consola UniFi Protect (UDM Pro/UNVR)",
+        "Precio muy superior al Reolink D340P"
+      ],
+      "analysis": "Para entusiastas de redes que ya operan UniFi Protect, el G4 Doorbell Pro PoE entrega doble cámara, pantalla informativa, lector NFC y archivo local en disco duro sin nubes externas. Fuera de ese ecosistema no compensa la inversión.",
+      "queryES": "Ubiquiti UniFi G4 Doorbell Pro PoE",
+      "queryUS": "Ubiquiti G4 Doorbell Pro PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "poe-vs-8-24vac",
+      "heading": "Diferencia real entre PoE Ethernet y cableado 8–24V AC",
+      "paragraphs": [
+        "Un timbre de dos hilos (8–24V AC) evita subir a una escalera para cargar baterías, pero sigue transmitiendo audio y vídeo mediante la red WiFi doméstica: si la puerta tiene muros gruesos o sufre saturación inalámbrica, aparecerán retardos al abrir la imagen. Un videotimbre PoE envía energía regulada de 48V y datos por un único cable Cat5e o Cat6, eliminando cortes, interferencias e inhibidores de radiofrecuencia.",
+        "Al comprar bobina de red para exteriores, elige siempre conductores 100 % cobre (evita cable CCA de aluminio cobreado porque eleva la caída de tensión en PoE) y cubierta negra PE resistente a la radiación ultravioleta y a la humedad."
+      ],
+      "bullets": [
+        "Alcance Ethernet PoE estándar IEEE 802.3af: hasta 100 metros sin repetidor.",
+        "Sección sugerida para tiradas de 16–24V AC: 0,75–1 mm² (18 AWG) para evitar caída de tensión.",
+        "Etiqueta ambos extremos del cable junto al router o rack antes de cerrar los registros."
+      ]
+    },
+    {
+      "id": "transformadores-y-chime",
+      "heading": "Transformadores y campanillas mecánicas previas",
+      "paragraphs": [
+        "Muchos cuadros eléctricos europeos antiguos montan fuentes de 8V AC y 4–8 VA pensadas solo para un zumbador sencillo. Equipos modernos como Ring Wired Pro o Nest Cableado exigen entre 16 y 24V AC con al menos 10 VA (mejor 20–30 VA) para no reiniciarse al transmitir vídeo y encender infrarrojos simultáneamente.",
+        "Por su parte, los modelos PoE como Reolink D340P y Ubiquiti G4 Pro no cierran el circuito eléctrico de una campana mecánica clásica de pared: emiten el aviso mediante su propio chime enchufable o a través de notificaciones y altavoces inteligentes integrados en Home Assistant."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Nunca conectes estos equipos a 120V o 230V de red directa. Verifica siempre con multímetro en escala V~ los bornes del pulsador antiguo antes de desmontar la placa."
+      }
+    },
+    {
+      "id": "grabacion-continua-nvr",
+      "heading": "Grabación 24/7, microSD High Endurance y NVR local",
+      "paragraphs": [
+        "La alimentación continua desbloquea una ventaja difícil de igualar en modelos a batería: grabación ininterrumpida 24/7. Aunque un repartidor no cruce el cono del sensor de movimiento, podrás rebobinar la línea temporal completa y verificar la entrega exacta o cualquier incidencia en la fachada.",
+        "Para almacenar vídeo continuo en la propia ranura del timbre conviene usar tarjetas microSD High Endurance o Max Endurance pensadas para ciclos intensivos de escritura; las tarjetas estándar de teléfono suelen degradarse en menos de un año. Si prefieres respaldo oculto dentro de casa, un grabador NVR o NAS conectado por cable Ethernet al Reolink D340P o a la consola UniFi guarda semanas de historial en disco duro de videovigilancia."
+      ]
+    },
+    {
+      "id": "seguridad-cables-exteriores",
+      "heading": "Protección física y segmentación de red del cableado exterior",
+      "paragraphs": [
+        "Introduce el cable Ethernet directamente desde el interior del muro hasta la trasera del soporte sin tramos vistos ni tubos accesibles desde la acera. Sella el conector RJ45 con el prensaestopas impermeable incluido y aplica silicona neutra únicamente arriba y en los laterales, dejando libre el drenaje inferior para que salga la condensación.",
+        "En switches gestionados, resulta recomendable aislar el puerto PoE exterior en una VLAN dedicada sin acceso directo a ordenadores ni copias personales, y desactivar los puertos sobrantes expuestos fuera de la vivienda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo elegir según tu instalación",
+    "paragraphs": [
+      "En obra nueva o reforma integral, dejar un tubo de 20 mm con cable Cat6 hacia el pilar exterior es la mejora más rentable a largo plazo: te permite montar un Reolink D340P por unos cien euros con integración local completa, o escalar a Ubiquiti UniFi Protect si ya gestionas tu red con esa plataforma y quieres doble lente más lector NFC.",
+      "Cuando la pared ya está terminada y solo existen dos hilos de cobre del timbre antiguo, mide primero el voltaje en alterna. Si tienes entre 8 y 24V AC sin cambiar la fuente, el TP-Link Tapo D130 ahorra obras y cuotas mensuales. Si cuentas con 16–24V AC de potencia suficiente y buscas el entorno más pulido en pantallas inteligentes, elige Ring Wired Pro para Alexa o Google Nest Doorbell Cableado para Google Home."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un switch PoE caro para el Reolink D340P?",
+      "answer": "No. Para alimentar únicamente un timbre o una cámara exterior, un inyector PoE IEEE 802.3af (48V) de 15–25 €/$ colocado junto al router ofrece la misma estabilidad y energía que un switch gestionado."
+    },
+    {
+      "question": "¿Qué ocurre si se va la electricidad en casa?",
+      "answer": "Los equipos PoE y cableados se apagan al instante salvo que respaldes el router y el switch o inyector con un pequeño SAI (UPS) doméstico, que mantiene la vigilancia activa entre 30 y 90 minutos."
+    },
+    {
+      "question": "¿Estos timbres abren cerraduras eléctricas de 12V o cancelas?",
+      "answer": "No directamente, porque no integran relé de contacto seco ni salida de potencia para cerradero. Para accionar puertas desde la misma app necesitas un videoportero con relé (como Ezviz HP7 o equipos SIP)."
+    },
+    {
+      "question": "¿Qué ventaja tiene el Reolink D340P frente al Tapo D130 si ya tengo buen WiFi?",
+      "answer": "El D340P añade enlace cableado inmune a cortes WiFi e inhibidores, además de protocolos abiertos RTSP y ONVIF para integrarse de forma nativa en Home Assistant, Frigate o grabadores NVR de terceros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables"
+  ]
+}

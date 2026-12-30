@@ -1,0 +1,154 @@
+{
+  "id": 218,
+  "slug": "por-que-no-suena-mi-echo-dot-cuando-tocan-el-timbre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Por Qué Alexa No Anuncia las Visitas del Timbre",
+  "metaDescription": "Guía práctica sobre echo dot no avisa timbre ring solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "echo dot no avisa timbre ring solucion",
+  "secondaryKeywords": [
+    "guia echo dot no avisa timbre ring solucion",
+    "echo dot no avisa timbre ring solucion paso a paso",
+    "solucion echo dot no avisa timbre ring solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre echo dot no avisa timbre ring solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "WiFi / Enchufe 230V–120V",
+    "connectivitySpec": "Skill Alexa + WiFi 2.4/5 GHz",
+    "storageSpec": "Sin suscripción necesaria",
+    "installSpec": "Echo Dot / Echo Show + Ring o Tapo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un Echo Dot deja de anunciar que alguien toca el timbre Ring (o Tapo/Eufy), casi siempre se debe a cuatro causas: el interruptor \"Anuncios de pulsación del timbre\" está apagado en la app de Alexa, el altavoz tiene activo el modo No molestar o volumen mínimo, la skill perdió el enlace OAuth tras un cambio de contraseña, o la salida de audio quedó desviada a un altavoz Bluetooth apagado.",
+  "products": [
+    {
+      "name": "Ring Chime (2.ª generación)",
+      "badge": "Respaldo acústico directo",
+      "bestFor": "Hogares con timbres Ring que quieren un sonido interior garantizado aunque falle la skill de Alexa",
+      "powerSpec": "Enchufe AC directo",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "No aplica (campanilla interior)",
+      "priceRange": "30–39 € / 30–35 $",
+      "keySpecs": [
+        "Configuración directa dentro de la propia app de Ring",
+        "Programación independiente de modo No molestar",
+        "Tonos clásicos y estacionales con control de volumen",
+        "Sin depender de rutinas ni skills de terceros"
+      ],
+      "pros": [
+        "Elimina retrasos añadidos por el puente entre nubes de Ring y Alexa",
+        "Permite silenciar el Echo Dot del dormitorio mientras sigue sonando el pasillo"
+      ],
+      "cons": [
+        "Solo es compatible con el ecosistema Ring y ocupa un enchufe libre"
+      ],
+      "analysis": "Depender exclusivamente de altavoces Echo para enterarte de las visitas tiene un punto débil: una actualización nocturna de la skill o un modo No molestar olvidado deja la puerta muda durante días. Un Ring Chime de segunda generación enlaza directamente con los servidores de Ring, suena incluso si Alexa pierde la sesión y te da una campanilla dedicada para el recibidor sin mezclar avisos de música o alarmas.",
+      "queryES": "Ring Chime 2 generacion",
+      "queryUS": "Ring Chime 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-tabla",
+      "heading": "Tabla de diagnóstico rápido: síntomas habituales y solución exacta",
+      "paragraphs": [
+        "Antes de restablecer de fábrica el Echo Dot o reinstalar todo el timbre en la puerta, conviene seguir un descarte ordenado de arriba abajo. El móvil suele recibir la alerta push correctamente, lo que confirma que el timbre funciona y que el corte ocurre entre la nube del fabricante y la configuración interna de Alexa.",
+        "Usa esta tabla para aislar el fallo en menos de tres minutos:"
+      ],
+      "table": {
+        "caption": "Causas más frecuentes por las que Alexa no anuncia el timbre y cómo resolverlas",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "Dónde corregir en la app Alexa",
+          "Tiempo"
+        ],
+        "rows": [
+          [
+            "Suena en el móvil pero ningún Echo avisa",
+            "Toggle de anuncios desactivado o Skill desvinculada",
+            "Dispositivos → Cámaras → Timbre → Ajustes",
+            "1 min"
+          ],
+          [
+            "Avisa en el salón pero no en el Echo Dot del dormitorio",
+            "No molestar activo o altavoz excluido",
+            "Ajustes → Dispositivos de anuncios",
+            "30 s"
+          ],
+          [
+            "Anillo azul parpadea pero no hay sonido",
+            "Volumen 0 o audio desviado por Bluetooth",
+            "Dispositivo Echo → Bluetooth y Volumen",
+            "1 min"
+          ],
+          [
+            "Retraso superior a 8–10 segundos al anunciar",
+            "Saturación WiFi / ahorro de energía o IPv6 roto",
+            "Router + desactivar band steering temporal",
+            "5 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-anuncios-alexa",
+      "heading": "Paso 1: comprobar los interruptores de anuncio y dispositivos destino",
+      "paragraphs": [
+        "El fallo más común aparece tras cambiar el nombre del timbre o añadir un nuevo Echo Dot a la casa. Abre la app de Amazon Alexa, entra en la pestaña Dispositivos, selecciona tu videotimbre (por ejemplo, Puerta Principal) y toca el icono de engranaje en la esquina superior derecha.",
+        "Asegúrate de que \"Anuncios de pulsación del timbre\" esté activado. Justo debajo verás la opción \"Dispositivos de anuncios\": entra y verifica que la casilla de tu Echo Dot específico siga marcada. Si tienes además un Echo Show, recuerda habilitar la vista en directo automática solo en las pantallas principales para no despertar a toda la casa con pulsaciones accidentales por la noche."
+      ]
+    },
+    {
+      "id": "revincular-skill-oauth",
+      "heading": "Paso 2: renovar el enlace de la Skill (token OAuth caducado)",
+      "paragraphs": [
+        "Cuando cambias la contraseña de Ring, TP-Link Tapo o Eufy, o activas la verificación en dos pasos, el permiso interno que permite a Amazon recibir los eventos queda caducado de forma silenciosa. El timbre sigue apareciendo en la lista de Alexa, pero las alertas nunca disparan el altavoz.",
+        "Para repararlo sin perder tus grupos de luces ni rutinas, ve a Más → Skills y juegos → Tus skills, busca la skill oficial de tu marca, pulsa \"Desactivar skill\" y vuelve a activarla iniciando sesión de nuevo con tu correo y código 2FA. Finalmente dile a Alexa \"descubre dispositivos\" y pulsa el botón físico exterior para comprobar el resultado."
+      ]
+    },
+    {
+      "id": "conflictos-audio-y-red",
+      "heading": "Bluetooth fantasma, modo No molestar y rutinas conflictivas",
+      "paragraphs": [
+        "Otros tres culpables pasan desapercibidos fácilmente. El primero es un altavoz Bluetooth externo (una barra de sonido o auriculares guardados en el cajón) emparejado semanas atrás: el Echo Dot envía el anuncio por Bluetooth al aparato mudo y el altavoz integrado no emite nada.",
+        "El segundo es el modo \"No molestar\" programado o activado accidentalmente con la voz; compruébalo en el icono de luna de la configuración del Echo Dot (no basta con revisar el estado general del teléfono). Por último, si creaste una rutina personalizada que dice \"Cuando alguien pulse el timbre → esperar → decir...\", un error de sintaxis o un límite de frecuencia puede pisar el anuncio nativo. Prueba deshabilitando temporalmente cualquier rutina ligada al timbre mientras haces el test."
+      ],
+      "callout": {
+        "label": "Evita silenciar por error",
+        "text": "Si usas música por Spotify o radio en el Echo Dot a volumen alto y después pides bajar el volumen de la música, el mismo deslizador de audio suele dejar los anuncios del timbre casi inaudibles. Separa el volumen de alarmas y avisos o añade un Ring Chime dedicado en el pasillo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué Alexa anuncia el movimiento pero no cuando pulsan el botón?",
+      "answer": "Son dos interruptores separados en la app de Alexa. Verifica que \"Anuncios de pulsación del timbre\" esté activado dentro de los ajustes de la cámara, independientemente de \"Anuncios de movimiento\"."
+    },
+    {
+      "question": "¿Funcionan los anuncios de Ring en un Echo Dot si no pago Ring Home?",
+      "answer": "Sí. Tanto los avisos sonoros en altavoces Echo como la vista en directo bajo demanda en pantallas Echo Show siguen siendo gratuitos sin suscripción mensual; la cuota solo afecta a las grabaciones históricas."
+    },
+    {
+      "question": "¿El retraso de varios segundos al sonar en el Echo Dot se puede eliminar?",
+      "answer": "Puede reducirse acercando el router o usando una red de 2,4 GHz estable en el timbre, aunque siempre existirá un ligero margen (1,5 a 3 segundos) porque la señal viaja por las nubes de ambos fabricantes antes de sonar en el Echo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

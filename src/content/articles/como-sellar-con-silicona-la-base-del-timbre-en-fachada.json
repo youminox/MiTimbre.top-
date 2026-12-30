@@ -1,0 +1,168 @@
+{
+  "id": 235,
+  "slug": "como-sellar-con-silicona-la-base-del-timbre-en-fachada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Cómo Sellar tu Timbre en Fachada sin Humedades",
+  "metaDescription": "Guía práctica sobre sellar timbre fachada silicona exterior: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "sellar timbre fachada silicona exterior",
+  "secondaryKeywords": [
+    "guia sellar timbre fachada silicona exterior",
+    "sellar timbre fachada silicona exterior paso a paso",
+    "solucion sellar timbre fachada silicona exterior"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre sellar timbre fachada silicona exterior, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Protección bornes 8–24V / PoE",
+    "connectivitySpec": "Evita sulfatación RJ45 y WiFi",
+    "storageSpec": "No aplica (sellado exterior)",
+    "installSpec": "Ladrillo, monocapa y piedra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sellar la base de un timbre en fachada sin crear trampas de humedad, utiliza silicona neutra exterior (nunca acética, porque corroe los bornes de cobre y los tornillos) o polímero MS resistente a rayos UV. Aplica un cordón continuo en forma de «U» invertida —sellando arriba y en ambos laterales— y deja siempre libre el borde inferior para que el agua de condensación pueda drenar hacia fuera.",
+  "products": [
+    {
+      "name": "Soudal Fix All Flexi / Polímero MS Neutro Exterior",
+      "badge": "Adhesión multimaterial",
+      "bestFor": "Sellar soportes de timbre sobre ladrillo caravista, piedra, monocapa o aluminio",
+      "powerSpec": "No aplica (sellador elástico)",
+      "connectivitySpec": "Sin corrosión en bornes ni juntas",
+      "storageSpec": "Cartucho estándar 290 ml",
+      "priceRange": "8–14 € / 9–15 $",
+      "keySpecs": [
+        "Base polímero híbrido MS neutro (sin ácido acético)",
+        "Elasticidad permanente ante dilataciones térmicas",
+        "Resistencia UV, lluvia directa y heladas",
+        "Pintable y apto incluso sobre superficies ligeramente húmedas"
+      ],
+      "pros": [
+        "No oxida terminales de cobre ni mancha piedras porosas o mármol",
+        "Soporta muy bien la radiación solar intensa sin cuartearse en un verano",
+        "Se aplica con pistola de silicona convencional y se alisa con agua jabonosa"
+      ],
+      "cons": [
+        "Adherencia alta: cuesta más retirarlo que una silicona blanda si cambias el soporte",
+        "El cartucho abierto se seca en pocas semanas si no sellas la cánula"
+      ],
+      "analysis": "Un sellador híbrido MS neutro supera a la silicona doméstica de baño en prácticamente cualquier fachada exterior: no amarillea bajo el sol de verano, no libera vapores corrosivos sobre los conectores RJ45 o de 24V del timbre y mantiene la elasticidad cuando la pared dilata entre enero y agosto.",
+      "queryES": "polimero MS neutro sellador exterior silicona",
+      "queryUS": "neutral cure exterior silicone sealant MS polymer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "silicona-neutra-vs-acetica-vs-ms",
+      "heading": "Por qué la silicona acética de baño arruina los contactos del timbre",
+      "paragraphs": [
+        "El fallo más caro al impermeabilizar un videotimbre consiste en aprovechar un tubo de silicona acética que sobró del lavabo. Ese sellador libera ácido acético mientras cura (de ahí su fuerte olor a vinagre). Dentro de la cámara trasera semi-estanca de un timbre, esos vapores atacan en cuestión de meses los tornillos de latón, los contactos de la batería y las pistas de cobre del conector RJ45.",
+        "Tampoco conviene emplear masillas acrílicas pintables de interior, ya que se agrietan con la lluvia y el hielo tras una sola temporada. Para fachadas exteriores, las dos opciones seguras son la silicona neutra de curado oxima/alcoxi o los selladores de polímero MS neutro."
+      ],
+      "table": {
+        "caption": "Qué sellador usar y cuál evitar según el material de tu fachada",
+        "headers": [
+          "Tipo de sellador",
+          "Olor / Química",
+          "¿Seguro para electrónica?",
+          "Aguante UV y lluvia",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "Polímero MS neutro",
+            "Sin olor / Híbrido",
+            "Sí (cero corrosión)",
+            "Excelente (10+ años)",
+            "Monocapa, ladrillo, piedra, aluminio"
+          ],
+          [
+            "Silicona neutra exterior",
+            "Olor suave / Neutra",
+            "Sí",
+            "Muy bueno",
+            "Juntas perimetrales, PVC y vidrio"
+          ],
+          [
+            "Silicona acética (baño)",
+            "Olor fuerte a vinagre",
+            "No (corroe cobre)",
+            "Bueno pero mancha piedra",
+            "No usar en timbres ni videoporteros"
+          ],
+          [
+            "Masilla acrílica interior",
+            "Base agua",
+            "Sí",
+            "Malo (se disuelve/agrieta)",
+            "Solo pasillos interiores secos"
+          ],
+          [
+            "Junta de espuma EPDM",
+            "Caucho cerrado",
+            "Sí (ideal desmontable)",
+            "Muy bueno",
+            "Base trasera antes del cordón final"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-de-la-u-invertida",
+      "heading": "La regla de la «U» invertida: nunca selles los cuatro lados",
+      "paragraphs": [
+        "Cuando sellas todo el perímetro inferior del soporte pensando que así no entrará ni una gota, creas una presa perfecta. La humedad ambiente y las diferencias térmicas entre el día y la noche condensan agua dentro de la caja trasera o bajan por el conducto del cable. Si el borde inferior está bloqueado con silicona, el agua se acumula justo a la altura de los bornes eléctricos o de la batería.",
+        "La técnica correcta utilizada por instaladores eléctricos es el cordón en «U» invertida: sella generosamente el borde superior (donde incide la lluvia vertical) y baja por ambos laterales, pero deja entre 1 y 2 centímetros centrales completamente abiertos abajo para que actúen como drenaje natural."
+      ],
+      "callout": {
+        "label": "Bucle de goteo obligatorio en cables",
+        "text": "Antes de que el cable entre en la fachada o en la placa, dale una pequeña curva hacia abajo en forma de sifón o bucle de goteo. Así el agua que resbala por el forro del cable cae al suelo en lugar de colarse por el taladro."
+      }
+    },
+    {
+      "id": "paso-a-paso-sellado-fachada",
+      "heading": "Preparación y aplicación limpia paso a paso sobre ladrillo o estuco",
+      "paragraphs": [
+        "Desmonta el soporte o visera y retira el polvo suelto de la broca con un cepillo seco o aire comprimido; la silicona no agarra sobre arena ni restos de cal. Si la pared es de ladrillo caravista muy irregular o piedra rústica, primero sella el propio agujero del cable por detrás con un poco de masilla butílica o sellador neutro para frenar corrientes de aire húmedo desde el interior del muro.",
+        "Coloca cinta de carrocero paralela a 3 o 4 milímetros del contorno de la base para no manchar la fachada rugosa. Corta la boquilla en ángulo de 45°, aplica un cordón uniforme de 4–5 mm en el borde superior y laterales, alísalo con el dedo humedecido en agua con una gota de lavavajillas y retira la cinta antes de que pasen diez minutos para que no forme rebabas al secar."
+      ]
+    },
+    {
+      "id": "cuidado-con-tornillo-desmontaje-y-microfono",
+      "heading": "Qué zonas del timbre jamás debes cubrir con sellador",
+      "paragraphs": [
+        "Nunca pegues directamente el cuerpo principal del videotimbre a la pared si lleva batería recargable o ranura microSD trasera: el sellador debe rodear únicamente la placa base fija o la caja estanca, dejando el equipo libre para poder extraerlo con la llave de seguridad. Tampoco cubras los pequeños orificios del altavoz inferior, el drenaje de la carcasa IP65 ni el agujero del micrófono.",
+        "En timbres de batería recuerda además que la junta de goma trasera debe asentar plana: si el cableado sobrante forma un bulto detrás y dobla la placa plástica, aparecerá una rendija por la que acabará colándose la lluvia racheada aunque pongas mucha silicona alrededor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la silicona transparente de acuarios o baños para sellar mi timbre?",
+      "answer": "No conviene si es acética (olor a vinagre), ya que los vapores que libera durante el curado oxidan los contactos eléctricos de cobre y tornillos. Compra siempre silicona neutra de exterior o polímero MS neutro."
+    },
+    {
+      "question": "¿Qué hago si la fachada es de monocapa o piedra con huecos grandes?",
+      "answer": "En superficies rugosas no intentes rellenar un hueco de 1 cm solo con silicona; instala una junta de goma EPDM o espuma de célula cerrada tras el soporte, rellena el paso del cable por dentro y remata el contorno superior y lateral con polímero MS neutro."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar antes de que pueda mojarse el cordón recién puesto?",
+      "answer": "La mayoría de siliconas neutras y polímeros MS forman piel en 15 a 30 minutos y resisten llovizna ligera en pocas horas, aunque el curado completo en cordones de 4–5 mm tarda alrededor de 24 horas a temperatura templada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

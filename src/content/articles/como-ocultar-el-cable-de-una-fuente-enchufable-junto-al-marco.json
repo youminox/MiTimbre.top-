@@ -1,0 +1,164 @@
+{
+  "id": 279,
+  "slug": "como-ocultar-el-cable-de-una-fuente-enchufable-junto-al-marco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Cómo Ocultar el Cable de un Adaptador 24V",
+  "metaDescription": "Guía práctica sobre ocultar cable adaptador enchufe timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "ocultar cable adaptador enchufe timbre",
+  "secondaryKeywords": [
+    "guia ocultar cable adaptador enchufe timbre",
+    "ocultar cable adaptador enchufe timbre paso a paso",
+    "solucion ocultar cable adaptador enchufe timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre ocultar cable adaptador enchufe timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "18–24V AC o 24V DC (baja tensión)",
+    "connectivitySpec": "Cable bipolar 0,5–0,75 mm²",
+    "storageSpec": "No aplica (canalización limpia)",
+    "installSpec": "Marco interior y pasamuros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ocultar el cable de una fuente enchufable de 24V junto al marco de la puerta de forma segura y estética, llévalo por dentro de una mini-canaleta adhesiva de PVC pintable (10×10 mm) o tras el tapajuntas de madera, realiza un taladro pasamuros de 6 a 8 mm inclinado ligeramente hacia fuera como antigoteo y evita siempre grapas metálicas, zonas de bisagra o paralelismos con cables eléctricos de 230V/120V.",
+  "products": [
+    {
+      "name": "Voyaux Fuente Enchufable 24V AC",
+      "badge": "Adaptador Cable Largo",
+      "bestFor": "Alimentar timbres cableados (Eufy, Reolink, Ring, Nest) sin abrir el cuadro eléctrico",
+      "powerSpec": "230V AC → 24V AC / 500 mA (12 VA)",
+      "connectivitySpec": "Cable bipolar fino para baja tensión",
+      "storageSpec": "No aplica (alimentación continua)",
+      "priceRange": "22–32 € / 19–29 $",
+      "keySpecs": [
+        "Salida alterna 24V AC segura para la mayoría de videotimbres",
+        "Cable de longitud generosa para llegar al enchufe del recibidor",
+        "Terminales listos para conectar en bornes traseros"
+      ],
+      "pros": [
+        "Evita instalar transformador en carril DIN cuando existe un enchufe cercano",
+        "Sección fina fácil de alojar en canaletas de 10×10 mm"
+      ],
+      "cons": [
+        "Alcanza 12 VA: comprueba requisitos si tu timbre exige 30 VA exactos"
+      ],
+      "analysis": "Un transformador enchufable con cable largo resulta la vía más limpia para viviendas sin preinstalación de timbre en la puerta. Planificar el recorrido con canaleta adhesiva o tras la jamba evita que el cordón blanco quede colgando a la vista junto al recibidor.",
+      "queryES": "Voyaux transformador 24V AC timbre inteligente",
+      "queryUS": "24V AC plug in doorbell transformer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodos-para-ocultar-cable-24v",
+      "heading": "Cinco formas limpias de esconder el cable desde el enchufe hasta el timbre",
+      "paragraphs": [
+        "El tipo de pared, si la vivienda es propia o alquilada y el color del marco deciden la solución adecuada. Antes de comprar nada, mide el recorrido exacto y deja un margen de 30 cm para curvas suaves en las esquinas sin tensar el cable:"
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas para ocultar cables de baja tensión junto a la entrada",
+        "headers": [
+          "Método",
+          "Estética final",
+          "¿Apto para alquiler?",
+          "Superficie ideal",
+          "Precaución principal"
+        ],
+        "rows": [
+          [
+            "Mini-canaleta adhesiva PVC 10×10 mm",
+            "Alta (pintable)",
+            "Sí (con cinta removible)",
+            "Pared lisa o rodapié recto",
+            "Limpiar grasa/polvo con alcohol antes de pegar"
+          ],
+          [
+            "Ocultación bajo tapajuntas / jamba",
+            "Invisible",
+            "No (requiere desmontar)",
+            "Puertas con moldura de madera",
+            "No aplastar el cable con clavos de acabado"
+          ],
+          [
+            "Taladro diagonal interior→exterior (6–8 mm)",
+            "Muy alta",
+            "Solo con permiso",
+            "Madera o tabique de ladrillo",
+            "Inclinar 5–10° hacia fuera y sellar ambos lados"
+          ],
+          [
+            "Grapas plásticas con clavo fino",
+            "Media",
+            "No (deja agujeros)",
+            "Esquinas discretas de yeso o madera",
+            "Usar siempre cuerpo plástico aislado, nunca metal"
+          ],
+          [
+            "Clips transparentes removibles",
+            "Media",
+            "Sí (reversible 100%)",
+            "Marcos lacados o aluminio",
+            "Evitar zonas donde roce la ropa o el abrigo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-el-pasamuros-correcto",
+      "heading": "El paso del interior al exterior sin meter agua ni corrientes de aire",
+      "paragraphs": [
+        "El punto crítico no es la pared del recibidor, sino cómo cruza el cable hacia el timbre exterior. Nunca pases el hilo por la goma de estanqueidad o entre la hoja de la puerta y el marco: al cabo de unos meses el cierre diario pellizcará el aislamiento, provocará un cortocircuito en la salida de 24V y podría quemar el fusible térmico interno del adaptador.",
+        "La vía profesional consiste en taladrar una broca fina de 6 a 8 mm directamente desde el lugar donde apoyará la base trasera del timbre hasta el interior, justo detrás de la jamba o a ras del rodapié. Si el muro da al exterior, perfora siempre ligeramente inclinado hacia abajo saliendo a la calle: así cualquier gota que resbale por la pared jamás entrará por gravedad hacia el recibidor. Rellena el hueco interior con masilla pintable y el exterior con silicona neutra."
+      ]
+    },
+    {
+      "id": "canaleta-rodapie-y-esquinas",
+      "heading": "Trucos de acabado invisible con mini-canaleta y pintura",
+      "paragraphs": [
+        "Si vas a recorrer un tramo vertical desde un enchufe bajo hasta la altura del timbre (120–140 cm), elige una mini-canaleta de PVC media caña o cuadrada de 10×10 mm en lugar de dejar el hilo suelto pegado con silicona caliente. La tapa a presión mantiene el cable completamente recto, protege contra tirones accidentales de niños o mascotas y admite una mano fina de la misma pintura plástica de la pared o del esmalte del marco.",
+        "Para las esquinas de 90°, corta los extremos con un ingletado limpio a 45° o usa codos y ángulos prefabricados de la misma serie. Y si el cable sobrante de tu adaptador de 24V resulta demasiado largo, nunca lo cortes ni empalmes sin comprobar la polaridad en fuentes DC o sin aislar cada hilo con tubo termorretráctil; lo más sencillo y seguro es recoger el excedente enrollado de forma holgada (sin apretarlo en nudo duro) dentro de una pequeña caja de superficie discreta junto al enchufe."
+      ],
+      "callout": {
+        "label": "Distancia a la red de 230V / 120V",
+        "text": "Evita meter el cable de baja tensión del timbre en la misma canaleta o tubo corrugado que cables de corriente doméstica. Además de incumplir las normas de separación eléctrica en muchos países, la alterna de 230V/120V puede inducir zumbidos en el audio o interferencias en la fuente."
+      }
+    },
+    {
+      "id": "seccion-y-caida-de-tension",
+      "heading": "Si necesitas alargar el cable: sección mínima para evitar reinicios",
+      "paragraphs": [
+        "Cuando el enchufe más cercano está a más de seis u ocho metros de la puerta, el cable fino de serie puede no bastar. Al extender tramos largos en 18–24V con consumos de 0,5 a 0,8 A, una sección demasiado delgada (0,25 mm² / 24 AWG) provoca caídas de tensión que hacen que el timbre se reinicie cada vez que enciende el LED infrarrojo o suena la llamada.",
+        "Utiliza cable bipolar de cobre multifilar de al menos 0,50 mm² (20 AWG) hasta 10 metros, o de 0,75 mm² (18 AWG) si superas esa longitud. Antes de cerrar la canaleta definitivamente, conecta el timbre, enciende la vista en directo nocturna y prueba a pulsar el botón para comprobar que la tensión se mantiene estable bajo carga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pegar el cable directamente con cinta adhesiva blanca o pistola de silicona?",
+      "answer": "No es recomendable. La cinta blanca acaba amarilleando y despegándose en verano, y la silicona caliente directa sobre yeso arranca la pintura al retirarla. Una mini-canaleta con adhesivo de espuma o clips removibles específicos ofrece un resultado mucho más duradero."
+    },
+    {
+      "question": "¿Se puede pasar el cable plano por debajo del burlete de la puerta?",
+      "answer": "Solo como solución provisional muy corta. Las puertas de entrada pesadas cizallan rápidamente el aislamiento al golpear contra el marco; a medio plazo es preferible hacer un pequeño orificio de 6 mm en el lateral de la jamba o la pared."
+    },
+    {
+      "question": "¿Cuánto consume y se calienta una fuente de 24V detrás de un mueble?",
+      "answer": "Suelen consumir entre 2 y 8 W reales y apenas se templan al tacto. Aun así, deja unos centímetros libres alrededor del transformador enchufado para favorecer la ventilación y nunca lo tapes con mantas, cortinas o cajas de cartón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

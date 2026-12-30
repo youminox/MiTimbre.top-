@@ -1,0 +1,227 @@
+{
+  "id": 160,
+  "slug": "ubiquiti-unifi-g4-doorbell-pro-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Ubiquiti UniFi G4 Doorbell Pro: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Ubiquiti UniFi G4 Doorbell Pro en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "ubiquiti unifi g4 doorbell pro analisis",
+  "secondaryKeywords": [
+    "ubiquiti unifi g4 doorbell pro opiniones",
+    "ubiquiti unifi g4 doorbell pro precio amazon",
+    "ubiquiti unifi g4 doorbell pro especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ubiquiti UniFi G4 Doorbell Pro) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi G4 Doorbell Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "16–24V AC o PoE (PoE Kit)",
+    "connectivitySpec": "WiFi ac / Gigabit Ethernet PoE",
+    "storageSpec": "Local en consola UniFi Protect",
+    "installSpec": "Requiere consola UDM / UNVR / CKG2+"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1407,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ubiquiti UniFi G4 Doorbell Pro es el videotimbre de gama entusiasta y corporativa para viviendas que ya operan bajo el ecosistema UniFi Protect. Sobresale por su doble cámara (frontal 4:3 + lente inferior exclusiva para paquetes), pantalla LCD personalizable, luz LED de cortesía, lector NFC/huella y grabación 100% local sin cuotas. A cambio, cuesta el triple que el Reolink PoE D340P y exige una consola UniFi propia para funcionar.",
+  "comparisonTable": {
+    "caption": "Ubiquiti UniFi G4 Doorbell Pro frente a tres alternativas cableadas destacadas",
+    "headers": [
+      "Modelo",
+      "Óptica / Resolución",
+      "Alimentación",
+      "Almacenamiento",
+      "RTSP / Abierto",
+      "Cuota mensual"
+    ],
+    "rows": [
+      [
+        "UniFi G4 Doorbell Pro",
+        "5MP + 8MP paquetes (1600×1200)",
+        "16–24V AC o PoE Kit",
+        "Consola UniFi Protect",
+        "Restringido (Protect)",
+        "No (0 €/mes)"
+      ],
+      [
+        "Reolink PoE (D340P)",
+        "5MP 2K+ (2560×1920)",
+        "PoE 802.3af",
+        "microSD 256 GB + NVR",
+        "Sí (RTSP/ONVIF nativo)",
+        "No (0 €/mes)"
+      ],
+      [
+        "Ring Wired Pro",
+        "1536p + radar 3D",
+        "16–24V AC",
+        "Nube Amazon",
+        "No",
+        "Sí (Ring Home)"
+      ],
+      [
+        "Eufy E340 Dual Cam",
+        "2K + 1080p suelo",
+        "Batería / 16–24V AC",
+        "8 GB + HomeBase",
+        "No",
+        "No (0 €/mes)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti UniFi G4 Doorbell Pro (y PoE Kit)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Usuarios de redes UniFi, arquitectos, estudios y chalets que exigen diseño premium, doble cámara y cero suscripción",
+      "powerSpec": "16–24V AC (máx. 1,25A) o PoE en versión Kit / adaptador USB-C",
+      "connectivitySpec": "WiFi 802.11ac doble banda (o RJ45 GbE en PoE Kit)",
+      "storageSpec": "Local en HDD/SSD de consola UniFi Protect",
+      "priceRange": "299–389 € / 299–379 $",
+      "keySpecs": [
+        "Sensor principal 5MP (salida 1600×1200 4:3 a 30 fps) + lente paquetes 8MP",
+        "Pantalla LCD a color programable (mensajes, GIFs y estado)",
+        "Visión nocturna IR de 6 m + luz LED de bienvenida",
+        "Chasis policarbonato y aleación de aluminio, IPX4",
+        "Soporte NFC y lector de huella gestionados en UniFi Protect"
+      ],
+      "pros": [
+        "Ecosistema UniFi Protect rapidísimo con línea de tiempo local sin retardos ni cuotas",
+        "Segunda cámara apuntando al suelo con luz auxiliar para paquetería",
+        "Versión PoE Kit con enlace Ethernet cableado e inclusión de PoE Chime",
+        "Acabado industrial sólido y cuña de 20° de aluminio/policarbonato incluida"
+      ],
+      "cons": [
+        "No funciona de forma autónoma: requiere obligatoriamente CloudKey+, UDM Pro/SE o UNVR",
+        "Resolución de salida 1600×1200 inferior a sensores 2K+ como Reolink D340P",
+        "Certificación IPX4 básica y temperatura operativa limitada (-10 °C a 40 °C)"
+      ],
+      "analysis": "Ubiquiti diseñó el G4 Doorbell Pro pensando en el propietario que ya tiene un rack UniFi en casa o en la oficina y se niega a entregar los vídeos de su entrada a servidores de terceros. La experiencia de uso diaria roza la perfección: la app UniFi Protect carga el historial 24/7 casi al instante, la lente inferior dedicada a paquetes ilumina cajas de noche y la pantallita LCD muestra recados personalizados para mensajeros. Dicho esto, su precio obliga a ser crítico: si solo buscas un timbre PoE fiable sin poseer ya un router o grabador UniFi, el coste total con consola supera los 600–700 euros.",
+      "queryES": "Ubiquiti UniFi G4 Doorbell Pro",
+      "queryUS": "Ubiquiti UniFi G4 Doorbell Pro PoE Kit"
+    },
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Alternativa PoE Más Rentable",
+      "bestFor": "Quienes quieren PoE estable, más píxeles y compatibilidad Home Assistant por una fracción del precio",
+      "powerSpec": "PoE IEEE 802.3af",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps",
+      "storageSpec": "microSD 256 GB + NVR/RTSP",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Vídeo 2K+ 5MP (2560×1920) con HDR",
+        "Soporte abierto RTSP, ONVIF y Frigate",
+        "Chime interior incluido en la caja"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que Ubiquiti y no exige consola propietaria",
+        "Mayor resolución real en la cámara principal"
+      ],
+      "cons": [
+        "Sin segunda lente para paquetes ni pantalla LCD ni lector NFC"
+      ],
+      "analysis": "Para el 85% de viviendas que no disponen de infraestructura UniFi previa, el Reolink D340P entrega mayor resolución bruta, integración nativa en Home Assistant y grabación en tarjeta microSD por cien euros.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "Ring Wired Doorbell Pro",
+      "badge": "Alternativa Ecosistema Alexa",
+      "bestFor": "Casas sin rack UniFi centradas en Alexa y detección de radar 3D",
+      "powerSpec": "Cableado 16–24V AC",
+      "connectivitySpec": "WiFi doble banda",
+      "storageSpec": "Nube (requiere suscripción)",
+      "priceRange": "199–249 € / 229–249 $",
+      "keySpecs": [
+        "Radar 3D con vista aérea Bird's Eye",
+        "Audio bidireccional muy claro",
+        "Integración inmediata con Echo Show"
+      ],
+      "pros": [
+        "Configuración inmediata sin servidores ni cable de red",
+        "Precisión excelente en jardines abiertos"
+      ],
+      "cons": [
+        "Exige suscripción Ring Home de por vida para ver grabaciones"
+      ],
+      "analysis": "Si comparas coste a largo plazo frente al G4 Doorbell Pro, Ring parte más barato pero empata en gasto en cuatro años debido a la cuota mensual en la nube.",
+      "queryES": "Ring Wired Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-version-wifi-vs-poe-kit",
+      "heading": "Versión WiFi AC frente a G4 Doorbell Pro PoE Kit: cuál comprar",
+      "paragraphs": [
+        "Existen dos variantes en catálogo que conviene no confundir. La edición estándar (160,6 × 51,7 × 28,7 mm, 253 g) se alimenta con transformador cableado de 16–24V AC y se conecta por WiFi 802.11ac, aunque permite añadir un adaptador USB-C a PoE vendido aparte si decides pasar cable más adelante.",
+        "El G4 Doorbell Pro PoE Kit es más grueso (35,1 mm) porque incorpora el puerto Ethernet RJ45 Gigabit directamente en su espalda trasera, prescinde del WiFi en la unidad exterior e incluye en el paquete un PoE Chime enchufable a red. Para instalaciones nuevas o reformas, el PoE Kit elimina cualquier caída de cobertura y ahorra comprar transformadores de carril DIN."
+      ]
+    },
+    {
+      "id": "doble-camara-y-pantalla-lcd",
+      "heading": "Doble óptica (5 MP + 8 MP), resolución efectiva y pantalla frontal",
+      "paragraphs": [
+        "Aunque la ficha oficial enumera un sensor CMOS principal de 5 MP y un sensor secundario de 8 MP para paquetes, la compresión H.264 de salida entrega 1600 × 1200 píxeles (4:3) hasta 30 fps en la cámara principal (138° horizontal × 114° vertical con corrección de distorsión LDC activada, o hasta 160° sin LDC) y un ángulo enfocado hacia el suelo de 97,5° × 79,4° en la lente inferior.",
+        "En la práctica la imagen 4:3 de rostros a metro y medio luce muy equilibrada gracias al buen control del contraste y a una luz LED blanca inferior que ilumina paquetes sin encandilar al visitante. La pantalla LCD a color integrada permite mostrar textos de bienvenida («Dejar paquetes junto a la maceta»), animaciones cortas o iconos de estado que indican si has descolgado o estás en camino."
+      ]
+    },
+    {
+      "id": "nfc-huella-y-consola-obligatoria",
+      "heading": "La barrera real: consola UniFi Protect obligatoria y extras NFC",
+      "paragraphs": [
+        "Ninguna reseña honesta puede pasar por alto el requisito base: el G4 Doorbell Pro no trae ranura microSD ni funciona con una simple app gratuita en el móvil. Necesitas una consola de Ubiquiti que ejecute UniFi Protect, como Cloud Gateway Max, Dream Machine Pro/SE, CloudKey+ o un grabador UNVR.",
+        "Una vez integrado en ese ecosistema, las ventajas brillan. El firmware habilita el lector NFC y el lector de huella biométrica integrados en el frontal para disparar webhooks hacia Home Assistant o relés de apertura inteligentes externos, convirtiendo el timbre en un discreto punto de control de acceso sin instalar un teclado aparte."
+      ],
+      "callout": {
+        "label": "No abre un cerradero eléctrico por sí solo",
+        "text": "Al igual que el Reolink D340P, el G4 Doorbell Pro no incorpora bornero de relé seco integrado para energizar directamente un abrepuertas de 12V. Para abrir cerraduras físicas desde el móvil o NFC deberás enlazarlo con un actuador externo (por ejemplo mediante webhook o UniFi Access)."
+      }
+    },
+    {
+      "id": "proteccion-climatica-y-montaje",
+      "heading": "Protección IPX4 y cuidados en fachadas sin porche",
+      "paragraphs": [
+        "El chasis combina policarbonato con aleación de aluminio, pero su certificación oficial se queda en IPX4 (salpicaduras de lluvia ligera) y un margen térmico oficial de -10 °C a 40 °C. En climas con heladas severas o fachadas expuestas al sol de tarde en el sur de España, instalarlo bajo alero o añadir una visera protectora evita tanto condensación en la pantalla LCD como reinicios térmicos.",
+        "Si optas por la versión WiFi con transformador clásico de 16–24V AC, verifica que la fuente entregue al menos 20–30 VA reales para que el timbre no se apague al activar el percutor del chime mecánico o la luz de cortesía por la noche."
+      ]
+    },
+    {
+      "id": "veredicto-ubiquiti-g4-pro",
+      "heading": "¿Compensa la inversión en el UniFi G4 Doorbell Pro?",
+      "paragraphs": [
+        "Si ya gestionas tu red doméstica o empresarial con switches PoE UniFi y cámaras G4/G5/AI bajo UniFi Protect, este timbre cierra el círculo con una fluidez de software, privacidad local y acabado industrial inigualables en el catálogo de Amazon.",
+        "Por el contrario, si partes desde cero y tu única necesidad es ver quién llama sin cuotas mensuales, pagar más de trescientos euros por el timbre más el coste de la consola resulta desproporcionado frente a un Reolink PoE D340P o un videoportero IP dedicado con pantalla interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el UniFi G4 Doorbell Pro sin consola UniFi conectándolo directo al router?",
+      "answer": "No. Sin un dispositivo que ejecute UniFi Protect (como UDM Pro, UDM SE, CloudKey+ o UNVR) el timbre no se puede adoptar, configurar ni visualizar."
+    },
+    {
+      "question": "¿Incluye integración nativa con Home Assistant o Apple HomeKit?",
+      "answer": "No soporta Apple HomeKit de serie, pero sí se integra muy bien en Home Assistant a través de la integración oficial UniFi Protect (detección de botón, cámaras, texto en pantalla LCD e incluso eventos NFC/huella) y mediante Scrypted para enviarlo a HomeKit Secure Video."
+    },
+    {
+      "question": "¿El kit PoE incluye también el adaptador de corriente o necesito un switch PoE?",
+      "answer": "El PoE Kit funciona alimentándose desde cualquier puerto de switch PoE compatible con IEEE 802.3af/at o desde un inyector PoE de 48V adquirido aparte; el cable Ethernet y el inyector no suelen venir incluidos en la caja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

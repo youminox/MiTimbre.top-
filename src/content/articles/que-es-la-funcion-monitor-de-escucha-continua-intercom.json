@@ -1,0 +1,159 @@
+{
+  "id": 104,
+  "slug": "que-es-la-funcion-monitor-de-escucha-continua-intercom",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Función Monitor y Llamada Grupal en Intercom",
+  "metaDescription": "Guía práctica sobre funcion monitor intercomunicador: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "funcion monitor intercomunicador",
+  "secondaryKeywords": [
+    "guia funcion monitor intercomunicador",
+    "funcion monitor intercomunicador paso a paso",
+    "solucion funcion monitor intercomunicador"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre funcion monitor intercomunicador, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Estaciones AC / batería / PoE",
+    "connectivitySpec": "RF largo alcance / DECT / IP",
+    "storageSpec": "Sin grabación (audio en vivo)",
+    "installSpec": "Hogar, cuidado de mayores y oficina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 938,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función Monitor (escucha continua) en un intercomunicador fija abierto el micrófono de una estación remota para oír de forma ininterrumpida lo que ocurre en otra habitación sin tener que pulsar ningún botón, igual que un vigilabebés de largo alcance. La llamada grupal (Group Call o Broadcast), en cambio, abre de golpe el altavoz de todas las estaciones vinculadas al mismo canal para emitir un aviso simultáneo en toda la casa u oficina.",
+  "products": [
+    {
+      "name": "Hosmart HY-810 UltraSpeak Pro Intercomunicador",
+      "badge": "Monitor + Group Call",
+      "bestFor": "Casas grandes, residencias con personas mayores y pequeños talleres que requieren escucha continua y llamada grupal sin WiFi",
+      "powerSpec": "Adaptadores 5V USB / opción batería portátil",
+      "connectivitySpec": "RF privada multicanal (hasta 10 canales)",
+      "storageSpec": "Solo audio en directo (sin nube)",
+      "priceRange": "129–179 € / 119–169 $ (pack)",
+      "keySpecs": [
+        "Modo Monitor de escucha continua dedicada",
+        "Función Group Call para avisar a todas las estancias",
+        "Operación full-duplex real sin pulsar PTT"
+      ],
+      "pros": [
+        "Cero dependencia de router ni internet: funciona en naves o sótanos sin WiFi",
+        "Permite alternar entre privacidad mutua y supervisión de un dormitorio"
+      ],
+      "cons": [
+        "Requiere tomas de corriente cercanas o powerbank USB para cada estación"
+      ],
+      "analysis": "El Hosmart HY-810 combina comunicación full-duplex tipo teléfono con los modos clásicos Monitor y Group Call, lo que lo hace muy polivalente tanto para avisar a toda la oficina a la hora de cerrar como para escuchar a un familiar dependiente desde el salón.",
+      "queryES": "Hosmart HY-810 intercomunicador inalambrico",
+      "queryUS": "Hosmart HY-810 UltraSpeak Pro intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-monitor-group-call-vox",
+      "heading": "Diferencia exacta entre Monitor, Group Call, VOX y PTT",
+      "paragraphs": [
+        "Los fabricantes de intercomunicadores inalámbricos suelen mezclar cuatro siglas parecidas en el frontal de las estaciones. Comprender qué hace cada una evita sustos de privacidad en oficinas compartidas o baterías agotadas en una sola tarde:"
+      ],
+      "table": {
+        "caption": "Comparativa de modos de audio en intercomunicadores domésticos y profesionales",
+        "headers": [
+          "Modo",
+          "Micrófono emisor",
+          "Alcance de receptores",
+          "Uso típico recomendado"
+        ],
+        "rows": [
+          [
+            "Monitor (escucha continua)",
+            "Abierto permanentemente",
+            "1 estación receptora (o varias en escucha)",
+            "Cuidado de personas mayores, bebés o control de sala"
+          ],
+          [
+            "Group Call / Broadcast",
+            "Abierto mientras se emite",
+            "Todas las estaciones del grupo",
+            "Avisos de comida en casa, cierre de tienda o emergencia"
+          ],
+          [
+            "VOX (activación por voz)",
+            "Se abre solo al superar umbral dB",
+            "Estación seleccionada",
+            "Manos libres en taller o cocina con silencio relativo"
+          ],
+          [
+            "PTT (Push-to-Talk)",
+            "Solo al mantener pulsado",
+            "Canal individual o grupo",
+            "Máxima privacidad y menor consumo de energía"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-funciona-en-practica-monitor",
+      "heading": "Cómo opera la escucha continua y qué ocurre con el canal de radio",
+      "paragraphs": [
+        "Al activar la tecla Monitor en una estación A, su circuito de transmisión mantiene la portadora abierta hacia el resto del canal y silencia su propio altavoz para impedir acoples (efecto Larsen). Así, quien está en la estación B escucha de forma constante cualquier sonido ambiente de la habitación A sin perder los primeros segundos de voz que suelen cortarse en los modos VOX.",
+        "El coste operativo de mantener la transmisión continua es que ocupa por completo ese canal mientras dure la escucha. En equipos analógicos sencillos de 1 solo canal, nadie más puede hablar al mismo tiempo; en intercomunicadores digitales modernos de 10 canales o basados en IP/SIP, resulta posible dedicar un canal secundario a supervisión dejando libre el canal principal para llamadas."
+      ]
+    },
+    {
+      "id": "riesgos-privacidad-y-consumo",
+      "heading": "Privacidad, interferencias y consejos antes de dejar el micrófono abierto",
+      "paragraphs": [
+        "Una estación dejada en modo Monitor por descuido en un despacho de contabilidad o en un dormitorio convierte una estancia privada en un micrófono abierto permanente. Por seguridad, conviene elegir modelos que muestren un LED rojo visible continuo cuando la función Monitor esté activa.",
+        "Además, en equipos portátiles alimentados por batería, la escucha continua multiplica el consumo entre cuatro y seis veces respecto al modo en espera. Si vas a emplearlo toda la noche para cuidar a un familiar, deja ambas estaciones conectadas a la red eléctrica mediante su adaptador de corriente."
+      ],
+      "callout": {
+        "label": "Evita acoplamientos agudos (pitidos)",
+        "text": "Nunca actives el modo Monitor ni Group Call con dos estaciones situadas en la misma habitación o a menos de 4–5 metros con puertas abiertas: el sonido que sale por el altavoz entra de nuevo por el micrófono y genera un pitido inmediato."
+      }
+    },
+    {
+      "id": "group-call-en-oficinas-y-hogares",
+      "heading": "Llamada grupal (Group Call / Paging) en oficinas y casas de varias plantas",
+      "paragraphs": [
+        "En viviendas de tres plantas o naves pequeñas, llamar habitación por habitación hasta encontrar a alguien resulta lento. El botón Group Call envía una petición simultánea a los canales asignados (en oficinas IP se denomina Paging Multicast): todas las unidades suenan con un breve tono previo y reproducen el mensaje al instante.",
+        "En entornos corporativos con teléfonos IP y placas SIP (como Fanvil o Grandstream), el paging multicast permite además configurar qué extensiones tienen permiso para hablar en grupo y cuáles únicamente escuchan, evitando interrupciones en salas de reuniones."
+      ]
+    },
+    {
+      "id": "alternativas-con-altavoces-inteligentes",
+      "heading": "Intercomunicador dedicado vs función Anuncio de Alexa o Google Home",
+      "paragraphs": [
+        "Aunque los altavoces Echo (Drop In) y Nest (Anunciar) simulan parte de esta funcionalidad a través de WiFi y la nube, no igualan la latencia instantánea ni la independencia eléctrica de un intercomunicador RF dedicado. Para urgencias médicas domésticas, personas mayores poco familiarizadas con comandos de voz o sótanos sin cobertura WiFi, una estación física con botón dedicado Monitor y Group Call resulta mucho más confiable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal usar la función Monitor de un intercomunicador en casa o en una oficina?",
+      "answer": "En el ámbito doméstico para cuidado de menores o personas dependientes informadas suele ser habitual; en oficinas o lugares de trabajo, mantener un micrófono abierto oculto sin consentimiento del personal puede vulnerar la normativa laboral y de privacidad."
+    },
+    {
+      "question": "¿La función Monitor graba el audio en alguna memoria?",
+      "answer": "En los intercomunicadores inalámbricos tradicionales sin WiFi no existe grabación alguna ni acceso a servidores externos: el audio circula únicamente en tiempo real por radiofrecuencia local."
+    },
+    {
+      "question": "¿Por qué se escucha un zumbido constante cuando activo el modo Monitor?",
+      "answer": "Casi siempre proviene de fuentes conmutadas baratas cercanas, routers WiFi pegados a la estación o exceso de ganancia del micrófono en una sala silenciosa. Alejar la unidad un metro de regletas LED suele limpiar la señal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": 69,
+  "slug": "como-emparejar-un-nuevo-pulsador-a-un-timbre-inalambrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Cómo Emparejar Varios Pulsadores y Receptores",
+  "metaDescription": "Guía práctica sobre emparejar pulsador timbre inalambrico: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "emparejar pulsador timbre inalambrico",
+  "secondaryKeywords": [
+    "guia emparejar pulsador timbre inalambrico",
+    "emparejar pulsador timbre inalambrico paso a paso",
+    "solucion emparejar pulsador timbre inalambrico"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre emparejar pulsador timbre inalambrico, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pila CR2032 / Cinético",
+    "connectivitySpec": "RF 433,92 / 868 MHz",
+    "storageSpec": "Memoria no volátil (EEPROM)",
+    "installSpec": "Puerta principal + patio/garaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1004,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emparejar un nuevo pulsador a un timbre inalámbrico, selecciona primero la melodía deseada en el receptor, mantén pulsado el botón de volumen o emparejamiento durante 3 a 5 segundos hasta oír un pitido o ver parpadear el LED, y presiona el pulsador exterior en menos de 10 segundos para grabar su código único. Así puedes asignar un tono distinto a la puerta principal, al garaje o a un segundo piso y enlazar varios receptores simultáneamente.",
+  "products": [
+    {
+      "name": "Avantek D-3B Kit Ampliable (2 receptores)",
+      "badge": "Fácil Emparejamiento",
+      "bestFor": "Viviendas que necesitan varios botones exteriores con melodías diferentes y largo alcance RF",
+      "powerSpec": "Pila CR2032 (hasta 3 años) + enchufable AC",
+      "connectivitySpec": "RF 433 MHz · hasta 300–400 m abierto",
+      "storageSpec": "Memoria EEPROM conservada tras apagones",
+      "priceRange": "24–36 € / 25–39 $",
+      "keySpecs": [
+        "52 melodías con memorización independiente por pulsador",
+        "Certificación IP55 exterior",
+        "Admite emparejar pulsadores y receptores extra"
+      ],
+      "pros": [
+        "Conserva los códigos emparejados aunque haya un corte de luz",
+        "Permite distinguir claramente qué puerta están tocando"
+      ],
+      "cons": [
+        "Solo se empareja con accesorios Avantek compatibles de su misma línea RF"
+      ],
+      "analysis": "Si vas a ampliar una instalación existente con una segunda entrada trasera o una planta alta, elegir un ecosistema expandible como Avantek (o Honeywell Home en 868 MHz) garantiza poder asociar melodías distintas a cada pulsador en apenas veinte segundos.",
+      "queryES": "Avantek D-3B timbre inalambrico",
+      "queryUS": "Avantek wireless doorbell D-3B"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-frecuencia-codigo",
+      "heading": "Comprobación previa: misma marca, frecuencia RF y tipo de codificación",
+      "paragraphs": [
+        "No todos los pulsadores inalámbricos hablan el mismo idioma aunque compartan carcasa parecida. Antes de intentar la sincronización comprueba dos datos técnicos: la frecuencia portadora (habitualmente 433,92 MHz en gamas económicas y cinéticas, u 868 MHz en Honeywell Home ActivLink) y el protocolo de código interno (learning code / rolling code propietario).",
+        "Dos timbres baratos de marcas distintas rara vez se enlazan entre sí incluso operando ambos en 433 MHz porque difieren en la longitud de trama digital. Si vas a añadir un segundo botón de llamada a tu casa, compra siempre el transmisor suelto de la misma serie o un kit idéntico al que ya tienes instalado."
+      ]
+    },
+    {
+      "id": "tabla-procedimientos-por-marca",
+      "heading": "Cómo entrar en modo emparejamiento según el fabricante más habitual",
+      "paragraphs": [
+        "El orden de botones varía ligeramente entre gamas, especialmente si deseas asignar una melodía distinta a cada puerta (por ejemplo ding-dong en la calle y campana rápida en el patio). Esta guía resume la secuencia habitual:"
+      ],
+      "table": {
+        "caption": "Secuencias de emparejamiento y borrado en receptores inalámbricos frecuentes",
+        "headers": [
+          "Marca / Serie",
+          "Frecuencia",
+          "Botón de enlace en receptor",
+          "Tiempo de pulsación",
+          "Borrado completo (reset)"
+        ],
+        "rows": [
+          [
+            "Avantek (D-3B / CW-11)",
+            "433,92 MHz",
+            "Botón Volumen (o Música)",
+            "5 s (suena pitido / LED)",
+            "Mantener Música 5 s hasta doble pitido"
+          ],
+          [
+            "Honeywell Home Serie 5/9",
+            "868 MHz (ActivLink)",
+            "Botón Configuración (rueda/ajustes)",
+            "3 s (parpadea halo ámbar)",
+            "Mantener Ajustes 10–15 s"
+          ],
+          [
+            "TeckNet / SadoTech",
+            "433,92 MHz",
+            "Botón Volumen",
+            "4–5 s (modo aprendizaje)",
+            "Mantener Volumen 8–10 s"
+          ],
+          [
+            "Timbres cinéticos (Linbell/Soliom)",
+            "433,92 MHz",
+            "Botón Emparejar / Volumen",
+            "3 s (LED fijo o destello)",
+            "Mantener botón 8–10 s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-varios-pulsadores",
+      "heading": "Paso a paso para asociar distintos tonos a dos puertas y varios receptores",
+      "paragraphs": [
+        "Primero, realiza todo el emparejamiento en la misma mesa junto al enchufe, con el receptor y el pulsador a medio metro de distancia. Una vez grabados los códigos podrás atornillar cada botón en el exterior y repartir los altavoces por la cocina, el sótano o la terraza.",
+        "Segundo, para distinguir la entrada principal de la cancela del jardín, elige antes la melodía #1 en el receptor usando la tecla de avance de música. Entra en modo aprendizaje (5 s) y pulsa el botón de la calle. Espera cinco segundos a que el receptor salga del modo escucha, cambia manualmente a la melodía #12, vuelve a activar el modo aprendizaje y presiona el pulsador del garaje. Al repetir este proceso en el segundo receptor, ambos sonarán con tonos coherentes según la puerta."
+      ],
+      "callout": {
+        "label": "Consejo para timbres cinéticos sin pilas",
+        "text": "Un pulsador cinético genera un pulso RF ultracorto al apretar la tecla. Durante el emparejamiento presiona el botón con decisión hasta fondo dos veces seguidas en menos de dos segundos para asegurar que el receptor capture la trama completa."
+      }
+    },
+    {
+      "id": "por-que-suena-solo-o-pierde-enlace",
+      "heading": "Solución de problemas: interferencias vecinas y memoria saturada",
+      "paragraphs": [
+        "Si un timbre empieza a sonar solo a medianoche, lo más probable es un cruce ocasional con un mando de garaje antiguo, una estación meteorológica doméstica o un botón idéntico en un chalet contiguo. Realiza un borrado completo de memoria (reset) en el receptor y vuelve a vincular únicamente tus transmisores propios.",
+        "También ocurre que el receptor deja de aceptar un cuarto o quinto botón porque alcanzó el límite interno de ranuras (suele oscilar entre 6 y 32 códigos según el modelo). En ese escenario el reset de fábrica libera la tabla EEPROM y permite reorganizarlos desde cero. Comprueba siempre que la pila de botón CR2032 no haya caído por debajo de 2,7 V: con voltaje bajo el LED del pulsador sigue parpadeando, pero la potencia de radio se desploma y no logra sincronizar ni atravesar paredes."
+      ]
+    },
+    {
+      "id": "cuando-usar-receptor-como-repetidor",
+      "heading": "Ampliar cobertura en fincas grandes enlazando dos receptores",
+      "paragraphs": [
+        "En viviendas con muro de piedra o cancelas a más de 60 metros, la mayoría de timbres de 433 MHz se quedan cortos. En cambio, modelos específicos de 868 MHz como la Serie 9 de Honeywell Home permiten enlazar dos receptores entre sí en modo extensor de alcance, retransmitiendo la señal de radio hasta duplicar la cobertura efectiva (hasta 400 metros en campo abierto) sin añadir cables ni depender del WiFi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borra el emparejamiento del timbre si se va la luz en casa?",
+      "answer": "En la gran mayoría de modelos modernos no se borra porque los códigos se almacenan en memoria no volátil (EEPROM). Sin embargo, los timbres muy económicos antiguos sí podían volver a fábrica tras un apagón largo o una subida de tensión."
+    },
+    {
+      "question": "¿Puedo hacer que un solo pulsador haga sonar tres receptores en plantas distintas?",
+      "answer": "Sí. Solo debes poner cada uno de los tres receptores en modo aprendizaje (de uno en uno o todos a la vez) y pulsar el mismo transmisor exterior mientras están escuchando. Todos quedarán vinculados a ese código."
+    },
+    {
+      "question": "¿Es posible emparejar un timbre inalámbrico con un pulsador de otra marca que sea 433 MHz?",
+      "answer": "Por regla general no funcionará de forma fiable. Compartir la frecuencia de 433,92 MHz no garantiza usar la misma modulación ni el mismo formato de código digital entre fabricantes diferentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

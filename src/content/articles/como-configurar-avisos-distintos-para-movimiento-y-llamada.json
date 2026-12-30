@@ -1,0 +1,158 @@
+{
+  "id": 137,
+  "slug": "como-configurar-avisos-distintos-para-movimiento-y-llamada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Tonos Distintos para Llamada y Movimiento en Chime",
+  "metaDescription": "Guía práctica sobre configurar avisos timbre movimiento chime: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "configurar avisos timbre movimiento chime",
+  "secondaryKeywords": [
+    "guia configurar avisos timbre movimiento chime",
+    "configurar avisos timbre movimiento chime paso a paso",
+    "solucion configurar avisos timbre movimiento chime"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre configurar avisos timbre movimiento chime, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Chimes enchufe / Hub / App",
+    "connectivitySpec": "WiFi / Alexa / Google / Android",
+    "storageSpec": "Ajuste por canal y horario",
+    "installSpec": "Reduce fatiga de alertas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que el chime o el móvil suenen igual cuando alguien pasa por delante que cuando pulsan el botón, debes separar el disparador de 'Llamada' del de 'Movimiento' dentro de los ajustes de tonos de la aplicación (en Ring Chime, Tapo o Eufy HomeBase) o creando canales independientes en Android y rutinas silenciosas en Alexa/Google Home, reservando las melodías largas únicamente para las pulsaciones reales.",
+  "products": [
+    {
+      "name": "Ring Chime Pro (2.ª Generación)",
+      "badge": "Chime con tonos separados",
+      "bestFor": "Hogares con timbres Ring que buscan distinguir al instante movimiento frente a llamada y ampliar WiFi",
+      "powerSpec": "Enchufe AC directo (sin pilas)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (extensor Ring)",
+      "storageSpec": "N/A (receptor sonoro y luz nocturna)",
+      "priceRange": "55–69 € / 49–59 $",
+      "keySpecs": [
+        "Tonos independientes para Ring y Motion",
+        "Luz nocturna LED automática",
+        "Modo No Molestar por franja horaria"
+      ],
+      "pros": [
+        "Permite asignar un ding-dong fuerte a llamada y un toque breve sutil al movimiento",
+        "Refuerza la señal WiFi si el videotimbre queda lejos del router"
+      ],
+      "cons": [
+        "Solo funciona con dispositivos del ecosistema Ring"
+      ],
+      "analysis": "La gran ventaja del Ring Chime Pro frente a una campanilla clásica es el control granular de eventos: puedes silenciar los avisos de movimiento durante el día mientras trabajas y mantener intacta la llamada del botón a todo volumen, o usar una gota suave para anticipar paquetes sin sobresaltos.",
+      "queryES": "Ring Chime Pro 2 generacion",
+      "queryUS": "Ring Chime Pro 2nd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-separar-movimiento-y-llamada",
+      "heading": "Por qué separar ambos avisos elimina la fatiga de notificaciones",
+      "paragraphs": [
+        "El error más habitual el primer día con un videotimbre nuevo es activar sonido fuerte tanto para detección de movimiento como para pulsación del botón. Al cabo de una semana escuchando el mismo ding-dong por cada repartidor, vecino o ráfaga de luz en el porche, el cerebro acaba ignorando incluso las llamadas reales.",
+        "Un diseño acústico inteligente reserva dos códigos sonoros totalmente distintos: una melodía larga y firme (de 2 a 4 segundos) únicamente cuando alguien aprieta físicamente el timbre, y un aviso muy breve y suave (un pitido único, vibración o notificación silenciosa en el móvil) para el movimiento humano. Por la noche, ese movimiento puede redirigirse solo al registro silencioso salvo en franjas de madrugada concretas."
+      ],
+      "table": {
+        "caption": "Configuración recomendada por plataforma para separar llamada y movimiento",
+        "headers": [
+          "Ecosistema",
+          "Ruta en la app / ajuste",
+          "Tono sugerido llamada",
+          "Ajuste sugerido movimiento"
+        ],
+        "rows": [
+          [
+            "Ring (+ Chime / Pro)",
+            "Chime → Ajustes de audio → Tonos",
+            "Ding-Dong clásico (volumen alto)",
+            "Wind Chime corto o desactivado"
+          ],
+          [
+            "TP-Link Tapo (H200 / D130)",
+            "Hub / Chime → Ringtone + Acciones",
+            "Timbre principal (5–10 s)",
+            "Alerta corta o solo push sin chime"
+          ],
+          [
+            "Eufy Security (HomeBase)",
+            "Timbre → Ajustes audio / HomeBase",
+            "Melodía fuerte en base y app",
+            "Tono notificación distinto / Snooze"
+          ],
+          [
+            "Google Nest (Hub / App)",
+            "Google Home → Notificaciones / Anuncios",
+            "Anuncio en Nest Hub + chime",
+            "Solo push silencioso (sin voz)"
+          ],
+          [
+            "Android (cualquier marca)",
+            "Ajustes app → Categorías notificación",
+            "Canal 'Llamada' (prioridad alta)",
+            "Canal 'Movimiento' (silencio/vibración)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-en-ring-tapo-eufy",
+      "heading": "Pasos exactos en Ring, TP-Link Tapo y Eufy Security",
+      "paragraphs": [
+        "En Ring abre la aplicación, entra en tu dispositivo Chime → Ajustes de audio → Tonos de Chime y verás dos selectores independientes: 'Tonos de llamada' y 'Tonos de movimiento'. Si solo quieres escuchar cuando pulsan el botón en la planta alta, entra además en 'Alertas de Chime' y desmarca el interruptor de movimiento en ese enchufe concreto, manteniendo activo el del pasillo principal.",
+        "En TP-Link Tapo y Eufy, el truco consiste en no vincular el movimiento al sonido acústico del hub por defecto: deja el chime reservado a 'Evento de timbre pulsado' y asigna una automatización opcional por franja horaria (por ejemplo, de 00:00 a 06:30) si deseas que una silueta frente a la puerta dispare un aviso suave de seguridad o encienda la luz del porche sin despertar a toda la casa."
+      ],
+      "callout": {
+        "label": "Evita los ecos en altavoces Alexa",
+        "text": "Si tienes un Echo Show en la cocina y un Chime en el salón, usa una rutina de Alexa que solo anuncie la pulsación del botón y deja los anuncios de detección de persona desactivados en el altavoz. Escuchar 'Se detectó una persona en la entrada' veinte veces al día satura a cualquiera."
+      }
+    },
+    {
+      "id": "canales-notificacion-android-ios",
+      "heading": "Separar sonidos directamente en el teléfono (Android e iOS)",
+      "paragraphs": [
+        "Android destaca por sus canales granulares de notificación. Mantén pulsado el icono de la app de tu timbre → Información de la aplicación → Notificaciones → Categorías. Casi todas las marcas serias dividen sus avisos en canales separados para 'Ring / Llamada entrante', 'Persona / Paquete' y 'Movimiento general'. Desde ahí puedes poner una melodía de teléfono a las llamadas (incluso saltándose el modo No Molestar) y dejar el movimiento en silencio con solo icono en la barra superior.",
+        "En iOS el control es menos granular dentro de Ajustes del sistema, pero puedes configurar alertas críticas o sonidos diferenciados dentro de la propia app del fabricante (Ring, Eufy y Reolink permiten elegir tonos distintos por cámara y evento) y apoyarte en los Modos de Concentración para silenciar movimiento durante reuniones de trabajo."
+      ]
+    },
+    {
+      "id": "horarios-y-modo-snooze",
+      "heading": "Programar horarios de descanso y pausas rápidas",
+      "paragraphs": [
+        "Si hay obras frente a tu casa, niños jugando en el patio o visitas saliendo al jardín durante una cena, en vez de desactivar permanentemente las notificaciones —y olvidar volver a encenderlas— utiliza la función 'Posponer movimiento' (Snooze) de 1 a 4 horas que ofrecen Ring, Eufy, Tapo y Nest. De ese modo, el timbre sigue avisando con normalidad si llega un invitado y recupera la vigilancia automática al terminar la pausa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi teléfono suena exactamente igual para movimiento y llamada en Ring?",
+      "answer": "En la app de Ring debes entrar en tu timbre → Ajustes de dispositivo → Ajustes de notificación → Tonos de alerta de la app y cambiar manualmente el sonido de 'Movimiento' para que no coincida con 'Llamadas'."
+    },
+    {
+      "question": "¿Puedo hacer que las alertas de paquetes tengan un tono especial y el resto del movimiento esté en silencio?",
+      "answer": "Sí, varios ecosistemas avanzados (como Eufy con Delivery Guard o Ring con detección de paquetes bajo plan Home) permiten desactivar alertas sonoras genéricas de movimiento y mantener sonido únicamente para personas y entrega de paquetes."
+    },
+    {
+      "question": "¿Afecta silenciar el aviso de movimiento a la grabación de vídeo?",
+      "answer": "No. Silenciar la notificación en el chime o en el móvil solo impide que suene la alerta acústica; el timbre sigue grabando el clip en la microSD, HomeBase o nube con total normalidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

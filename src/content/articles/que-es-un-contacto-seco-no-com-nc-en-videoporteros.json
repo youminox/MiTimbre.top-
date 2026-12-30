@@ -1,0 +1,150 @@
+{
+  "id": 177,
+  "slug": "que-es-un-contacto-seco-no-com-nc-en-videoporteros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Qué es el Relé de Contacto Seco en Videoporteros",
+  "metaDescription": "Guía práctica sobre contacto seco videoportero que es: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "contacto seco videoportero que es",
+  "secondaryKeywords": [
+    "guia contacto seco videoportero que es",
+    "contacto seco videoportero que es paso a paso",
+    "solucion contacto seco videoportero que es"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre contacto seco videoportero que es, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Libre de potencial (0V propios)",
+    "connectivitySpec": "Bornes COM / NO / NC",
+    "storageSpec": "Soporta carga externa AC/DC",
+    "installSpec": "Portones, garajes y electroimanes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 961,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un relé de contacto seco en un videoportero es un interruptor interno completamente aislado que NO entrega voltaje propio entre sus bornes: funciona exactamente igual que un pulsador metálico de pared. Sus tres terminales se llaman COM (común), NO (normalmente abierto) y NC (normalmente cerrado). Permite abrir motores de garaje o alimentar cerraderos con una fuente externa independiente sin riesgo de quemar la placa del portero ni la del portón.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi (Con Control Dual)",
+      "badge": "Ejemplo Residencial Ideal",
+      "bestFor": "Chalets que desean abrir independientemente la puerta peatonal (12V) y el portón de garaje (contacto seco)",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Salida dedicada para cerradero 12V y salida para portón",
+        "Monitor táctil de 7 pulgadas y desbloqueo RFID",
+        "Cámara 2K con ángulo de 162°"
+      ],
+      "pros": [
+        "Permite controlar dos accesos distintos desde un solo botón en la pantalla o en la app",
+        "Simplifica la integración con centrales de motores correderos y batientes"
+      ],
+      "cons": [
+        "Exige revisar el consumo máximo de la cerradura peatonal si se alimenta directa desde la placa"
+      ],
+      "analysis": "En viviendas con verja y puerta de garaje, un videoportero de 2 hilos con salida dedicada de contacto seco ahorra comprar módulos externos y evita mezclar tensiones entre la placa exterior y la automatización del motor.",
+      "queryES": "Ezviz HP7 Videoportero 2K",
+      "queryUS": "Ezviz HP7 Video Doorphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-contacto-seco-vs-humedo",
+      "heading": "Contacto seco frente a salida con tensión («contacto húmedo»)",
+      "paragraphs": [
+        "Imagina un interruptor de luz desmontado sobre la mesa: si juntas sus dos bornes con un polímetro en modo continuidad, pita al pulsar; si mides voltios, marca cero porque no genera electricidad. Un relé de contacto seco dentro de un videoportero hace exactamente ese papel, solo que la orden la da tu dedo desde la pantalla interior o la app del móvil.",
+        "Por el contrario, una salida con tensión («wet contact» o «LOCK+ / LOCK−» de 12V) sí envía electricidad directamente al cerradero. Conectar por error una salida de 12V a la entrada lógica de un motor de garaje (que ya tiene su propia tensión interna de control) provoca chispazos, reinicios o la avería inmediata de la tarjeta electrónica del portón."
+      ],
+      "table": {
+        "caption": "Guía rápida de bornes COM, NO y NC en videoporteros y controles de acceso",
+        "headers": [
+          "Borne",
+          "Significado",
+          "Estado en reposo",
+          "Estado al pulsar «Abrir»",
+          "Aplicación típica"
+        ],
+        "rows": [
+          [
+            "COM",
+            "Común (Common)",
+            "Base del conmutador",
+            "Se conmuta entre NC y NO",
+            "Entrada de un hilo de la fuente o central del motor"
+          ],
+          [
+            "NO",
+            "Normalmente Abierto (Normally Open)",
+            "Circuito abierto (sin paso)",
+            "Cierra circuito con COM",
+            "Cerraderos Fail-Secure y portones automáticos (OPEN/START)"
+          ],
+          [
+            "NC",
+            "Normalmente Cerrado (Normally Closed)",
+            "Circuito cerrado (con paso)",
+            "Abre circuito respecto a COM",
+            "Electroimanes Fail-Safe y cerraduras de evacuación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-cablear-un-porton-de-garaje",
+      "heading": "Cómo se cablea un motor de cancela o garaje usando COM y NO",
+      "paragraphs": [
+        "Todas las centrales de motores residenciales (BFT, FAAC, Nice, Came, Somfy) incluyen dos bornas destinadas a un pulsador manual de pared, etiquetadas habitualmente como START, OPEN, SBS o PP. Cuando esas dos bornas se unen durante medio segundo, el portón inicia la maniobra de apertura.",
+        "Para conectarlas al videoportero basta llevar dos hilos desde esas bornas del motor directamente hasta los terminales COM y NO de la salida de contacto seco (sin intercalar ninguna fuente adicional y sin preocuparse por la polaridad). Al pulsar «Abrir portón» en el monitor, el relé interno junta COM y NO durante un segundo exactamente igual que haría un botón físico."
+      ]
+    },
+    {
+      "id": "como-cablear-cerradero-o-electroiman",
+      "heading": "Cómo se cablea un cerradero Fail-Secure o un electroimán con fuente externa",
+      "paragraphs": [
+        "Si tu videoportero solo ofrece contacto seco y necesitas alimentar un cerradero eléctrico de 12V, coloca una fuente externa de 12V AC o DC al lado. El negativo (−) va directo al cerradero; el positivo (+) entra en el borne COM del videoportero; el borne NO sale hacia el otro hilo del cerradero. Así el relé corta o da paso a la corriente sin sobrecargar la electrónica del portero.",
+        "En oficinas con electroimán de retención (Fail-Safe), el montaje es idéntico salvo que se utiliza el borne NC en lugar del NO: mientras nadie pulsa abrir, la corriente fluye de COM a NC manteniendo el imán pegado; cuando se autoriza la entrada o se va la luz, la puerta queda libre."
+      ],
+      "callout": {
+        "label": "Revisa siempre la carga máxima del relé",
+        "text": "Muchos relés integrados en placas exteriores admiten entre 1 A y 2 A a 30V DC. Si necesitas conmutar motores grandes, luces de porche a 230V AC o cerraduras pesadas de 3 A, intercala un relé auxiliar en carril DIN para proteger los contactos internos."
+      }
+    },
+    {
+      "id": "convertir-salida-12v-en-contacto-seco",
+      "heading": "¿Y si mi videoportero NO trae contacto seco, solo salida de 12V?",
+      "paragraphs": [
+        "Algunos equipos económicos ofrecen únicamente dos bornes que escupen 12V DC al abrir. El truco profesional cuesta menos de diez euros: compra un módulo relé de 12V DC (con bobina aislada) y conecta los dos hilos del portero a los bornes de la bobina (A1 y A2). Las salidas libres del otro lado del relé (COM/NO/NC) te entregarán al instante un contacto seco real totalmente seguro para tu motor de garaje o automatismo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tiene polaridad (+ y −) un contacto seco COM–NO?",
+      "answer": "No. Al tratarse de un interruptor mecánico interno sin alimentación propia, puedes conectar los dos hilos de la centralita del portón indistintamente en COM y NO. Solo importa la polaridad cuando hay una fuente DC externa de por medio o un diodo de protección."
+    },
+    {
+      "question": "¿Puedo dañar el videoportero si mido sus bornes de contacto seco con un multímetro?",
+      "answer": "Al contrario: usar un multímetro en modo continuidad (pitido) con el motor desconectado es la mejor forma de comprobar que el relé hace clic correctamente entre COM y NO cuando pulsas el botón de apertura."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el tiempo de pulso de un cerradero y el de una cancela?",
+      "answer": "Un motor de garaje normalmente necesita un pulso corto de 0,5 a 1 segundo en NO (si queda cerrado más tiempo, algunas placas bloquean las fotocélulas o detienen el cierre automático). Un cerradero eléctrico suele configurarse entre 1 y 5 segundos según si dispone o no de antirrepetidor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

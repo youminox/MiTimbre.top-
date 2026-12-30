@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #100d0c;
+  --paper: #ece0d8;
+  --stage: #e0d4ce;
+  --red: #c8101a;
+  --red-hover: #a90c15;
+  --cobalt: #0a2a9c;
+  --ochre: #7a4a00;
+  --pad: clamp(20px, 2.8vw, 48px);
+}
+
+@layer base {
+  html {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-hanken), Arial, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  p {
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Ravel Typography & Controls */
+.ravel-h {
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+  color: var(--ink);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 56px;
+  padding: 0 32px;
+  border-radius: 99px;
+  background-color: var(--red);
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.25s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.04);
+  background-color: var(--red-hover);
+}
+
+.more {
+  display: inline-block;
+  padding: 10px 0 4px;
+  border-bottom: 2px solid currentColor;
+  font-size: clamp(17px, 1.5vw, 22px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  transition: color 0.25s ease, border-color 0.25s ease;
+  text-decoration: none;
+}
+
+.more:hover {
+  color: var(--red);
+}
+
+/* Ravel Scroll Film Stage */
+.ravel-nav {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.ravel-nav.is-solid {
+  background-color: rgba(236, 224, 216, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(16, 13, 12, 0.1);
+}
+
+.ravel-rail {
+  position: fixed;
+  z-index: 9;
+  right: calc(var(--pad) - 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 34vh;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.ravel-say {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.ravel-say a,
+.ravel-say button {
+  pointer-events: auto;
+}
+
+.ravel-ln {
+  display: block;
+  overflow: hidden;
+  padding: 0.06em 0.08em 0.14em 0;
+  margin-bottom: -0.14em;
+}
+
+.ravel-ln > span {
+  display: block;
+  will-change: transform;
+}
+
+.ravel-big {
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+  font-size: clamp(54px, 12.2vw, 220px);
+}
+
+.ravel-sub {
+  font-size: clamp(18px, 1.75vw, 28px);
+  line-height: 1.25;
+  margin: 0.7em 0 0.5em;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+/* 60fps GPU-accelerated scroll reveal */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (max-width: 760px), (orientation: portrait) {
+  .ravel-rail {
+    right: 4px;
+    height: 26vh;
+  }
+
+  .ravel-big {
+    font-size: min(25vw, 150px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn {
+    transition: none;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

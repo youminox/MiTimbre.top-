@@ -1,0 +1,163 @@
+{
+  "id": 229,
+  "slug": "diferencia-entre-timbre-de-enchufe-y-receptor-a-pilas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Receptor de Enchufe vs Receptor Portátil a Pilas",
+  "metaDescription": "Guía práctica sobre receptor enchufe vs pilas timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "receptor enchufe vs pilas timbre",
+  "secondaryKeywords": [
+    "guia receptor enchufe vs pilas timbre",
+    "receptor enchufe vs pilas timbre paso a paso",
+    "solucion receptor enchufe vs pilas timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre receptor enchufe vs pilas timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe 110–240V AC vs AA / LR14",
+    "connectivitySpec": "RF 433 / 868 MHz sin WiFi",
+    "storageSpec": "Sin cámara · 0 €/mes",
+    "installSpec": "Interior móvil o fijo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El receptor de enchufe gana en comodidad fija, potencia máxima (hasta 110–115 dB) y cero gasto en pilas interiores, aunque ocupa una toma de pared y se calla durante un apagón. El receptor portátil a pilas destaca por movilidad total (puedes llevarlo al jardín, taller o dormitorio), funcionamiento garantizado sin electricidad y libertad de ubicación, a cambio de renovar celdas AA o tipo C cada 1 a 5 años.",
+  "products": [
+    {
+      "name": "Honeywell Home DC915N (Receptor portátil a pilas)",
+      "badge": "Referencia en autonomía",
+      "bestFor": "Chalets grandes y personas que necesitan mover el receptor por la casa o asegurar funcionamiento sin luz",
+      "powerSpec": "4 pilas LR14 (C) 1,5V (hasta 5 años)",
+      "connectivitySpec": "RF 868 MHz ActivLink (200 m)",
+      "storageSpec": "No aplica (timbre acústico)",
+      "priceRange": "70–95 € / 75–99 $",
+      "keySpecs": [
+        "Portátil o montable en pared sin depender de enchufes",
+        "Anillo visual LED Halo de 6 colores y modo silencio Sleep",
+        "Alcance de 200 m (enlazable a 400 m con otra unidad)",
+        "Sonido digital equilibrado hasta 90 dB"
+      ],
+      "pros": [
+        "Autonomía real sobresaliente gracias al tamaño de las pilas LR14",
+        "Sigue sonando incluso si salta el diferencial o se corta la luz del barrio"
+      ],
+      "cons": [
+        "Pilas LR14 no incluidas y precio muy superior a receptores de enchufe básicos"
+      ],
+      "analysis": "Mientras muchos receptores baratos a pilas agotan dos AA en pocos meses y suenan flojos, el Honeywell DC915N demuestra por qué merece la pena invertir en un diseño optimizado con pilas medianas tipo C (LR14): entrega años de autonomía real, avisos visuales claros y movilidad absoluta entre estancias.",
+      "queryES": "Honeywell Home DC915N timbre inalambrico",
+      "queryUS": "Honeywell Home Series 9 portable doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-enchufe-vs-pilas",
+      "heading": "Tabla técnica: receptor enchufable frente a portátil a pilas",
+      "paragraphs": [
+        "En los kits de timbres inalámbricos sin WiFi, la mayoría de compradores solo revisa el alcance del pulsador exterior y olvida pensar cómo alimentará la campanilla interior. Sin embargo, el tipo de receptor define tanto dónde se coloca como su comportamiento durante cortes eléctricos o mudanzas."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre receptores de pared enchufables y portátiles a pilas",
+        "headers": [
+          "Criterio",
+          "Receptor de enchufe (AC)",
+          "Receptor portátil a pilas (DC)"
+        ],
+        "rows": [
+          [
+            "Disponibilidad en apagones",
+            "No (se apaga al irse la luz)",
+            "Sí (100 % autónomo)"
+          ],
+          [
+            "Movilidad por jardín o plantas",
+            "Fijo (requiere otro enchufe)",
+            "Total (de sobremesa o pared)"
+          ],
+          [
+            "Volumen acústico habitual",
+            "Alto (hasta 105–115 dB)",
+            "Moderado–alto (80–90 dB)"
+          ],
+          [
+            "Consumo eléctrico anual",
+            "≈ 0,4–0,8 W (< 1,5 €/año)",
+            "0 € red (coste de pilas cada 1–5 años)"
+          ],
+          [
+            "Ocupación de toma eléctrica",
+            "Bloquea un enchufe de la casa",
+            "Deja libres todas las tomas"
+          ],
+          [
+            "Mantenimiento y residuos",
+            "Nulo en años",
+            "Compra y reciclaje periódico de pilas"
+          ],
+          [
+            "Precio orientativo del kit",
+            "15–35 € / $",
+            "25–95 € / $"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-enchufe-pared",
+      "heading": "Cuándo conviene elegir un receptor de enchufe (y sus puntos débiles)",
+      "paragraphs": [
+        "Si vives en un piso estándar, despacho o local comercial con enchufes bien situados en el pasillo, la comodidad del receptor AC (tipo AVANTEK D-3B) es imbatible. Al alimentarse directamente de la red de 110–240 V no sufre caídas de potencia en el altavoz, alcanza picos por encima de 110 dB sin distorsionar y evita que un día descubras tarde que las pilas se agotaron en silencio.",
+        "El único cuidado al ubicarlo es evitar regletas ocultas detrás del sofá o enchufes situados muy bajos detrás de un electrodoméstico metálico (nevera o lavadora): la chapa del aparato y la baja altura degradan drásticamente la recepción RF de 433 MHz y amortiguan el volumen de la melodía."
+      ]
+    },
+    {
+      "id": "ventajas-portatil-pilas",
+      "heading": "Cuándo gana el receptor portátil a pilas en la vida diaria",
+      "paragraphs": [
+        "En chalets con parcela, talleres con ruido, casas de campo con microcortes frecuentes o cuidados de personas mayores, el receptor portátil resulta mucho más práctico. Puedes apoyarlo en la mesa de la terraza mientras comes fuera, colgarlo de un tornillo en el punto exacto a media altura del vestíbulo —sin depender de dónde instaló el constructor los enchufes— y no perder una visita aunque haya una tormenta eléctrica.",
+        "Conviene fijarse siempre en el formato de pila que emplea: los equipos alimentados con dos o tres pilas AA económicas apenas superan los 6–12 meses de uso si suenan con frecuencia; los que usan cuatro celdas LR14 (tipo C) multiplican por cuatro o cinco la autonomía manteniendo un sonido mucho más cálido y estable."
+      ],
+      "callout": {
+        "label": "Evita pilas alcalinas olvidadas",
+        "text": "Si el receptor portátil va a pasar meses con poco uso, revisa las pilas una vez al año o utiliza pilas de buena marca/litio para evitar fugas de sulfato ácido que oxidan los muelles internos."
+      }
+    },
+    {
+      "id": "estrategia-mixta-hogares-grandes",
+      "heading": "La opción inteligente: combinar ambos tipos en viviendas grandes",
+      "paragraphs": [
+        "Nada obliga a elegir un solo sistema para toda la casa. En viviendas de dos plantas resulta habitual colocar un receptor enchufable fijo en la zona común (cocina o pasillo) para garantizar aviso continuo sin preocuparse de pilas, y añadir un segundo receptor portátil en el jardín o despacho compatible con la misma frecuencia (especialmente fácil dentro de ecosistemas como Honeywell ActivLink).",
+        "Si además ya tienes un pulsador metálico empotrado en la verja exterior que combina con la fachada, algunos receptores a pilas avanzados admiten un pequeño módulo convertidor cable-a-radio que conserva el botón original y envía la señal por radiofrecuencia al interior. Con independencia de si eliges enchufe o pilas, evita encerrar la campanilla dentro de un armario metálico de cuadros eléctricos y prueba siempre el sonido con las puertas del dormitorio cerradas y el televisor encendido antes de atornillar definitivamente el soporte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta realmente en luz un receptor de timbre enchufado las 24 horas?",
+      "answer": "Su consumo en reposo suele oscilar entre 0,3 y 0,8 vatios, lo que equivale a menos de 7 kWh al año (entre 1 y 1,5 €/$ anuales según tu tarifa eléctrica)."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables NiMH en un receptor portátil de 1,5 V?",
+      "answer": "Funciona en la mayoría de modelos básicos, pero como las pilas recargables entregan 1,2 V nominales frente a 1,5 V de las alcalinas, el indicador de batería baja puede encenderse antes de tiempo y el volumen máximo cae ligeramente."
+    },
+    {
+      "question": "¿Un receptor de enchufe sirve también para ampliar la señal WiFi?",
+      "answer": "No los receptores RF sencillos de 433/868 MHz. Únicamente algunos chimes específicos de videotimbres (como Imou Doorbell 2S Kit) integran doble función de campanilla y repetidor WiFi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

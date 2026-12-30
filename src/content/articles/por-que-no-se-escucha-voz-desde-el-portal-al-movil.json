@@ -1,0 +1,158 @@
+{
+  "id": 283,
+  "slug": "por-que-no-se-escucha-voz-desde-el-portal-al-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Fallos de Audio en Adaptadores de Telefonillo",
+  "metaDescription": "Guía práctica sobre no se escucha voz telefonillo movil: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "no se escucha voz telefonillo movil",
+  "secondaryKeywords": [
+    "guia no se escucha voz telefonillo movil",
+    "no se escucha voz telefonillo movil paso a paso",
+    "solucion no se escucha voz telefonillo movil"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre no se escucha voz telefonillo movil, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / Alimentación del telefonillo",
+    "connectivitySpec": "WiFi 2.4 GHz + bornes audio 4+N / Bus",
+    "storageSpec": "Sin grabación de voz obligatoria",
+    "installSpec": "Diagnóstico en piso y app"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando no se escucha la voz desde el portal en tu móvil al usar un adaptador de telefonillo (como Ring Intercom o monitores WiFi), las causas más frecuentes son un cable de altavoz/micrófono suelto o invertido en la regleta interna, un perfil de modelo mal elegido en la app, el conmutador de cuelgue atascado en el auricular físico, ganancia de volumen demasiado baja o pérdida de paquetes por señal WiFi débil.",
+  "products": [
+    {
+      "name": "Ring Intercom (Audio)",
+      "badge": "Diagnóstico Integrado",
+      "bestFor": "Digitalizar telefonillos analógicos y de bus con control de ganancia y prueba guiada desde el móvil",
+      "powerSpec": "Batería extraíble recargable Ring",
+      "connectivitySpec": "WiFi 2.4 GHz (802.11 b/g/n)",
+      "storageSpec": "Historial de eventos en app (sin suscripción)",
+      "priceRange": "59–99 € / 69–119 $",
+      "keySpecs": [
+        "Control independiente de volumen de micrófono y altavoz",
+        "Asistente guiado por foto y código de borna",
+        "Revisión automática de intensidad WiFi (RSSI)"
+      ],
+      "pros": [
+        "Permite recalibrar la compatibilidad sin desmontar todo el equipo",
+        "Sin cuotas mensuales para audio bidireccional y apertura"
+      ],
+      "cons": [
+        "Muy sensible a una señal WiFi débil junto a la puerta blindada"
+      ],
+      "analysis": "En casi todos los casos reportados con Ring Intercom, el problema de audio unidireccional desaparece tras revisar el apriete de las bornas de altavoz, ajustar las barras de volumen en los parámetros de dispositivo y verificar que el WiFi de 2.4 GHz no cae por debajo de -70 dBm.",
+      "queryES": "Ring Intercom",
+      "queryUS": "Ring Intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-de-sintomas-de-audio",
+      "heading": "Tabla rápida de diagnóstico: qué falla según lo que escuchas en la llamada",
+      "paragraphs": [
+        "En lugar de desarmar todo el telefonillo a ciegas, haz una prueba de llamada con un familiar abajo en la calle y localiza exactamente tu síntoma en esta guía:"
+      ],
+      "table": {
+        "caption": "Relación entre síntoma de audio en el móvil y origen probable del fallo",
+        "headers": [
+          "Síntoma exacto",
+          "Causa más probable",
+          "Comprobación rápida",
+          "Solución habitual"
+        ],
+        "rows": [
+          [
+            "En la calle me oyen pero yo no oigo nada",
+            "Borne de altavoz suelto, auricular mal colgado o salida de audio Bluetooth",
+            "Apagar Bluetooth del móvil y probar el auricular físico",
+            "Reapretar hilo de escucha (altavoz) y revisar ruta de sonido iOS/Android"
+          ],
+          [
+            "Yo oigo la calle pero ellos no me oyen",
+            "Permiso de micrófono denegado o borne de micro del telefonillo mal fijado",
+            "Abrir ajustes de privacidad del SO para la app",
+            "Conceder permiso de micro y revisar el terminal de subida/micrófono"
+          ],
+          [
+            "Zumbido grave constante (50 / 60 Hz)",
+            "Cable paralelo a línea 230V, masa mal apretada o fuente común defectuosa",
+            "Comprobar si también zumba en el auricular físico",
+            "Rehacer masa común o avisar al mantenedor de la comunidad"
+          ],
+          [
+            "Pitido agudo violento (acople Larsen)",
+            "Ganancia de altavoz y micro demasiado altas o auricular descolgado cerca",
+            "Bajar volumen desde la app un 30–40 %",
+            "Ajustar deslizadores progresivamente y asegurar buen cuelgue"
+          ],
+          [
+            "Voz metálica o cortes de 2–3 segundos",
+            "Señal WiFi pobre (RSSI < -72 dBm) o pérdida de paquetes RTP",
+            "Ver estado del dispositivo / intensidad en la app",
+            "Acercar el router o colocar un nodo/repetidor 2.4 GHz cercano"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cableado-interno-y-conmutador",
+      "heading": "El error invisible del cableado 4+N y del conmutador de cuelgue",
+      "paragraphs": [
+        "En telefonillos analógicos tradicionales (Fermax, Tegui, Golmar, Comelit), el audio de bajada desde la placa de calle y el de subida desde tu vivienda viajan por dos bornes diferenciados junto a un conductor de masa común. Basta con que un tornillo muerda un trozo de funda plástica en vez del cobre desnudo, o que una pestaña del conector del arnés no haya entrado hasta el fondo, para que la señal de voz muera aunque el botón de apertura siga abriendo el portal.",
+        "Otro detalle muy ignorado es el gancho o microinterruptor de cuelgue del auricular. Cuando el módulo se instala y queda mal colocado un cable dentro de la caja plástica, la tapa empuja el brazo mecánico o deja el auricular ligeramente separado de su asiento. En esa posición el telefonillo cree estar descolgado en paralelo y deriva toda la impedancia hacia el auricular físico, silenciando la captura hacia el móvil."
+      ]
+    },
+    {
+      "id": "perfil-de-app-y-permisos-movil",
+      "heading": "Permisos del teléfono, auriculares Bluetooth y ajustes de ganancia",
+      "paragraphs": [
+        "Antes de volver a abrir la carcasa con un destornillador, descarta dos fallos de software sorprendentemente habituales. Primero, revisa en iOS o Android si el Bluetooth está enviando el sonido de la llamada al reloj, al manos libres del coche o a unos auriculares guardados en el bolsillo. Segundo, comprueba que los permisos de micrófono de la aplicación siguen activos y que el modo «Ahorro de batería» o una VPN corporativa no están bloqueando los puertos de voz en tiempo real (UDP/RTP).",
+        "Finalmente, recuerda que en Ring Intercom y sistemas similares existe un ajuste específico de volumen de entrada y salida de audio para compensar placas antiguas muy potentes o muy flojas. Sube o baja cada deslizador en pasos pequeños del 10 %, realizando siempre una prueba corta para no provocar distorsión."
+      ],
+      "callout": {
+        "label": "Prueba definitiva en 30 segundos",
+        "text": "Llama desde el portal y descuelga el auricular físico de la pared (sin tocar el móvil). Si en el auricular físico tampoco se oye la calle ni suena limpio, el problema no es tu adaptador ni el WiFi: es una avería de la placa del edificio o del cableado comunitario."
+      }
+    },
+    {
+      "id": "calidad-wifi-y-datos-moviles",
+      "heading": "Por qué el WiFi junto al recibidor suele cortar la voz en una sola dirección",
+      "paragraphs": [
+        "El telefonillo casi siempre se ubica en la zona más alejada del router del salón, rodeado por un cuadro eléctrico metálico y junto a una puerta blindada. Aunque una notificación push de texto apenas pesa unos kilobytes y llega bien incluso con -80 dBm, una llamada de voz bidireccional exige fluidez constante sin picos de latencia.",
+        "Si observas cortes o un retraso tan grande que acabas hablando encima del repartidor, verifica la cobertura en 2.4 GHz en ese punto exacto y evita canales saturados por pisos vecinos. Cuando estás fuera de casa usando datos móviles, un cambio entre 5G y 4G en un ascensor o garaje también silencia el flujo de entrada durante varios segundos hasta renegociar la sesión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué abre el portal sin problemas desde el móvil pero no se oye la voz?",
+      "answer": "Porque la apertura utiliza un borne o pulso digital distinto al de la línea de audio. Es completamente posible tener bien conectado el hilo de apertura y haber dejado flojo, mal mapeado o con un perfil erróneo el conductor de altavoz/micrófono."
+    },
+    {
+      "question": "¿Debo apagar el telefonillo cuando el móvil está contestando la llamada?",
+      "answer": "El auricular físico siempre debe permanecer colgado sobre su base. Solo debes descolgarlo para usar la vía tradicional; si lo dejas apoyado sobre la encimera mientras contestas en la app, el audio se dividirá o provocará un pitido agudo de retroalimentación."
+    },
+    {
+      "question": "¿La función de audio bidireccional del adaptador funciona sin pagar suscripción?",
+      "answer": "Sí. En Ring Intercom el audio bidireccional, las alertas de llamada y la apertura remota son gratuitas sin cuota mensual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

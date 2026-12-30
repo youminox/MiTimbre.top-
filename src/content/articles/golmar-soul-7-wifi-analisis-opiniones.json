@@ -1,0 +1,227 @@
+{
+  "id": 162,
+  "slug": "golmar-soul-7-wifi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Golmar Soul 7 WiFi: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Golmar Soul 7 WiFi en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "golmar soul 7 wifi analisis",
+  "secondaryKeywords": [
+    "golmar soul 7 wifi opiniones",
+    "golmar soul 7 wifi precio amazon",
+    "golmar soul 7 wifi especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Golmar Soul 7 WiFi) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Golmar Soul 7 WiFi"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos G2+ (fuente FA-G2+)",
+    "connectivitySpec": "2 hilos no polarizados + WiFi",
+    "storageSpec": "100 fotos internas + microSD",
+    "installSpec": "Placa zamak IK07 + monitor 7\""
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kit Golmar Soul 7 WiFi (S5110/ART 7W, ref. 12205118) destaca como una de las soluciones de videoportero de 2 hilos más robustas del mercado europeo para viviendas unifamiliares y pequeños despachos. Combina una placa antivandálica de zamak fundido IK07 con lector RFID para 60 usuarios, monitor táctil ultraplano de 7 pulgadas, desvío WiFi gratuito al móvil y capacidad para gobernar dos puertas independientes.",
+  "comparisonTable": {
+    "caption": "Golmar Soul 7 WiFi (S5110/ART 7W) frente a sus principales rivales de 2 hilos",
+    "headers": [
+      "Modelo",
+      "Monitor",
+      "Resistencia placa",
+      "Lector RFID",
+      "Relés apertura",
+      "App / Cuota"
+    ],
+    "rows": [
+      [
+        "Golmar Soul 7 WiFi",
+        "7\" táctil (15 mm fondo)",
+        "Zamak IK07 / IP44",
+        "Sí (60 usuarios)",
+        "2 puertas + CCTV",
+        "G2Call+ (0 €/mes)"
+      ],
+      [
+        "Ezviz HP7 2K",
+        "7\" táctil IPS",
+        "IP65 intemperie",
+        "Sí (llaves incluidas)",
+        "Peatonal + cancela",
+        "Ezviz (0 € microSD)"
+      ],
+      [
+        "Fermax Way-Fi Plus",
+        "7\" capacitivo",
+        "Aluminio IP44 / IK07",
+        "No en kit base",
+        "2 salidas",
+        "Way-Fi Plus (0 €)"
+      ],
+      [
+        "BTicino Classe 300EOS",
+        "5\" táctil + Alexa",
+        "Linea 3000 IK10/IP54",
+        "Según placa",
+        "2 puertas",
+        "Home+ Security (0 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Golmar Kit Soul 7\" WiFi (S5110/ART 7W)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Chalets, adosados y oficinas en España que buscan herraje europeo duradero, repuestos garantizados y desvío al móvil",
+      "powerSpec": "Fuente carril DIN FA-G2+ incluida (abrepuertas 12 Vcc aparte)",
+      "connectivitySpec": "Bus 2 hilos no polarizado + WiFi en monitor ART 7W",
+      "storageSpec": "Hasta 100 fotos internas + ranura microSD para vídeo",
+      "priceRange": "399–520 € / 430–550 $",
+      "keySpecs": [
+        "Monitor ART 7W táctil capacitivo 222 × 154 × 15 mm",
+        "Placa exterior Soul de zamak fundido IK07 / IP44 (90 × 170 × 27 mm)",
+        "Cámara CMOS gran angular de 120° con LEDs automáticos",
+        "Control de acceso RFID para 60 llaves (2 de programación + 5 usuario)",
+        "Admite hasta 4 monitores en la misma vivienda sin fuente adicional"
+      ],
+      "pros": [
+        "Calidad mecánica de placa netamente superior a kits plásticos chinos",
+        "Reutiliza cableado antiguo de 2 hilos y añade entrada para pulsador de rellano",
+        "Soporte oficial Golmar y disponibilidad de repuestos durante años",
+        "Permite conectar una cámara CCTV analógica adicional en la entrada"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el Ezviz HP7 o Ezviz HP5",
+        "La cámara CMOS de 120° ofrece menos resolución y ángulo que lentes 2K de 160°",
+        "Certificación IP44 pensada para empotrar/superficie bajo cierto resguardo frente a lluvia directa"
+      ],
+      "analysis": "Golmar lleva décadas instalando porteros en comunidades y chalets de toda España, y esa filosofía de electricidad profesional se nota nada más sacar la placa Soul de la caja. Pesa, se siente blindada frente a golpes (IK07) y su lector RFID ya viene de fábrica con 7 llaveros listos para entregar a la familia. En el interior, el monitor ART 7W solo sobresale 15 milímetros de la pared y se conecta por WiFi para desviar llamadas al smartphone sin pagar cuotas mensuales. No pretende competir en megapíxeles 2K con cámaras inteligentes puras, sino ofrecer diez o quince años de servicio sólido sin depender de nubes efímeras.",
+      "queryES": "Golmar Soul 7 WiFi S5110 ART 7W",
+      "queryUS": "Golmar Soul 7 WiFi 2 wire video intercom"
+    },
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Mejor Calidad de Imagen",
+      "bestFor": "Quienes prefieren cámara 2K con ángulo ultra amplio de 162° y menor precio de entrada",
+      "powerSpec": "Bus 2 hilos con fuente 24V DC incluida",
+      "connectivitySpec": "2 hilos + WiFi doble banda",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "249–299 € / 249–329 $",
+      "keySpecs": [
+        "Resolución 2K (3 MP) con 162°",
+        "Estanqueidad IP65 superior bajo lluvia",
+        "Apertura doble peatonal y cancela"
+      ],
+      "pros": [
+        "Ahorra entre 150 y 200 € frente a Golmar",
+        "Imagen más nítida y mejor ángulo para vigilar paquetes"
+      ],
+      "cons": [
+        "Menos tradición de servicio técnico físico y repuestos a 10 años vista"
+      ],
+      "analysis": "Si tu fachada no sufre riesgo vandálico y priorizas nitidez 2K con ángulo generoso por menos de trescientos euros, el Ezviz HP7 es el rival directo que más aprieta al Soul 7.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 2K video doorbell"
+    },
+    {
+      "name": "Fermax Way-Fi Plus Kit 2 Hilos",
+      "badge": "Rival Español Directo",
+      "bestFor": "Instaladores y hogares fieles a Fermax que quieren cámara más abierta y app local consolidada",
+      "powerSpec": "Bus 2 hilos no polarizado",
+      "connectivitySpec": "2 hilos + WiFi en monitor",
+      "storageSpec": "Memoria interna + microSD",
+      "priceRange": "360–460 € / 390–490 $",
+      "keySpecs": [
+        "Monitor capacitivo de 7 pulgadas",
+        "Placa exterior IK07 con visera incluida",
+        "Desvío al móvil sin cuotas"
+      ],
+      "pros": [
+        "Incluye visera antilluvia en la caja del kit",
+        "Amplia red de distribuidores en toda España"
+      ],
+      "cons": [
+        "No integra lector RFID de serie en el kit básico"
+      ],
+      "analysis": "Fermax y Golmar se reparten la gama clásica española. El Way-Fi Plus gana si valoras traer visera incluida de serie; el Soul 7 WiFi se impone si necesitas el lector de llaveros RFID integrado desde el primer día.",
+      "queryES": "Fermax Way-Fi Plus kit videoportero 2 hilos",
+      "queryUS": "Fermax Way-Fi Plus 2 wire kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-placa-soul-ik07",
+      "heading": "Placa exterior Soul de zamak IK07: hecha para durar en la calle",
+      "paragraphs": [
+        "A diferencia de los videotimbres de policarbonato fino que pueden romperse de un golpe, la placa exterior del Golmar Soul 7 se fabrica en aleación de zamak fundido color grafito con unas medidas muy contenidas (90 × 170 × 27 mm). Incorpora pulsador metálico, iconos retroiluminados que indican el estado exacto de la llamada o apertura y LEDs blancos que se encienden automáticamente al caer la luz.",
+        "Un detalle muy práctico para familias y oficinas pequeñas es la inclusión del lector de proximidad RFID frontal con capacidad para 60 usuarios, entregado con 2 llaves maestras de programación y 5 de uso diario. Eso sí, su índice IP44 protege frente a salpicaduras moderadas: en fachadas expuestas al temporal sin tejadillo conviene sumar la visera opcional de la propia marca."
+      ]
+    },
+    {
+      "id": "monitor-art-7w-y-app",
+      "heading": "Monitor ART 7W de 7 pulgadas, almacenamiento y desvío WiFi",
+      "paragraphs": [
+        "Dentro de casa el monitor manos libres ART 7W destaca por su perfil ultradelgado de solo 15 mm (222 × 154 mm), interfaz multilenguaje y botones capacitivos limpios. Almacena hasta 100 fotografías en memoria interna desde el primer encendido y dispone de ranura microSD para guardar vídeo, con función de borrado automático a los 30 días para facilitar el cumplimiento de privacidad.",
+        "Gracias al módulo WiFi integrado, las llamadas entran simultáneamente en la pantalla de pared y en el smartphone mediante la app gratuita de Golmar, permitiendo hablar con el visitante y abrir la puerta desde el trabajo. También incluye bornes específicos para conectar el pulsador de la puerta de rellano y ahorrarte un timbre independiente en el pasillo."
+      ]
+    },
+    {
+      "id": "instalacion-g2-plus-y-abrepuertas",
+      "heading": "Cableado G2+ de 2 hilos, alimentación FA-G2+ y doble puerta",
+      "paragraphs": [
+        "El bus G2+ funciona sobre dos hilos sin polaridad, lo que permite aprovechar el cableado de porteros antiguos y alimentar hasta cuatro monitores dentro de la misma vivienda sin fuentes extra. La fuente de alimentación FA-G2+ se monta cómodamente sobre carril DIN dentro del cuadro eléctrico.",
+        "Para accionar el cerradero eléctrico, Golmar recomienda un abrepuertas de 12 Vcc (no incluido en el kit). La placa incorpora además salida de relé para activar una segunda puerta —perfecto para combinar portón peatonal y cancela de vehículos— e incluso entrada para enlazar una cámara CCTV analógica secundaria si quieres otro ángulo del jardín."
+      ],
+      "callout": {
+        "label": "Comprueba la señal WiFi donde cuelga el monitor",
+        "text": "El desvío al móvil depende de que el monitor ART 7W —no la placa de la calle— reciba buena cobertura WiFi en 2,4 GHz. Es una ventaja enorme frente a los videotimbres exteriores porque el monitor suele estar en el recibidor, mucho más cerca del router."
+      }
+    },
+    {
+      "id": "donde-cojea-el-soul-7",
+      "heading": "Puntos débiles frente a marcas nativas de vídeo inteligente",
+      "paragraphs": [
+        "Donde el Golmar Soul 7 muestra sus orígenes más clásicos es en el apartado puramente óptico y de ecosistemas domóticos. Su cámara CMOS de 120° cumple sobradamente para identificar quién espera delante de la placa, pero queda lejos del nivel de nitidez HDR, la detección IA de paquetes o la visión de pies a cabeza que ofrecen Ezviz HP7, Reolink o Eufy.",
+        "Tampoco busques integración nativa con Apple HomeKit, Google Home ni RTSP abierto para servidores domésticos como Home Assistant. Es un videoportero pensado para funcionar de manera independiente, estable y sencilla durante una década."
+      ]
+    },
+    {
+      "id": "veredicto-golmar-soul-7",
+      "heading": "¿Para quién merece la pena pagar el Golmar Soul 7 WiFi?",
+      "paragraphs": [
+        "Es una apuesta ganadora para propietarios de chalets, adosados y despachos que priorizan una placa exterior metálica antivandálica con llaveros RFID, servicio técnico consolidado en España y el respaldo de un estándar de 2 hilos de fabricante histórico.",
+        "Si tu objetivo es el control de paquetes en el suelo, automatizaciones con Alexa o gastarte cerca de 250 euros menos, un Ezviz HP7 o combinar un videotimbre PoE con cerradura inteligente aparte se ajustará mejor a tu presupuesto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Golmar Soul 7 WiFi necesita algún abono o suscripción mensual para el desvío al móvil?",
+      "answer": "No. Tanto el desvío de llamadas al smartphone como la apertura remota y el guardado en la memoria interna o tarjeta microSD funcionan sin cuotas mensuales."
+    },
+    {
+      "question": "¿Qué abrepuertas hay que comprar para que funcione el kit?",
+      "answer": "El kit incluye la placa, el monitor y la fuente FA-G2+, pero no el cerradero eléctrico. Golmar especifica utilizar un abrepuertas de 12 Vcc (por ejemplo su modelo CV-24P/UNI)."
+    },
+    {
+      "question": "¿Se puede ampliar con un segundo monitor en la planta superior?",
+      "answer": "Sí. El sistema G2+ admite hasta 4 monitores dentro de la misma vivienda usando la misma fuente de alimentación FA-G2+ incluida en el kit."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

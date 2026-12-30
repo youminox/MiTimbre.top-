@@ -1,0 +1,220 @@
+{
+  "id": 56,
+  "slug": "reolink-video-doorbell-wifi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Reolink Video Doorbell WiFi (D340W): Análisis y Opiniones",
+  "metaDescription": "Análisis de Reolink Video Doorbell WiFi (D340W) en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "reolink video doorbell wifi analisis",
+  "secondaryKeywords": [
+    "reolink video doorbell wifi d340w opiniones",
+    "reolink video doorbell wifi precio amazon",
+    "reolink d340w rtsp home assistant"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Reolink Video Doorbell WiFi (D340W)) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Reolink Video Doorbell WiFi (D340W)"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cableado 12–24V AC o 24V DC",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz doble banda",
+    "storageSpec": "microSD 256 GB + NVR/RTSP",
+    "installSpec": "Sustituye timbre cableado existente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Reolink Video Doorbell WiFi (D340W) es la alternativa ideal para quienes ya tienen dos cables de alimentación (12–24V AC o 24V DC) en la puerta y no pueden tender cable Ethernet, pero exigen grabación continua local sin suscripciones mensuales. Hereda el sensor 2K+ de 5 MP con ángulo diagonal de 180°, pre-roll previo al evento, chime enchufable incluido y soporte nativo RTSP/ONVIF para Home Assistant o NVR, sumando WiFi de doble banda 2.4 y 5 GHz.",
+  "comparisonTable": {
+    "caption": "Reolink Video Doorbell WiFi (D340W) frente a sus dos competidores cableados",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Conectividad",
+      "Alimentación",
+      "RTSP / ONVIF",
+      "Suscripción"
+    ],
+    "rows": [
+      [
+        "Reolink WiFi (D340W)",
+        "2K+ 5MP (2560×1920)",
+        "WiFi 2.4 / 5 GHz",
+        "12–24V AC / 24V DC",
+        "Sí (nativo)",
+        "No (microSD / NVR)"
+      ],
+      [
+        "Reolink PoE (D340P)",
+        "2K+ 5MP (2560×1920)",
+        "Ethernet RJ45",
+        "PoE 802.3af / 12–24V",
+        "Sí (nativo)",
+        "No (microSD / NVR)"
+      ],
+      [
+        "Ring Wired Pro",
+        "1536p HD+ cuadrada",
+        "WiFi doble banda",
+        "16–24V AC",
+        "No",
+        "Sí (Ring Home)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Casas y reformas con par de cables de timbre (12–24V) que quieren cero cuotas y domótica local abierta",
+      "powerSpec": "12–24V AC 50/60 Hz o 24V DC (adaptador incluido en kit)",
+      "connectivitySpec": "WiFi doble banda IEEE 802.11a/b/g/n (2.4 y 5 GHz)",
+      "storageSpec": "microSD hasta 256 GB + NVR / FTP / NAS",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor CMOS 1/2.7\" de 5 MP (2560×1920) a 20 fps",
+        "Óptica gran angular diagonal de 180° (134° H × 97° V)",
+        "Pre-grabación (pre-roll) y grabación continua 24/7 sin nube",
+        "Audio bidireccional con cancelación de eco y respuestas rápidas",
+        "Chime RF interior enchufable y cuña de 15° incluidos"
+      ],
+      "pros": [
+        "Incluye campanilla de enchufe y adaptador/cable de puente según pack, sin compras ocultas",
+        "Doble banda WiFi 2.4 y 5 GHz con soporte completo RTSP, ONVIF, RTMP y HTTPS",
+        "Cero suscripciones obligatorias para detección de personas o historial de semanas",
+        "Excelente relación calidad de imagen y detalle en contraluz por alrededor de 110 €/$"
+      ],
+      "cons": [
+        "No dispara campanillas mecánicas ding-dong de pared directamente (requiere puente/bypass)",
+        "En exteriores muy expuestos a sol o lluvia intensa agradece visera superior adicional",
+        "Sin compatibilidad nativa con Apple HomeKit (exige Scrypted o Homebridge)"
+      ],
+      "analysis": "Dentro del catálogo de videotimbres WiFi alimentados por cable, el Reolink D340W destaca por eliminar dos frustraciones habituales: la obligación de pagar una cuota anual para ver quién llamó hace tres horas y la ausencia de campanilla en la caja. A diferencia de los modelos a batería, el D340W permanece encendido en todo momento, permite grabación continua 24/7 en microSD o grabador doméstico y ofrece una latencia muy reducida siempre que tu red inalámbrica llegue estable a la fachada.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Alternativa cable Ethernet",
+      "bestFor": "Quienes sí pueden llevar un cable Cat5e/Cat6 hasta la puerta para inmunidad total",
+      "powerSpec": "PoE IEEE 802.3af (48V) o 12–24V AC",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps",
+      "storageSpec": "microSD hasta 256 GB + NVR / RTSP",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Mismo sensor 5MP 2K+",
+        "Un solo cable datos + energía",
+        "Chime incluido",
+        "RTSP/ONVIF nativo"
+      ],
+      "pros": [
+        "Cero interferencias WiFi y aún menor latencia",
+        "Inmune a saturación en bloques o inhibidores"
+      ],
+      "cons": [
+        "Exige tender cable de red RJ45 nuevo hasta el exterior"
+      ],
+      "analysis": "Si todavía estás a tiempo de pasar un tubo o cable Ethernet en tu vivienda, el D340P cuesta prácticamente lo mismo (o incluso menos) que el D340W y ofrece fiabilidad superior durante todo el año sin depender de la señal inalámbrica del router.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "Ring Wired Doorbell Pro",
+      "badge": "Alternativa ecosistema Alexa",
+      "bestFor": "Hogares inmersos en Alexa / Echo Show que buscan radar 3D y no les importa pagar nube",
+      "powerSpec": "Cableado 16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz",
+      "storageSpec": "Solo nube (Ring Home de pago)",
+      "priceRange": "199–249 € / 229–249 $",
+      "keySpecs": [
+        "Radar de movimiento 3D + vista aérea",
+        "Encuadre vertical 1536p",
+        "Visión nocturna en color"
+      ],
+      "pros": [
+        "Integración inmediata con pantallas Echo Show y Fire TV",
+        "Radar muy preciso en patios delanteros"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble y bloquea grabaciones sin cuota mensual"
+      ],
+      "analysis": "Solo supera al Reolink D340W en integración llave en mano con Alexa y en detección 3D por radar para distinguir mejor zonas del jardín. En libertad de almacenamiento, protocolos locales y precio a tres años, Reolink gana con claridad.",
+      "queryES": "Ring Wired Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-reales-d340w-vs-d340p",
+      "heading": "D340W frente a D340P: ¿solo cambia el WiFi?",
+      "paragraphs": [
+        "En hoja de especificaciones, el Reolink D340W comparte prácticamente toda la arquitectura óptica y de procesamiento con su hermano PoE: sensor CMOS 1/2.7\" de 5 MP (2560 × 1920 a 20 fps), lente f=2.26 mm F2.0, compresión H.264 con flujo principal configurable hasta 6 Mbps, audio bidireccional con dos micrófonos y cuerpo compacto de 133 × 48 × 23 mm y 96 gramos de peso.",
+        "La diferencia crítica está en la etapa de red y alimentación. El D340W prescinde del conector RJ45 PoE y monta dos antenas internas para WiFi 2.4 y 5 GHz, junto con dos bornes traseros que aceptan tanto 12–24V AC (transformadores clásicos de timbre a 50/60 Hz) como 24V DC. Como bonus, incluso incluye una pequeña toma de red Ethernet trasera para configuración inicial cableada en algunas revisiones, pero está concebido para operar sobre WiFi."
+      ]
+    },
+    {
+      "id": "instalacion-electrica-y-bypass-chime",
+      "heading": "Cómo instalarlo en tus cables de 12–24V (y qué pasa con tu timbre antiguo)",
+      "paragraphs": [
+        "Antes de retirar el pulsador antiguo conviene medir con un polímetro la tensión real en bornes. El D340W pide entre 12 y 24V AC (o 24V DC): si tu casa monta un transformador europeo muy antiguo de solo 8V AC, el timbre se reiniciará al activar los LED infrarrojos o el altavoz. En ese caso basta cambiar el transformador del cuadro eléctrico por uno de 12V o 24V de al menos 15–20 VA, o utilizar el adaptador enchufable de 24V DC.",
+        "También debes saber que el Reolink D340W no hace sonar la campanilla electromecánica (ding-dong) colgada de la pared: la caja incluye un cable puente (jumper) para puentear el chime antiguo y garantizar corriente continua constante hacia el exterior. El aviso acústico dentro de casa recae en el Reolink Chime enchufable que sí viene incluido."
+      ],
+      "callout": {
+        "label": "Versión negra vs versión blanca",
+        "text": "Al comprar el D340W en Amazon fíjate en el color: la edición negra prioriza encuadre horizontal (134° H × 97° V, 4:3 clásico para entradas anchas), mientras que la edición blanca gira la óptica a formato vertical (3:4) con detección de paquetes apoyados en el felpudo."
+      }
+    },
+    {
+      "id": "rendimiento-wifi-doble-banda",
+      "heading": "Estabilidad real del WiFi 2.4 / 5 GHz tras puertas blindadas",
+      "paragraphs": [
+        "Al soportar ambas bandas (IEEE 802.11a/b/g/n), el D340W permite probar 5 GHz si tienes el router a menos de 6–8 metros en línea directa y vives en un piso saturado de redes vecinas. Si la puerta de entrada es acorazada o hay dos tabiques de ladrillo por medio, la banda de 2.4 GHz ofrece señal mucho más estable y evita cortes en la grabación continua.",
+        "Un buen hábito tras montarlo es revisar en la aplicación Reolink si el flujo fluido (Substream) abre en menos de dos segundos desde datos móviles y fijar una reserva DHCP en tu router para impedir cambios de dirección IP que afecten a NVR o Home Assistant."
+      ]
+    },
+    {
+      "id": "almacenamiento-local-rtsp-y-cuotas",
+      "heading": "Grabación 24/7, pre-roll, RTSP y privacidad sin suscripción",
+      "paragraphs": [
+        "Con una tarjeta microSD High Endurance de hasta 256 GB insertada en el lateral protegido, puedes grabar de forma ininterrumpida durante varios días o guardar únicamente eventos de personas con unos segundos previos (pre-motion recording) para no perder la llegada del visitante. A través del cliente de escritorio se activan los flujos RTSP, RTMP y ONVIF para volcarlos en Synology Surveillance Station, Blue Iris, Frigate o un NVR Reolink.",
+        "Si te preocupa que alguien arranque el timbre exterior y se lleve la microSD, combinar la tarjeta interna con grabación paralela en un NAS interior o envío automático de capturas por FTP/SMTP añade respaldo externo gratuito sin pagar planes mensuales."
+      ]
+    },
+    {
+      "id": "veredicto-d340w",
+      "heading": "¿Para quién merece la pena el Reolink D340W?",
+      "paragraphs": [
+        "Es la elección más inteligente para quien ya dispone de cables de alimentación en la fachada, no puede meter cable Ethernet y desea calidad 2K+ de 5 MP con independencia total de cuotas y acceso local completo. Cumple con creces tanto en viviendas unifamiliares como en oficinas pequeñas.",
+        "En cambio, si tu instalación aún no tiene cables hacia la puerta te conviene un modelo de batería (como Tapo D235 o Eufy E340); si sí puedes pasar cable Cat6, ve directamente al Reolink D340P PoE; y si necesitas abrir un cerradero eléctrico de 12V desde la app, busca un videoportero de 2 hilos con relé integrado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Reolink D340W funciona con mi transformador antiguo de 8V AC?",
+      "answer": "No es recomendable ni suele ser estable. Reolink especifica alimentación entre 12 y 24V AC (o 24V DC); con 8V puede reiniciarse durante llamadas nocturnas al activarse el infrarrojo y el altavoz."
+    },
+    {
+      "question": "¿Hace falta pagar nube en Reolink para usar la detección de personas o ver el historial?",
+      "answer": "No. Tanto la inteligencia de detección de personas como el almacenamiento en tarjeta microSD, FTP o NVR funcionan de forma gratuita y sin suscripción mensual."
+    },
+    {
+      "question": "¿Cuántos chimes interiores puedo emparejar con el D340W?",
+      "answer": "Incluye uno en la caja, y Reolink permite vincular múltiples unidades Chime adicionales por si vives en una casa de varias plantas y quieres escucharlo en salón, cocina y planta superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

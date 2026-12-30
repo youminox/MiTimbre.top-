@@ -1,0 +1,169 @@
+{
+  "id": 122,
+  "slug": "como-crear-rutinas-alexa-si-alguien-pulsa-el-timbre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Rutinas Útiles de Alexa al Pulsar el Timbre",
+  "metaDescription": "Guía práctica sobre rutinas alexa cuando pulsan timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "rutinas alexa cuando pulsan timbre",
+  "secondaryKeywords": [
+    "guia rutinas alexa cuando pulsan timbre",
+    "rutinas alexa cuando pulsan timbre paso a paso",
+    "solucion rutinas alexa cuando pulsan timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre rutinas alexa cuando pulsan timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Automatizaciones nube Alexa",
+    "connectivitySpec": "Ring, Blink, Tapo, Eufy + Echo",
+    "storageSpec": "Sin cuotas adicionales para rutinas",
+    "installSpec": "App Amazon Alexa (iOS / Android)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 981,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Crear una rutina de Alexa cuando pulsan el timbre permite encadenar acciones automáticas desde la app Alexa (Más → Rutinas → «+»): usar el evento «Cuando se pulsa el timbre» como disparador y añadir acciones como encender la luz del porche al anochecer, mostrar la cámara en un Echo Show, pausar el televisor o parpadear una bombilla para personas con pérdida auditiva, todo sin pagar suscripción.",
+  "products": [
+    {
+      "name": "Amazon Echo Show 8 (3ª Gen)",
+      "badge": "Centro de Rutinas Ideal",
+      "bestFor": "Centralizar anuncios visuales de timbre y controlar luces Zigbee/Matter dentro de la misma rutina",
+      "powerSpec": "Adaptador de corriente incluido",
+      "connectivitySpec": "WiFi 5 + Zigbee + Matter + Thread",
+      "storageSpec": "Sin cuota mensual para rutinas",
+      "priceRange": "129–169 € / 129–149 $",
+      "keySpecs": [
+        "Pantalla 8\" HD para vídeo en directo",
+        "Hub domótico integrado para bombillas y sensores",
+        "Audio espacial potente para anuncios claros"
+      ],
+      "pros": [
+        "Permite encender luces Zigbee/Matter con menor latencia que puentes de nube",
+        "Muestra la imagen de Ring/Blink en directo desde la propia rutina"
+      ],
+      "cons": [
+        "Las rutinas complejas siguen requiriendo conexión activa a internet"
+      ],
+      "analysis": "Aunque cualquier altavoz Echo Dot puede ejecutar rutinas sonoras, el Echo Show 8 (3ª gen) aprovecha al máximo las automatizaciones de entrada al combinar pantalla automática, audio estéreo de alta inteligibilidad y controlador Zigbee/Thread para disparar luces o sensores de puerta en el mismo instante.",
+      "queryES": "Amazon Echo Show 8 3 generacion",
+      "queryUS": "Amazon Echo Show 8 3rd Gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rutinas-mas-utiles-hogar",
+      "heading": "Cinco rutinas prácticas de Alexa que realmente mejoran el día a día",
+      "paragraphs": [
+        "Más allá de que los altavoces Echo repitan «Alguien está en la puerta», el verdadero potencial de las rutinas aparece cuando combinas el pulsador exterior con horarios, luces y dispositivos del salón. Estas cinco recetas funcionan con la mayoría de timbres compatibles con Alexa (Ring, Blink, TP-Link Tapo, Eufy y Ring Intercom):"
+      ],
+      "table": {
+        "caption": "Configuración recomendada de las cinco rutinas de timbre más útiles",
+        "headers": [
+          "Rutina",
+          "Disparador (Cuando)",
+          "Condición horaria",
+          "Acciones (Alexa hará)",
+          "A quién ayuda más"
+        ],
+        "rows": [
+          [
+            "Luz de bienvenida nocturna",
+            "Se pulsa timbre o movimiento",
+            "Del anochecer al amanecer",
+            "Encender foco porche 100%, esperar 5 min, apagar",
+            "Chalets y portales oscuros"
+          ],
+          [
+            "Alerta visual silenciosa",
+            "Se pulsa el timbre",
+            "Todo el día (o siesta)",
+            "Bombilla salón cambia a azul 10 s y vuelve",
+            "Bebés dormidos o hipoacusia"
+          ],
+          [
+            "Video directo en cocina",
+            "Se pulsa el timbre",
+            "08:00 a 23:00",
+            "Comando «Alexa, muestra la puerta» en Echo Show",
+            "Timbres Tapo/Eufy sin pop-up nativo"
+          ],
+          [
+            "Pausa multimedia",
+            "Se pulsa el timbre",
+            "Todo el día",
+            "Bajar volumen Echo/Fire TV al 20% + anuncio",
+            "Salones ruidosos o cine en casa"
+          ],
+          [
+            "Modo vacaciones disuasorio",
+            "Detecta persona/movimiento",
+            "Solo al anochecer",
+            "Encender lámpara pasillo + ladrido perro tras 3 s",
+            "Ausencias largas y chalets vacíos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-crear-rutina",
+      "heading": "Cómo configurar tu primera rutina en la app Alexa paso a paso",
+      "paragraphs": [
+        "Antes de crear la rutina, asegúrate de haber vinculado la skill oficial de tu marca (Ring, Tapo, Eufy Security, Blink o Ezviz) y de que el videotimbre aparezca en la pestaña Dispositivos de la app Alexa."
+      ],
+      "bullets": [
+        "Abre la app Amazon Alexa, toca «Más» abajo a la derecha y selecciona «Rutinas».",
+        "Pulsa el botón «+» en la esquina superior derecha y asigna un nombre reconocible (por ejemplo, «Timbre luz nocturna»).",
+        "En «Cuándo», elige «Hogar digital», selecciona tu videotimbre y marca el evento «Pulsación del timbre» (o «Movimiento», si prefieres que se active antes de que toquen).",
+        "Opcional pero muy recomendable: toca «Cambiar» en «En cualquier momento» para restringir el horario (por ejemplo, «Atardecer a Amanecer»).",
+        "En «Alexa hará», añade las acciones en orden (encender bombilla → acción personalizada para mostrar cámara → esperar 5 minutos → apagar bombilla) y pulsa «Guardar»."
+      ]
+    },
+    {
+      "id": "truco-accion-personalizada-y-bloqueo",
+      "heading": "El truco para timbres de terceros y cómo evitar que se encienda y apague en bucle",
+      "paragraphs": [
+        "Con Ring el vídeo salta automáticamente en los Echo Show activando «Anuncios de pulsación». En cambio, con algunos modelos de Eufy o Tapo la pantalla solo emite voz; la forma de forzar el vídeo en pantalla dentro de una rutina consiste en añadir «Acción personalizada» al final de la lista y escribir textualmente «muestra la cámara puerta principal» (usando el nombre exacto de tu timbre), eligiendo el Echo Show concreto en «De».",
+        "Ten cuidado con los disparadores de movimiento en entradas transitadas: si configuras una rutina que suena o enciende luces cada vez que pasa un coche, añade un tiempo de «Suprimir durante» (por ejemplo 5 o 10 minutos en los ajustes del disparador) para evitar que Alexa repita el anuncio cuatro veces seguidas mientras el repartidor busca la firma."
+      ],
+      "callout": {
+        "label": "Error frecuente con bombillas inteligentes",
+        "text": "En la rutina «Luz de bienvenida nocturna», añade siempre el bloque «Esperar 5 minutos» seguido de «Apagar luz». Si omites esos dos pasos, la luz del porche se quedará encendida hasta que amanezca."
+      }
+    },
+    {
+      "id": "cuando-no-salta-la-rutina",
+      "heading": "Qué revisar si tu rutina de timbre deja de ejecutarse",
+      "paragraphs": [
+        "Si pulsas el botón de prueba «Reproducir» en la app y todo funciona, pero al tocar el timbre físico no pasa nada, el corte está en el enlace entre la marca y Amazon. Prueba tres ajustes rápidos: desactiva y vuelve a vincular la skill del fabricante (las credenciales OAuth caducan de vez en cuando), verifica que no tengas activado el modo «No molestar» en el Echo Show receptor, y comprueba que la detección de personas o notificaciones push del timbre estén habilitadas dentro de la app nativa del fabricante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito pagar Amazon Music o Ring Home para crear rutinas con el timbre?",
+      "answer": "No. Las rutinas de Alexa (avisos, control de luces, espera y acciones personalizadas de vídeo en directo) son gratuitas para todos los usuarios. Solo si filtras específicamente por «detección de persona» en marcas que bloquean esa IA bajo suscripción podría requerirse plan de la marca del timbre."
+    },
+    {
+      "question": "¿Puedo poner más de una acción personalizada en la misma rutina de Alexa?",
+      "answer": "No. Amazon Alexa solo permite una «Acción personalizada» por rutina y obliga a colocarla como el último paso de la lista; el resto de acciones (luces, anuncios, pausas y música) sí se pueden combinar libremente."
+    },
+    {
+      "question": "¿Sirve un Ring Intercom en una comunidad de vecinos para activar rutinas de Alexa?",
+      "answer": "Sí. Cuando alguien llama desde el portal al interfono conectado con Ring Intercom, Alexa recibe el evento de timbre y puede encender la luz del recibidor, pausar la música o avisar en todos los altavoces Echo de la vivienda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

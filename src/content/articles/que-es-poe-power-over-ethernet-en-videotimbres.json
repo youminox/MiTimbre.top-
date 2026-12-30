@@ -1,0 +1,162 @@
+{
+  "id": 53,
+  "slug": "que-es-poe-power-over-ethernet-en-videotimbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Qué es PoE y Por Qué Evita Cortes en tu Timbre",
+  "metaDescription": "Guía práctica sobre que es poe en videotimbres: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "que es poe en videotimbres",
+  "secondaryKeywords": [
+    "power over ethernet videotimbre ventaja",
+    "ieee 802.3af vs poe pasivo timbre",
+    "como instalar timbre poe switch inyector"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre que es poe en videotimbres, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "IEEE 802.3af (48V DC hasta 15,4 W)",
+    "connectivitySpec": "Ethernet RJ45 10/100 Mbps",
+    "storageSpec": "microSD + NVR 24/7 local",
+    "installSpec": "Cable Cat5e / Cat6 hasta 100 m"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "PoE (Power over Ethernet) es una tecnología estandarizada que transmite electricidad segura en corriente continua (48V nominales) y datos de red a alta velocidad por un único cable Ethernet Cat5e o Cat6 de hasta 100 metros. En videotimbres elimina tres problemas crónicos de los equipos inalámbricos: las desconexiones por muros gruesos o inhibidores WiFi, los retrasos de despertar de batería y la necesidad de recargar pilas o montar transformadores de timbre independientes.",
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P (Switch PoE+ 5 puertos)",
+      "badge": "Switch PoE recomendado",
+      "bestFor": "Alimentar un videotimbre PoE y hasta tres cámaras exteriores desde un único punto junto al router",
+      "powerSpec": "PoE+ IEEE 802.3af/at (presupuesto total 65 W)",
+      "connectivitySpec": "5 puertos Gigabit RJ45 (4 con PoE+)",
+      "storageSpec": "No aplica (conmutador de red)",
+      "priceRange": "42–55 € / 45–59 $",
+      "keySpecs": [
+        "4 puertos PoE+ automáticos con hasta 30 W por puerto",
+        "Chasis metálico sin ventilador (operación silenciosa)",
+        "Plug-and-play sin configuración VLAN obligatoria"
+      ],
+      "pros": [
+        "Protege automáticamente equipos no PoE al negociar la tensión antes de inyectarla",
+        "Sobrado de potencia para timbre PoE y futuras cámaras de jardín"
+      ],
+      "cons": [
+        "No gestionable si más adelante necesitas VLAN avanzadas por software"
+      ],
+      "analysis": "Para una vivienda con uno o varios equipos de red exteriores, un switch PoE+ Gigabit silencioso como el TL-SG1005P simplifica el cableado, evita llenar la regleta de inyectores individuales y garantiza reserva eléctrica estable durante años.",
+      "queryES": "TP-Link TL-SG1005P switch PoE",
+      "queryUS": "TP-Link TL-SG1005P 5 port PoE switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-poe-un-cable",
+      "heading": "Cómo viajan datos y corriente por el mismo cable sin quemar nada",
+      "paragraphs": [
+        "Un cable Ethernet UTP o FTP de categoría 5e o 6 contiene ocho hilos de cobre agrupados en cuatro pares trenzados. El estándar PoE activo (IEEE 802.3af / 802.3at) inyecta tensión continua cercana a 48V sobre dos pares o en modo común sin interferir con los paquetes digitales que transportan vídeo 2K o audio bidireccional.",
+        "La clave de seguridad frente a los antiguos adaptadores artesanales es la negociación automática inicial. Cuando enchufas un videotimbre compatible, el switch o inyector realiza una prueba eléctrica de baja energía (detección de resistencia característica de 25 kΩ); si al otro extremo hay un ordenador o un router corriente que no acepta PoE, nunca libera los 48V y evita daños."
+      ],
+      "table": {
+        "caption": "Estándares PoE más frecuentes en videotimbres y cámaras de entrada",
+        "headers": [
+          "Estándar",
+          "Voltaje típico",
+          "Potencia máx. en puerto",
+          "Negociación segura",
+          "Uso habitual"
+        ],
+        "rows": [
+          [
+            "IEEE 802.3af (PoE)",
+            "44–57 V DC",
+            "15,4 W (12,95 W útiles)",
+            "Sí (activa)",
+            "Timbres PoE (Reolink D340P, G4 Pro)"
+          ],
+          [
+            "IEEE 802.3at (PoE+)",
+            "50–57 V DC",
+            "30 W (25,5 W útiles)",
+            "Sí (activa)",
+            "Cámaras PTZ, monitores IP grandes"
+          ],
+          [
+            "IEEE 802.3bt (PoE++)",
+            "52–57 V DC",
+            "60–90 W",
+            "Sí (activa)",
+            "Focos IP industriales y paneles grandes"
+          ],
+          [
+            "PoE pasivo (24V/48V)",
+            "Fijo sin negociar",
+            "Depende del inyector",
+            "No (siempre activo)",
+            "Antenas WISP; evitar en timbres estándar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-reales-sobre-wifi-y-bateria",
+      "heading": "Por qué PoE supera al WiFi y a los timbres de batería en fiabilidad",
+      "paragraphs": [
+        "En una vivienda unifamiliar donde el timbre queda en el pilar del portón o tras una puerta blindada, el PoE resuelve de golpe cuatro dolores de cabeza crónicos. Primero, mantiene latencia inferior a unas décimas de segundo tanto en la llamada como en la apertura del flujo de vídeo RTSP. Segundo, permite grabación continua 24/7 con pre-roll real porque no hay batería que proteger.",
+        "Tercero, resulta inmune a los inhibidores de radiofrecuencia de bajo coste y a la saturación de los canales WiFi 2.4 GHz del vecindario. Cuarto, si añades un pequeño sistema de alimentación ininterrumpida (SAI / UPS) en el armario del router y del switch PoE, tu timbre y tu grabador NVR siguen grabando incluso si alguien corta el suministro eléctrico general de la calle."
+      ]
+    },
+    {
+      "id": "que-cable-y-conectores-necesitas",
+      "heading": "Elección de cable (Cat5e vs Cat6, cobre puro vs CCA) y estanqueidad",
+      "paragraphs": [
+        "Para un videotimbre que apenas consume entre 4 y 8 W y transmite a 10/100 Mbps, tanto Cat5e como Cat6 cumplen de sobra hasta los 100 metros reglamentarios. Lo que no debes comprar jamás es cable CCA (aluminio bañado en cobre): su mayor resistencia eléctrica provoca caídas de tensión, calentamiento en tiradas largas y sulfatación prematura en exteriores húmedos."
+      ],
+      "bullets": [
+        "Elige cable 100 % cobre sólido calibre 23 AWG (Cat6) o 24 AWG (Cat5e), preferiblemente con cubierta negra UV/PE si discurre por fachada o canaleta exterior.",
+        "Utiliza un prensaestopas o cápsula impermeable en el conector RJ45 trasero del timbre y deja una pequeña curva de goteo hacia abajo para que la lluvia nunca entre en la placa.",
+        "En instalaciones nuevas mete un tubo corrugado libre de al menos 20 mm; pasar un conector prefabricado es difícil, así que normalmente se pasa el cable desnudo y se crimpa después."
+      ]
+    },
+    {
+      "id": "inyector-vs-switch-poe",
+      "heading": "Inyector PoE de 1 puerto frente a switch PoE multipuerto",
+      "paragraphs": [
+        "Si solo vas a instalar un único videotimbre (por ejemplo el Reolink Video Doorbell PoE o un intercomunicador SIP), un inyector PoE IEEE 802.3af individual cuesta menos de 20 € y se intercala directamente entre tu router normal y el cable que sale hacia la puerta. Es compacto, silencioso y no ocupa espacio.",
+        "En cambio, si ya contemplas añadir dos o tres cámaras exteriores en el jardín o una pantalla interior PoE en el recibidor, un switch PoE+ de 5 u 8 puertos ordena mucho mejor el rack, centraliza la energía en un único enchufe y permite reiniciar cada puerto cómodamente."
+      ],
+      "callout": {
+        "label": "Error típico en reformas",
+        "text": "Si tu instalación actual solo tiene dos hilos finos de cobre del timbre antiguo, PoE NO funciona sobre esos dos hilos. Existen conversores Ethernet sobre 2 hilos para casos concretos, pero en la mayoría de hogares resulta más práctico elegir un timbre WiFi cableado (como Reolink D340W) o un videoportero digital de 2 hilos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un timbre PoE directamente a un router doméstico de operadora?",
+      "answer": "No directamente si esperas alimentación. Los routers domésticos casi nunca incorporan puertos PoE; tendrás que colocar entre el router y el timbre un switch PoE o un inyector PoE compatible con IEEE 802.3af."
+    },
+    {
+      "question": "¿Es peligroso tocar un cable Ethernet PoE si lo manipulan desde la calle?",
+      "answer": "El voltaje de 48V DC se clasifica como muy baja tensión de seguridad y no supone riesgo de electrocución grave para personas, además de cortarse en caso de cortocircuito. Aun así, conviene empotrar y proteger el cable dentro del marco o pared para evitar manipulaciones."
+    },
+    {
+      "question": "¿Cuanta electricidad consume al mes un videotimbre PoE encendido 24/7?",
+      "answer": "Un modelo típico consume entre 4 y 7 W de media (entre 3 y 5 kWh al mes), lo que equivale aproximadamente a menos de 1 € / 1 $ mensual en la factura doméstica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

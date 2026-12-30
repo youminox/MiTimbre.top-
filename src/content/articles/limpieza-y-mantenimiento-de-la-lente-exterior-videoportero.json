@@ -1,0 +1,169 @@
+{
+  "id": 209,
+  "slug": "limpieza-y-mantenimiento-de-la-lente-exterior-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Mantenimiento y Limpieza de Placas Exteriores",
+  "metaDescription": "Guía práctica sobre mantenimiento limpieza placa videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "mantenimiento limpieza placa videoportero",
+  "secondaryKeywords": [
+    "guia mantenimiento limpieza placa videoportero",
+    "mantenimiento limpieza placa videoportero paso a paso",
+    "solucion mantenimiento limpieza placa videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre mantenimiento limpieza placa videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Desconectar antes de abrir bornes",
+    "connectivitySpec": "Óptica, micrófono, juntas y relé",
+    "storageSpec": "Revisión semestral recomendada",
+    "installSpec": "Placas aluminio, ABS y cristal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento y limpieza de una placa exterior de videoportero debe hacerse cada 6 meses: limpia la lente con aire comprimido suave y paño de microfibra humedecido en agua destilada (nunca alcohol ni limpiacristales con amoniaco sobre cúpulas de policarbonato), revisa que las rejillas del micrófono no tengan polvo ni telarañas, comprueba la junta de silicona y limpia los contactos internos del pulsador con limpiador dieléctrico de residuo cero.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Kit Videoportero 2K (2 Hilos)",
+      "badge": "Placa Robusta Fácil Limpieza",
+      "bestFor": "Viviendas que renuevan una placa deteriorada por el sol buscando óptica sellada con visera",
+      "powerSpec": "Bus 2 hilos + fuente incluida 24V DC",
+      "connectivitySpec": "WiFi dual en monitor 7\"",
+      "storageSpec": "microSD hasta 512 GB en monitor",
+      "priceRange": "259–329 € / 279–349 $",
+      "keySpecs": [
+        "Placa exterior metálica con visera de lluvia integrada",
+        "Resolución 2K con cubierta óptica plana",
+        "Apertura de puerta peatonal y cancela"
+      ],
+      "pros": [
+        "La visera metálica reduce incrustaciones de cal de lluvia y quemado solar",
+        "Superficie frontal lisa muy sencilla de mantener limpia con microfibra"
+      ],
+      "cons": [
+        "Requiere usar cableado propio de Ezviz (no se mezcla con placas Tegui o Fermax)"
+      ],
+      "analysis": "Cuando una placa antigua ya presenta la cúpula de plástico completamente opaca, pulsadores hundidos o filtraciones en los tornillos, limpiar solo sirve de parche temporal. El kit Ezviz HP7 ofrece un chasis exterior sellado con visera superior que protege mucho mejor la lente frente al rocío matinal y la radiación solar directa.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 2K video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "productos-seguros-vs-prohibidos",
+      "heading": "Qué productos usar y cuáles arruinan la lente de policarbonato para siempre",
+      "paragraphs": [
+        "Al abordar el mantenimiento limpieza placa videoportero, el error número uno consiste en rociar la fachada con limpiacristales de hogar, acetona o alcohol de farmacia. La mayoría de videoporteros y placas de calle protegen la cámara con visores de policarbonato o acrílico con recubrimiento antirreflejos e hidrofóbico —no vidrio mineral—, de modo que los disolventes químicos producen microfisuras blancas y un velo turbio irreversible especialmente de noche bajo infrarrojos.",
+        "Consulta esta guía rápida antes de tocar el frontal exterior:"
+      ],
+      "table": {
+        "caption": "Productos aptos y prohibidos para la limpieza de placas y lentes exteriores",
+        "headers": [
+          "Zona de la placa",
+          "Producto seguro",
+          "Producto prohibido",
+          "Frecuencia",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Lente / visor óptico",
+            "Agua destilada + microfibra óptica",
+            "Amoniaco, acetona, papel cocina",
+            "Cada 3–6 meses",
+            "Evita rayado fino y opacidad del policarbonato"
+          ],
+          [
+            "Chasis aluminio / inox",
+            "Paño húmedo con jabón neutro pH 7",
+            "Lejía, estropajos, salfumán",
+            "Cada 6 meses",
+            "Conserva el anodizado y evita picado por corrosión"
+          ],
+          [
+            "Rejilla micro / altavoz",
+            "Pincel seco suave o aire baja presión",
+            "Aire comprimido fuerte o agua directa",
+            "Cada 6 meses",
+            "No perfora la membrana hidrofóbica interna"
+          ],
+          [
+            "Contactos y pulsador",
+            "Limpiacontactos residuo cero (sin luz)",
+            "Aceites multiusos tipo WD-40 clásico",
+            "Solo si falla",
+            "El aceite atrapa polvo y forma pasta aislante"
+          ],
+          [
+            "Junta perimetral",
+            "Revisión visual / silicona neutra",
+            "Silicona ácida (huele a vinagre)",
+            "1 vez al año",
+            "La ácida corroe el cobre y el aluminio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rutina-semestral-paso-a-paso",
+      "heading": "Rutina semestral de 10 minutos para conservar imagen nítida y buen audio",
+      "paragraphs": [
+        "Realizar un repaso al inicio de la primavera y antes de las lluvias de otoño alarga fácilmente entre 5 y 8 años la vida útil del equipo exterior:"
+      ],
+      "bullets": [
+        "Sopla suavemente el polvo acumulado y telarañas alrededor de la lente con una pera de aire fotográfica antes de frotar, para no arrastrar granos de arena como papel de lija.",
+        "Humedece ligeramente un paño de microfibra limpio con agua destilada (no pulverices directamente sobre la placa) y describe círculos suaves sobre el cristal o plástico frontal.",
+        "Revisa el estado de la visera superior, aprieta sin pasarte los tornillos de seguridad y comprueba que no entren hormigas ni insectos por el hueco del cableado trasero.",
+        "Pulsa varias veces el botón de llamada y prueba el audio bidireccional desde el interior: un sonido metálico o ahogado suele indicar polen seco en el orificio del micrófono."
+      ]
+    },
+    {
+      "id": "condensacion-y-lente-amarillenta",
+      "heading": "Cómo resolver el vaho nocturno y el halo blanco de los infrarrojos",
+      "paragraphs": [
+        "Un problema muy común en zonas húmedas consiste en que la imagen se ve perfecta a mediodía pero aparece como una nube blanca brillante durante la noche. Ese halo casi siempre se debe a una película de suciedad o cal depositada justo delante del anillo LED infrarrojo: la luz IR rebota en la grasa y vuelve cegando el sensor CMOS.",
+        "Si tras limpiar por fuera el halo persiste, comprueba que la espuma aislante negra interior alrededor del objetivo no esté aplastada o movida y que el sello trasero no deje entrar aire húmedo. Para el vaho interior puntual, desmonta la placa en un día seco, deja ventilar el chasis en interior templado y sustituye la pequeña bolsita de gel de sílice si el fabricante incluye hueco."
+      ],
+      "callout": {
+        "label": "Cuándo no intentar pulir la lente",
+        "text": "Si el visor exterior ya está amarilleado o cuarteado por 10 años de sol, la pasta de dientes o los pulimentos abrasivos empeoran el halo nocturno en la mayoría de modelos modernos. Consulta al fabricante (como Tegui o Fermax) si vende la tapa plástica suelta como recambio."
+      }
+    },
+    {
+      "id": "zonas-costeras-y-salitre",
+      "heading": "Cuidados extra en zonas de costa, piscina o lluvia ácida",
+      "paragraphs": [
+        "En viviendas a menos de un kilómetro del mar o cerca de piscinas salinas, los aerosoles depositan cristales microscópicos de sal que oxidan incluso tornillería mediocre y atascan los microinterruptores de los pulsadores. En estos entornos conviene enjuagar el exterior con un paño casi escurrido en agua dulce cada dos meses, verificar que los tornillos sean de acero inoxidable A2 o A4 y sellar el interior del tubo corrugado trasero con espuma o masilla eléctrica para frenar la corriente de aire salino desde la pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo usar spray tipo WD-40 en un pulsador de videoportero atascado?",
+      "answer": "El WD-40 tradicional deja una película aceitosa que con el paso de las semanas atrapa arena y polvo callejero, generando un barro que vuelve a atascar el botón y puede dañar los plásticos. Usa siempre limpiacontactos dieléctrico seco."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar la lente exterior del timbre o videoportero?",
+      "answer": "Cada 6 meses en zonas urbanas normales y cada 2 o 3 meses en entradas junto a carreteras transitadas, árboles con resina o zonas costeras con salitre."
+    },
+    {
+      "question": "¿Se puede reparar una cubierta óptica de plástico opaca sin cambiar todo el videoportero?",
+      "answer": "En gamas modulares profesionales como Tegui Sfera, Fermax Skyline o Golmar sí se vende el frontal o visor como pieza de recambio económica. En videotimbres sellados de consumo suele ser más rentable sustituir la unidad completa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

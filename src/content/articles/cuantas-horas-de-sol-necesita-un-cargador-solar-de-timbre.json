@@ -1,0 +1,165 @@
+{
+  "id": 107,
+  "slug": "cuantas-horas-de-sol-necesita-un-cargador-solar-de-timbre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Horas de Sol Reales para Cargar un Timbre",
+  "metaDescription": "Guía práctica sobre horas sol cargador solar timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "horas sol cargador solar timbre",
+  "secondaryKeywords": [
+    "guia horas sol cargador solar timbre",
+    "horas sol cargador solar timbre paso a paso",
+    "solucion horas sol cargador solar timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre horas sol cargador solar timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Paneles 5V–6V (2W a 5W)",
+    "connectivitySpec": "USB-C / Micro-USB / bornes",
+    "storageSpec": "Cálculo Wh y HSP diarias",
+    "installSpec": "Fachadas sur, este, oeste y sombra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1041,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cargador solar de videotimbre (típico de 2W a 4W) necesita entre 2 y 4 horas de sol directo al día para mantener la batería estable en un acceso de actividad normal (10–20 eventos diarios). En entradas con mucho tráfico, grabaciones largas o invierno nublado hace falta un panel más grande (4W–6W) orientado al sur (norte en el hemisferio sur) y al menos 4 horas equivalentes de insolación directa sin sombras de aleros o árboles.",
+  "products": [
+    {
+      "name": "Wasserstein Panel Solar para Timbres (Ring / Nest / Blink)",
+      "badge": "Carga estable en exterior",
+      "bestFor": "Puertas orientadas al sol donde el videotimbre a batería se descarga en menos de seis semanas",
+      "powerSpec": "Salida 5V DC (aprox. 2–3,5W según variante)",
+      "connectivitySpec": "Cable largo impermeable + soporte orientable 360°",
+      "storageSpec": "No aplica (accesorio de energía)",
+      "priceRange": "32–49 € / 29–49 $",
+      "keySpecs": [
+        "Células monocristalinas de alta eficiencia",
+        "Soporte orientable para buscar el sol alejado del alero",
+        "Versiones específicas para Ring, Nest Battery y Blink"
+      ],
+      "pros": [
+        "El cable de varios metros permite colocar la placa donde sí llega el sol",
+        "Sellado pensado para lluvia exterior sin oxidación de bornes"
+      ],
+      "cons": [
+        "No sustituye un buen cableado de 24V AC si el portal está siempre en sombra norte"
+      ],
+      "analysis": "Un error común al comprar cargadores solares integrados (los que rodean el propio timbre) es que suelen quedar tapados bajo el dintel de la puerta. Un panel independiente con cable largo como el de Wasserstein permite subir la placa hasta la zona soleada de la fachada y lograr el doble de vatios-hora diarios.",
+      "queryES": "Wasserstein panel solar timbre",
+      "queryUS": "Wasserstein solar panel doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "balance-energetico-wh-reales",
+      "heading": "La cuenta sencilla: cuántos vatios-hora gasta tu timbre frente a lo que entra",
+      "paragraphs": [
+        "Una batería habitual de videotimbre (6.000 mAh a 3,7V nominales) almacena unos 22 Wh de energía. Si en uso real dura 45 días, el consumo medio diario ronda los 0,5 Wh por día (o unos 1,2–2,5 Wh/día en entradas muy transitadas con muchas notificaciones en directo y visión nocturna).",
+        "Un panel compacto de 2W nunca entrega 2W constantes: entre la inclinación imperfecta de la fachada, el cristal ligeramente sucio, la eficiencia del regulador interno y las pérdidas de temperatura en verano, suele rendir entre 0,8W y 1,4W reales bajo sol directo. Con 2–3 horas de sol pleno genera entre 2 y 3,5 Wh/día, suficiente para compensar el gasto incluso con margen positivo."
+      ],
+      "table": {
+        "caption": "Rendimiento diario real estimado según potencia y tipo de iluminación",
+        "headers": [
+          "Condición solar de la fachada",
+          "Factor real sobre potencia nominal",
+          "Panel 2W (integrado)",
+          "Panel 4–5W (orientable)"
+        ],
+        "rows": [
+          [
+            "Sol directo 3–4 h (orientación sur)",
+            "55–70 %",
+            "3,5–5 Wh/día (sobra carga)",
+            "7–11 Wh/día (excelente)"
+          ],
+          [
+            "Sol indirecto / resol de verano",
+            "15–25 %",
+            "1–1,8 Wh/día (justo)",
+            "2,5–4 Wh/día (mantiene)"
+          ],
+          [
+            "Invierno nublado o sombra parcial",
+            "5–12 %",
+            "0,2–0,6 Wh/día (baja lento)",
+            "0,8–1,8 Wh/día (resiste más)"
+          ],
+          [
+            "Portal cubierto sin cielo visible",
+            "< 3 %",
+            "Prácticamente nulo",
+            "Insuficiente (usar cable)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "luz-ambiente-vs-sol-directo",
+      "heading": "Por qué los porches 'luminosos' no cargan nada",
+      "paragraphs": [
+        "El ojo humano se adapta muy bien a la sombra: bajo un porche amplio o un patio interior creemos que hay 'mucha luz', pero un luxómetro muestra diferencias enormes. Mientras el sol directo supera los 70.000–100.000 lux (equivalente a ~1.000 W/m² de irradiancia), una sombra luminosa bajo toldo cae por debajo de 3.000–5.000 lux, menos de la vigésima parte de energía real.",
+        "Lo mismo ocurre con las bombillas LED del porche por la noche o la luz filtrada a través de vidrios dobles bajo emisivos: aportan un rendimiento eléctrico despreciable para mover el circuito de carga de litio."
+      ]
+    },
+    {
+      "id": "orientacion-y-limite-frio-litio",
+      "heading": "Orientación ideal y por qué la batería deja de cargarse bajo 0 °C",
+      "paragraphs": [
+        "En España, México o cualquier punto del hemisferio norte, la cara óptima para el panel es orientación sur (o sureste/suroeste) con una inclinación aproximada igual a tu latitud (35°–45° en península ibérica). En Argentina, Chile o Perú (hemisferio sur), la orientación se invierte hacia el norte.",
+        "Aun cuando el sol de enero sea brillante en días despejados, existe una protección química crítica en casi todos los timbres: el BMS corta la corriente de carga hacia la celda de litio si la temperatura interior ronda o baja de 0 °C para evitar el fenómeno de lithium plating (deposición metálica irreversible). Si vives en zona de heladas continuas, el panel solar no recargará durante las mañanas heladas hasta que suba la temperatura ambiente."
+      ],
+      "callout": {
+        "label": "No confundas mantenimiento con carga rápida",
+        "text": "Un cargador solar de 2–4W no sirve para rellenar un timbre del 10 % al 100 % en una sola tarde: está diseñado para aportar carga de mantenimiento (trickle charge) que compense el gasto diario."
+      }
+    },
+    {
+      "id": "errores-frecuentes-solar",
+      "heading": "Cuatro fallos típicos que impiden que un panel solar funcione",
+      "paragraphs": [
+        "Antes de devolver el accesorio pensando que vino defectuoso, comprueba estos cuatro puntos prácticos en la fachada:"
+      ],
+      "bullets": [
+        "Alero superior o marco de ventana proyectando una fina sombra diagonal sobre una sola celda: en paneles en serie, sombrear el 20 % de la superficie puede desplomar el 70 % de la potencia.",
+        "Conector USB-C o bornes flojos que pierden estanqueidad y muestran sulfatación verde por humedad matinal.",
+        "Detección de movimiento apuntando a una calle transitada que dispara 80 clips al día y supera ampliamente los 3 Wh que el sol puede reponer.",
+        "Polvo de obra, polen o excrementos de aves acumulados sobre el laminado frontal; pasar un paño húmedo cada dos meses recupera hasta un 25 % de eficiencia."
+      ]
+    },
+    {
+      "id": "cuando-descartar-solar",
+      "heading": "Cuándo te conviene olvidarte del panel solar y cablear un transformador",
+      "paragraphs": [
+        "Si tu entrada mira permanentemente al norte en el hemisferio norte, está bajo un techo de 2 metros de fondo o te encuentras en un rellano comunitario sin luz solar, ahorrarás dinero y frustración descartando el panel solar. En esos casos las únicas soluciones definitivas son llevar un alimentador enchufable de 18–24V AC o tener una segunda batería intercambiable para cambiarla en diez segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Carga el panel solar de un timbre en días nublados?",
+      "answer": "Genera una corriente residual muy baja (entre el 5 % y el 15 % de su potencia máxima), suficiente para frenar ligeramente la descarga pero no para recuperar una batería baja si hay muchos eventos diarios."
+    },
+    {
+      "question": "¿Puede el panel solar sobrecargar o dañar la batería en verano?",
+      "answer": "No. Tanto los cargadores solares oficiales como los compatibles de calidad se detienen al llegar al límite de carga del BMS interno del videotimbre (normalmente entre 80 % y 100 %)."
+    },
+    {
+      "question": "¿Conviene más un soporte con marco solar integrado o un panel separado con cable?",
+      "answer": "Si la propia puerta recibe sol directo al menos 3 horas, el marco integrado queda más discreto. En puertas con dintel o sombra parcial gana siempre un panel independiente con cable de 2–4 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

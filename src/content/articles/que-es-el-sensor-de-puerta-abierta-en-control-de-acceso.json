@@ -1,0 +1,160 @@
+{
+  "id": 216,
+  "slug": "que-es-el-sensor-de-puerta-abierta-en-control-de-acceso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Sensor Magnético de Puerta Abierta en Oficinas",
+  "metaDescription": "Guía práctica sobre sensor puerta abierta control acceso: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "sensor puerta abierta control acceso",
+  "secondaryKeywords": [
+    "guia sensor puerta abierta control acceso",
+    "sensor puerta abierta control acceso paso a paso",
+    "solucion sensor puerta abierta control acceso"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre sensor puerta abierta control acceso, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Contacto seco (pasivo) o pila",
+    "connectivitySpec": "Cableado NO/NC o Thread/Zigbee",
+    "storageSpec": "Registro en controladora / app",
+    "installSpec": "Marcos de aluminio, acero o madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sensor de puerta abierta (DPS o Door Position Switch) es un contacto magnético compuesto por un imán fijo en la hoja y un interruptor de lengüeta (reed switch) en el marco. Informa en tiempo real al videoportero o controladora de acceso si la puerta está realmente cerrada o si quedó entornada, habilitando alertas de puerta forzada y puerta retenida abierta (DOTL).",
+  "products": [
+    {
+      "name": "Aqara Door and Window Sensor P2 (Matter / Thread)",
+      "badge": "Alternativa sin obra",
+      "bestFor": "Despachos y pequeños estudios que quieren avisos de puerta abierta en el móvil sin tirar cables al marco",
+      "powerSpec": "Pila CR123A 3V",
+      "connectivitySpec": "Thread / Matter",
+      "storageSpec": "Historial en ecosistema domótico",
+      "priceRange": "25–35 € / 25–35 $",
+      "keySpecs": [
+        "Protocolo abierto Matter sobre Thread",
+        "Compatible con Apple Home, Google Home y Alexa",
+        "Adhesivo 3M sin taladrar marcos de aluminio",
+        "Baja latencia ante apertura o cierre"
+      ],
+      "pros": [
+        "Instalación en cinco minutos sin electricista ni rozas en pared",
+        "Permite automatizar alertas si la recepción queda abierta tras el horario laboral"
+      ],
+      "cons": [
+        "No sustituye un contacto cableado NC/NO en controladoras SIP profesionales ni resiste portones metálicos expuestos a lluvia"
+      ],
+      "analysis": "Cuando un despacho pequeño no dispone de centralita de acceso con bornes DPS cableados, un sensor magnético Matter sobre Thread como el Aqara P2 resuelve con solvencia el aviso de puerta mal cerrada o apertura fuera de horario. Requiere un Border Router Thread (como un Apple TV, HomePod mini o Echo compatible) y responde mucho más rápido que los antiguos sensores WiFi que agotan las pilas en pocos meses.",
+      "queryES": "Aqara Door and Window Sensor P2",
+      "queryUS": "Aqara Door and Window Sensor P2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-reed-switch",
+      "heading": "Cómo funciona un contacto magnético (DPS) en una controladora de acceso",
+      "paragraphs": [
+        "Un sistema de control de acceso profesional (como un videoportero IP con relé o un lector RFID) envía el pulso eléctrico de apertura al cerradero, pero por sí solo queda ciego respecto a lo que ocurrió físicamente después. Puede que nadie empujara la hoja o que un paquete de mensajería impidiera el cierre del pestillo. Ahí interviene el sensor de posición de puerta o DPS.",
+        "En su interior aloja un pequeño interruptor reed sellado al vacío dentro de una cápsula de vidrio. Al aproximar el imán permanente montado en el borde superior de la hoja, las dos láminas ferromagnéticas se juntan y cierran el circuito hacia la entrada digital de alarma de la placa exterior. Cuando el imán se aleja entre 10 y 25 mm, las láminas se separan y la controladora registra el cambio de estado de inmediato."
+      ]
+    },
+    {
+      "id": "tipos-sensores-comparativa",
+      "heading": "Tipos de sensores magnéticos según marco y nivel de seguridad",
+      "paragraphs": [
+        "No sirve el mismo contacto magnético para una puerta de madera interior que para un portalón corredero de acero galvanizado. El metal cercano distorsiona las líneas del campo magnético y puede mantener el interruptor enganchado aunque la puerta esté ligeramente abierta, provocando falsos estados de seguridad.",
+        "La siguiente tabla resume las cuatro variantes habituales en oficinas, almacenes y accesos compartidos:"
+      ],
+      "table": {
+        "caption": "Comparativa de contactos magnéticos para control de acceso",
+        "headers": [
+          "Tipo de sensor",
+          "Montaje habitual",
+          "Distancia de disparo",
+          "Lógica eléctrica",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Empotrado en cilindro",
+            "Puertas madera o aluminio",
+            "10–18 mm",
+            "NC / NO cableado",
+            "Invisible y protegido contra golpes"
+          ],
+          [
+            "Superficie con brida ancha",
+            "Marcos metálicos / acero",
+            "20–45 mm",
+            "NC / NO (con resistencia EOL)",
+            "Evita interferencia ferromagnética"
+          ],
+          [
+            "Blindado de suelo",
+            "Portones garaje y muelles",
+            "40–75 mm",
+            "NC / NO cable blindado",
+            "Soporta paso de vehículos y agua IP67"
+          ],
+          [
+            "Inalámbrico Thread / Zigbee",
+            "Oficinas sin preinstalación",
+            "15–22 mm",
+            "Evento digital cifrado",
+            "Cero cableado y alerta directa al móvil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "door-forced-vs-dotl",
+      "heading": "Puerta forzada frente a puerta mantenida abierta (DOTL): dos alarmas distintas",
+      "paragraphs": [
+        "La verdadera utilidad del sensor aparece cuando la controladora cruza su lectura con los eventos de credencial válida (tarjeta RFID, PIN, huella o pulsador interior de salida REX). Así se distinguen dos incidentes críticos en seguridad corporativa:",
+        "Alarma de puerta forzada (Door Forced Open): el contacto magnético cambia de cerrado a abierto sin que exista ninguna autorización previa en los últimos segundos. Suele indicar apalancamiento del bombín, uso de llave física no auditada o entrada por empuje tras un fallo de la ventosa electromagnética.",
+        "Alarma de puerta mantenida abierta (DOTL — Door Open Too Long): se autorizó el paso correctamente, pero el sensor permanece abierto superando el temporizador programado (por ejemplo 30 segundos en una oficina o 60 segundos en un almacén). En ese instante el propio videoportero puede emitir un pitido local o enviar aviso al conserje para evitar pérdidas térmicas y colados sin autorización."
+      ]
+    },
+    {
+      "id": "cableado-no-nc-y-errores",
+      "heading": "Configuración NC frente a NO y errores frecuentes al instalarlo",
+      "paragraphs": [
+        "En instalaciones profesionales casi siempre se emplea lógica normalmente cerrada (NC) con circuito cerrado en reposo cuando la puerta está cerrada. De ese modo, si alguien corta el cable del sensor para sabotear el sistema, la línea se abre exactamente igual que al forzar la hoja y dispara la alerta de manipulación al instante.",
+        "Los dos fallos más frecuentes en obra consisten en colocar el imán sobre el lado de las bisagras —donde el desplazamiento inicial al entreabrir la puerta es mínimo y retrasa el aviso— y omitir los casquillos separadores de plástico en hojas de acero. También conviene revisar el tiempo de rebote (debounce) en el menú del terminal SIP para que una vibración de viento no genere decenas de avisos falsos por minuto."
+      ],
+      "callout": {
+        "label": "Regla de instalación",
+        "text": "Instala siempre el sensor en el tercio superior del lado de la cerradura, jamás junto a las bisagras. Una apertura de solo 3 centímetros junto al pestillo basta para disparar la lectura magnética sin retrasos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sensor magnético puede cerrar la puerta o impedir que se abra?",
+      "answer": "No. Un sensor de posición es únicamente un componente pasivo de lectura; quien bloquea físicamente la hoja es el cerradero eléctrico, el cerrojo electromecánico o la ventosa magnética, junto a un cierrapuertas hidráulico."
+    },
+    {
+      "question": "¿Puedo conectar un contacto magnético directamente a un videoportero IP?",
+      "answer": "Sí, siempre que la placa exterior o controladora disponga de bornes de entrada de alarma o sensor de puerta (normalmente etiquetados como D_SEN, IN1 o ALARM_IN), como ocurre en modelos profesionales PoE tipo Grandstream GDS3710."
+    },
+    {
+      "question": "¿Qué ocurre si hay un corte de luz en una oficina con sensor cableado?",
+      "answer": "Al no requerir alimentación propia, el contacto reed sigue operando en reposo. Si la centralita de control cuenta con batería de respaldo UPS o switch PoE con SAI, continuará registrando aperturas durante todo el apagón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

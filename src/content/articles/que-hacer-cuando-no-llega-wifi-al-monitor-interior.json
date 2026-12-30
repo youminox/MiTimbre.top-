@@ -1,0 +1,153 @@
+{
+  "id": 274,
+  "slug": "que-hacer-cuando-no-llega-wifi-al-monitor-interior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Monitor Videoportero Pierde WiFi: Soluciones",
+  "metaDescription": "Guía práctica sobre monitor videoportero wifi sin señal: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "monitor videoportero wifi sin señal",
+  "secondaryKeywords": [
+    "guia monitor videoportero wifi sin señal",
+    "monitor videoportero wifi sin señal paso a paso",
+    "solucion monitor videoportero wifi sin señal"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre monitor videoportero wifi sin señal, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Monitor 2 hilos / PoE interior",
+    "connectivitySpec": "WiFi 2.4/5 GHz, Mesh o Ethernet",
+    "storageSpec": "Mantiene llamada local en pantalla",
+    "installSpec": "Chalets, dúplex y muros gruesos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1018,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el monitor interior de un videoportero pierde el WiFi, la causa suele ser la atenuación de la señal por muros del pasillo, el salto automático de tu router a 5 GHz o un nombre de red (band steering) que confunde al chip inalámbrico. Para estabilizarlo definitivamente, fuerza el enlace en la banda de 2.4 GHz (canales 1, 6 u 11), acerca un nodo mesh con cable o PLC cerca del recibidor o migra a un monitor con puerto Ethernet RJ45.",
+  "products": [
+    {
+      "name": "TP-Link Deco M4 / Sistema Mesh WiFi",
+      "badge": "Estabilizador WiFi Recomendado",
+      "bestFor": "Casas de varias plantas y pasillos largos donde el monitor interior del videoportero se desconecta del router",
+      "powerSpec": "Adaptador 12V enchufable",
+      "connectivitySpec": "WiFi Mesh doble banda + Ethernet",
+      "storageSpec": "Gestión de banda y prioridad QoS",
+      "priceRange": "79–119 € / 89–129 $",
+      "keySpecs": [
+        "Cobertura estable entre habitaciones y plantas sin cambiar de SSID",
+        "Permite fijar conexión de 2.4 GHz o red IoT dedicada para monitores",
+        "Puertos Ethernet traseros en cada nodo para backhaul cableado",
+        "Mucho más fiable que repetidores de enchufe baratos"
+      ],
+      "pros": [
+        "Elimina las caídas nocturnas y retrasos en llamadas al móvil de Ezviz, Tegui o Fermax WiFi",
+        "Resuelve a la vez la cobertura de domótica y cámaras exteriores"
+      ],
+      "cons": [
+        "Supone una inversión superior a un repetidor simple de 20 €"
+      ],
+      "analysis": "Si el monitor de tu videoportero funciona bien junto al router pero pierde conexión en cuanto se cuelga en el recibidor, un sistema Mesh como Deco evita los cortes de red que suelen provocar los repetidores baratos con doble salto inalámbrico.",
+      "queryES": "TP-Link Deco M4 WiFi Mesh",
+      "queryUS": "TP-Link Deco WiFi Mesh system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-cae-el-monitor-interior",
+      "heading": "Por qué un monitor de videoportero pierde WiFi aunque tu móvil funcione ahí",
+      "paragraphs": [
+        "Es frustrante ver tres rayas de WiFi en el smartphone justo delante de la pantalla de pared y comprobar que el monitor de tu videoportero de 2 hilos aparece 'Sin conexión' en la app. La razón es estrictamente física y de hardware: los monitores empotrados esconden antenas internas diminutas pegadas contra el tabique de ladrillo o el cajetín metálico, además de emplear radios económicas que suelen limitarse a 802.11 b/g/n en 2.4 GHz.",
+        "A esto se suma el 'band steering' de los routers modernos de operadora: el router emite un único nombre de red para 2.4 GHz y 5 GHz y empuja activamente a los dispositivos a cambiar de banda o de canal automático cada madrugada. Muchos monitores WiFi (Ezviz, Fermax, Tegui, Golmar o Hikvision) pierden la concesión DHCP durante ese salto y no vuelven a reconectarse hasta que alguien los reinicia."
+      ]
+    },
+    {
+      "id": "tabla-soluciones-segun-severidad",
+      "heading": "Tabla de soluciones de menor a mayor fiabilidad",
+      "paragraphs": [
+        "No todas las viviendas necesitan pasar cables nuevos ni cambiar de videoportero. Empieza diagnosticando la intensidad en dBm junto a la pared del monitor y aplica el escalón que corresponda a tu caso:"
+      ],
+      "table": {
+        "caption": "Opciones reales para resolver un monitor videoportero sin WiFi",
+        "headers": [
+          "Solución",
+          "Coste aprox.",
+          "Estabilidad real",
+          "Cuándo aplicarla"
+        ],
+        "rows": [
+          [
+            "Separar red 2.4 GHz / red IoT y fijar canal 1, 6 u 11",
+            "0 €",
+            "Media-alta",
+            "Si el router mezcla bandas o cambia de canal solo"
+          ],
+          [
+            "Adaptador PLC con WiFi (si no hay red Ethernet)",
+            "45–75 €",
+            "Alta (si misma fase)",
+            "Recibidor alejado del router en la misma planta"
+          ],
+          [
+            "Sistema WiFi Mesh (2 o 3 nodos)",
+            "79–139 €",
+            "Muy alta",
+            "Chalets, dúplex y muros de carga gruesos"
+          ],
+          [
+            "Monitor con puerto Ethernet RJ45 cableado",
+            "Coste de obra + equipo",
+            "Total (100 %)",
+            "Reformas y oficinas con fallos críticos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-router-paso-a-paso",
+      "heading": "Ajustes gratuitos en tu router antes de comprar hardware nuevo",
+      "paragraphs": [
+        "Entra en la interfaz de administración de tu router antes de gastar dinero en repetidores. Primero desactiva temporalmente la unificación de bandas o crea una red secundaria de invitados/IoT exclusiva de 2.4 GHz usando únicamente seguridad WPA2-PSK (algunos monitores antiguos no toleran WPA3 ni caracteres especiales o tildes en la contraseña). Segundo, fija el canal de 2.4 GHz en 1, 6 u 11 y el ancho de banda en 20 MHz para maximizar penetración frente a interferencias.",
+        "Tercero, asigna una dirección IP estática (reserva DHCP) al monitor de tu videoportero usando su dirección MAC. En instalaciones con varios reinicios nocturnos de operadora, reservar la IP acelera la reconexión automática en cuanto regresa el servicio de red."
+      ],
+      "callout": {
+        "label": "Evita los repetidores de 15 euros",
+        "text": "Un extensor de enchufe básico colocado justo al lado del monitor recibe la misma señal pobre que la pantalla y solo repite ruido. Colócalo siempre a mitad de camino entre el router y el recibidor —o mejor aún, usa un nodo Mesh con enlace cableado o PLC."
+      }
+    },
+    {
+      "id": "comprobar-si-sigue-sonando-local",
+      "heading": "Qué sigue funcionando y qué se corta cuando se cae el WiFi",
+      "paragraphs": [
+        "En un videoportero de 2 hilos híbrido (como Ezviz HP7, Tegui o Fermax WiFi), la pérdida de WiFi no te deja aislado dentro de casa: la placa exterior se comunica con el monitor interior mediante el bus cableado de cobre, de modo que la pantalla seguirá sonando, mostrando imagen y abriendo la cerradura eléctrica con normalidad. Lo único que se interrumpe es el desvío de llamadas hacia tu teléfono móvil y las alertas cuando estás fuera.",
+        "Por último, revisa que el fallo no sea energético: si el WiFi del monitor cae precisamente en el instante en que alguien pulsa el timbre o enciende la luz nocturna de la placa exterior, el síntoma apunta a una caída de tensión en el cable de 2 hilos (por cable demasiado fino o distancia excesiva), no a falta de cobertura inalámbrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un videoportero WiFi se desconecta cada vez que hay un corte de luz?",
+      "answer": "Al volver la electricidad, el monitor arranca mucho más rápido que el router de fibra. Si el firmware del monitor deja de reintentar la conexión al no encontrar red durante los primeros dos minutos, quedará sin conexión hasta que lo reinicies manualmente o actualices su firmware."
+    },
+    {
+      "question": "¿Sirve un PLC para llevar WiFi al recibidor donde está el monitor?",
+      "answer": "Sí, siempre que el enchufe del router y el del recibidor estén en el mismo circuito o fase eléctrica sin regletas con filtro de por medio. Permite llevar internet estable por el cableado eléctrico doméstico y emitir una red 2.4 GHz fuerte justo a un metro del monitor."
+    },
+    {
+      "question": "¿Conviene desactivar IPv6 o WPA3 si el monitor no encuentra la red?",
+      "answer": "Sí es una prueba habitual muy eficaz con pantallas de videoporteros antiguos: usar WPA2-PSK puro (AES) en una red dedicada de 2.4 GHz suele resolver en el acto el error de 'contraseña incorrecta' o bucles infinitos de emparejamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

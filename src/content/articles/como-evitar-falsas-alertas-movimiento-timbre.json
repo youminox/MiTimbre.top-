@@ -1,0 +1,164 @@
+{
+  "id": 25,
+  "slug": "como-evitar-falsas-alertas-movimiento-timbre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Cómo Evitar Falsas Alertas de Movimiento en tu Timbre",
+  "metaDescription": "Guía práctica sobre falsas alertas movimiento timbre camara: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "falsas alertas movimiento timbre camara",
+  "secondaryKeywords": [
+    "guia falsas alertas movimiento timbre camara",
+    "falsas alertas movimiento timbre camara paso a paso",
+    "solucion falsas alertas movimiento timbre camara"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre falsas alertas movimiento timbre camara, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Optimización de batería y red",
+    "connectivitySpec": "PIR · Radar 3D · Detección IA",
+    "storageSpec": "Menos clips basura en memoria",
+    "installSpec": "Ajustes software y posición física"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 953,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar las falsas alertas de movimiento en un timbre con cámara combina tres ajustes: activa solo detección de personas (desactivando «todo movimiento»), dibuja zonas de actividad que excluyan la acera y árboles, y baja la sensibilidad PIR o inclina físicamente la lente con una cuña. Si tu puerta da a una calle muy transitada, elige detección por radar 3D.",
+  "products": [
+    {
+      "name": "Ring Wired Video Doorbell Pro",
+      "badge": "Mejor Precisión con Radar 3D",
+      "bestFor": "Entradas y jardines abiertos donde coches, ramas o sombras saturan los sensores PIR clásicos",
+      "powerSpec": "Cableado 16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "Nube (requiere Ring Home)",
+      "priceRange": "189–249 € / 199–249 $",
+      "keySpecs": [
+        "Radar 3D que mide la distancia exacta",
+        "Vista aérea de trayectoria (Bird's Eye View)",
+        "Modo exclusivo para personas"
+      ],
+      "pros": [
+        "Ignora el tráfico de la calle marcando en metros el umbral real de aviso",
+        "Reduce drásticamente alertas nocturnas por insectos o faros"
+      ],
+      "cons": [
+        "Requiere transformador 16–24V AC y suscripción Ring Home para grabar"
+      ],
+      "analysis": "Cuando ajustar zonas y sensibilidad no basta porque el timbre apunta directo a una vía pública, el radar 3D del Ring Wired Pro permite fijar una distancia en metros mucho más fiable que el análisis por píxeles.",
+      "queryES": "Ring Wired Video Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-reales-falsas-alertas",
+      "heading": "Por qué se dispara tu timbre aunque no haya nadie en la puerta",
+      "paragraphs": [
+        "Comprender el sensor interno explica el 90 % de los avisos molestos. Los timbres a batería emplean un sensor infrarrojo pasivo (PIR) que despierta al detectar cambios rápidos de temperatura en su campo visual; los cableados añaden análisis de cambio de píxeles e inteligencia artificial.",
+        "Esta tabla relaciona cada síntoma habitual con su causa física y el ajuste concreto que lo corrige:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de falsas alertas según origen y solución efectiva",
+        "headers": [
+          "Origen de la alerta falsa",
+          "¿Afecta a PIR o píxeles?",
+          "Ajuste en app",
+          "Corrección física"
+        ],
+        "rows": [
+          [
+            "Coches o peatones en acera",
+            "Ambos (y drena batería)",
+            "Zonas de actividad + solo personas",
+            "Cuña lateral de 15°–30° hacia el interior"
+          ],
+          [
+            "Sombras de ramas al viento",
+            "Cambio de píxeles / contraste",
+            "Bajar sensibilidad y filtrar IA",
+            "Podar ramas dentro de los primeros 4 m"
+          ],
+          [
+            "Faros de coche o reflejos de sol",
+            "PIR térmico / exposición",
+            "Zonas de privacidad / horario",
+            "Visera superior o girar contra el brillo"
+          ],
+          [
+            "Insectos y telarañas nocturnas",
+            "Reflexión LED infrarrojo",
+            "Reducir sensibilidad nocturna",
+            "Limpiar lente y evitar luces cálidas pegadas"
+          ],
+          [
+            "Cambios bruscos de calor (calefacción/aire)",
+            "Sensor PIR",
+            "Intervalo entre alertas (cooldown)",
+            "Alejar del flujo de rejillas exteriores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-zonas-y-ia",
+      "heading": "Cómo trazar zonas de actividad efectivas y activar el filtro humano",
+      "paragraphs": [
+        "Dibujar un rectángulo gigante que abarque todo el encuadre anula la función de las zonas inteligentes. Limita el polígono estrictamente al tramo donde debe pisar una persona real para acercarse a tu puerta —por ejemplo, tu felpudo y los últimos dos metros del sendero— dejando fuera la calzada, los setos que se mueven con el viento y el paso del vecino.",
+        "A continuación, desactiva las notificaciones para «Todo movimiento» o «Otros» y deja activadas únicamente «Personas» y, si recibes envíos frecuentes, «Paquetes». En modelos a batería conviene configurar además un tiempo de enfriamiento de 30 a 60 segundos entre alertas sucesivas para evitar que un grupo conversando frente al portal consuma el 10 % de la carga en una tarde."
+      ]
+    },
+    {
+      "id": "sensibilidad-y-angulo-fisico",
+      "heading": "El truco de la cuña física: por qué el software no siempre basta",
+      "paragraphs": [
+        "En un videotimbre inalámbrico, la detección por software (IA) se ejecuta después de que el sensor PIR ya ha despertado la cámara y grabado varios segundos. Esto significa que aunque el móvil no vibre porque la IA descartó un coche, la batería sí se ha gastado igualmente cada vez que pasa tráfico frente a la fachada.",
+        "Por eso en viviendas a pie de calle el ajuste más rentable es físico: montar una cuña angular de 15° a 35° mirando hacia tu puerta o colocar el timbre en la pared perpendicular al pasillo. Así el tráfico deja de cruzar el abanico del sensor infrarrojo desde el principio."
+      ],
+      "bullets": [
+        "Evita instalar el timbre frente a un espejo, cristal reflectante o puerta de garaje brillante.",
+        "Configura un modo «En casa» o programación nocturna para silenciar notificaciones no urgentes mientras duermes.",
+        "Comprueba que el firmware esté actualizado: los fabricantes afinan los modelos de detección humana cada trimestre."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-a-radar-3d",
+      "heading": "Bandas de privacidad nocturnas y cuándo conviene saltar a radar",
+      "paragraphs": [
+        "Si durante la noche las polillas acuden en masa hacia la luz blanca o los LEDs infrarrojos del timbre, prueba a desactivar los focos integrados usando una lámpara de porche situada al menos a un metro del aparato: los insectos se concentrarán junto a la bombilla y no delante de la óptica.",
+        "Cuando ni la poda ni las cuñas resuelven el bombardeo en chalets con entrada abierta, los sistemas cableados con radar de microondas 3D (como Ring Wired Pro) permiten establecer un perímetro métrico exacto y olvidarte de los disparos por sombras, lluvia o coches aparcando en la acera."
+      ],
+      "callout": {
+        "label": "Impacto en la autonomía",
+        "text": "Reducir las alertas de 60 falsos disparos diarios a 8 visitas reales multiplica fácilmente por tres o cuatro la duración de cada carga en un videotimbre a batería."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Desactivar alertas de movimiento impide que suene el timbre al pulsar el botón?",
+      "answer": "No. El botón físico de llamada opera con prioridad independiente. Puedes desactivar por completo la detección de movimiento en horas de mucho paso o fiestas y seguirás recibiendo todas las llamadas cuando alguien pulse el timbre."
+    },
+    {
+      "question": "¿Por qué la lluvia intensa o la nieve activan mi timbre?",
+      "answer": "Las gotas iluminadas de cerca por el infrarrojo nocturno crean trazos blancos brillantes que engañan al algoritmo de cambio de píxeles. Activar el filtro «Solo personas» y bajar la sensibilidad nocturna suele eliminar casi por completo estos avisos."
+    },
+    {
+      "question": "¿Sirven las zonas de privacidad para reducir falsas alertas?",
+      "answer": "Las zonas de privacidad (Privacy Zones) tapan con un rectángulo negro áreas como ventanas de vecinos o la acera pública; en muchos fabricantes además impiden que el análisis de movimiento se dispare dentro de ese bloque, protegiendo tu privacidad y tu batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

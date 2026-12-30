@@ -1,0 +1,237 @@
+{
+  "id": 143,
+  "slug": "netatmo-smart-video-doorbell-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Netatmo Smart Video Doorbell: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Netatmo Smart Video Doorbell en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "netatmo smart video doorbell analisis",
+  "secondaryKeywords": [
+    "netatmo smart video doorbell opiniones",
+    "netatmo smart video doorbell precio amazon",
+    "netatmo smart video doorbell especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Netatmo Smart Video Doorbell) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Netatmo Smart Video Doorbell"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cableado 8–24V o 230V AC (8 VA)",
+    "connectivitySpec": "WiFi 2.4 GHz + Apple HomeKit",
+    "storageSpec": "microSD 8 GB incl. (hasta 32 GB) + FTP",
+    "installSpec": "Reemplaza pulsador con timbre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1489,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Netatmo Smart Video Doorbell destaca por ser uno de los pocos timbres cableados compatibles directamente con 8–24V AC y 230V AC sin transformador externo, ofrecer cero suscripciones con microSD cifrada más respaldo FTP/Dropbox, e integrarse nativamente con Apple HomeKit. Sin embargo, su sensor 1080p en 9:16, la ausencia de HomeKit Secure Video y su protección IP44 lo sitúan por detrás en calidad-precio frente a Reolink D340W o Aqara G4.",
+  "comparisonTable": {
+    "caption": "Netatmo Smart Video Doorbell frente a sus rivales cableados y HomeKit",
+    "headers": [
+      "Modelo",
+      "Resolución y formato",
+      "Alimentación",
+      "HomeKit nativo",
+      "Almacenamiento local",
+      "Suscripción"
+    ],
+    "rows": [
+      [
+        "Netatmo Smart Video Doorbell",
+        "1080p HDR · 9:16 (140°)",
+        "8–24V y 230V AC (8 VA)",
+        "Sí (sin HKSV)",
+        "microSD (32 GB) + FTP",
+        "No (0 €/mes)"
+      ],
+      [
+        "Aqara Video Doorbell G4",
+        "1080p · 16:9 (162°)",
+        "Pilas AA o 12–24V AC",
+        "Sí (con HKSV)",
+        "microSD 512 GB en hub",
+        "No (HKSV usa iCloud)"
+      ],
+      [
+        "Reolink WiFi (D340W)",
+        "2K+ 5 MP · 4:3 / 3:4",
+        "12–24V AC / 24V DC",
+        "No (RTSP / HA)",
+        "microSD 256 GB + NVR",
+        "No (0 €/mes)"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5 MP · 4:3 (180°)",
+        "Batería o 8–24V AC",
+        "No",
+        "microSD hasta 512 GB",
+        "Opcional (0 €/mes)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Netatmo Smart Video Doorbell",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Viviendas europeas con timbre cableado directo a 230V AC que priorizan privacidad sin cuotas",
+      "powerSpec": "8–24V AC y 230V AC (mín. 8 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz (802.11b/g/n)",
+      "storageSpec": "microSD 8 GB incluida (máx. 32 GB) + FTP/Dropbox",
+      "priceRange": "249–299 € / 259–299 $",
+      "keySpecs": [
+        "Cámara 2 MP Full HD 1080p HDR (9:16)",
+        "Ángulo diagonal de 140° + zoom 5×",
+        "Protección HZO / IP44 (IK08 en rev. Pro)",
+        "Apple HomeKit, Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Acepta directamente 230V AC además de 8–24V AC con módulo de timbre incluido",
+        "Cero suscripciones: alertas de personas, zonas y respaldo en Dropbox/FTP gratis",
+        "Incluye tarjeta microSD cifrada, soporte de 25° y placa de acabado 100 × 190 mm",
+        "Diseño europeo sobrio y estrecho (135 × 45 × 29 mm)"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas 2K modernas con mejor óptica nocturna",
+        "Sin HomeKit Secure Video (solo directo y alertas básicas en app Casa de Apple)",
+        "MicroSD limitada oficialmente a 32 GB y sin compatibilidad con WiFi 5 GHz"
+      ],
+      "analysis": "El equipo de Netatmo (grupo Legrand) nació para resolver un problema muy concreto del parque inmobiliario europeo: sustituir un pulsador clásico alimentado directamente a 230V AC sin picar pared ni añadir un transformador de carril DIN. Su apuesta por la privacidad es ejemplar, ofreciendo cifrado IPsec/TLS, detección local de personas con cuatro zonas de alerta y subida automática a un servidor FTP propio o Dropbox sin pedir suscripción. Sin embargo, el paso de los años se nota en su precio frente a equipos de 2K con ángulo de 180°, en la ausencia de HomeKit Secure Video y en una exigencia estricta: necesita obligatoriamente una campanilla física en el circuito.",
+      "queryES": "Netatmo Smart Video Doorbell",
+      "queryUS": "Netatmo Smart Video Doorbell"
+    },
+    {
+      "name": "Aqara Smart Video Doorbell G4",
+      "badge": "Mejor HomeKit Actual",
+      "bestFor": "Usuarios de Apple que sí exigen HomeKit Secure Video y grabación cifrada en iCloud",
+      "powerSpec": "6 pilas AA o 12–24V AC/DC",
+      "connectivitySpec": "WiFi 2.4 GHz (mediante chime interior)",
+      "storageSpec": "microSD 512 GB en hub + iCloud HKSV",
+      "priceRange": "99–129 € / 119–129 $",
+      "keySpecs": [
+        "HomeKit Secure Video nativo",
+        "Reconocimiento facial local en hub",
+        "Campanilla repetidora de 95 dB incluida"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que Netatmo y añade HKSV completo",
+        "La tarjeta microSD queda segura dentro de casa en el módulo receptor"
+      ],
+      "cons": [
+        "No admite 230V AC directo y su cuerpo exterior es más ancho"
+      ],
+      "analysis": "Para usuarios de iPhone y Apple Watch que buscan integración nativa real con la app Casa de Apple y notificaciones con imagen rápida, el Aqara G4 ofrece mucho más ecosistema y seguridad física de las grabaciones por la mitad de inversión.",
+      "queryES": "Aqara Smart Video Doorbell G4",
+      "queryUS": "Aqara Video Doorbell G4"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Mejor Calidad-Precio Cableado",
+      "bestFor": "Casas con cables de 12–24V AC que priorizan nitidez 2K+ y RTSP/Home Assistant",
+      "powerSpec": "12–24V AC o adaptador 24V DC",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 256 GB + NVR/RTSP",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 5 MP 2K+ HDR",
+        "Chime enchufable incluido",
+        "RTSP, ONVIF y pre-roll de 6 s"
+      ],
+      "pros": [
+        "Salto abismal en detalle, ángulo y estabilidad de doble banda",
+        "Grabación continua 24/7 sin límites de 32 GB"
+      ],
+      "cons": [
+        "No admite 230V AC ni Apple HomeKit directo"
+      ],
+      "analysis": "Siempre que tu instalación trabaje en baja tensión (12–24V AC) y no necesites conservar la campanilla mecánica de pared, el D340W entrega una experiencia óptica y domótica muy superior por menos de la mitad de presupuesto.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-electrica-230v",
+      "heading": "Su gran baza técnica: compatibilidad directa con 8–24V y 230V AC",
+      "paragraphs": [
+        "Mientras la inmensa mayoría de videotimbres de Ring, Eufy, Tapo o Reolink se queman instantáneamente si los conectas a la tensión doméstica europea de 230V AC, el Netatmo incorpora una etapa interna capaz de trabajar tanto con transformadores de 8–24V AC (mínimo 8 VA) como con circuitos directos de 230V AC.",
+        "En la caja incluye un módulo de campanilla (chime connector) que se cablea en paralelo con el timbre interior existente y un fusible de repuesto. Es vital respetar este requisito: no puedes instalar el Netatmo directamente sobre dos cables que vienen solos de un transformador sin una campanilla mecánica o electrónica en el circuito, pues el módulo gestiona el reparto de corriente al pulsar el botón."
+      ],
+      "callout": {
+        "label": "Precaución de seguridad eléctrica",
+        "text": "Si vas a sustituir un pulsador alimentado a 230V AC, corta siempre el magnetotérmico correspondiente en el cuadro general y comprueba ausencia de tensión con multímetro antes de tocar los bornes. Este modelo no es compatible con sistemas de intercomunicación de edificio ni telefonillos 4+N."
+      }
+    },
+    {
+      "id": "formato-9-16-y-calidad-imagen",
+      "heading": "Vídeo 1080p HDR en formato retrato 9:16 y detección de intrusos",
+      "paragraphs": [
+        "Netatmo apostó por un encuadre vertical puro 9:16 de 140° diagonales pensando en puertas de entrada y accesos urbanos estrechos. El vídeo Full HD 1080p con HDR gestiona correctamente los rostros a contraluz y se apoya en LEDs infrarrojos para la noche, ofreciendo un zoom digital de hasta 5×.",
+        "En la app Netatmo Security puedes dibujar hasta cuatro zonas de alerta para filtrar el paso de coches y peatones, recibiendo aviso diferenciado cuando se trata de una persona merodeando o cuando alguien intenta manipular o arrancar la placa exterior."
+      ]
+    },
+    {
+      "id": "proteccion-hzo-ip44-y-almacenamiento",
+      "heading": "Resistencia IP44 con recubrimiento HZO y almacenamiento local cifrado",
+      "paragraphs": [
+        "La carcasa combina aluminio anodizado y policarbonato con recubrimiento hidrofóbico HZO en la electrónica interna y certificación IP44. Esto la protege de salpicaduras moderadas y humedad ambiental, pero resulta más justa que el IP65/IP66 de sus competidores si la fachada recibe tormentas frontales continuas sin tejadillo.",
+        "Todas las grabaciones se cifran y alojan en la tarjeta microSD Clase 10 de 8 GB que viene preinsertada (ampliable hasta un máximo oficial de 32 GB), con la opción de activar copias externas automáticas en Dropbox o en tu propio servidor FTP/NAS doméstico. No hay costes ocultos ni recortes si no pagas cuota."
+      ]
+    },
+    {
+      "id": "homekit-y-asistentes-sin-hksv",
+      "heading": "HomeKit, Alexa y Google Assistant: qué funciona y qué falta",
+      "paragraphs": [
+        "El Netatmo Smart Video Doorbell se integra con Apple HomeKit, Amazon Alexa y Google Assistant. En la app Casa de Apple permite recibir alertas de timbre en HomePod, visualizar la transmisión en directo y crear automatizaciones de luces.",
+        "Conviene aclarar un matiz clave antes de comprar: no incluye HomeKit Secure Video (HKSV). El historial de clips y la detección inteligente se gestionan únicamente desde la app de Netatmo, no dentro de la línea temporal de iCloud, una limitación importante tras haber prometido HKSV en los inicios del producto."
+      ]
+    },
+    {
+      "id": "veredicto-netatmo-doorbell",
+      "heading": "Veredicto: ¿sigue mereciendo la pena el Netatmo Smart Video Doorbell?",
+      "paragraphs": [
+        "Solo resulta una compra lógica en dos casos muy concretos: si tu instalación antigua trabaja obligatoriamente a 230V AC con timbre físico y no puedes cambiar el cableado por baja tensión, o si encuentras una unidad rebajada por debajo de 160 € y te atrae el respaldo directo por FTP sin cuotas.",
+        "A su tarifa habitual cercana a 250–299 €, opciones más modernas como Aqara G4 (para HomeKit completo) o Reolink D340W (para 2K+ y doble banda) entregan más resolución, mejor almacenamiento protegido dentro de casa y mucho mayor recorrido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist obligatorio antes de pedir el Netatmo Smart Video Doorbell",
+    "paragraphs": [
+      "Utiliza la herramienta de compatibilidad eléctrica: confirma que tienes una campanilla cableada (no inalámbrica ni videoportero comunitario) y un voltaje de 8–24V AC o 230V AC con 8 VA mínimos.",
+      "Mide la cobertura WiFi de 2,4 GHz en la cara exterior de la puerta. Al carecer de antena en 5 GHz y de hub repetidor interno, los muros gruesos de piedra o puertas metálicas pueden requerir un punto de acceso cercano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Netatmo Smart Video Doorbell sirve para sustituir un telefonillo de comunidad?",
+      "answer": "No. Solo funciona como timbre individual cableado (8–24V AC o 230V AC) conectado a un timbre mecánico o electrónico compatible. No abre cerraderos de edificio ni se integra en buses de comunidad 4+N o 2 hilos."
+    },
+    {
+      "question": "¿Soporta tarjetas microSD de 64 GB o 128 GB?",
+      "answer": "Oficialmente Netatmo especifica soporte para microSD Clase 10 de hasta 32 GB. Aunque algunos usuarios usan tarjetas de mayor capacidad formateadas en FAT32, no está garantizado y para evitar fallos de grabación conviene mantenerse en 32 GB High Endurance."
+    },
+    {
+      "question": "¿Si me roban el timbre pierdo todas las grabaciones?",
+      "answer": "Las guardadas en la tarjeta microSD sí se pierden al estar dentro del aparato exterior, por eso es altamente recomendable habilitar el respaldo automático gratuito hacia un servidor FTP local (NAS) o Dropbox dentro de la configuración de la app."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión estándar y el Netatmo PRO?",
+      "answer": "La variante PRO distribuida por Legrand está enfocada al canal instalador profesional y mantiene la misma electrónica 8–24V/230V con acabado y embalaje de gama eléctrica profesional (grado IK08 en documentación de catálogo)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

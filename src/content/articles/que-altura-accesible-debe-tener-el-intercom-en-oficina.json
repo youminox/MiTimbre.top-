@@ -1,0 +1,152 @@
+{
+  "id": 136,
+  "slug": "que-altura-accesible-debe-tener-el-intercom-en-oficina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Altura Accesible para Intercomunicadores en Locales",
+  "metaDescription": "Guía práctica sobre altura accesible videoportero oficina: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "altura accesible videoportero oficina",
+  "secondaryKeywords": [
+    "guia altura accesible videoportero oficina",
+    "altura accesible videoportero oficina paso a paso",
+    "solucion altura accesible videoportero oficina"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre altura accesible videoportero oficina, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Aplica a PoE, 2 hilos y RF",
+    "connectivitySpec": "Altura pulsador 80–120 cm",
+    "storageSpec": "Cumplimiento CTE SUA / ADA",
+    "installSpec": "Oficinas, clínicas y locales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cumplir normativa de accesibilidad en oficinas y locales públicos, el pulsador operable del intercomunicador debe situarse entre 80 y 120 cm sobre el suelo terminado según el CTE DB-SUA en España (recomendándose no superar los 100–110 cm para uso cómodo desde silla de ruedas y personas de baja estatura), o hasta un máximo de 122 cm (48 pulgadas) sin obstáculos según la norma estadounidense ADA Sección 308.",
+  "products": [
+    {
+      "name": "Grandstream GDS3712 (Lente Hemisférica 180°×150°)",
+      "badge": "Óptica ideal montaje bajo",
+      "bestFor": "Oficinas que instalan la placa a 100–115 cm para cumplir accesibilidad sin cortar el rostro de visitantes de pie",
+      "powerSpec": "PoE IEEE 802.3af Class 3",
+      "connectivitySpec": "Ethernet RJ45 · VoIP/SIP",
+      "storageSpec": "ONVIF / NVR local",
+      "priceRange": "249–319 € / 259–329 $",
+      "keySpecs": [
+        "Campo vertical ultra amplio de 150°",
+        "Blindaje metálico IP66 e IK10",
+        "Altavoz 2 W y cancelación AEC"
+      ],
+      "pros": [
+        "Su lente de 150° verticales encuadra desde sillas de ruedas hasta adultos de 1,95 m",
+        "Carcasa compacta robusta para zonas de tránsito público"
+      ],
+      "cons": [
+        "No incluye lector RFID ni bucle inductivo auditivo integrado"
+      ],
+      "analysis": "El mayor inconveniente técnico al bajar un videoportero a cota accesible (100–115 cm) es que las cámaras tradicionales solo enfocan el pecho de las personas de pie. Una óptica hemisférica como la del GDS3712 (180° × 150°) resuelve ese problema sin necesidad de fabricar cajas inclinadas a medida.",
+      "queryES": "Grandstream GDS3712 videoportero SIP",
+      "queryUS": "Grandstream GDS3712"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-cte-sua-y-ada",
+      "heading": "Qué exigen exactamente el CTE DB-SUA (España) y el estándar ADA",
+      "paragraphs": [
+        "La costumbre de obra clásica colocaba las placas de calle y telefonillos a 145–160 cm del suelo pensando únicamente en adultos de pie. Sin embargo, en edificios de oficinas, clínicas, comercios y portales con itinerario accesible, los códigos técnicos actuales consideran el pulsador de llamada un mecanismo operable de mando y control.",
+        "En España, el Documento Básico SUA del Código Técnico de la Edificación (Anejo A, definición de mecanismos accesibles) fija una franja obligatoria de 80 a 120 cm sobre el pavimento terminado, además de señalar que los puntos de llamada de asistencia deben permitir comunicación bidireccional accesible para personas con discapacidad auditiva. En Estados Unidos y proyectos internacionales basados en las 2010 ADA Standards (Sección 308.2), el alcance frontal sin obstáculos va de 15 pulgadas (380 mm) a 48 pulgadas (1.220 mm) como máximo."
+      ],
+      "table": {
+        "caption": "Alturas de montaje y requisitos clave según estándar de accesibilidad",
+        "headers": [
+          "Normativa / Contexto",
+          "Franja botón operable",
+          "Con obstáculo frontal (mostrador)",
+          "Observación óptica / audio"
+        ],
+        "rows": [
+          [
+            "España · CTE DB-SUA (Anejo A)",
+            "80 a 120 cm",
+            "Evitar obstáculos; despeje ≥ 80×120 cm",
+            "Recomendado ≤ 100 cm si coexiste con placa alta"
+          ],
+          [
+            "EE. UU. · ADA 308.2 (Frontal)",
+            "38 a 122 cm (15\"–48\")",
+            "Máx. 112 cm (44\") si fondo > 51 cm",
+            "Pulsación sin pinza ni giro de muñeca"
+          ],
+          [
+            "Solución doble altura (Oficinas)",
+            "Baja: 95–100 cm · Alta: 135–145 cm",
+            "Espacio libre lateral ≥ 150 cm giro",
+            "Ideal cuando hay teclado PIN o pantalla pequeña"
+          ],
+          [
+            "Vivienda privada (sin uso público)",
+            "120–145 cm habitual",
+            "Libre de buzón o barandilla",
+            "Priorizar encuadre vertical 3:4 o 160°"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problema-angulo-camara-montaje-bajo",
+      "heading": "El reto óptico: encuadrar el rostro de pie desde una placa a 105 cm",
+      "paragraphs": [
+        "Si bajas una placa de videoportero estándar de 150 cm a 105 cm del suelo, te arriesgas a ver únicamente la chaqueta o el pecho de los repartidores cuando se acercan a 50 cm del marco. La solución más limpia antes de instalar es comprobar el ángulo vertical (VFOV) en la ficha técnica, no solo el horizontal.",
+        "Equipos con ángulo vertical de 110° a 150° —como los hemisféricos SIP Grandstream GDS3712 o los videotimbres 180° tipo Reolink D340P y Tapo D130— cubren con soltura tanto a una persona sentada en silla de ruedas (ojos a ~110–120 cm) como a un visitante de 1,90 m situado a medio metro. Si tu placa solo alcanza 60°–70° verticales, añade una cuña de inclinación ascendente de 15° a 20° o separa el pulsador accesible de una cámara alta independiente."
+      ],
+      "callout": {
+        "label": "No midas al borde superior de la caja",
+        "text": "Las cotas normativas se miden siempre desde el pavimento terminado hasta el centro del botón o control más alto que el usuario deba pulsar (por ejemplo, la fila superior de un teclado numérico o la esquina superior de una pantalla táctil), no hasta la base inferior del chasis."
+      }
+    },
+    {
+      "id": "accesibilidad-sensorial-y-espacio-libre",
+      "heading": "Más allá de la altura: contraste, LED de estado y giro libre",
+      "paragraphs": [
+        "Colocar la placa a 105 cm no sirve de mucho si delante hay un macetero, un bolardo o el barrido hacia fuera de una puerta acristalada. Mantén siempre un área plana libre de al menos 80 × 120 cm frente al equipo (o espacio paralelo para aproximación lateral en silla de ruedas).",
+        "Para usuarios con baja visión o problemas auditivos, prioriza placas que integren señalización luminosa diferenciada (icono de llamada enviada, micrófono abierto y puerta desbloqueada), locución de voz o pitido de confirmación y contraste cromático entre el pulsador y la chapa metálica. En locales públicos de nueva obra, también se valora la compatibilidad con bucle de inducción magnética para audífonos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-reformas",
+      "heading": "Errores habituales de instaladores en oficinas y clínicas",
+      "paragraphs": [
+        "El fallo más frecuente consiste en respetar los 110 cm en la calle pero montar el monitor interior o lector RFID a 155 cm tras el mostrador. Revisa igualmente la normativa autonómica o municipal de tu país —en Perú, México, Colombia o Chile los reglamentos de edificación comparten rangos muy próximos entre 90 y 120 cm— para superar la licencia de apertura sin tener que repicar el ladrillo ni alargar tubos corrugados a última hora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal única si solo puedo poner un videoportero en mi oficina?",
+      "answer": "Situar el centro del pulsador entre 105 y 115 cm (sin pasar nunca de 120 cm) cumple simultáneamente el CTE DB-SUA español y el límite de 48 pulgadas (122 cm) de la norma ADA, siempre que el equipo tenga buen ángulo vertical de cámara."
+    },
+    {
+      "question": "¿Puedo poner dos placas de llamada a distinta altura?",
+      "answer": "Sí, es una recomendación explícita en consultas interpretativas del CTE cuando un equipo único compromete la ergonomía: una unidad accesible entre 80 y 100 cm y otra superior entre 130 y 140 cm para adultos de pie o lectura cómoda de pantalla."
+    },
+    {
+      "question": "¿El límite de 120 cm aplica también a los lectores de tarjetas RFID y teclados PIN?",
+      "answer": "Sí. Cualquier elemento operable —pulsador, lector RFID, botón interior de salida (REX) o fila superior del teclado numérico— debe quedar dentro del rango de alcance accesible (80–120 cm en España / ≤ 122 cm en ADA)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

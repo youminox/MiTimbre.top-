@@ -1,0 +1,227 @@
+{
+  "id": 173,
+  "slug": "aqara-video-doorbell-g4-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Aqara Video Doorbell G4: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Aqara Video Doorbell G4 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "aqara video doorbell g4 analisis",
+  "secondaryKeywords": [
+    "aqara video doorbell g4 opiniones",
+    "aqara video doorbell g4 precio amazon",
+    "aqara video doorbell g4 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Aqara Video Doorbell G4) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Aqara Video Doorbell G4"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "6× AA LR6 o 12–24V AC / 8–24V DC",
+    "connectivitySpec": "WiFi 2.4 GHz (vía Chime-Repeater)",
+    "storageSpec": "microSD 512 GB (en chime) + HSV",
+    "installSpec": "Puerta exterior bajo porche (IPX3)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1544,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aqara Video Doorbell G4 destaca como la opción inalámbrica más equilibrada para hogares con Apple HomeKit Secure Video que quieren evitar cuotas propias del fabricante. Incluye repetidor-campanilla USB-C con ranura microSD de hasta 512 GB dentro de casa, reconocimiento facial local en el dispositivo y doble modo de energía (6 pilas AA o cableado de 12–24V AC / 8–24V DC). Su mayor límite es la certificación IPX3, que recomienda instalarlo bajo alero o porche protegido de la lluvia lateral.",
+  "comparisonTable": {
+    "caption": "Aqara Video Doorbell G4 frente a sus tres principales alternativas inalámbricas sin cuota propia",
+    "headers": [
+      "Modelo",
+      "Resolución y FOV",
+      "Apple HomeKit HSV",
+      "Alimentación",
+      "Almacenamiento local",
+      "Protección exterior"
+    ],
+    "rows": [
+      [
+        "Aqara Video Doorbell G4",
+        "1080p · 162° horiz.",
+        "Sí (nativo)",
+        "6× AA o 12–24V AC / 8–24V DC",
+        "microSD 512 GB en chime interior",
+        "IPX3 (bajo techo)"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "2K + 1080p dual",
+        "No",
+        "Batería extraíble o 16–24V AC",
+        "8 GB eMMC + HomeBase S380",
+        "IP65"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP · 180° diag.",
+        "No",
+        "10.000 mAh o 8–24V AC",
+        "microSD hasta 512 GB",
+        "IP66"
+      ],
+      [
+        "Ring Battery Plus",
+        "1536p · 150°×150°",
+        "No",
+        "Batería extraíble o 8–24V AC",
+        "No (solo nube Ring Home)",
+        "Resistente intemperie"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Video Doorbell G4",
+      "badge": "Mejor HomeKit Calidad-Precio",
+      "bestFor": "Usuarios de iPhone, Apple TV y HomePod que desean HomeKit Secure Video y microSD local protegida",
+      "powerSpec": "6 pilas AA LR6 o 12–24V AC / 8–24V DC",
+      "connectivitySpec": "WiFi 2.4 GHz (enlace mediante Chime-Repeater)",
+      "storageSpec": "microSD hasta 512 GB en repetidor + 7 días nube gratis",
+      "priceRange": "79–119 € / 89–119 $",
+      "keySpecs": [
+        "1080p Full HD con 162° de ángulo",
+        "Apple HomeKit Secure Video, Alexa y Google Home",
+        "Reconocimiento facial local en IA para automatizaciones",
+        "Chime-Repeater USB-C de 95 dB incluido"
+      ],
+      "pros": [
+        "Único videotimbre inalámbrico asequible con HomeKit Secure Video nativo de serie",
+        "La tarjeta microSD vive en la campanilla interior USB-C, a salvo de robos en la puerta",
+        "Incluye 7 días gratuitos de clips de eventos en la nube de Aqara sin pagar suscripción extra",
+        "El reconocimiento facial local permite disparar escenas en la app de Aqara (luces, cerradura)"
+      ],
+      "cons": [
+        "Solo certificación IPX3: no conviene exponerlo sin protección a lluvia fuerte o nieve frontal",
+        "Resolución 1080p en formato horizontal 16:9 (peor para ver paquetes pegados al felpudo)",
+        "El gasto en pilas AA puede subir rápido si se usa con mucho tráfico sin cablear"
+      ],
+      "analysis": "Mientras la mayoría de competidores para Apple Home se situaban por encima de los doscientos euros o exigían cableado obligatorio, el Aqara Video Doorbell G4 rompió esa barrera integrando todo en una caja muy completa: timbre exterior, repetidor-campanilla USB-C, soporte angular de 20° e integración directa con HomeKit Secure Video (cifrado de extremo a extremo en iCloud+ si ya pagas un plan de 50 GB o superior). Al alojar la ranura microSD de hasta 512 GB dentro del repetidor interior se evita el clásico talón de Aquiles de perder las grabaciones si arrancan la placa. Su estética rectangular resulta ancha para marcos estrechos, y su encuadre 16:9 de 1080p prioriza ver el porche a lo ancho antes que el suelo inmediato, pero como puerta de entrada a HomeKit sigue resultando imbatible en precio.",
+      "queryES": "Aqara Video Doorbell G4",
+      "queryUS": "Aqara Video Doorbell G4"
+    },
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Alternativa 2K sin HomeKit",
+      "bestFor": "Quienes no usan Apple Home y priorizan doble lente para paquetes más protección IP65",
+      "powerSpec": "Batería extraíble o 16–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC + HomeBase opcional",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble cámara: 2K frontal + 1080p inferior",
+        "Visión nocturna en color con doble foco LED",
+        "Certificación IP65 para exterior expuesto"
+      ],
+      "pros": [
+        "Nitidez superior y control visual total del suelo junto a la puerta",
+        "Batería recargable de cambio rápido en lugar de comprar packs de 6 pilas AA"
+      ],
+      "cons": [
+        "Carece de soporte nativo para Apple HomeKit",
+        "Precio notablemente superior cuando no se adquiere en oferta"
+      ],
+      "analysis": "Si utilizas Android o no te importa prescindir de HomeKit Secure Video, el Eufy E340 supera claramente al Aqara G4 en óptica, detalle nocturno en color y encuadre de paquetería gracias a su doble sensor y mayor protección frente a la lluvia.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Alternativa más resistente",
+      "bestFor": "Portales expuestos al clima que buscan encuadre vertical de 180° y gran batería recargable",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 2K 5MP con ángulo diagonal de 180°",
+        "Batería interna de 10.000 mAh",
+        "Certificación exterior IP66"
+      ],
+      "pros": [
+        "Sella mejor frente a lluvia intensa y polvo que el Aqara G4",
+        "Ángulo vertical generoso de cabeza a pies sin depender de un repetidor"
+      ],
+      "cons": [
+        "Sin Apple HomeKit nativo y sin batería desmontable"
+      ],
+      "analysis": "Para un porche descubierto donde el IPX3 del G4 queda justo, el Tapo D235 ofrece mejor sellado climático, más píxeles y batería recargable de larga duración por un desembolso similar.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-chime-repeater",
+      "heading": "El acierto de diseño: módulo exterior limpio + Chime-Repeater interior",
+      "paragraphs": [
+        "A diferencia de los timbres WiFi todo-en-uno que sufren con la puerta blindada haciendo de escudo metálico, el Aqara G4 divide el trabajo en dos piezas emparejadas de fábrica. La unidad exterior se comunica con el pequeño Chime-Repeater interior alimentado por USB-C (hasta 5 metros recomendados entre ambos), y es ese repetidor quien conecta al router de 2,4 GHz y gestiona el altavoz interno de 95 dB.",
+        "Esta arquitectura logra dos beneficios tangibles: mejora la latencia de notificación en pisos con puertas gruesas y resguarda la tarjeta microSD (hasta 512 GB, grabación por evento o continua si el timbre está cableado) dentro del domicilio. Además, el repetidor incorpora tonos personalizables subiendo pequeños clips MP3 desde la app de Aqara, un guiño curioso para temporadas o alertas diferenciadas."
+      ]
+    },
+    {
+      "id": "homekit-secure-video-y-ecosistemas",
+      "heading": "Integración real con Apple HomeKit Secure Video, Alexa y Google Home",
+      "paragraphs": [
+        "En el ecosistema Apple, la experiencia brilla especialmente si cuentas con un Apple TV o HomePod haciendo de centralita y un plan iCloud+ (mínimo 50 GB para una cámara, sin coste extra por el timbre). Las grabaciones se analizan localmente en tu centralita doméstica para distinguir personas, animales, vehículos y paquetes, mostrándose con ventana emergente en el televisor Apple TV en cuanto alguien pulsa el botón.",
+        "También incluye compatibilidad de transmisión hacia pantallas Echo Show y Google Nest Hub, además de reconocimiento facial local dentro de la propia app de Aqara para lanzar automatizaciones (por ejemplo, encender la luz del recibidor cuando el timbre reconoce a un familiar). Conviene tener presente un matiz: para grabar de forma continua 24/7 en la microSD es obligatorio alimentar el módulo exterior por cable."
+      ]
+    },
+    {
+      "id": "bateria-aa-vs-cableado-y-lluvia",
+      "heading": "Consumo real de las 6 pilas AA, modo cableado y el límite IPX3",
+      "paragraphs": [
+        "Aqara promete hasta 4 meses de autonomía con seis pilas alcalinas AA LR6 en uso normal (y hasta 6 en modo ahorro de energía), aunque muchos usuarios con calle transitada o usando HomeKit Secure Video simultáneamente ven caer esa cifra a 6–10 semanas. Si puedes tirar un par de hilos a un transformador de 12–24V AC (0,2 A) o 8–24V DC (0,5 A), el timbre pasa a funcionar de forma permanente dejando las pilas únicamente como respaldo ante cortes eléctricos.",
+        "Respecto al clima exterior, su grado IPX3 cubre salpicaduras ligeras de agua con un ángulo máximo de 60°, pero no chorros directos ni temporales frontales. En fachadas sin visera conviene colocarlo siempre bajo un voladizo o añadir una cubierta protectora. El rango de temperatura especificado va de -18 °C a 50 °C."
+      ],
+      "callout": {
+        "label": "Alternativa dentro de la misma marca",
+        "text": "Si te gusta la arquitectura del G4 pero buscas mayor resolución vertical, soporte Matter y hub Zigbee/Thread integrado en el chime, revisa también el sucesor Aqara G410 antes de comprar si la diferencia de precio es pequeña."
+      }
+    },
+    {
+      "id": "imagen-audio-y-cambiador-de-voz",
+      "heading": "Calidad 1080p panorámica, visión nocturna y privacidad en el diálogo",
+      "paragraphs": [
+        "El sensor de 1080p con óptica de 162° ofrece nitidez correcta para identificar rostros y buen recorte dinámico a distancias cortas, aunque pierde frente a los 5 MP de Tapo o Reolink si necesitas leer matrículas al fondo de un jardín. Su relación 16:9 resulta fantástica para pasillos anchos o rellanos comunitarios, aunque deja un punto ciego en los últimos centímetros bajo la puerta donde suelen quedar las cajas pequeñas.",
+        "El audio bidireccional suena limpio y añade un cambiador de voz (clown, robot, grave) pensado para aportar privacidad cuando los niños o alguien solo en casa contesta a un desconocido. Completa el conjunto un zumbador de manipulación que avisa si intentan arrancar la carcasa del soporte de pared."
+      ]
+    },
+    {
+      "id": "veredicto-aqara-g4",
+      "heading": "Veredicto: cuándo comprar el Aqara G4 y cuándo elegir otro modelo",
+      "paragraphs": [
+        "El Aqara Video Doorbell G4 es compra redonda si tu casa gira en torno a iPhone, HomePod y Apple TV, tienes un porche o rellano techado y quieres disfrutar de HomeKit Secure Video más microSD segura dentro de casa sin gastar doscientos euros ni pagar cuotas mensuales a terceros.",
+        "No es la mejor opción si tu puerta da directamente a la lluvia sin alero, si vives en un piso con marco súper estrecho (su anchura ronda los 65 mm) o si priorizas ver paquetes pegados al felpudo en resolución 2K desde Android o Alexa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Aqara Video Doorbell G4 funciona con pilas recargables NiMH?",
+      "answer": "Funciona, aunque al entregar 1,2V por celda en lugar de 1,5V (7,2V totales frente a 9V en alcalinas), la app puede mostrar un nivel de batería más bajo de lo real y acortar algo el intervalo entre recargas. En exteriores fríos las pilas de litio AA 1,5V rinden mucho mejor."
+    },
+    {
+      "question": "¿Necesito un hub Aqara adicional para usar el G4?",
+      "answer": "No. El Chime-Repeater que viene en la caja se conecta directamente al WiFi de tu casa y se añade tanto a la app Aqara Home como a Apple Home mediante código QR."
+    },
+    {
+      "question": "¿Cuántos días de grabación gratuita en la nube incluye el Aqara G4?",
+      "answer": "Aqara ofrece hasta 7 días de clips de eventos en su nube sin cuota mensual (alerta de movimiento, timbre o merodeo), además del almacenamiento local ilimitado en bucle sobre microSD de hasta 512 GB y el historial en iCloud+ si activas HomeKit Secure Video."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

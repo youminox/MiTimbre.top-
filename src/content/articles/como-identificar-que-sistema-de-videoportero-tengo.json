@@ -1,0 +1,161 @@
+{
+  "id": 27,
+  "slug": "como-identificar-que-sistema-de-videoportero-tengo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Saber Qué Sistema de Videoportero Tienes",
+  "metaDescription": "Guía práctica sobre como saber que videoportero tengo: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "como saber que videoportero tengo",
+  "secondaryKeywords": [
+    "guia como saber que videoportero tengo",
+    "como saber que videoportero tengo paso a paso",
+    "solucion como saber que videoportero tengo"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre como saber que videoportero tengo, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "4+N · 2 hilos · IP/PoE · Coaxial",
+    "connectivitySpec": "Diagnóstico por bornero y cableado",
+    "storageSpec": "Previo a compra de monitor o Ring",
+    "installSpec": "Piso comunitario o vivienda unifamiliar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para identificar tu sistema de videoportero o telefonillo abre la carcasa interior y observa tres pistas: la etiqueta impresa en la placa PCB, la cantidad de hilos conectados (2 hilos no polarizados, 4+N cables de colores, cable coaxial o Ethernet RJ45) y si existe fuente de alimentación compartida o individual. Haz una foto nítida antes de desconectar nada.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi (2 hilos)",
+      "badge": "Reemplazo Unifamiliar 2 Hilos",
+      "bestFor": "Chalets que descubren dos cables existentes entre la verja y el monitor interior y quieren vídeo 2K con app",
+      "powerSpec": "Bus 2 hilos + fuente 24V DC incluida",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB en monitor",
+      "priceRange": "249–329 € / 259–349 $",
+      "keySpecs": [
+        "Reutiliza solo 2 cables existentes",
+        "Monitor táctil de 7 pulgadas",
+        "Apertura de puerta y cancela desde el móvil"
+      ],
+      "pros": [
+        "Actualiza sistemas antiguos de 2 hilos o 4 hilos aprovechando dos conductores en buen estado",
+        "Sin cuota mensual obligatoria"
+      ],
+      "cons": [
+        "No compatible con comunidades de vecinos (solo viviendas unifamiliares)"
+      ],
+      "analysis": "Si tras abrir tu telefonillo compruebas que es una vivienda individual con al menos dos cables continuos hasta la calle, un kit completo como el Ezviz HP7 evita picar paredes.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-sistemas-videoportero",
+      "heading": "Los cuatro sistemas habituales según el número de hilos y bornes",
+      "paragraphs": [
+        "La carcasa exterior del monitor o telefonillo puede despistar porque muchas marcas reutilizan el mismo plástico blanco para gamas analógicas y digitales. Lo que determina realmente la compatibilidad está en el bornero interior."
+      ],
+      "table": {
+        "caption": "Guía de identificación visual según arquitectura eléctrica de porteros y videoporteros",
+        "headers": [
+          "Sistema / Tecnología",
+          "Cableado en el bornero",
+          "Nomenclatura típica de bornes",
+          "Tensión / Señal habitual",
+          "Compatible con qué upgrade"
+        ],
+        "rows": [
+          [
+            "Analógico convencional (4+N)",
+            "5 a 6 hilos finos de colores",
+            "1, 2, 3, 4, 6 (o T, R, -, +, S)",
+            "12V AC/DC + audio analógico",
+            "Telefonillo universal 4+N o Ring Intercom"
+          ],
+          [
+            "Digital / Bus 2 hilos (ej. Duox, Bticino)",
+            "Solo 2 hilos (a menudo sin polaridad)",
+            "A/B, BUS, L1/L2 o +/−",
+            "18–28V DC con datos modulados",
+            "Monitor oficial de la misma marca/bus"
+          ],
+          [
+            "Videoportero coaxial + alimentación",
+            "1 cable coaxial + 3 o 4 hilos finos",
+            "V, M, +, −, AP, L",
+            "Vídeo compuesto 1 Vpp + 12–18V",
+            "Sustitución por kit 2 hilos unifamiliar o módulo compatible"
+          ],
+          [
+            "IP / PoE Ethernet",
+            "Conector RJ45 (cable Cat5e/Cat6)",
+            "LAN / PoE 48V",
+            "IEEE 802.3af TCP/IP",
+            "Cualquier monitor o placa SIP / ONVIF"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-identificacion",
+      "heading": "Cómo abrir y fotografiar tu telefonillo o monitor sin riesgo",
+      "paragraphs": [
+        "Antes de tocar tornillos, recuerda que los porteros comunitarios trabajan en baja tensión (normalmente entre 12 y 28 voltios), pero un cortocircuito accidental entre dos bornes de bus en un edificio puede dejar sin servicio la fuente central de todos los vecinos. Apoya un destornillador aislado únicamente en las muescas de la carcasa plástica, nunca dentro de los circuitos.",
+        "La mayoría de telefonillos antiguos llevan dos pestañas inferiores o un tornillo escondido debajo del auricular colgado. Al retirar la tapa frontal toma dos fotos bien enfocadas: una general donde se distinga el color de cada cable y su posición exacta, y un primer plano de la serigrafía de la placa (códigos tipo Fermax 3390, Tegui T-71U, Golmar T-510R o Bticino 344212)."
+      ]
+    },
+    {
+      "id": "comunidad-vs-unifamiliar",
+      "heading": "Diferencia clave si vives en comunidad frente a casa independiente",
+      "paragraphs": [
+        "En una vivienda unifamiliar tienes control total sobre la placa de la calle, la fuente del cuadro eléctrico y el monitor interior: si hay al menos dos hilos sanos de sección suficiente (0,5–1 mm²), puedes retirar el sistema viejo e instalar casi cualquier kit WiFi de 2 hilos del mercado sin pedir permiso a nadie.",
+        "En un edificio comunitario, en cambio, no puedes sustituir la placa del portal ni colocar un monitor genérico de otra marca. Cada comunidad funciona sobre un protocolo cerrado (VDS, Duox Plus, Simplebus, 2Voice, etc.): si cambias el monitor debes comprar uno exactamente compatible con ese bus, o bien añadir un adaptador interior aprobado como Ring Intercom o Nuki Opener."
+      ],
+      "bullets": [
+        "Si en un bus de 2 hilos ves un microinterruptor DIP con números, ese es el código binario de tu vivienda: no muevas ninguna pestaña.",
+        "Revisa el cuadro eléctrico junto a la entrada: si existe un transformador individual de 12–24V dedicado al portero, estás ante una instalación propia."
+      ]
+    },
+    {
+      "id": "mediciones-basicas-sin-errores",
+      "heading": "Cómo confirmar con un multímetro si es bus digital o analógico",
+      "paragraphs": [
+        "Cuando no queda ninguna pegatina legible en la carcasa y solo llegan dos cables al salón, un multímetro en corriente continua (DCV) saca de dudas rápidamente. En un sistema de bus de 2 hilos moderno (como Bticino SCS o Fermax Duox), suele haber una tensión continua estable de entre 18V y 28V DC en reposo, incluso cuando nadie está llamando.",
+        "En un sistema analógico 4+N o de zumbador antiguo, la lectura en reposo entre el borne común y la llamada es cercana a 0 V y solo sube a 12V AC o DC al pulsar el botón en la calle. Anota también si el cable está rígido y viejo: si presenta óxido verde en las puntas, sanea el cobre antes de reinstalar."
+      ],
+      "callout": {
+        "label": "Regla de oro para evitar sustos",
+        "text": "Si dos vecinos te confirman que su telefonillo también dejó de sonar tras abrir el tuyo, revisa primero si un hilo de masa o bus se salió del borne; en sistemas digitales en cascada o derivador, un corto en un piso apaga toda la planta."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un videoportero nuevo aprovechando los cables de mi telefonillo antiguo 4+N?",
+      "answer": "Si vives en una casa independiente, sí: normalmente reutilizas dos de los hilos para un kit moderno de 2 hilos (como Ezviz HP7). Si vives en un edificio comunitario, solo puedes instalar un monitor oficial compatible con la placa común del portal."
+    },
+    {
+      "question": "¿Cómo saber si mi portero es Fermax VDS o Duox si parecen iguales por fuera?",
+      "answer": "Quita el monitor de su soporte trasero: VDS suele usar 3 hilos (+, −, L) y programación por software/pulsación; Duox y Duox Plus utilizan únicamente 2 hilos no polarizados y una regleta identificada expresamente como BUS o B/B."
+    },
+    {
+      "question": "¿Qué hago si mi telefonillo antiguo lleva más de 8 cables conectados?",
+      "answer": "Es probable que se trate de un sistema antiguo 4+N con llamada electrónica y luz de rellano, o con un segundo pulsador/timbre de puerta del piso compartido dentro del mismo aparato. Conserva la foto antes de probar adaptadores inteligentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

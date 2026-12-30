@@ -1,0 +1,163 @@
+{
+  "id": 22,
+  "slug": "altura-ideal-instalar-timbre-con-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Altura y Ángulo Ideal para Instalar un Timbre Cámara",
+  "metaDescription": "Guía práctica sobre altura ideal instalar timbre camara: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "altura ideal instalar timbre camara",
+  "secondaryKeywords": [
+    "guia altura ideal instalar timbre camara",
+    "altura ideal instalar timbre camara paso a paso",
+    "solucion altura ideal instalar timbre camara"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre altura ideal instalar timbre camara, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería, 8–24V AC o PoE",
+    "connectivitySpec": "Óptica 16:9 / 3:4 / 1:1 / Dual",
+    "storageSpec": "Ajuste físico previo al montaje",
+    "installSpec": "Altura 120–130 cm desde suelo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 992,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura ideal para instalar un timbre con cámara es de 120 cm (48 pulgadas) desde el suelo hasta la lente, con un margen aceptable de 115 a 130 cm. Esa cota permite encuadrar rostros de adultos y niños, mantener el botón accesible y captar paquetes apoyados en el felpudo cuando la cámara ofrece formato vertical 3:4, 1:1 o doble lente.",
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Ideal para Paquetes en Suelo",
+      "bestFor": "Puertas donde el cableado antiguo obliga a montar el timbre más alto o más cerca del suelo",
+      "powerSpec": "Batería extraíble / 16–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "8 GB eMMC + HomeBase opcional",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Cámara principal 2K + lente inferior 1080p",
+        "Cuña angular horizontal de 15° incluida",
+        "Sin cuota mensual obligatoria"
+      ],
+      "pros": [
+        "Compensa alturas algo elevadas gracias a su cámara inferior orientada al suelo",
+        "Mantiene encuadrada la cara y las cajas al mismo tiempo"
+      ],
+      "cons": [
+        "El cuerpo de doble lente requiere algo más de altura vertical libre en el marco"
+      ],
+      "analysis": "Si tu instalación previa dejó los cables a 135–145 cm y no quieres picar pared, elegir un modelo con doble óptica como el Eufy E340 evita que el suelo quede fuera del plano.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-alturas-por-formato",
+      "heading": "Altura y ángulo recomendados según la relación de aspecto de tu cámara",
+      "paragraphs": [
+        "No todas las lentes ven el espacio igual. Un videotimbre panorámico 16:9 pensado para exteriores anchos sufre mucho si lo montas a 145 cm porque recorta piernas y paquetes; en cambio, un sensor vertical 3:4 o cuadrado 1:1 ofrece margen de sobra tanto arriba como abajo.",
+        "Usa esta referencia rápida antes de marcar los taladros definitivos en el marco o la pared:"
+      ],
+      "table": {
+        "caption": "Cota de montaje recomendada según tipo de óptica y posición de la entrada",
+        "headers": [
+          "Formato / Tipo de lente",
+          "Altura ideal (suelo a lente)",
+          "Cuña recomendada",
+          "¿Ve paquetes en suelo?",
+          "Escenario óptimo"
+        ],
+        "rows": [
+          [
+            "16:9 panorámico (130–145°)",
+            "110–120 cm",
+            "Inclinación abajo 5–10° si hay escalón",
+            "Solo a >60 cm de distancia",
+            "Porche amplio o acera ancha"
+          ],
+          [
+            "Vertical 3:4 o 1:1 (150–180°)",
+            "120–130 cm",
+            "Horizontal 15° si está pegado a pared",
+            "Sí (de cabeza a pies)",
+            "Portales, rellanos y casas"
+          ],
+          [
+            "Doble cámara (rostro + suelo)",
+            "120–140 cm",
+            "Opcional según ángulo de acceso",
+            "Sí (incluso pegados al zócalo)",
+            "Viviendas con reparto frecuente"
+          ],
+          [
+            "Montaje en fachada con escalones",
+            "120 cm sobre el peldaño de visita",
+            "Cuña vertical descendente 10°",
+            "Sí en el descansillo superior",
+            "Chalets con entrada elevada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-antes-de-taladrar",
+      "heading": "Cómo comprobar el encuadre real antes de hacer un solo agujero",
+      "paragraphs": [
+        "El error más habitual consiste en fijar el soporte con tacos guiándose solo por el agujero del pulsador antiguo o por la altura del pomo. Antes de taladrar ladrillo o aluminio, enciende el timbre en la app con su batería (o cable provisional), sujétalo con cinta de carrocero en la altura prevista y pídele a alguien que se coloque a 50 cm, 1 metro y 2 metros de la puerta.",
+        "Revisa también la escena nocturna en la pantalla del teléfono: si la pared perpendicular a la izquierda queda demasiado cerca dentro del plano, los infrarrojos nocturnos rebotarán sobre el estuco blanco y quemarán toda la imagen, dejando en negro la cara del visitante."
+      ]
+    },
+    {
+      "id": "cuando-usar-cuna-angular",
+      "heading": "Cuándo colocar una cuña angular horizontal o vertical",
+      "paragraphs": [
+        "Si tu puerta queda hundida en un pequeño nicho o el timbre se fija en la pared lateral formando un ángulo de 90° con la hoja, montar la unidad plana desperdicia casi la mitad de la imagen mostrando solo pared opuesta. La cuña de 15° a 35° redirige el cono óptico hacia el centro del felpudo y al mismo tiempo evita el rebote de luz infrarroja.",
+        "Las cuñas verticales de inclinación hacia abajo (5° a 15°) resultan muy útiles cuando el cableado existente ya está alto —entre 140 y 155 cm— o cuando la acera queda un par de escalones por debajo del umbral de entrada."
+      ],
+      "bullets": [
+        "Mide si existe luz solar directa: girar 15° el equipo puede evitar contraluces severos al atardecer.",
+        "Respeta la normativa de privacidad local: la cuña horizontal ayuda a orientar la lente exclusivamente hacia tu puerta.",
+        "Coloca siempre el lado más cerrado o visera en la dirección desde donde suele llover."
+      ]
+    },
+    {
+      "id": "errores-comunes-de-altura",
+      "heading": "Tres errores de altura que arruinan la detección PIR",
+      "paragraphs": [
+        "El primer error es instalar el timbre a 150 cm o más (por encima del hombro) en puertas estrechas: aunque se vea la coronilla de quien toca, los niños y las personas en silla de ruedas no alcanzan el pulsador ni aparecen en el encuadre, y el sensor térmico PIR se dispara más tarde porque su cono apunta al horizonte en lugar de cruzar el torso.",
+        "El segundo fallo es colocarlo demasiado bajo —por debajo de 95 cm— o demasiado cerca del pomo metálico: los reflejos solares en latón pulido provocan alertas falsas y la cámara solo enfoca el pecho del mensajero a contraluz. Por último, evita fijarlo sobre el propio cristal o detrás de una reja de hierro, ya que los barrotes bloquean tanto los LEDs infrarrojos como la detección de personas."
+      ],
+      "callout": {
+        "label": "Referencia de accesibilidad",
+        "text": "Una altura entre 115 y 120 cm coincide además con los criterios habituales de accesibilidad universal, permitiendo pulsar cómodamente el timbre tanto de pie como desde silla de ruedas."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si los cables del timbre antiguo están a 150 cm de altura?",
+      "answer": "Tienes tres opciones limpias sin picar pared: añadir una cuña de inclinación vertical descendente (10–15°), elegir un timbre de doble lente (Eufy E340 o Ezviz EP3x Pro) que compense el ángulo inferior, o usar un timbre a batería independiente montado a 120 cm y tapar el hueco anterior."
+    },
+    {
+      "question": "¿A qué lado de la puerta es mejor instalar el timbre con cámara?",
+      "answer": "Siempre en el lado del tirador o cerradura (el opuesto a las bisagras), porque es donde se detienen las visitas y donde la mano busca de forma intuitiva el botón. Si en ese lado hay una columna o cristal que genera contraluz, usa una cuña horizontal."
+    },
+    {
+      "question": "¿La pared blanca lateral estropea la visión nocturna?",
+      "answer": "Sí. Si la pared queda muy cerca dentro del encuadre, los LED infrarrojos rebotan y sobreexponen ese lado, oscureciendo el centro donde está el visitante. Separar la lente o inclinarla 15°–30° hacia el centro del pasillo resuelve el deslumbramiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": 281,
+  "slug": "como-cambiar-un-timbre-mecanico-antiguo-por-cableado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Cómo Sustituir un Timbre Clásico por Uno Cableado",
+  "metaDescription": "Guía práctica sobre cambiar timbre antiguo por inteligente: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cambiar timbre antiguo por inteligente",
+  "secondaryKeywords": [
+    "guia cambiar timbre antiguo por inteligente",
+    "cambiar timbre antiguo por inteligente paso a paso",
+    "solucion cambiar timbre antiguo por inteligente"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cambiar timbre antiguo por inteligente, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "8–24V AC (verificar VA reales)",
+    "connectivitySpec": "WiFi 2.4/5 GHz + par de cobre",
+    "storageSpec": "microSD / NVR / Nube",
+    "installSpec": "Reutilizar cableado existente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1087,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar un timbre mecánico antiguo por un videotimbre cableado debes cortar el automático, medir el transformador con multímetro (necesitarás normalmente 16–24V AC y entre 10 y 30 VA, ya que los de 8V AC suelen quedarse cortos), comprobar el estado de los dos hilos, instalar el puente o kit de potencia en la campanilla interior y conectar la nueva placa en el exterior antes de volver a dar luz.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Reemplazo Directo 12–24V",
+      "bestFor": "Reutilizar los dos cables de un timbre tradicional sin pagar suscripción ni tirar Ethernet",
+      "powerSpec": "12–24V AC 50/60 Hz o 24V DC (adaptador incluido)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz + RTSP/ONVIF",
+      "storageSpec": "microSD hasta 256 GB + NVR",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 2K+ de 5 MP con ángulo diagonal de 180°",
+        "Incluye cable puente para anular la campanilla vieja",
+        "Chime enchufable regulable incluido en la caja"
+      ],
+      "pros": [
+        "Acepta fuentes habituales de 12V y 24V AC/DC con gran tolerancia",
+        "Grabación local 24/7 sin cuotas mensuales"
+      ],
+      "cons": [
+        "No hace sonar la campanilla mecánica antigua (usa el Chime incluido)"
+      ],
+      "analysis": "Al incluir el cable puente para el interior y su propio receptor enchufable, el Reolink D340W elimina las incompatibilidades clásicas de zumbido con campanillas antiguas y permite reutilizar el par de cobre existente en menos de una hora.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-transformador-y-cables",
+      "heading": "Primero comprueba la tensión: por qué el transformador viejo decide todo",
+      "paragraphs": [
+        "Un pulsador clásico de muelle no consume absolutamente nada en reposo; únicamente cierra el circuito durante un segundo para energizar una bobina o zumbador. Por el contrario, un videotimbre inteligente mantiene encendidos un procesador, una radio WiFi y LED infrarrojos las 24 horas del día.",
+        "Muchos pisos antiguos en España y Latinoamérica incorporan transformadores de 8V AC con apenas 5 a 8 VA ocultos en el cuadro o dentro de la propia caja del ding-dong. Aunque la tensión aparezca al medir en vacío, en cuanto el videotimbre intenta arrancar el WiFi el voltaje cae por debajo del umbral y el equipo entra en bucle de reinicio. Usa un multímetro en escala de corriente alterna (AC) antes de comprar:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según la instalación de timbre existente en la vivienda",
+        "headers": [
+          "Instalación encontrada",
+          "Tensión / potencia típica",
+          "¿Apta para videotimbre cableado?",
+          "Paso previo necesario"
+        ],
+        "rows": [
+          [
+            "Zumbador metálico clásico",
+            "8V AC · 5–8 VA (a veces 230V directo)",
+            "No si es 8V o 230V",
+            "Sustituir por DIN 12–24V AC/DC o confirmar que no haya 230V"
+          ],
+          [
+            "Ding-dong electromecánico europeo",
+            "12V AC · 10–15 VA",
+            "Solo modelos compatibles (Aqara G4, Reolink)",
+            "Validar caída de tensión bajo carga"
+          ],
+          [
+            "Transformador moderno / reforma",
+            "16–24V AC · 20–30 VA",
+            "Sí (Ring, Nest, Eufy, Reolink)",
+            "Añadir kit de potencia o puente si se indica"
+          ],
+          [
+            "Timbre de 230V / 120V directo (sin trafo)",
+            "Tensión de red mortal",
+            "Peligro total: incompatible",
+            "Retirar y alimentar a través de transformador SELV"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kit-de-potencia-o-puente-chime",
+      "heading": "El misterio de la campanilla interior: puente bypass frente a Power Kit",
+      "paragraphs": [
+        "Uno de los momentos más confusos al sustituir un timbre clásico es abrir la tapa del ding-dong interior. Según el fabricante que elijas, encontrarás dos estrategias distintas: los equipos que conservan tu campanilla mecánica (como Ring Wired o Nest Doorbell cableado) incluyen un pequeño módulo llamado Power Kit o Chime Connector que se conecta en paralelo sobre los bornes FRONT y TRANS para regular la corriente y evitar que la bobina zumbe o se caliente.",
+        "Otros modelos —como el Reolink D340W o el Eufy E340 en configuración directa con chime propio— piden puentear ambos bornes de la campanilla antigua mediante un jumper incluido, enviando toda la energía limpia hacia la puerta exterior y trasladando el sonido a un receptor electrónico enchufable mucho más versátil."
+      ],
+      "callout": {
+        "label": "Alerta de seguridad eléctrica",
+        "text": "Algunos zumbadores muy antiguos instalados en viviendas de los años 60–80 funcionan directamente a 230V (o 120V) sin transformador. Si no ves ningún transformador modular y el multímetro marca tensión de red en el pulsador, detén la instalación y llama a un electricista autorizado."
+      }
+    },
+    {
+      "id": "paso-a-paso-sustitucion-segura",
+      "heading": "Secuencia ordenada para retirar el pulsador viejo y montar el nuevo",
+      "paragraphs": [
+        "Primero baja el magnetotérmico correspondiente al timbre o a los alumbrados en el cuadro eléctrico y comprueba con el multímetro que la tensión en el pulsador exterior ha caído exactamente a 0V. Desatornilla la placa vieja y fotografía los dos cables antes de soltarlos; si las puntas de cobre se ven ennegrecidas, sulfatadas o con el aislamiento quebradizo, corta un par de centímetros hasta encontrar cobre brillante y pela unos 8 mm nuevos.",
+        "Sujeta los hilos con cinta o un pequeño clip mientras fijas la plantilla y el soporte del nuevo videotimbre (añadiendo la cuña angular de 15° si la puerta queda perpendicular al pasillo) para que no se cuelen hacia el interior del tubo corrugado. Como la corriente alterna (AC) no tiene polaridad fija, puedes colocar cada cable en cualquiera de los dos bornes traseros; si usas una fuente de corriente continua (DC), respeta estrictamente el positivo y negativo. Aprieta firmemente los tornillos, encaja la placa y vuelve a subir el automático."
+      ]
+    },
+    {
+      "id": "verificacion-y-fallos-frecuentes",
+      "heading": "Pruebas finales antes de sellar el perímetro contra la lluvia",
+      "paragraphs": [
+        "Antes de aplicar silicona neutra en el contorno superior o apretar el tornillo antirrobo inferior, completa la vinculación en la app móvil, enciende el modo de visión nocturna y realiza tres llamadas seguidas. Un transformador justo de potencia suele delatarse exactamente en ese momento: el equipo enciende sin problemas de día, pero se apaga al activar el audio bidireccional y los LED infrarrojos a la vez.",
+        "Si notas un zumbido constante procedente de la campanilla mecánica interior, revisa que hayas instalado correctamente el módulo bypass o comprueba en la app del timbre que la opción «Chime mecánico» está seleccionada según el tipo de unidad (mecánico frente a electrónico digital)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito saber qué cable es positivo y cuál negativo al sustituir un timbre AC?",
+      "answer": "No. Los transformadores de timbre en corriente alterna (AC) no tienen polaridad, así que los dos cables del pulsador antiguo pueden conectarse indistintamente a cualquiera de los dos tornillos del nuevo videotimbre. Solo hay polaridad si cambias a una fuente de corriente continua (DC)."
+    },
+    {
+      "question": "¿Puedo aprovechar los cables del antiguo pulsador si son muy finos?",
+      "answer": "Siempre que sean de cobre íntegro con sección aproximada de 0,5 a 0,8 mm² y no estén sulfatados, suelen valer para distancias menores de 10–15 metros a 16–24V AC. Si el cobre se parte al doblarlo o mide menos de 0,25 mm², conviene pasar un cable nuevo usando el antiguo como guía."
+    },
+    {
+      "question": "¿Qué hago si solo tengo una vivienda con dos pulsadores (calle y jardín) en la misma campanilla?",
+      "answer": "En la campanilla interior habrá dos bornes separados (FRONT y REAR) compartiendo el común (TRANS). Revisa el manual del fabricante antes de instalar el puente, ya que el Power Kit debe colocarse en el circuito del pulsador principal y podría requerir un segundo kit si sustituyes ambos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

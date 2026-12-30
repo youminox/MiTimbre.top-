@@ -1,0 +1,157 @@
+{
+  "id": 282,
+  "slug": "diferencia-vision-nocturna-infrarroja-vs-color-timbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Visión Nocturna Infrarroja vs Color en Timbres",
+  "metaDescription": "Guía práctica sobre vision nocturna infrarroja vs color timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "vision nocturna infrarroja vs color timbre",
+  "secondaryKeywords": [
+    "guia vision nocturna infrarroja vs color timbre",
+    "vision nocturna infrarroja vs color timbre paso a paso",
+    "solucion vision nocturna infrarroja vs color timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre vision nocturna infrarroja vs color timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "LED IR vs foco blanco (consumo)",
+    "connectivitySpec": "Sensor CMOS + filtro IR-cut",
+    "storageSpec": "No afecta capacidad microSD/nube",
+    "installSpec": "Rellanos oscuros y porches exteriores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 944,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La visión nocturna infrarroja (IR) ilumina en blanco y negro de forma discreta sin molestar a vecinos y ofrece excelente contraste en oscuridad total, mientras que la visión nocturna en color usa focos LED blancos (o sensores Starlight muy luminosos) para distinguir colores de ropa, vehículos y etiquetas de paquetes, a cambio de mayor consumo de batería y menor discreción en rellanos compartidos.",
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Doble Foco Color + Modo IR",
+      "bestFor": "Quienes desean probar color nocturno real y conservar la opción de pasar a infrarrojo discreto",
+      "powerSpec": "Batería extraíble USB-C o 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380 opcional",
+      "storageSpec": "8 GB eMMC integrada (sin cuota)",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble foco LED frontal regulable con alcance de ~5 m",
+        "Modo infrarrojo en blanco y negro conmutable en la app",
+        "Doble lente 2K frontal + 1080p inferior"
+      ],
+      "pros": [
+        "Distingue claramente colores de paquetes y abrigos de noche",
+        "Permite desactivar los focos blancos si molestan en un portal cerrado"
+      ],
+      "cons": [
+        "El uso frecuente del foco LED acorta la autonomía en modo batería"
+      ],
+      "analysis": "Pocos timbres permiten elegir sobre la marcha entre ambos sistemas con tanta claridad. Su doble foco LED entrega color limpio en porches sin farola, y si en el futuro necesitas máxima discreción en un edificio bastan dos toques en la app para trabajar en infrarrojo puro.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-trabaja-el-infrarrojo-850-vs-940",
+      "heading": "Infrarrojo 850 nm frente a 940 nm: discreción y el clic del filtro IR-cut",
+      "paragraphs": [
+        "Los timbres con visión infrarroja retiran mecánicamente un pequeño cristal llamado filtro IR-cut cuando cae la luz —de ahí el leve «clic» que se escucha al anochecer— para dejar pasar luz invisible al ojo humano emitida por unos diodos alrededor de la lente. El resultado siempre es monocromo, con un contraste muy nítido incluso a cero lux.",
+        "No todos los infrarrojos son iguales: los emisores de 850 nm ofrecen mayor alcance y nitidez, pero delatan la cámara con un punto rojo tenue al mirarla de frente. Los de 940 nm (como los que montan algunos modelos orientados a privacidad y edificios) resultan totalmente invisibles, aunque pierden entre un 20 % y un 30 % de distancia efectiva."
+      ]
+    },
+    {
+      "id": "comparativa-cuatro-tecnologias-nocturnas",
+      "heading": "Comparativa real: infrarrojo clásico, color por foco LED y color Starlight",
+      "paragraphs": [
+        "Antes de comprar guiándote solo por la etiqueta «Color Night Vision» del anuncio en Amazon, distingue si ese color depende de encender una linterna LED sobre el visitante o de un sensor óptico grande capaz de aprovechar la farola de la calle:"
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre los modos de visión nocturna en videotimbres",
+        "headers": [
+          "Tecnología",
+          "Necesita luz ambiente",
+          "Discreción / molestias",
+          "Consumo en batería",
+          "Mejor escenario"
+        ],
+        "rows": [
+          [
+            "IR 850 nm (B/N)",
+            "No (0 lux)",
+            "Alta (solo leve punto rojo)",
+            "Bajo–medio",
+            "Chalets oscuros y jardines sin farola"
+          ],
+          [
+            "IR 940 nm (B/N invisible)",
+            "No (0 lux)",
+            "Total (sin brillo visible)",
+            "Medio",
+            "Rellanos de piso y vigilancia discreta"
+          ],
+          [
+            "Color con foco LED blanco",
+            "No (ilumina ~3–5 m)",
+            "Baja (enciende luz al pasar)",
+            "Alto si hay mucho tráfico",
+            "Entradas privadas y disuasión nocturna"
+          ],
+          [
+            "Color Starlight pasivo (f/1.0–f/1.4)",
+            "Sí (luz de farola o porche)",
+            "Total (sin focos)",
+            "Bajo",
+            "Calles urbanas bien iluminadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deslumbramiento-y-problemas-reales",
+      "heading": "Reflejos en paredes blancas, gafas y lluvia: dónde tropieza cada sistema",
+      "paragraphs": [
+        "En pasillos estrechos o porches pintados de blanco junto al marco, un timbre infrarrojo instalado muy pegado a la pared perpendicular sufre el efecto «halo» (backscatter): la luz IR rebota en el muro cercano, cierra la exposición automática del sensor y deja el rostro del visitante completamente oscuro. La solución pasa por montar una cuña angular de 15° a 30° que aleje el haz del tabique.",
+        "La visión en color por LED soluciona ese problema al identificar con precisión una chaqueta azul, una furgoneta blanca o el color de la caja dejada en el felpudo, pero introduce sus propios compromisos: atrae insectos hacia la lente en noches de verano, puede deslumbrar a un vecino que camina frente a tu puerta y genera sombreados fuertes si el foco es demasiado pequeño y frontal."
+      ],
+      "callout": {
+        "label": "Truco contra el «blanqueado» de caras",
+        "text": "Si por la noche las caras de las personas que se acercan a menos de medio metro salen quemadas y blancas en modo IR, reduce el brillo o desactiva el modo infrarrojo para aprovechar la bombilla del porche en modo día/Starlight."
+      }
+    },
+    {
+      "id": "cual-conviene-segun-tu-entrada",
+      "heading": "Qué elegir según iluminación de tu calle, privacidad y batería",
+      "paragraphs": [
+        "Para un piso cuyo rellano dispone de sensor de luz automática en el techo, la visión infrarroja de 850/940 nm o un modo color pasivo resultan preferibles: no disparan focos extraños cada vez que sube un vecino y mantienen el consumo bajo control. Si además tu puerta carece de farola y buscas un elemento disuasorio ante desconocidos que merodeen el jardín de un chalet, la visión en color con foco LED aporta un valor extra claro.",
+        "En equipos cableados (16–24V AC o PoE), el gasto energético del LED deja de ser un problema, por lo que conviene elegir modelos híbridos que permitan conmutar entre infrarrojo discreto, color con foco por detección de personas y luz continua suave."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los vídeos en color nocturnos a veces salen borrosos cuando alguien camina rápido?",
+      "answer": "Cuando un timbre con sensor Starlight carece de foco LED y hay poca luz real, alarga el tiempo de obturación para captar color. Ese tiempo más largo provoca estela de movimiento en personas que caminan deprisa, mientras el infrarrojo suele congelar mejor el contorno facial."
+    },
+    {
+      "question": "¿Es normal que se oiga un pequeño chasquido en el timbre al atardecer?",
+      "answer": "Sí. Ese sonido procede del solenoide electromagnético del filtro IR-cut al desplazarse frente al sensor para pasar de luz diurna a infrarroja o viceversa."
+    },
+    {
+      "question": "¿La visión en color nocturna ocupa más espacio en la tarjeta microSD?",
+      "answer": "Depende del ruido digital de la imagen. En escenas muy oscuras con grano, el compresor H.264/H.265 necesita ligeramente más bitrate que en un plano blanco y negro limpio iluminado por IR, pero la diferencia suele ser moderada frente al impacto real del número de eventos detectados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": 176,
+  "slug": "cuanta-electricidad-consume-un-timbre-cableado-24-7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Cuánto Consume de Luz un Timbre Inteligente 24/7",
+  "metaDescription": "Guía práctica sobre consumo electrico timbre cableado: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "consumo electrico timbre cableado",
+  "secondaryKeywords": [
+    "guia consumo electrico timbre cableado",
+    "consumo electrico timbre cableado paso a paso",
+    "solucion consumo electrico timbre cableado"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre consumo electrico timbre cableado, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "2–6 W continuos (PoE o 12–24V AC)",
+    "connectivitySpec": "WiFi / Ethernet RJ45",
+    "storageSpec": "18 a 53 kWh al año aprox.",
+    "installSpec": "Coste típico: 3–11 € / $ al año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1002,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un timbre inteligente cableado encendido las 24 horas consume de media entre 2,5 y 5 vatios reales (incluyendo las pérdidas del transformador), lo que equivale a unos 22 a 44 kWh al año. Con un precio eléctrico típico de 0,15 a 0,22 €/$ por kWh, el gasto anual en la factura ronda entre 3,50 y 10 €/$ —es decir, menos de un euro al mes, incluso grabando vídeo continuamente en microSD o por PoE.",
+  "products": [
+    {
+      "name": "Enchufe Medidor de Consumo Eléctrico (Vatímetro Digital)",
+      "badge": "Para Medir tu Instalación",
+      "bestFor": "Comprobar los vatios reales de un adaptador 24V DC, inyector PoE o monitor de videoportero",
+      "powerSpec": "AC 230V (EU) / 120V (US) según variante",
+      "connectivitySpec": "Pantalla LCD local",
+      "storageSpec": "Acumulador kWh en memoria interna",
+      "priceRange": "12–19 € / 14–22 $",
+      "keySpecs": [
+        "Mide vatios (W), amperios (A), voltaje (V) y kWh",
+        "Permite introducir la tarifa para estimar coste anual",
+        "Precisión suficiente para cargas pequeñas de 1–10 W"
+      ],
+      "pros": [
+        "Detecta transformadores antiguos ineficientes que gastan más en vacío que el propio timbre",
+        "Sirve también para auditar routers, switches PoE y electrodomésticos"
+      ],
+      "cons": [
+        "No sirve para medir transformadores cableados fijos dentro del cuadro eléctrico (requiere pinza o medidor DIN)"
+      ],
+      "analysis": "Un vatímetro de enchufe revela en segundos si tu fuente de 24V o inyector PoE realmente consume 4 W o está desperdiciando energía en calor continuo; un accesorio barato que se amortiza detectando consumos fantasma.",
+      "queryES": "medidor consumo electrico enchufe vatimetro",
+      "queryUS": "kill a watt power meter plug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-consumo-real-24-7",
+      "heading": "Consumo en vatios, kWh anuales y coste en factura por tipo de equipo",
+      "paragraphs": [
+        "La confusión más habitual surge al leer en la caja del transformador «24V 30 VA» o «PoE 15,4 W» y creer que el timbre consume 30 vatios todo el día. Esas cifras indican la potencia máxima que la fuente es capaz de entregar en un pico (por ejemplo, al activar una campanilla mecánica o los infrarrojos junto a una retransmisión en directo), no el gasto estacionario real.",
+        "La electrónica interna de un videotimbre cableado moderno opera con procesadores ARM de muy bajo consumo. En reposo conectada al WiFi o Ethernet ronda los 2 a 3,5 W; al encender los LED infrarrojos nocturnos y codificar vídeo 2K sube puntualmente a 4–6 W. A continuación tienes la proyección anual realista incluyendo una eficiencia típica del transformador del 75 % al 85 %:"
+      ],
+      "table": {
+        "caption": "Gasto energético estimado en funcionamiento continuo (tarifa ejemplo: 0,18 €/kWh o $/kWh)",
+        "headers": [
+          "Tipo de sistema",
+          "Potencia media real",
+          "Consumo anual (kWh)",
+          "Coste anual aprox.",
+          "Coste mensual aprox."
+        ],
+        "rows": [
+          [
+            "Timbre clásico antiguo (transformador DIN en vacío)",
+            "1,0–2,0 W",
+            "8,8–17,5 kWh",
+            "1,60–3,15 €/$",
+            "0,13–0,26 €/$"
+          ],
+          [
+            "Timbre inteligente WiFi cableado (Ring / Reolink / Tapo)",
+            "3,0–4,5 W",
+            "26,3–39,4 kWh",
+            "4,70–7,10 €/$",
+            "0,39–0,59 €/$"
+          ],
+          [
+            "Timbre PoE + inyector (Reolink D340P)",
+            "4,0–5,5 W",
+            "35,0–48,2 kWh",
+            "6,30–8,65 €/$",
+            "0,52–0,72 €/$"
+          ],
+          [
+            "Videoportero 2 hilos con monitor táctil 7\" (Ezviz HP7)",
+            "5,0–8,0 W",
+            "43,8–70,0 kWh",
+            "7,90–12,60 €/$",
+            "0,66–1,05 €/$"
+          ],
+          [
+            "Switch PoE 4 puertos + timbre + cámara extra",
+            "10,0–14,0 W",
+            "87,6–122,6 kWh",
+            "15,75–22,05 €/$",
+            "1,31–1,84 €/$"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factor-transformador-y-temperatura",
+      "heading": "El coste oculto de un transformador de hierro viejo frente a fuentes conmutadas",
+      "paragraphs": [
+        "Si un timbre inteligente consume poco, ¿de dónde sale el calor que a veces se nota en el cuadro eléctrico? De los transformadores lineales de núcleo de hierro instalados hace veinte o treinta años. Muchos modelos antiguos mantienen pérdidas constantes en vacío de 2 a 4 vatios incluso cuando no hay nada conectado, trabajando con rendimientos pobres frente a una fuente moderna conmutada.",
+        "Al instalar un videotimbre nuevo, cambiar el viejo transformador por una fuente DIN moderna certificada (de baja pérdida en espera) no solo garantiza un voltaje limpio sin zumbidos, sino que además puede rebajar un 20–30 % el desperdicio térmico continuo dentro del cuadro."
+      ],
+      "callout": {
+        "label": "Comparativa cotidiana para ponerlo en perspectiva",
+        "text": "Un timbre PoE encendido sin descanso todo el año gasta aproximadamente la misma electricidad que dos bombillas LED de salón encendidas unas cuatro horas diarias, o mucho menos que mantener un segundo router antiguo enchufado."
+      }
+    },
+    {
+      "id": "que-eleva-el-consumo-puntual",
+      "heading": "Cuándo sube ligeramente la potencia demandada (IR, calefacción y cerraderos)",
+      "paragraphs": [
+        "Los picos de consumo dentro de un sistema de videoportero se producen durante periodos muy cortos. El encendido de los LED infrarrojos o de un foco blanco nocturno suma entre 1 y 2 W mientras dura la noche o el evento; la emisión de audio por el altavoz añade menos de 1 W; y el accionamiento de un cerradero eléctrico de 12V (280–600 mA) equivale a unos 3–7 W durante apenas 1 o 2 segundos.",
+        "El único caso donde el gasto anual realmente sube respecto a la tabla es si añades un grabador NVR con disco duro mecánico de 3,5 pulgadas (15–25 W continuos) o un monitor de videoportero antiguo que deja la retroiluminación LCD encendida permanentemente en lugar de entrar en reposo."
+      ]
+    },
+    {
+      "id": "bateria-vs-cableado-impacto-ecologico",
+      "heading": "¿Gasta menos dinero o es más ecológico un timbre a batería?",
+      "paragraphs": [
+        "En pura factura eléctrica doméstica, recargar una batería de 10.000 mAh a 3,7V (37 Wh) cuatro veces al año supone apenas 0,15 kWh anuales —unos céntimos de euro. Sin embargo, si usas pilas alcalinas AA desechables (como 6 pilas cada 3 meses en equipos tipo Aqara G4), gastas entre 12 y 24 € al año en pilas y generas residuos químicos innecesarios.",
+        "Por coste total a cinco años e impacto ambiental, un timbre cableado alimentado con fuente eficiente suele salir igual o más barato que sustituir pilas desechables y reemplaza además el desgaste prematuro de las baterías de litio selladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un timbre inteligente PoE consume más electricidad que uno WiFi cableado?",
+      "answer": "Apenas un vatio más en la mayoría de casos (alrededor de 4–5,5 W frente a 3–4,5 W contando la eficiencia del inyector o puerto del switch PoE), lo que representa solo uno o dos euros adicionales al año en la factura de luz."
+    },
+    {
+      "question": "¿Grabar 24/7 en una microSD dispara el consumo eléctrico del timbre?",
+      "answer": "No de forma significativa. La escritura en memoria flash consume una fracción de vatio; lo que más influye es que el procesador permanezca activo codificando vídeo, algo que apenas añade 0,5 a 1,2 W frente al modo en espera."
+    },
+    {
+      "question": "¿Es normal que el transformador de carril DIN del timbre esté ligeramente tibio?",
+      "answer": "Sí, es habitual notar un calor suave (30–40 °C) debido a las pérdidas normales de transformación en servicio continuo. Si quema al tacto, emite un zumbido fuerte o huele a plástico caliente, debe desconectarse y revisarse por sobrecarga o fallo interno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

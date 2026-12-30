@@ -1,0 +1,153 @@
+{
+  "id": 130,
+  "slug": "como-eliminar-pitido-o-acople-en-un-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Quitar el Pitido o Eco en un Videoportero",
+  "metaDescription": "Guía práctica sobre eliminar pitido acople videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "eliminar pitido acople videoportero",
+  "secondaryKeywords": [
+    "guia eliminar pitido acople videoportero",
+    "eliminar pitido acople videoportero paso a paso",
+    "solucion eliminar pitido acople videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre eliminar pitido acople videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos / 4+N / IP PoE",
+    "connectivitySpec": "Audio full-duplex y DSP AEC",
+    "storageSpec": "No afecta grabación",
+    "installSpec": "Ajuste en placa y monitor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pitido agudo en un videoportero es el efecto Larsen (realimentación acústica): el micrófono capta su propio altavoz, devuelve la señal amplificada y crea un bucle resonante. Se elimina bajando ligeramente los potenciómetros de ganancia del micrófono y altavoz en la placa exterior, sellando holguras entre el chasis y la pared, separando físicamente el monitor si está al otro lado del mismo tabique y activando la cancelación de eco (AEC) en equipos IP o WiFi.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Audio limpio sin acoples",
+      "bestFor": "Sustituir sistemas analógicos ruidosos con eco o interferencias de 50 Hz en chalets de 2 hilos",
+      "powerSpec": "2 hilos (fuente 24V DC incluida)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz + bus digital",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "229–279 € / 249–299 $",
+      "keySpecs": [
+        "Transmisión digital inmune a zumbidos 4+N",
+        "Procesado digital con cancelación de eco",
+        "Monitor táctil de 7 pulgadas"
+      ],
+      "pros": [
+        "Elimina diafonías y acoplamientos típicos de cableados analógicos antiguos",
+        "Ajuste fino de volumen independiente en calle, monitor y app móvil"
+      ],
+      "cons": [
+        "No es compatible con comunidades de vecinos multipulsador"
+      ],
+      "analysis": "Cuando un portero 4+N veterano acumula pitidos y zumbidos imposibles de estabilizar con los potenciómetros, migrar a un bus digital de 2 hilos con procesado DSP de cancelación de eco como el Ezviz HP7 resuelve el problema de raíz mientras añade vídeo 2K y desvío al móvil.",
+      "queryES": "Ezviz HP7 videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-acustico-y-electrico",
+      "heading": "Acústico frente a eléctrico: identifica qué tipo de pitido sufres",
+      "paragraphs": [
+        "No todos los ruidos agudos responden a la misma causa. Cuando el chillido aparece de golpe al abrir canal de audio —y cambia de tono si acercas la mano a la rejilla de la placa— estás ante un acople acústico clásico (efecto Larsen). Ocurre cuando la ganancia total del lazo micrófono-altavoz iguala o supera la unidad (≥ 1) y alguna frecuencia de 1 a 4 kHz se retroalimenta sin freno.",
+        "En cambio, si el sonido es un zumbido grave y constante de 50/60 Hz o un silbido metálico incluso con el altavoz tapado con la palma, el origen es eléctrico: masa mal referenciada, diafonía capacitiva entre los hilos de audio y los de alimentación alterna del abrepuertas, o un fallo en el condensador de filtrado de la fuente."
+      ],
+      "table": {
+        "caption": "Mapa de diagnóstico y solución según el origen del pitido en el videoportero",
+        "headers": [
+          "Comportamiento observado",
+          "Origen técnico",
+          "Acción inmediata",
+          "Corrección definitiva"
+        ],
+        "rows": [
+          [
+            "Pitido agudo que cesa al tapar el micrófono exterior",
+            "Ganancia excesiva o rebote sonoro interno en placa",
+            "Girar potenciómetro MIC/SPK un cuarto de vuelta en sentido antihorario",
+            "Sellar juntas de goma y ajustar balance de audio"
+          ],
+          [
+            "Solo pita cuando la puerta interior y exterior están juntas",
+            "Acople entre monitor interior y placa separados por una pared fina",
+            "Bajar volumen del monitor manos libres",
+            "Desplazar monitor o instalar espuma acústica trasera"
+          ],
+          [
+            "Silbido fuerte al descolgar un segundo teléfono",
+            "Impedancia desadaptada o bus sin terminador",
+            "Probar desconectando el último monitor en cascada",
+            "Colocar terminador de fin de línea (p. ej. 75–120 Ω)"
+          ],
+          [
+            "Acople solo desde la app móvil",
+            "Doble audio: teléfono cerca del monitor interior sonando",
+            "Alejar el móvil o activar modo push-to-talk",
+            "Actualizar firmware DSP AEC del equipo IP/WiFi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-potenciometros-placa-calle",
+      "heading": "Cómo calibrar los potenciómetros MIC, SPK y balance en la placa",
+      "paragraphs": [
+        "En marcas habituales de España y Latinoamérica —Fermax, Tegui, Golmar, Comelit o Urmet— la cara posterior de la placa de calle o del grupo fónico incluye dos o tres pequeños tornillos tipo trimmer (normalmente marcados como MIC/subida, SPK/bajada y BAL/balance). Para calibrarlos sin volverte loco hacen falta dos personas: una en el monitor interior y otra junto a la placa exterior con un destornillador plano aislado.",
+        "Empieza situando ambos ajustes al 40–50 % de su recorrido. Establece comunicación en voz normal y pide a tu ayudante que suba el altavoz exterior únicamente hasta el nivel mínimo inteligible frente al ruido de la calle. Si persiste un amago de pitido al cerrar la conversación, gira ligeramente el tornillo de balance (presente en placas Comelit y sistemas 2 hilos) para compensar la impedancia real de la línea."
+      ],
+      "callout": {
+        "label": "Truco acústico para placas empotradas huecas",
+        "text": "Si montas una placa de calle sobre una puerta de chapa hueca, una columna de hierro o un buzón metálico, las vibraciones del altavoz viajan por el metal directo al micrófono. Intercalar una junta perimetral de neopreno o silicona neutra de 2–3 mm suele bajar el acople entre 6 y 10 dB sin tocar la electrónica."
+      }
+    },
+    {
+      "id": "humedad-cableado-y-condensacion",
+      "heading": "Humedad en la cápsula, terminadores y par trenzado",
+      "paragraphs": [
+        "Una placa que funcionó impecable durante años y empieza a pitar justo después de una semana de lluvias suele esconder filtración de agua tras la rejilla frontal. La humedad altera la capacitancia de la cápsula electret del micrófono y crea un puente resistivo en la placa PCB. Desmonta el módulo, seca cuidadosamente con aire templado (nunca aire muy caliente) y renueva la junta superior evitando sellar el orificio inferior de drenaje.",
+        "En instalaciones largas de 4+N o 2 hilos superiores a 30 metros, comprueba también que los cables de audio no discurran pegados en el mismo tubo corrugado que líneas de 230 V AC. Si utilizas un bus digital moderno, revisa el jumper o resistencia de fin de línea en el último monitor: una reflexión de señal sin terminar puede manifestarse como eco metálico o distorsión."
+      ]
+    },
+    {
+      "id": "diferencia-en-videoporteros-wifi-y-sip",
+      "heading": "Por qué también acoplan los videoporteros WiFi e IP nuevos",
+      "paragraphs": [
+        "En los equipos manos libres WiFi y SIP modernos, un chip DSP ejecuta cancelación de eco acústico (AEC) en tiempo real. Cuando respondes desde el móvil estando en el mismo recibidor donde suena el monitor interior —o con la puerta abierta a medio metro de la placa—, el retardo de red de 150 a 300 ms desborda la ventana del filtro AEC y desata un pitido ensordecedor.",
+        "Bajar el volumen de llamada al 60–70 %, mantener el móvil alejado del monitor interior y evitar superficies de cristal o mármol a menos de 20 cm del frontal de la placa exterior reduce drásticamente la reverberación que confunde al algoritmo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi videoportero solo pita cuando llueve o hace mucho frío?",
+      "answer": "La condensación o filtración de agua en la cápsula electret del micrófono y la membrana del altavoz modifica su impedancia acústica y genera fugas eléctricas parciales en los potenciómetros. Secar el grupo fónico y revisar la estanqueidad de la junta superior suele solucionarlo."
+    },
+    {
+      "question": "¿Puedo poner cinta adhesiva sobre el micrófono de la placa para quitar el pitido?",
+      "answer": "Solo como prueba rápida de diagnóstico para confirmar que se trata de efecto Larsen. No lo dejes como arreglo definitivo porque perderás inteligibilidad de voz y la cinta retiene humedad; es preferible bajar el trimmer de ganancia o sellar la junta trasera."
+    },
+    {
+      "question": "¿El eco en un telefonillo antiguo indica que debo cambiar todo el edificio?",
+      "answer": "No necesariamente. Si solo ocurre en tu vivienda y no en la de los vecinos, el fallo suele estar en tu propio telefonillo (cápsula degradada, cable suelto o volumen demasiado alto) y no en la placa comunitaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

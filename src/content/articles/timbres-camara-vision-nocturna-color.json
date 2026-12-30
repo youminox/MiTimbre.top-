@@ -1,0 +1,259 @@
+{
+  "id": 222,
+  "slug": "timbres-camara-vision-nocturna-color",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Mejores Timbres con Visión Nocturna en Color Real",
+  "metaDescription": "Comparativa de timbres vision nocturna en color en Amazon: analizamos Eufy E340 y TP-Link Tapo D230S1 con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbres vision nocturna en color",
+  "secondaryKeywords": [
+    "timbres vision nocturna en color amazon",
+    "mejores opciones eufy e340"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Eufy E340",
+    "TP-Link Tapo D230S1",
+    "Ring Wired Pro",
+    "Ezviz EP3x Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / Solar / 8–24V AC",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz según modelo",
+    "storageSpec": "Local (eMMC/microSD) o nube",
+    "installSpec": "Porches oscuros y accesos exteriores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para obtener visión nocturna en color real sin cuotas mensuales, el Eufy Video Doorbell E340 ofrece el mejor resultado gracias a su doble foco LED frontal y doble cámara (2K + 1080p inferior). El TP-Link Tapo D230S1 destaca por relación calidad-precio al combinar sensor Starlight f/2.1, foco integrado y microSD en el hub H200. Si prefieres color sin focos llamativos y tienes cableado de 16–24V AC con algo de luz de calle, el Ring Wired Pro es la alternativa más discreta.",
+  "comparisonTable": {
+    "caption": "Comparativa de los cuatro mejores timbres con visión nocturna en color",
+    "headers": [
+      "Modelo",
+      "Técnica de color nocturno",
+      "Resolución y ángulo",
+      "Alimentación",
+      "Almacenamiento",
+      "Cuota mensual"
+    ],
+    "rows": [
+      [
+        "Eufy E340 Dual",
+        "Doble foco LED blanco (≈ 5 m)",
+        "2K frontal + 1080p suelo",
+        "Batería extraíble / 16–24V",
+        "8 GB eMMC + HomeBase",
+        "No (0 €/mes)"
+      ],
+      [
+        "TP-Link Tapo D230S1",
+        "Sensor Starlight f/2.1 + foco",
+        "2K 5MP · 160° diag.",
+        "Batería 6.700 mAh extraíble",
+        "microSD 512 GB (en H200)",
+        "No (0 €/mes)"
+      ],
+      [
+        "Ring Wired Pro",
+        "Color con luz ambiente (sin foco)",
+        "1536p HD+ · 150°×150°",
+        "Cableado 16–24V AC",
+        "Solo nube (Ring Home)",
+        "Sí (3,99–9,99 €/mes)"
+      ],
+      [
+        "Ezviz EP3x Pro",
+        "Luz LED cálida corta (≈ 1 m) + IR",
+        "2K + 1080p · 162°",
+        "Batería 5.200 mAh + solar",
+        "32 GB eMMC integrados",
+        "No (0 €/mes)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Mejor color en oscuridad total",
+      "bestFor": "Chalets y portales sin farola donde necesitas identificar colores de ropa, piel y paquetes de noche",
+      "powerSpec": "Batería extraíble / 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "8 GB eMMC internos + HomeBase S380 opcional",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble lente independiente: 2K frontal y 1080p dirigida al suelo",
+        "Doble foco LED activable por movimiento para color real hasta 5 m",
+        "Batería extraíble de liberación rápida",
+        "0 €/mes con memoria interna cifrada"
+      ],
+      "pros": [
+        "Entrega color natural incluso en porches completamente a oscuras",
+        "Los dos focos actúan a la vez como luz de cortesía disuasoria",
+        "El encuadre inferior muestra si dejaron un paquete bajo la lluvia",
+        "No impone pagos mensuales para revisar clips guardados"
+      ],
+      "cons": [
+        "Solo funciona en banda WiFi de 2,4 GHz",
+        "El encendido frecuente de los focos LED consume más batería en zonas de paso"
+      ],
+      "analysis": "En oscuridad absoluta ninguna cámara puede inventar color de la nada; el Eufy E340 lo resuelve con dos pequeños focos LED frontales integrados arriba y abajo que bañan al visitante con luz blanca equilibrada justo al acercarse. Al combinar iluminación directa con un sensor 2K bien calibrado, permite distinguir el color exacto de una chaqueta, el logotipo de una empresa de mensajería o una matrícula aparcada en la entrada. Quien prefiere no deslumbrar a los vecinos puede alternar al modo infrarrojo clásico desde la app o reducir el brillo de los LED por la noche.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D230S1 (con Hub H200)",
+      "badge": "Mejor calidad-precio Starlight",
+      "bestFor": "Usuarios que buscan buena sensibilidad en penumbra, foco opcional y gran capacidad microSD en el interior",
+      "powerSpec": "Batería extraíble 6.700 mAh",
+      "connectivitySpec": "Sub-GHz hacia Hub H200 + Ethernet",
+      "storageSpec": "microSD hasta 512 GB dentro del hub",
+      "priceRange": "89–119 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 1/2,7\" 2K 5MP (2560×1920) con apertura f/2.1",
+        "Foco LED integrado para visión nocturna en color hasta 8 m*",
+        "Hub interior Tapo H200 incluido con sirena y ranura microSD",
+        "Certificación IP64 con ángulo diagonal de 160°"
+      ],
+      "pros": [
+        "El sensor Starlight captura muy buen detalle antes incluso de disparar el foco",
+        "Las grabaciones se alojan en el hub interior H200, protegidas contra robo del timbre",
+        "Batería desmontable fácil de recargar mediante USB",
+        "Excelente precio de entrada frente a kits rivales"
+      ],
+      "cons": [
+        "El hub H200 exige cable Ethernet junto al router",
+        "Protección IP64 más básica que equipos IP65/IP66 en lluvia lateral intensa"
+      ],
+      "analysis": "El TP-Link Tapo D230S1 es uno de los kits más inteligentes para entradas con iluminación de calle débil. Su sensor Starlight de 1/2,7 pulgadas y lente f/2.1 aprovechan los lúmenes residuales de una farola cercana para conservar nitidez sin depender siempre del foco LED. Cuando falta luz por completo, activa su foco frontal integrado produciendo color legible sobre personas y entregas. Al usar comunicación Sub-GHz de bajo consumo con el hub H200 incluido, alarga la batería de 6.700 mAh y guarda todos los vídeos a salvo en una microSD de hasta 512 GB dentro de tu salón.",
+      "queryES": "TP-Link Tapo D230S1",
+      "queryUS": "TP-Link Tapo D230S1"
+    },
+    {
+      "name": "Ring Wired Video Doorbell Pro",
+      "badge": "Más discreto con luz ambiente",
+      "bestFor": "Viviendas con farola o porche iluminado, ecosistema Alexa y cableado 16–24V AC existente",
+      "powerSpec": "Cableado fijo 16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "Nube (requiere Ring Home)",
+      "priceRange": "199–249 € / 229–249 $",
+      "keySpecs": [
+        "Resolución cuadrada 1536p HD+ de cuerpo entero",
+        "Color Night Vision basado en sensibilidad ambiental (sin flash LED)",
+        "Radar 3D con vista aérea Bird's Eye",
+        "Pre-roll en color de los segundos previos al aviso"
+      ],
+      "pros": [
+        "No enciende focos blancos que molesten a vecinos o delaten la cámara",
+        "Detección por radar 3D precisa y respuesta instantánea en Echo Show",
+        "Grabación continua sin recargas de batería"
+      ],
+      "cons": [
+        "En oscuridad absoluta (0 lux) cae a imagen gris o en blanco y negro",
+        "Cuesta bastante más y obliga a pagar suscripción mensual para ver historial"
+      ],
+      "analysis": "El Ring Wired Video Doorbell Pro (antes Pro 2) sigue una filosofía distinta: en lugar de colocar un foco visible, exprime la luz existente de tu farola, rellano o alumbrado público para mantener el color nocturno de manera discreta. En calles urbanas iluminadas entrega tonos muy equilibrados y añade pre-roll para saber qué ocurrió segundos antes de la pulsación. Si tu porche está completamente a oscuras sin ninguna bombilla exterior, perderá ventaja cromática frente al Eufy E340 o el Tapo D230S1.",
+      "queryES": "Ring Wired Video Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    },
+    {
+      "name": "Ezviz EP3x Pro (con panel solar)",
+      "badge": "Mejor con carga solar y 32 GB gratis",
+      "bestFor": "Accesos soleados sin cables que valoran doble cámara y memoria amplia integrada",
+      "powerSpec": "Batería 5.200 mAh + panel solar / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "32 GB eMMC integrados (0 €/mes)",
+      "priceRange": "129–159 € / 129–169 $",
+      "keySpecs": [
+        "Doble cámara frontal 2K + inferior 1080p",
+        "32 GB de almacenamiento eMMC gratuito sin cuotas",
+        "Panel solar incluido en el kit habitual",
+        "Color nocturno efectivo a corta distancia (~1 m) e IR hasta 6 m"
+      ],
+      "pros": [
+        "32 GB internos cuadruplican la memoria base de Eufy E340",
+        "El panel solar elimina prácticamente las recargas manuales",
+        "Detección de paquetes y silueta humana sin pagar nube"
+      ],
+      "cons": [
+        "El alcance real del color nocturno resulta muy corto (alrededor de 1 metro)",
+        "Los 32 GB viven dentro de la unidad exterior (expuesta a vandalismo si no usas nube)"
+      ],
+      "analysis": "El Ezviz EP3x Pro incluye doble lente y 32 GB eMMC sin cuotas, además de opción solar. Eso sí, su pequeña luz cálida solo mantiene color real alrededor de un metro antes de pasar a infrarrojos (6 m).",
+      "queryES": "Ezviz EP3x Pro",
+      "queryUS": "Ezviz EP3x Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "starlight-vs-foco-led",
+      "heading": "Sensor Starlight frente a foco LED: cómo funciona el color nocturno",
+      "paragraphs": [
+        "Bajo la etiqueta \"visión nocturna en color\" conviven dos tecnologías reales. La primera une un sensor grande y apertura luminosa (f/1.6 a f/2.1) para exprimir farolas cercanas sin encender flash, como en Ring Wired Pro.",
+        "La segunda integra focos LED blancos frontales (Eufy E340 o Tapo D230S1): garantiza color en oscuridad total, pero aumenta el gasto de batería, revela la cámara y puede reflejar en gafas."
+      ],
+      "callout": {
+        "label": "Evita el color corto",
+        "text": "Comprueba la distancia útil real: varios equipos económicos solo mantienen el color hasta 1 metro (Ezviz EP3x Pro) o exigen un aplique encendido."
+      }
+    },
+    {
+      "id": "importancia-hdr-y-reflejos",
+      "heading": "HDR, luz de porche y reflejos laterales",
+      "paragraphs": [
+        "Una farola detrás del visitante oscurece la cara si falta HDR. Y en porches estrechos pintados de blanco, el foco LED rebota contra la pared creando neblina grisácea.",
+        "Montar la cuña de 15° incluida separa el haz del tabique cercano y devuelve nitidez y contraste."
+      ]
+    },
+    {
+      "id": "impacto-bateria-y-solar",
+      "heading": "Impacto sobre la batería y opciones cableadas",
+      "paragraphs": [
+        "Encender un foco de 0,5–1 W en cada evento reduce sensiblemente la autonomía. En accesos con mucho tránsito nocturno conviene cableado de 16–24 V AC o panel solar.",
+        "Si vas sin cables, prioriza celdas extraíbles (Eufy E340 o Tapo D230S1) para no dejar la puerta sin protección durante la carga."
+      ]
+    },
+    {
+      "id": "contaminacion-luminica-rellanos",
+      "heading": "Privacidad y luz molesta en comunidades y calles estrechas",
+      "paragraphs": [
+        "En rellanos de edificios compartidos, un foco LED disparándose a cada paso puede incomodar a los vecinos de enfrente. Configurar horarios nocturnos en modo infrarrojo o ajustar la zona de detección al felpudo propio resuelve ese roce sin renunciar a vigilancia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu timbre con visión nocturna en color",
+    "paragraphs": [
+      "Revisa tu portal a medianoche: sin farola cercana necesitarás foco LED (Eufy E340 o Tapo D230S1); con buena luz ambiental, un equipo discreto sin flash (Ring Wired Pro) encaja mejor.",
+      "Elige también si aceptas cuota mensual (Ring) o prefieres pago único con memoria local."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El foco LED de la visión nocturna en color molesta a los vecinos de enfrente?",
+      "answer": "La potencia de los LED integrados en timbres como Eufy E340 o Tapo D230S1 es moderada (similar a una pequeña linterna de lectura) y apunta solo a 2–5 metros del umbral, aunque en rellanos interiores compartidos puede resultar llamativa si no se conmuta al modo infrarrojo."
+    },
+    {
+      "question": "¿Es mejor visión nocturna en color o infrarroja para identificar matrículas?",
+      "answer": "Para matrículas de noche suele funcionar mejor una cámara con buen rango dinámico y sin foco directo muy próximo, porque el LED frontal tiende a rebotar en la superficie retrorreflectante de la placa."
+    },
+    {
+      "question": "¿Puedo desactivar el foco de color y usar blanco y negro si quiero ahorrar batería?",
+      "answer": "Sí. Tanto Eufy E340 como TP-Link Tapo D230S1 permiten alternar desde la app entre modo color con foco, modo infrarrojo clásico o programación automática por horario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

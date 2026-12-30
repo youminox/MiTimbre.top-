@@ -1,0 +1,221 @@
+{
+  "id": 166,
+  "slug": "timbres-inalambricos-avantek-guia-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Timbres Inalámbricos AVANTEK: D-3B, CW-21 y Alcance",
+  "metaDescription": "Analizamos los kits de timbre inalámbrico AVANTEK más vendidos en Amazon: número de receptores, melodías, IP55 y duración de pilas.",
+  "primaryKeyword": "timbres inalambricos avantek modelos",
+  "secondaryKeywords": [
+    "timbres inalambricos avantek modelos amazon",
+    "cual elegir avantek d-3b"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "AVANTEK D-3B",
+    "AVANTEK CW-21",
+    "AVANTEK CB-21"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "CR2032 (pulsador) / AC 110–260V",
+    "connectivitySpec": "RF 433,92 MHz (300–400 m)",
+    "storageSpec": "Sin cámara · 52 melodías",
+    "installSpec": "Adhesivo o tornillos · IP55"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo AVANTEK de Amazon, el D-3B es la compra ideal para cubrir casas de dos plantas o jardín al incluir 1 pulsador, 2 receptores de altavoz grande (40 mm) y hasta 400 m de alcance abierto. Los kits mini CW-21 (blanco) y CB-21 (negro) comparten 2 pulsadores + 1 receptor compacto de 300 m, pensados para distinguir dos puertas distintas con melodías diferentes y LED bicolor.",
+  "comparisonTable": {
+    "caption": "Comparativa de los tres kits AVANTEK más populares en Amazon",
+    "headers": [
+      "Modelo AVANTEK",
+      "Configuración caja",
+      "Alcance abierto",
+      "Altavoz / Volumen",
+      "Color",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "AVANTEK D-3B",
+        "1 pulsador + 2 receptores",
+        "400 m (1.300 ft)",
+        "40 mm · 0–115 dB",
+        "Negro",
+        "Casas 2 plantas / patio"
+      ],
+      [
+        "AVANTEK CW-21",
+        "2 pulsadores + 1 receptor",
+        "300 m (1.000 ft)",
+        "29 mm · ≤ 115 dB",
+        "Blanco",
+        "Puerta principal + trasera"
+      ],
+      [
+        "AVANTEK CB-21",
+        "2 pulsadores + 1 receptor",
+        "300 m (1.000 ft)",
+        "29 mm · ≤ 115 dB",
+        "Negro",
+        "Dos accesos en fachadas oscuras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AVANTEK D-3B (1 Pulsador + 2 Receptores)",
+      "badge": "Mejor para Casas Grandes",
+      "bestFor": "Viviendas de varias plantas, chalets con patio o pequeños negocios que necesitan oír la entrada desde dos zonas",
+      "powerSpec": "Pila CR2032 3V en emisor / AC 110–260V en receptores",
+      "connectivitySpec": "Radiofrecuencia 433,92 MHz (400 m nominal)",
+      "storageSpec": "No aplica (memoria de tono y volumen)",
+      "priceRange": "19–29 € / 19–29 $",
+      "keySpecs": [
+        "1 transmisor IP55 + 2 receptores enchufables",
+        "Altavoz estéreo de 40 mm hasta 115 dB (5 niveles)",
+        "52 melodías polifónicas con memoria tras corte eléctrico",
+        "Rango operativo de -20 °C a 60 °C"
+      ],
+      "pros": [
+        "Mayor alcance nominal y altavoz más grande (40 mm) que la serie mini",
+        "Dos receptores listos desde el primer día sin comprar módulos extra",
+        "Conserva volumen y melodía aunque salte el diferencial de luz"
+      ],
+      "cons": [
+        "El pulsador es negro y el cuerpo de los receptores ocupa algo más en enchufes múltiples",
+        "No lleva cámara ni avisa al teléfono móvil"
+      ],
+      "analysis": "El D-3B se ha convertido en el buque insignia de AVANTEK por una razón sencilla: atiende el escenario más frecuente en casas grandes y talleres sin complicar nada. En lugar de obligarte a emparejar receptores adicionales, la caja trae dos unidades de enchufe con altavoz de 40 mm y un sonido más lleno que los timbres planos convencionales. Puedes dejar uno en la cocina a 85 dB y otro arriba o en el sótano a mayor volumen, manteniendo una sola pila CR2032 en la calle durante hasta tres años.",
+      "queryES": "AVANTEK D-3B timbre inalambrico",
+      "queryUS": "AVANTEK D-3B wireless doorbell"
+    },
+    {
+      "name": "AVANTEK CW-21 Mini (2 Pulsadores + 1 Receptor)",
+      "badge": "Mejor Dos Puertas (Blanco)",
+      "bestFor": "Hogares con puerta delantera y trasera (o consulta y acceso lateral) que prefieren estética blanca discreta",
+      "powerSpec": "2 pilas CR2032 (una por botón) / receptor AC",
+      "connectivitySpec": "RF 433,92 MHz (hasta 300 m en abierto)",
+      "storageSpec": "No aplica (memoria no volátil)",
+      "priceRange": "18–26 € / 19–27 $",
+      "keySpecs": [
+        "2 transmisores IP55 + 1 receptor compacto",
+        "Altavoz de 29 mm con 52 melodías y ≤ 115 dB",
+        "Tono distinto asignable a cada pulsador",
+        "Consumo en espera inferior a 0,25 W"
+      ],
+      "pros": [
+        "Identificas al instante por el sonido y LED si llaman delante o detrás",
+        "Formato mini que apenas bloquea el enchufe contiguo",
+        "Muy bajo consumo eléctrico en reposo"
+      ],
+      "cons": [
+        "Un solo receptor incluido (se puede ampliar aparte con receptores RB-1/CR-1)",
+        "Altavoz de 29 mm con menos cuerpo en graves que el D-3B"
+      ],
+      "analysis": "El CW-21 invierte la ecuación del D-3B: en lugar de duplicar los altavoces interiores, duplica los pulsadores exteriores. Su punto fuerte está en poder asignar una melodía completamente diferente al acceso principal y a la puerta trasera o al portón del jardín. El receptor mini en blanco pasa muy desapercibido en pasillos modernos, y sus dos colores de LED alternan según qué botón se haya pulsado.",
+      "queryES": "AVANTEK CW-21 timbre inalambrico blanco",
+      "queryUS": "AVANTEK CW-21 mini wireless doorbell white"
+    },
+    {
+      "name": "AVANTEK CB-21 Mini (2 Pulsadores + 1 Receptor)",
+      "badge": "Mejor Dos Puertas (Negro)",
+      "bestFor": "Doble acceso con fachadas oscuras, marcos de aluminio antracita o puertas de madera oscura",
+      "powerSpec": "2 pilas CR2032 / receptor AC",
+      "connectivitySpec": "RF 433,92 MHz (300 m en abierto)",
+      "storageSpec": "No aplica (memoria de configuración)",
+      "priceRange": "18–26 € / 19–27 $",
+      "keySpecs": [
+        "Misma electrónica mini que CW-21 en acabado negro mate",
+        "2 pulsadores estancos IP55 con cinta adhesiva y tornillos",
+        "5 niveles de volumen incluido silencio con LED",
+        "Codificación individual para evitar interferencias vecinales"
+      ],
+      "pros": [
+        "Disimula mejor el paso del tiempo y el polvo en la calle que el plástico blanco",
+        "Incluye destornillador, tacos y adhesivos 3M para los dos pulsadores"
+      ],
+      "cons": [
+        "Solo un receptor interior incluido de fábrica",
+        "Si se monta sobre chapa metálica gruesa pierde alcance rápidamente"
+      ],
+      "analysis": "Técnicamente el CB-21 y el CW-21 son hermanos gemelos: cambian únicamente el color de la carcasa (B de Black, W de White). Elegir negro tiene ventajas prácticas en exteriores sin tejadillo donde el sol intenso o el polen amarillean las carcasas blancas con el paso de los años.",
+      "queryES": "AVANTEK CB-21 timbre inalambrico negro",
+      "queryUS": "AVANTEK CB-21 mini wireless doorbell black"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-codigos-avantek",
+      "heading": "Cómo descifrar el nombre de los modelos AVANTEK sin equivocarte",
+      "paragraphs": [
+        "Una queja habitual en Amazon es comprar el kit equivocado pensando que incluía dos receptores en vez de dos pulsadores. La nomenclatura de AVANTEK ayuda mucho si conoces la lógica: la letra B suele indicar negro (Black) y la W blanco (White); el último dígito del grupo (por ejemplo el 1 en CW-21 o CB-21) indica el número de receptores enchufables o el tipo de kit.",
+        "Antes de cerrar la compra revisa siempre la línea «Contenido de la caja» en la ficha del vendedor, ya que en ocasiones coexisten variantes de la serie C (mini, altavoz 29 mm, 300 m) y la serie D (cuerpo estándar, altavoz 40 mm, 400 m) con precios muy parecidos."
+      ]
+    },
+    {
+      "id": "alcance-real-433-mhz",
+      "heading": "Alcance real de 300 y 400 metros frente a muros y puertas metálicas",
+      "paragraphs": [
+        "Tanto el D-3B como los CW-21 y CB-21 trabajan en la banda libre de 433,92 MHz con codificación digital propia para que el timbre del vecino no haga sonar el tuyo. Las cifras de 300 m (1.000 ft) y 400 m (1.300 ft) se miden siempre en campo abierto sin obstáculos ni líneas de alta tensión.",
+        "En una vivienda real con fachada de ladrillo, un forjado de hormigón armado y dos tabiques interiores, ese alcance útil cae de forma natural a unos 30–70 metros —suficiente en la gran mayoría de adosados y chalets—. Si tu verja exterior es de acero macizo, coloca el transmisor sobre la pilastra de piedra o añade un suplemento plástico de 1–2 cm para no pegar la antena interna al hierro."
+      ],
+      "callout": {
+        "label": "Compatibilidad para ampliar tu kit",
+        "text": "Los sistemas AVANTEK permiten emparejar receptores enchufables adicionales de la propia marca (como las referencias RB-1 o CR-1) o añadir más pulsadores en cuestión de segundos manteniendo pulsado el botón de volumen 3 segundos hasta que parpadee el LED."
+      }
+    },
+    {
+      "id": "pila-cr2032-y-estanqueidad-ip55",
+      "heading": "Pila CR2032, clima extremo y trucos de montaje en exterior",
+      "paragraphs": [
+        "Todos los pulsadores AVANTEK actuales montan una pila de botón de litio CR2032 de 3V. Con 10 a 15 pulsaciones diarias dura cerca de dos a tres años porque el circuito solo despierta en el instante en que presionas el botón. Si en invierno vives en zonas bajo cero (-10 °C o inferiores), recuerda que cualquier pila de litio rinde mejor resguardada bajo una visera.",
+        "La certificación IP55 soporta lluvia normal y polvo de fachada de sobra, pero conviene usar los tornillos y tacos incluidos cuando la pared sea rugosa (monocapa o ladrillo caravista), reservando la cinta adhesiva doble cara para marcos lisos de PVC, aluminio lacado o madera barnizada."
+      ]
+    },
+    {
+      "id": "memoria-tono-y-alternativas",
+      "heading": "Gestión de melodías, doble puerta y cuándo elegir otra marca",
+      "paragraphs": [
+        "Una virtud infravalorada de esta gama es su memoria no volátil: si hay un apagón o desenchufas un receptor para pasar la aspiradora, al volver a conectarlo mantiene tanto la melodía como el nivel de volumen (incluyendo el modo silencio con destello LED). Al emparejar dos botones en CW-21 o CB-21 el receptor asigna indicadores verde y rojo distintos para diferenciar llamadas.",
+        "¿Cuándo no compensa AVANTEK? Si buscas frecuencia de 868 MHz más inmune a interferencias urbanas saturadas (terreno de Honeywell Home), si odias cambiar pilas CR2032 y prefieres un pulsador cinético sin baterías, o si necesitas vídeo y respuesta desde el smartphone."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar de un vistazo según tus puertas y plantas",
+    "paragraphs": [
+      "Compra el AVANTEK D-3B si tienes una sola puerta de entrada pero la casa tiene dos plantas, patio trasero o una oficina grande donde un solo altavoz se queda corto.",
+      "Elige el CW-21 (blanco) o el CB-21 (negro) cuando necesitas vigilar dos entradas diferentes (calle y garaje, o recepción y puerta de servicio) desde una zona central y prefieres saber por el tono cuál están tocando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un tono distinto para cada pulsador en los kits CW-21 y CB-21?",
+      "answer": "Sí. Al emparejar cada botón por separado eliges primero la melodía en el receptor y luego activas el modo de emparejamiento; así distinguirás al oído la puerta delantera de la trasera."
+    },
+    {
+      "question": "¿Se puede ampliar el CW-21 o el D-3B con más receptores más adelante?",
+      "answer": "Sí, ambos son ampliables con receptores adicionales AVANTEK compatibles (como los modelos RB-1/CR-1) o combinando kits de la misma línea de codificación."
+    },
+    {
+      "question": "¿Necesito WiFi o algún enchufe especial en España o Latinoamérica?",
+      "answer": "No requieren WiFi ni app. Los receptores funcionan en rango universal AC 110–260V, pero asegúrate de elegir la versión con clavija adecuada a tu país (tipo EU europeo en Amazon España o tipo A americano en Amazon US/México)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

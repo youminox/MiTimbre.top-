@@ -1,0 +1,151 @@
+{
+  "id": 271,
+  "slug": "diferencia-entre-1080p-2k-y-4k-en-timbres-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "1080p vs 2K vs 4K en Videotimbres: ¿Se Nota?",
+  "metaDescription": "Guía práctica sobre 1080p vs 2k vs 4k timbre camara: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "1080p vs 2k vs 4k timbre camara",
+  "secondaryKeywords": [
+    "guia 1080p vs 2k vs 4k timbre camara",
+    "1080p vs 2k vs 4k timbre camara paso a paso",
+    "solucion 1080p vs 2k vs 4k timbre camara"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre 1080p vs 2k vs 4k timbre camara, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / 24V AC / PoE",
+    "connectivitySpec": "WiFi vs Ethernet RJ45",
+    "storageSpec": "Bitrate, compresión y HDR",
+    "installSpec": "Distancias de 1 a 10 metros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 972,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En distancias cortas (1 a 2 metros de la puerta), 1080p ya basta para reconocer caras con claridad, pero el salto a 2K (4MP–5MP) sí se nota muchísimo al ampliar detalles como etiquetas de paquetes, rasgos a contraluz o personas a 4–6 metros. El 4K (8MP) solo compensa de verdad en timbres cableados o PoE con buen bitrate y vistas abiertas de jardín o calle; en modelos a batería suele llegar excesivamente comprimido.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Referencia 2K+ Sin Compresión Extrema",
+      "bestFor": "Quienes quieren aprovechar realmente una óptica 2K+ de 5 MP sin los recortes de bitrate típicos del WiFi a batería",
+      "powerSpec": "PoE IEEE 802.3af (48V)",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps",
+      "storageSpec": "microSD hasta 256 GB + NVR/RTSP",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Resolución real 2K+ 5MP (2560×1920) con HDR",
+        "Flujo de vídeo estable por cable Ethernet sin estrangulamiento",
+        "Óptica diagonal de 180°",
+        "Sin cuotas mensuales ni compresión forzada en nube"
+      ],
+      "pros": [
+        "Entrega toda la nitidez de sus 5 megapíxeles tanto en directo como en grabación 24/7",
+        "Permite revisar capturas locales sin degradación extra de servidores externos"
+      ],
+      "cons": [
+        "Requiere pasar un cable Cat5e/Cat6 hasta la puerta exterior"
+      ],
+      "analysis": "Un 2K bien alimentado por Ethernet como el Reolink D340P suele verse más nítido en la práctica que un timbre '4K' de marketing transmitiendo con compresión agresiva sobre una batería WiFi limitada.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resolucion-vs-bitrate-la-trampa",
+      "heading": "Por qué los megapíxeles no sirven de nada sin un bitrate decente",
+      "paragraphs": [
+        "Las cajas de Amazon destacan con letras enormes '2K', '3K' o '4K', pero la nitidez real al hacer pellizco sobre una cara o una matrícula depende de dos factores igual de críticos: el bitrate (cuántos megabits por segundo dedica el procesador a describir la imagen) y el rango dinámico HDR del sensor. Una cámara 1080p con buen sensor CMOS y 4 Mbps constantes supera con facilidad a un sensor 4K comprimido a 1,8 Mbps para ahorrar batería y espacio en la nube.",
+        "Al añadir una lente ultra gran angular de 160° a 180°, el problema se acentúa. Esos píxeles extra deben repartirse por toda una pared semicircular, de modo que una persona parada a cuatro metros ocupa apenas una pequeña fracción del centro del encuadre. Ahí es exactamente donde pasar de 2 megapíxeles (1080p) a 5 megapíxeles (2K+) marca una diferencia visible al ampliar la captura."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-1080p-2k-4k",
+      "heading": "Comparativa práctica: 1080p vs 2K vs 4K según la distancia de tu puerta",
+      "paragraphs": [
+        "Antes de pagar un sobreprecio por el número más alto del anuncio, cruza la resolución con la distancia real a la que quieres identificar personas, cajas o matrículas:"
+      ],
+      "table": {
+        "caption": "Diferencia real entre 1080p, 2K y 4K en videotimbres exteriores",
+        "headers": [
+          "Resolución",
+          "Píxeles aprox.",
+          "Distancia útil de identificación",
+          "Peso en disco (24/7 H.264/265)",
+          "Dónde compensa más"
+        ],
+        "rows": [
+          [
+            "1080p Full HD",
+            "1920×1080 (~2 MP)",
+            "1 a 2,5 m (rostros claros)",
+            "~15–25 GB / día",
+            "Rellanos cortos, puertas de piso y ahorro"
+          ],
+          [
+            "1536p / 2K+ (4:3 o 1:1)",
+            "1536×1536 a 2560×1920 (3–5 MP)",
+            "2 a 5 m (caras + etiquetas suelo)",
+            "~30–50 GB / día",
+            "Punto dulce actual para la mayoría de casas"
+          ],
+          [
+            "4K UHD",
+            "3840×2160 (~8 MP)",
+            "4 a 8+ m (jardines y aceras)",
+            "~55–90 GB / día",
+            "Chalets amplios con timbre cableado o PoE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "relacion-aspecto-importa-mas",
+      "heading": "A veces importa más la relación de aspecto que saltar a 4K",
+      "paragraphs": [
+        "En un pasillo urbano o portal de chalet, elegir un sensor cuadrado 1:1 (como Ring Plus) o vertical 4:3 / 3:4 (como Tapo D235, Reolink D340P o Nest Doorbell) aporta muchísima más información útil que subir a 4K en formato panorámico 16:9. El 16:9 desaprovecha la mitad lateral grabando paredes de ladrillo y corta los pies y las cajas dejadas en el suelo.",
+        "Fíjate también en el comportamiento nocturno. Los sensores de 8 MP (4K) con tamaño físico diminuto captan menos luz por píxel que un sensor 2K de mayor tamaño (por ejemplo 1/2,7 pulgadas). Si tu entrada no tiene farola ni foco frontal, una cámara 4K económica puede generar bastante ruido digital de noche y ofrecer una silueta borrosa en movimiento rápido."
+      ],
+      "callout": {
+        "label": "El punto dulce en 2026–2027",
+        "text": "Para casi cualquier vivienda, un sensor 2K / 5MP (2560×1920) con relación 4:3 y buen procesado HDR ofrece el equilibrio ideal entre definición al hacer zoom, rendimiento nocturno, velocidad de carga en 4G desde el móvil y capacidad en tarjetas microSD."
+      }
+    },
+    {
+      "id": "impacto-en-wifi-bateria-y-movil",
+      "heading": "Coste oculto del 4K en latencia móvil, microSD y batería",
+      "paragraphs": [
+        "Cuanto mayor es la resolución nativa, más trabajo exige codificarla y enviarla en vivo. En un timbre a batería, mover cuatro veces más píxeles (8 MP frente a 2 MP) aumenta el consumo eléctrico del SoC y obliga a recortar el bitrate o la tasa de fotogramas a 12–15 fps para que el equipo no se sobrecaliente ni vacíe la celda en cuatro semanas.",
+        "Además, cuando te suena el timbre en la calle con cobertura móvil regular, la aplicación suele bajar igualmente el directo a una versión secundaria comprimida (sub-stream en 480p o 720p) para que la llamada abra en menos de tres segundos. Solo al descargar el archivo completo o conectarte por red local PoE apreciarás íntegramente el salto a 2K o 4K."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede leer la matrícula de un coche aparcado a 10 metros con un timbre 2K?",
+      "answer": "Difícilmente. Al utilizar lentes ultra gran angular (150°–180°), los objetos a 10 metros ocupan muy pocos píxeles incluso en 2K. Para matrículas a esa distancia hace falta una cámara bullet o torreta dedicada con lente más cerrada (por ejemplo 4 mm o zoom óptico)."
+    },
+    {
+      "question": "¿Es mejor 1080p con HDR o 2K barato sin HDR a contraluz?",
+      "answer": "Si el sol entra directamente detrás del visitante, el 1080p con buen HDR gana siempre: permite distinguir el rostro donde un 2K sin rango dinámico entrega una silueta completamente negra contra un cielo quemado en blanco."
+    },
+    {
+      "question": "¿Cuántos días graba una tarjeta microSD de 128 GB en un timbre 2K?",
+      "answer": "Si grabas únicamente por eventos (entre 15 y 30 clips diarios), una tarjeta de 128 GB aguanta varios meses enteros antes de sobrescribirse. En grabación continua 24/7 suele guardar entre 3 y 6 días según el bitrate y si usa compresión H.264 o H.265."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

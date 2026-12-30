@@ -1,0 +1,152 @@
+{
+  "id": 134,
+  "slug": "timbres-con-melodias-distintas-para-puerta-principal-y-trasera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Usar Melodías Distintas para Cada Entrada",
+  "metaDescription": "Guía práctica sobre melodias distintas dos puertas timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "melodias distintas dos puertas timbre",
+  "secondaryKeywords": [
+    "guia melodias distintas dos puertas timbre",
+    "melodias distintas dos puertas timbre paso a paso",
+    "solucion melodias distintas dos puertas timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre melodias distintas dos puertas timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "RF 433/868 MHz o WiFi / Hub",
+    "connectivitySpec": "Multi-emisor independiente",
+    "storageSpec": "EEPROM local o app",
+    "installSpec": "Puerta principal + trasera/garaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para asignar una melodía diferente a la puerta principal y a la puerta trasera o garaje, necesitas un receptor compatible con emparejamiento independiente por canal o código de transmisor. En timbres inalámbricos RF de 433/868 MHz el tono se elige antes de enlazar cada botón; en sistemas WiFi (Ring, Tapo, Eufy) se configura desde la aplicación o mediante rutinas de voz en Alexa y Google Home.",
+  "products": [
+    {
+      "name": "Avantek D-3B (Kit Multi-Botón compatible)",
+      "badge": "Fácil por radiofrecuencia",
+      "bestFor": "Casas y parcelas que desean distinguir entrada peatonal y portón trasero con hasta 300–400 m sin WiFi",
+      "powerSpec": "Pila CR2032 (emisor) / Enchufe AC",
+      "connectivitySpec": "RF 433 MHz con memoria de emparejamiento",
+      "storageSpec": "Memoria EEPROM local (conserva tono tras corte)",
+      "priceRange": "20–36 € / 20–35 $",
+      "keySpecs": [
+        "52 melodías configurables hasta 115 dB",
+        "Permite enlazar varios pulsadores distintos",
+        "Protección exterior IP55"
+      ],
+      "pros": [
+        "No requiere internet ni aplicación móvil para diferenciar zonas",
+        "Conserva los tonos asignados aunque se vaya la luz"
+      ],
+      "cons": [
+        "El botón de garaje muy lejano puede necesitar receptor en el lado trasero de la vivienda"
+      ],
+      "analysis": "En chalets con cancela delantera y acceso lateral o taller, los kits RF con memoria por transmisor evitan carreras innecesarias hacia la puerta equivocada y se configuran en menos de tres minutos usando únicamente los botones laterales de selección y volumen.",
+      "queryES": "Avantek timbre inalambrico 2 pulsadores",
+      "queryUS": "Avantek wireless doorbell 2 buttons"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-emparejamiento-por-codigo",
+      "heading": "Por qué unos timbres distinguen puertas y otros suenan siempre igual",
+      "paragraphs": [
+        "Cada pulsador inalámbrico envía una trama de radiofrecuencia que incluye su identificador único de 16 a 24 bits (código fijo o variable). Los receptores más básicos del mercado guardan todos los botones en un único registro global y reproducen siempre la melodía actualmente seleccionada en la rueda o botón frontal, sin importar qué emisor la haya activado.",
+        "Los modelos con soporte multizona —como Honeywell Home ActivLink, Avantek de serie D/CB o CallToU— almacenan parejas 'ID de transmisor → número de melodía' dentro de una pequeña memoria EEPROM no volátil. Gracias a esa tabla interna, el mismo enchufe interior reproduce un ding-dong clásico al detectar el código del botón A (calle) y un trino suave o campanilla triple al recibir el código del botón B (jardín o almacén)."
+      ],
+      "table": {
+        "caption": "Formas de asignar tonos distintos a dos o más entradas según tecnología",
+        "headers": [
+          "Tecnología",
+          "Cómo se asigna la melodía",
+          "Ventaja principal",
+          "Limitación típica"
+        ],
+        "rows": [
+          [
+            "Timbre RF multicanal (433 / 868 MHz)",
+            "Elegir melodía en receptor y entrar en modo pairing por botón",
+            "Cero latencia, sin WiFi, precio muy bajo",
+            "No envía aviso al móvil ni distingue en pantalla"
+          ],
+          [
+            "Timbre mecánico clásico (Front / Rear)",
+            "Bornes separados en bobina (ding-dong vs ding simple)",
+            "Integrado en cableado antiguo de 2 puertas",
+            "Solo 2 opciones de sonido fijo (mecánico)"
+          ],
+          [
+            "Ecosistema WiFi (Ring / Tapo / Eufy)",
+            "En la app asignas tono distinto por timbre al mismo Chime/Hub",
+            "Añade vídeo y notificación específica en el móvil",
+            "Exige 2 videotimbres compatibles con el mismo hub"
+          ],
+          [
+            "Alexa / Google Home / Home Assistant",
+            "Rutina individual: 'Timbre trasero pulsado → anunciar Puerta jardín'",
+            "Máxima claridad por voz en toda la casa",
+            "Retardo de 1 a 3 segundos según la red"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-configurar-dos-pulsadores-rf",
+      "heading": "Pasos exactos para emparejar dos botones con melodías separadas",
+      "paragraphs": [
+        "Antes de fijar los pulsadores a la fachada, conviene configurarlos sobre una mesa para no caminar de extremo a extremo. Primero borra la memoria previa del receptor (normalmente manteniendo pulsado el botón de volumen o música durante 5 a 10 segundos hasta oír dos pitidos o ver parpadear el LED).",
+        "A continuación, selecciona con los botones de avance la melodía número uno (por ejemplo, el clásico ding-dong). Activa el modo aprendizaje del receptor y presiona el botón etiquetado como 'Principal'. Cuando confirme con un sonido, espera cinco segundos, cambia la melodía a una segunda opción claramente diferente —evita tonos demasiado parecidos si hay ruido ambiental— y repite el proceso con el pulsador 'Trasera'. Pega un pequeño adhesivo discreto detrás de cada transmisor para no confundirlos al salir a montarlos."
+      ],
+      "callout": {
+        "label": "Evita este error en el segundo botón",
+        "text": "Muchos usuarios eligen la melodía después de enlazar ambos botones; en la mayoría de receptores RF esa acción solo cambia el tono de escucha previa o sobrescribe la melodía del último canal activo. Selecciona siempre el tono ANTES de pulsar el botón de aprendizaje."
+      }
+    },
+    {
+      "id": "ecosistemas-inteligentes-y-anuncios-de-voz",
+      "heading": "Soluciones WiFi con vídeo: Ring Chime, Tapo y rutinas de voz",
+      "paragraphs": [
+        "Si utilizas videotimbres con cámara en la entrada delantera y el patio, no necesitas duplicar campanillas en el pasillo. En Ring, un único Ring Chime vinculado a ambos timbres permite entrar en Ajustes → Tonos de audio y definir una melodía diferente para 'Puerta principal' y 'Puerta trasera'. TP-Link Tapo permite exactamente lo mismo vinculando varios timbres D235 o D130 a un hub Tapo H200.",
+        "La alternativa más clara cuando conviven marcas distintas es crear dos rutinas en Alexa o Google Home: en vez de memorizar si una melodía concreta era el garaje o el portal, el altavoz Echo o Nest anuncia literalmente 'Alguien llama a la puerta trasera' acompañado del vídeo en la pantalla más cercana."
+      ]
+    },
+    {
+      "id": "problemas-comunes-cruce-codigos",
+      "heading": "Qué hacer si ambos botones acaban reproduciendo el mismo sonido",
+      "paragraphs": [
+        "Si un día la puerta trasera empieza a sonar igual que la principal, lo habitual es que un corte de batería largo en un modelo económico borrara la asignación, o que alguien mantuviera pulsado por error el botón de selector del receptor en modo 'global'. Haz un reinicio de fábrica de la campanilla interior y reasigna ambos canales siguiendo el orden estricto desde la mesa. También conviene comprobar que un vecino no esté usando un timbre idéntico con código fijo en 433 MHz; los equipos modernos con aprendizaje de código aleatorio o 868 MHz minimizan ese cruce."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un botón con cámara en la principal y uno RF sencillo en la trasera?",
+      "answer": "Sí, es una solución económica muy inteligente. La única diferencia es que ambos no compartirán receptor de fábrica, salvo que integres el aviso RF mediante un puente domótico (como Home Assistant con Sonoff RF Bridge) para unificar alertas en el móvil."
+    },
+    {
+      "question": "¿Los timbres de 2 puertas funcionan en el mismo sistema con dos o tres receptores?",
+      "answer": "Sí. Deberás repetir el procedimiento de selección de melodía y emparejamiento en cada receptor enchufable adicional, lo que incluso te permite que el timbre del jardín suene más fuerte en la cocina y permanezca en silencio en el dormitorio."
+    },
+    {
+      "question": "¿Un timbre mecánico antiguo de dos cables permite distinguir la puerta trasera?",
+      "answer": "Solo si el cuerpo de la campanilla interior dispone de tres bornes (Trans, Front y Rear) y llevas un cable independiente desde el segundo pulsador: el borne Front acciona el 'ding-dong' doble y el borne Rear golpea una sola barra ('ding')."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

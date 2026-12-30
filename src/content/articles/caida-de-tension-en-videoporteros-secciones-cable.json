@@ -1,0 +1,172 @@
+{
+  "id": 65,
+  "slug": "caida-de-tension-en-videoporteros-secciones-cable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Qué Sección de Cable Usar en un Videoportero",
+  "metaDescription": "Guía práctica sobre seccion cable videoportero distancia: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "seccion cable videoportero distancia",
+  "secondaryKeywords": [
+    "guia seccion cable videoportero distancia",
+    "seccion cable videoportero distancia paso a paso",
+    "solucion seccion cable videoportero distancia"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre seccion cable videoportero distancia, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "12–29V DC / 16–24V AC",
+    "connectivitySpec": "2 hilos / Par trenzado",
+    "storageSpec": "Cálculo técnico ΔV",
+    "installSpec": "Chalets y fincas largas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1119,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la sección de cable en un videoportero de 2 hilos según la distancia, la regla segura es usar cable paralelo o manguera de cobre de 0,75 mm² hasta 50–80 metros, subir a 1,0 mm² entre 80 y 120 metros, y pasar a 1,5 mm² si superas los 120 metros o accionas un cerradero eléctrico exigente. Evita reutilizar hilos finos de alarma o pares telefónicos CCA (aluminio cobreado) más allá de 25 metros, porque disparan la caída de tensión y provocan reinicios del monitor.",
+  "products": [
+    {
+      "name": "Cable paralelo RVV / H05VV-F 2×1,0 mm² cobre libre de oxígeno",
+      "badge": "Estándar Recomendado",
+      "bestFor": "Tiradas de 2 hilos entre placa exterior, fuente DIN y monitor interior hasta 120–150 m",
+      "powerSpec": "Aislamiento 300/500V · Cobre puro",
+      "connectivitySpec": "2 conductores flexibles trenzados",
+      "storageSpec": "Bobinas de 25 m, 50 m y 100 m",
+      "priceRange": "28–55 € / 30–60 $",
+      "keySpecs": [
+        "Resistencia aprox. 19,5 Ω/km por conductor",
+        "Cubierta exterior PVC resistente a tubo corrugado",
+        "Compatible con Fermax, Tegui, Golmar y Ezviz 2 hilos"
+      ],
+      "pros": [
+        "Minimiza pérdidas de voltaje al abrir el pestillo eléctrico",
+        "Admite empalmes firmes con punteras tubulares en bornes pequeños"
+      ],
+      "cons": [
+        "Más rígido que un par telefónico dentro de canalizaciones muy saturadas"
+      ],
+      "analysis": "Un carrete de cobre puro de 2×1,0 mm² resuelve la mayoría de averías silenciosas en chalets grandes. A diferencia de los cables telefónicos de 0,22 mm² o las copias baratas CCA, mantiene la impedancia baja cuando la cámara exterior enciende los LEDs infrarrojos y libera el abrepuertas a la vez.",
+      "queryES": "cable 2x1 mm2 cobre videoportero exterior",
+      "queryUS": "18/2 solid copper doorbell wire outdoor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cae-la-tension-en-el-bus",
+      "heading": "Por qué falla un videoportero por culpa de la caída de tensión",
+      "paragraphs": [
+        "En reposo, una placa exterior consume apenas unos miliamperios y el multímetro marca el voltaje nominal en los bornes —por ejemplo 24 V DC o 29 V DC—. El problema estalla durante los tres segundos en los que alguien llama, se ilumina el foco LED nocturno, arranca el altavoz y pulsas el botón de apertura: la corriente se dispara de golpe hasta 0,8 A o 1,5 A.",
+        "Cada metro de cable de cobre añade resistencia eléctrica de ida y vuelta. Según la ley de Ohm, la caída de tensión responde a la fórmula ΔV = 2 × L × I × ρ / S, donde L es la longitud del recorrido en metros, I la corriente pico en amperios, ρ la resistividad del cobre (0,0178 Ω·mm²/m) y S la sección en mm². Si pierdes más del 8 % al 10 % del voltaje nominal, la imagen parpadea en blanco y negro, el audio acopla un zumbido grave o el monitor se reinicia en pleno desbloqueo."
+      ]
+    },
+    {
+      "id": "tabla-secciones-distancias-cobre",
+      "heading": "Tabla de sección de cable según distancia real y tipo de sistema",
+      "paragraphs": [
+        "La siguiente matriz resume distancias máximas orientativas para un solo punto de llamada alimentado con cobre puro electrolítico. Si tu vivienda tiene dos placas exteriores o más de tres monitores en cascada, conviene aplicar el escalón inmediatamente superior de grosor."
+      ],
+      "table": {
+        "caption": "Recomendación práctica de calibre en cobre puro según recorrido de ida (fuente a placa)",
+        "headers": [
+          "Distancia (fuente a placa)",
+          "Sistemas 2 hilos DC (24–29V)",
+          "Timbre WiFi AC (16–24V)",
+          "Equivalente AWG",
+          "Caída típica a 0,8 A"
+        ],
+        "rows": [
+          [
+            "Hasta 25 m",
+            "0,50 mm²",
+            "0,50 mm²",
+            "AWG 20",
+            "~1,4 V (cobre)"
+          ],
+          [
+            "25 – 60 m",
+            "0,75 mm²",
+            "0,75–1,0 mm²",
+            "AWG 18",
+            "~2,3 V (a 60 m)"
+          ],
+          [
+            "60 – 110 m",
+            "1,0 mm²",
+            "1,0–1,5 mm²",
+            "AWG 17",
+            "~3,1 V (a 110 m)"
+          ],
+          [
+            "110 – 150 m",
+            "1,5 mm²",
+            "1,5 mm²",
+            "AWG 16",
+            "~2,8 V (a 150 m)"
+          ],
+          [
+            "Cat5e (1 par único)",
+            "Máx. 30–35 m",
+            "No aconsejado",
+            "AWG 24",
+            "Muy alta (>4 V)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-cable-cca-y-cat5e",
+      "heading": "Cobre puro frente a CCA y cuándo doblar pares en cable de red",
+      "paragraphs": [
+        "El ahorro aparente en bobinas CCA (aluminio recubierto de cobre) sale caro en exteriores. El aluminio presenta una resistividad casi un 60 % superior al cobre y se sulfata con facilidad dentro de arquetas húmedas; un cable CCA etiquetado como 1,0 mm² rinde parecido a un hilo de cobre de 0,6 mm² y suele partirse al apretar el tornillo de la regleta.",
+        "¿Qué ocurre si el electricista ya dejó un cable Ethernet Cat5e o Cat6 enterrado hasta la cancela? En sistemas de 2 hilos no polarizados nunca uses solo dos filamentos (azul y blanco-azul) más allá de 30 metros, porque su sección AWG 24 equivale apenas a 0,20 mm². La solución profesional consiste en agrupar cuatro hilos para un polo y cuatro para el otro (4 + 4), multiplicando la sección útil hasta rondar 0,8 mm² siempre que el cable sea cobre sólido 100 % y no haya empalmes oxidados."
+      ],
+      "callout": {
+        "label": "Dato real de fabricante",
+        "text": "En kits de referencia como Fermax Way-Fi Plus, la marca homologa 150 metros con paralelo de 2×1,0 mm² y 110 metros con 0,75 mm², pero recorta el límite a solo 35 metros si únicamente aprovechas un par del cable Cat5."
+      }
+    },
+    {
+      "id": "separacion-230v-y-cerradero",
+      "heading": "Interferencias junto a 230 V y cómo alimentar el cerradero eléctrico",
+      "paragraphs": [
+        "Evita compartir tubo corrugado con líneas de 230 V AC de motores, focos o bombas: inducen zumbidos de 50/60 Hz sobre el bus. Si el cruce paralelo resulta inevitable, usa manguera apantallada con la malla a tierra solo en la fuente.",
+        "Cuando la distancia desde el cuadro supera los 80 metros y el abrepuertas de 12 V se alimenta desde la propia placa, comprueba el consumo de la bobina. Los cerraderos antiguos absorben hasta 1,2 A en corriente continua; usar un abrepuertas de bajo consumo (250–350 mA) o instalar una fuente auxiliar local de 12 V cerca del poste de la puerta alivia la línea principal y devuelve estabilidad inmediata al vídeo."
+      ]
+    },
+    {
+      "id": "medicion-practica-antes-de-cambiar",
+      "heading": "Cómo verificar tu instalación actual antes de sustituir el cableado",
+      "paragraphs": [
+        "Antes de cambiar el tendido, mide con un polímetro en los bornes exteriores primero en reposo y luego con llamada activa y apertura pulsada.",
+        "Si el voltaje cae más de un 12 % respecto a la salida del alimentador DIN, la causa está clara: sección insuficiente, bornes flojos o empalmes oxidados. Rehacer uniones con conectores estancos de gel suele recuperar hasta 1,5 V sin sustituir el cable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo instalar un videoportero de 2 hilos usando un cable eléctrico normal de 1,5 mm²?",
+      "answer": "Sí funciona perfectamente para tramos largos de hasta 150 metros gracias a su baja resistencia óhmica. Solo asegúrate de trenzar o agrupar ambos conductores bajo funda si discurren cerca de cables de potencia y de que los bornes del monitor admitan punteras de 1,5 mm²."
+    },
+    {
+      "question": "¿Qué diferencia real existe entre cable paralelo plano y par trenzado en 2 hilos?",
+      "answer": "El cable paralelo ofrece gran sección de cobre y sencillez de montaje hasta 100–150 m. El par trenzado cancela mejor las interferencias electromagnéticas de alumbrado LED o motores cercanos, siempre que conserve suficiente grosor (mínimo 0,75–1,0 mm² por conductor)."
+    },
+    {
+      "question": "¿El cable Ethernet Cat6 sirve para un videoportero IP PoE a más de 100 metros?",
+      "answer": "No bajo el estándar IEEE 802.3af normal, cuyo límite garantizado es de 100 metros incluyendo latiguillos. Si la puerta está a 130 o 160 metros, necesitarás un extensor PoE pasivo/activo en punto intermedio o un enlace con fibra óptica y conversor de medios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

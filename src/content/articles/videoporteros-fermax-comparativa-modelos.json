@@ -1,0 +1,223 @@
+{
+  "id": 192,
+  "slug": "videoporteros-fermax-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Videoporteros Fermax 2 Hilos WiFi: Way-Fi y DUOX Plus",
+  "metaDescription": "Guía completa de kits Fermax para chalets y comunidades: monitores Veo-XS, Way-Fi Plus, telefonillo Loft Universal y aplicación móvil DuoxMe.",
+  "primaryKeyword": "videoporteros fermax 2 hilos guia",
+  "secondaryKeywords": [
+    "videoporteros fermax 2 hilos guia amazon",
+    "cual elegir fermax way-fi plus"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Fermax Way-Fi Plus",
+    "Fermax City VEO-XS WiFi",
+    "Fermax Loft Universal"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos / 4+N comunitario",
+    "connectivitySpec": "WiFi 2,4 GHz (App Way-Fi / DuoxMe)",
+    "storageSpec": "Capturas internas o microSD",
+    "installSpec": "Chalets y comunidades en España"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1506,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de Fermax conviene distinguir tres líneas incompatibles entre sí: el kit Way-Fi Plus (ref. 1571) es la solución plug-and-play de 2 hilos con pantalla táctil de 7\" para chalets y viviendas unifamiliares; la serie City VEO-XS WiFi (DUOX Plus) es el estándar digital para comunidades de vecinos y reposición profesional con app DuoxMe (antes Blue); y el Loft Universal 3399 sirve exclusivamente para sustituir telefonillos analógicos de voz en edificios antiguos 4+N.",
+  "comparisonTable": {
+    "caption": "Gama Fermax en Amazon: qué sistema corresponde a cada tipo de finca",
+    "headers": [
+      "Modelo / Kit",
+      "Sistema / cableado",
+      "Pantalla y control",
+      "App móvil",
+      "Apertura garaje / relé",
+      "Escenario ideal"
+    ],
+    "rows": [
+      [
+        "Fermax Way-Fi Plus 1571",
+        "2 hilos no polarizados (kit)",
+        "Táctil IPS 7\" (1024×600)",
+        "Way-Fi Plus (códigos QR)",
+        "Sí (12V DC + relé libre)",
+        "Chalet o unifamiliar"
+      ],
+      [
+        "Fermax City VEO-XS WiFi 94511",
+        "DUOX Plus 2 hilos digitales",
+        "4,3\" (480×272) botones",
+        "DuoxMe (antes Blue)",
+        "Según placa / accesorio",
+        "Comunidades y kits 2 hilos Pro"
+      ],
+      [
+        "Fermax Loft Universal 3399",
+        "Analógico 4+N (5 hilos)",
+        "Solo voz con auricular",
+        "No (requiere Ring Intercom)",
+        "No (solo portal)",
+        "Reposición económica en piso antiguo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fermax Way-Fi Plus 1571",
+      "badge": "Mejor para chalet / unifamiliar",
+      "bestFor": "Viviendas unifamiliares que quieren monitor táctil de 7\", desvío WiFi gratis y apertura de garaje",
+      "powerSpec": "Alimentador DIN6 29V DC / 2 A (Ref. 15701)",
+      "connectivitySpec": "Bus 2 hilos no polarizados + WiFi 2,4 GHz",
+      "storageSpec": "Memoria interna + microSD hasta 128 GB",
+      "priceRange": "399–499 € / 430–540 $",
+      "keySpecs": [
+        "Monitor Ref. 1572 táctil capacitivo 7\" (222×154×11,5 mm)",
+        "Placa exterior Ref. 1573 con visera antilluvia",
+        "Salida 12V DC 250 mA + relé libre potencial garaje",
+        "Ampliable hasta 6 monitores y 2 placas de calle",
+        "Compatible con Alexa, Google Home y códigos QR"
+      ],
+      "pros": [
+        "Aprovecha cualquier par de cables antiguo sin respetar polaridad",
+        "Permite abrir puerta peatonal y cancela de garaje desde el móvil",
+        "Sin cuotas mensuales y sin límite de usuarios en la app",
+        "Función No Molestar programable por horario"
+      ],
+      "cons": [
+        "Inversión notablemente superior a un videotimbre WiFi de batería",
+        "Exige cerradura de corriente continua (12V DC) en bornes de placa"
+      ],
+      "analysis": "El kit Way-Fi Plus 1571 está pensado para quien ya está cansado de cámaras con batería en la verja y desea un auténtico videoportero residencial de acabado europeo. Su pantalla ultrafina de 7 pulgadas IPS ofrece ángulo de visión amplio, captura automática de fotos/vídeos de llamadas perdidas y desvío a móviles mediante emparejamiento por código QR sin costes recurrentes. Destaca además su capacidad de expansión —permite añadir hasta cinco monitores adicionales y una segunda placa— y la integración de hasta cuatro cámaras IP WiFi de la propia marca para vigilar el jardín o el garaje desde el mismo monitor.",
+      "queryES": "Fermax Way-Fi Plus 1571 kit videoportero",
+      "queryUS": "Fermax Way-Fi Plus video intercom"
+    },
+    {
+      "name": "Fermax City VEO-XS WiFi 94511",
+      "badge": "Estándar DUOX Plus",
+      "bestFor": "Comunidades de propietarios y reformas que priorizan robustez digital DUOX Plus y placa Cityline",
+      "powerSpec": "Fuente DIN6 24V DC 1,5 A + DIN4 12V AC",
+      "connectivitySpec": "Bus 2 hilos DUOX Plus + WiFi 2,4 GHz",
+      "storageSpec": "Hasta 150 capturas internas (sin microSD)",
+      "priceRange": "390–470 € / No común en US",
+      "keySpecs": [
+        "Placa empotrada Cityline en aluminio anodizado",
+        "Monitor manos libres VEO-XS WiFi ref. 9449 (4,3\")",
+        "Sistema digital DUOX Plus sin polaridad",
+        "Botones físicos capacitivos/silicona + menú OSD",
+        "Desvío móvil con app DuoxMe (antes Fermax Blue)"
+      ],
+      "pros": [
+        "Altísima disponibilidad de repuestos en toda España durante décadas",
+        "Placa de calle antivandálica ideal para fachadas muy expuestas",
+        "Hasta 3 monitores por vivienda con instalación extremadamente limpia"
+      ],
+      "cons": [
+        "Pantalla de 4,3\" más pequeña y no táctil frente al Way-Fi Plus",
+        "No admite tarjeta microSD ni ampliación con cámaras IP domésticas"
+      ],
+      "analysis": "La gran ventaja del sistema DUOX Plus presente en el kit 94511 no es una lista interminable de extras multimedia, sino su interoperabilidad total con el estándar comunitario más extendido en España. Si tu edificio ya opera con Fermax DUOX o DUOX Plus, el monitor VEO-XS WiFi (ref. 9449) se integra de forma transparente sustituyendo tu monitor antiguo y añadiendo desvío móvil mediante la app oficial DuoxMe (anteriormente llamada Fermax Blue). Su estética sobria en plástico ABS con botones dedicados resulta más cómoda para personas mayores que una pantalla táctil llena de menús.",
+      "queryES": "Fermax City VEO-XS WiFi 94511",
+      "queryUS": "Fermax VEO-XS WiFi DUOX Plus"
+    },
+    {
+      "name": "Fermax Loft Universal 3399",
+      "badge": "Recambio analógico 4+N",
+      "bestFor": "Pisos con portero automático antiguo de 5 hilos donde solo se busca reemplazar el telefonillo",
+      "powerSpec": "Alimentado desde la central comunitaria 4+N",
+      "connectivitySpec": "Cableado analógico 5 hilos (bornes 1, 2, 3, 4, 6)",
+      "storageSpec": "No aplica (terminal de voz)",
+      "priceRange": "29–45 € / 35–55 $",
+      "keySpecs": [
+        "Compatible con llamada electrónica y zumbador mecánico",
+        "Selector de masa común o masas separadas",
+        "Ajuste independiente de volumen de micrófono y altavoz",
+        "Tabla impresa de equivalencias multimarca incluida"
+      ],
+      "pros": [
+        "Sustituye decenas de modelos antiguos Tegui, Golmar, Auta o Comelit",
+        "Instalación rápida con destornillador y sin alterar el sistema comunitario"
+      ],
+      "cons": [
+        "No tiene pantalla de vídeo ni WiFi propio (se domotiza con Ring Intercom aparte)"
+      ],
+      "analysis": "En una finca comunitaria antigua de cableado 4+N no puedes instalar por tu cuenta un monitor Way-Fi ni un VEO-XS WiFi aunque los compres en Amazon. El recambio correcto es el Fermax Loft Universal 3399, cuya placa interior con dos interruptores selectores adapta tanto el tipo de llamada (electrónica o zumbador) como el sistema de masas (común o separada).",
+      "queryES": "Fermax Loft Universal 3399",
+      "queryUS": "Fermax Loft Universal 3399 intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "no-mezclar-wayfi-con-duox-plus",
+      "heading": "El error más caro al comprar Fermax: mezclar Way-Fi Plus con DUOX Plus",
+      "paragraphs": [
+        "Aunque ambos utilizan exactamente dos hilos no polarizados y lucen el logotipo de Fermax en el frontal, los kits Way-Fi / Way-Fi Plus y el ecosistema profesional DUOX Plus NO son compatibles entre sí. Un monitor VEO-XS WiFi (ref. 9449) no arrancará ni recibirá vídeo en un kit Way-Fi Plus, ni viceversa.",
+        "La razón es arquitectónica: Way-Fi Plus está concebido como una familia cerrada para viviendas unifamiliares (o bifamiliares) con fuente de 29V DC y su propia app móvil Way-Fi Plus, mientras que DUOX Plus es un bus digital completamente digitalizado capaz de gestionar cientos de pisos, conserjerías, placas secundarias y desvío en la nube a través de DuoxMe."
+      ],
+      "callout": {
+        "label": "Verifica antes en la etiqueta interior",
+        "text": "Si vives en un edificio de vecinos y solo quieres añadir WiFi a tu vivienda, abre el monitor existente y confirma la referencia exacta de la placa base o el conector mural (por ejemplo ref. 9447 en DUOX Plus) antes de pedir el recambio."
+      }
+    },
+    {
+      "id": "app-duoxme-vs-wayfi-plus",
+      "heading": "DuoxMe (antes Blue) frente a la app Way-Fi Plus: diferencias en el día a día",
+      "paragraphs": [
+        "Tanto DuoxMe como Way-Fi Plus son aplicaciones gratuitas disponibles para iOS y Android sin cuota mensual obligatoria. Permiten recibir la videollamada estés fuera de casa, conversar con el mensajero, abrir la puerta y activar el encendido automático (auto-on) para echar un vistazo a la entrada en cualquier momento.",
+        "Way-Fi Plus añade un extra muy práctico en chalets: la generación de códigos QR temporales y el botón dedicado para la cancela de garaje (contacto relé libre de potencial F1/F2). DuoxMe, por su parte, destaca por la estabilidad de sus notificaciones push en edificios comunitarios y por ofrecer gestión sencilla de horarios de privacidad y registro de llamadas perdidas con imagen."
+      ]
+    },
+    {
+      "id": "cerradura-dc-en-way-fi-plus",
+      "heading": "Ojo con el abrepuertas eléctrico al cambiar de portero antiguo a Fermax",
+      "paragraphs": [
+        "Uno de los tropiezos frecuentes en reformas de chalets consiste en mantener un cerradero eléctrico antiguo diseñado solo para 12V AC (de alto consumo, 600–800 mA) tras instalar el kit Way-Fi Plus. La placa de calle Way-Fi Plus entrega 12V DC limitados a 250 mA en sus bornes S+ y S-, por lo que una bobina vieja puede no abrir o bloquear la placa.",
+        "Si el portal conserva una cerradura de alterna, añade un relé auxiliar con alimentador de 12V AC aparte o aprovecha la obra para sustituir el abrepuertas por un modelo de 12V DC de bajo consumo (200–250 mA) y protegerlo con su diodo antiparásito."
+      ]
+    },
+    {
+      "id": "cuando-quedar-con-4-n",
+      "heading": "Cuándo conviene el Loft Universal 3399 en vez de un kit de vídeo",
+      "paragraphs": [
+        "En comunidades grandes donde no existe presupuesto o acuerdo en junta para migrar toda la finca a 2 hilos DUOX Plus, sustituir únicamente el telefonillo interior estropeado por un Loft Universal 3399 cuesta alrededor de 35 € y resuelve el problema en veinte minutos.",
+        "Y si a posteriori quieres contestar al portal desde el móvil y abrir con Alexa, siempre puedes añadir un adaptador tipo Ring Intercom sobre los propios bornes del Loft Universal 3399 sin modificar el cableado ni pedir permiso a la comunidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu equipo Fermax sin equivocarte de bus",
+    "paragraphs": [
+      "En chalets y casas independientes donde vas a cambiar tanto la placa de calle como el monitor interior, el Fermax Way-Fi Plus 1571 ofrece pantalla mucho más grande (7\" táctil), memoria microSD, garaje y mejor relación prestaciones-precio. Si tu edificio o reforma ya utiliza distribución DUOX Plus, mantente dentro del ecosistema DUOX Plus con el City VEO-XS WiFi 94511 (o solo el monitor 9449 si la placa ya está puesta).",
+      "Finalmente, confirma siempre el tipo de instalación en un piso de alquiler o edificio clásico antes de comprar: si entran cinco cables de colores al telefonillo, se trata de un sistema analógico 4+N y el único modelo compatible de esta guía es el Loft Universal 3399."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un monitor Fermax Way-Fi Plus en una comunidad de vecinos con DUOX Plus?",
+      "answer": "No. Aunque ambos trabajan con dos hilos sin polaridad, emplean protocolos de señal y tensiones de alimentación diferentes. En comunidades DUOX Plus únicamente debes montar monitores de la gama DUOX Plus (como VEO, VEO-XS o VEO-XL WiFi)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la antigua app Fermax Blue y la actual DuoxMe?",
+      "answer": "Es la evolución directa de la misma aplicación oficial para monitores WiFi DUOX Plus. DuoxMe sustituyó a Blue mejorando la velocidad de enlace, la gestión de usuarios y la compatibilidad con versiones recientes de iOS y Android, manteniendo su carácter gratuito."
+    },
+    {
+      "question": "¿El Fermax Loft Universal 3399 requiere conexión a internet o pilas?",
+      "answer": "No. Se alimenta directamente de los cinco hilos de la instalación comunitaria 4+N y no necesita WiFi ni baterías de ningún tipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

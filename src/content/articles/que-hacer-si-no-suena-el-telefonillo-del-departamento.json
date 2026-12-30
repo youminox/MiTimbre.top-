@@ -1,0 +1,159 @@
+{
+  "id": 116,
+  "slug": "que-hacer-si-no-suena-el-telefonillo-del-departamento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "No Suena el Telefonillo de Casa: Cómo Revisarlo",
+  "metaDescription": "Guía práctica sobre no suena telefonillo departamento solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "no suena telefonillo departamento solucion",
+  "secondaryKeywords": [
+    "guia no suena telefonillo departamento solucion",
+    "no suena telefonillo departamento solucion paso a paso",
+    "solucion no suena telefonillo departamento solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre no suena telefonillo departamento solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "4+N (5 hilos) o Bus 2 hilos",
+    "connectivitySpec": "Comunidad de vecinos",
+    "storageSpec": "Revisión sin cortocircuitos",
+    "installSpec": "Diagnóstico doméstico seguro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si no suena el telefonillo de tu departamento pero sí funciona el audio o abre la puerta, revisa primero el conmutador de silencio/volumen lateral y si el auricular cuelga bien en la horquilla. Si tampoco hay audio ni apertura, lo más habitual es un cable de llamada suelto en el borne correspondiente (borne 4 en Fermax 4+N), un microinterruptor de colgado fatigado o una avería en el pulsador de tu vivienda en la placa del portal.",
+  "products": [
+    {
+      "name": "Fermax Loft Universal 3399",
+      "badge": "Repuesto Universal 4+N",
+      "bestFor": "Sustituir un telefonillo analógico 4+N cuyo zumbador, altavoz o conmutador se ha averiado",
+      "powerSpec": "Línea comunitaria analógica 4+N",
+      "connectivitySpec": "5 hilos (bornes 1, 2, 3, 4, 6)",
+      "storageSpec": "N/A (solo audio)",
+      "priceRange": "29–45 € / 35–55 $",
+      "keySpecs": [
+        "Compatible con llamada electrónica y zumbador",
+        "Selector de masa común o separada",
+        "Tabla multimarca incluida"
+      ],
+      "pros": [
+        "Solución económica y definitiva cuando falla el terminal interior",
+        "Compatible con Fermax, Tegui, Golmar, Auta y Alcad analógicos"
+      ],
+      "cons": [
+        "No compatible con fincas digitales de 2 hilos (Duox, VDS, SCS)"
+      ],
+      "analysis": "Cuando descartas que sea un fallo comunitario o del botón del portal y confirmas que el zumbador o la horquilla de tu viejo telefonillo murió, el Fermax Loft Universal 3399 permite devolverle la llamada a tu departamento en menos de veinte minutos sin alterar la instalación del edificio.",
+      "queryES": "Fermax Loft Universal 3399",
+      "queryUS": "Fermax Loft Universal 3399"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comprobacion-silencio-horquilla-vecinos",
+      "heading": "Tres verificaciones rápidas antes de sacar el destornillador",
+      "paragraphs": [
+        "Antes de abrir la carcasa del telefonillo (y arriesgarte a soltar un cable o provocar un corto en la comunidad), descarta los tres motivos más frecuentes por los que un aparato deja de sonar de la noche a la mañana.",
+        "Primero busca el interruptor deslizante de silencio o la ruleta lateral de volumen: es increíblemente común rozarla al limpiar o que un niño active el modo «No molestar» (a menudo marcado con un icono de campana tachada o un LED rojo). Segundo comprueba que el auricular esté bien asentado y que el cable rizado no quede pillado debajo: si el conmutador de colgado (horquilla) no baja del todo, el sistema ignora las llamadas entrantes porque cree que estás hablando. Tercero pregunta a un vecino del mismo rellano o planta si a él sí le suena el suyo."
+      ]
+    },
+    {
+      "id": "tabla-sintomas-telefonillo-mudo",
+      "heading": "Qué significa cada combinación de síntomas en tu telefonillo",
+      "paragraphs": [
+        "Pídele a alguien que baje al portal y pulse tu botón mientras descuelgas y pruebas abrir. Ese diagnóstico diferencia si el problema está dentro de tu piso o en el cuarto de telecomunicaciones del edificio:"
+      ],
+      "table": {
+        "caption": "Mapa de averías habituales cuando el telefonillo no emite llamada",
+        "headers": [
+          "Lo que sí funciona",
+          "Lo que falla",
+          "Causa más probable",
+          "Quién debe repararlo"
+        ],
+        "rows": [
+          [
+            "Audio y abrepuertas OK",
+            "No suena al pulsar abajo",
+            "Zumbador/altavoz de timbre o modo silencio; o hilo de llamada suelto",
+            "Propietario (terminal interior)"
+          ],
+          [
+            "Suena muy bajito o ronco",
+            "No se oye desde el salón",
+            "Microinterruptor sucio o selector electrónico/zumbador mal puesto",
+            "Propietario (ajuste o reemplazo)"
+          ],
+          [
+            "Funciona en vecinos, en ti nada",
+            "Sin llamada, sin audio ni apertura",
+            "Pulsador tuyo oxidado en la placa de calle o cable cortado en rellano",
+            "Comunidad / Técnico mantenedor"
+          ],
+          [
+            "No le suena ni abre a ningún vecino",
+            "Todo el bloque muerto",
+            "Alimentador comunitario, magnetotérmico caído o amplificador",
+            "Comunidad de propietarios"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fallo-interno-sistemas-4n-vs-2hilos",
+      "heading": "Revisión interior segura según tengas 4+N o bus digital de 2 hilos",
+      "paragraphs": [
+        "Si el fallo solo afecta a tu vivienda y ya confirmaste que el volumen no está en cero, retira la tapa frontal con suavidad (suele llevar tornillos inferiores o pestañas a presión). En una instalación clásica 4+N encontrarás cinco o más hilos de colores conectados a bornes numerados: revisa visualmente que el hilo de llamada (normalmente el borne 4 en Fermax o 1 en Tegui) no se haya soltado ni presente cobre verde sulfatado. Verifica también si el conmutador plástico que pulsa el auricular al colgar vuelve hacia arriba sin atascarse.",
+        "En un sistema digital de 2 hilos (Fermax Duox, Golmar G2+, Bticino/Tegui 2 hilos), el terminal interior lleva pequeños microinterruptores DIP o configuración por menú que asignan el número de vivienda. Si hubo un corte de luz o un golpe fuerte, a veces basta comprobar que los bornes de bus estén firmes o reiniciar el monitor siguiendo el manual de tu comunidad —pero jamás puentees los dos hilos del bus, ya que pondrías en cortocircuito la fuente común de todo el portal."
+      ],
+      "callout": {
+        "label": "Aviso de seguridad comunitaria",
+        "text": "Si vives de alquiler o tu edificio tiene contrato de mantenimiento de antenas y porteros, no manipules cables de la columna general ni del rellano. En edificios con bus digital, tocar la configuración sin saber el código de vivienda puede dejarte fuera del sistema."
+      }
+    },
+    {
+      "id": "truco-multimetro-o-cambio-pulsador",
+      "heading": "Cómo saber si la llamada llega realmente desde el portal",
+      "paragraphs": [
+        "Si tienes conocimientos básicos y un multímetro, en sistemas analógicos 4+N puedes medir entre la masa común y el hilo de llamada mientras alguien pulsa tu botón en la calle. Si la llamada es por zumbador verás un salto en voltios de alterna (alrededor de 10–15V AC); si es electrónica percibirás una variación de tensión de pulso en DC o AC. Si no llega absolutamente nada al pulsar abajo, el problema está fuera de tu casa —casi siempre el pulsador de la placa de calle con contactos sucios por lluvia o polvo.",
+        "En cambio, si sí llega señal a los bornes pero el altavoz o zumbador permanece mudo, el fallo es indudablemente de la placa electrónica de tu telefonillo. En ese punto suele salir más barato y rápido sustituir el terminal por un modelo universal compatible que intentar soldar una cápsula nueva."
+      ]
+    },
+    {
+      "id": "alternativas-para-no-perder-llamadas",
+      "heading": "Extra útil: cómo enterarte aunque estés lejos del pasillo o fuera de casa",
+      "paragraphs": [
+        "En departamentos largos o dúplex donde el telefonillo quedó instalado junto a la cocina o la puerta blindada, aunque funcione correctamente resulta difícil oírlo desde el dormitorio con la puerta cerrada. Una vez resuelta la avería, tienes dos soluciones sencillas sin obras: montar un repetidor acústico o luminoso auxiliar compatible con tu sistema, o acoplar en paralelo un adaptador inteligente (como Ring Intercom en modelos 4+N y 2 hilos compatibles) para recibir el aviso en el móvil y en altavoces Alexa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi telefonillo no suena cuando está colgado pero sí funciona si lo descuelgo?",
+      "answer": "Es el síntoma clásico de la horquilla (conmutador de colgado) sucia o rota, o de haber invertido el hilo de llamada (borne 4) con el hilo de altavoz (borne 6) tras una mudanza o pintado de pared."
+    },
+    {
+      "question": "¿Me toca pagar a mí o a la comunidad si no suena el telefonillo?",
+      "answer": "Por norma general, si la avería está dentro del aparato de tu vivienda (zumbador, altavoz, auricular o cables que soltaste al pintar) corresponde al propietario. Si el fallo viene del pulsador de la calle, la placa exterior o el cableado común de la escalera, lo cubre la comunidad."
+    },
+    {
+      "question": "¿Puedo cambiar el telefonillo viejo por cualquier otro modelo que vea en Amazon?",
+      "answer": "No. Antes debes saber si tu finca usa sistema analógico 4+N (5 hilos) o digital de 2 hilos (y qué marca). Un modelo 4+N universal como Fermax 3399 no funcionará jamás en un edificio digital de 2 hilos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

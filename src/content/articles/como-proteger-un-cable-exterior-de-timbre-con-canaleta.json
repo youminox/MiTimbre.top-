@@ -1,0 +1,165 @@
+{
+  "id": 251,
+  "slug": "como-proteger-un-cable-exterior-de-timbre-con-canaleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Protección de Cableado Exterior con Canaleta",
+  "metaDescription": "Guía práctica sobre proteger cable exterior timbre canaleta: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "proteger cable exterior timbre canaleta",
+  "secondaryKeywords": [
+    "guia proteger cable exterior timbre canaleta",
+    "proteger cable exterior timbre canaleta paso a paso",
+    "solucion proteger cable exterior timbre canaleta"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre proteger cable exterior timbre canaleta, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Baja tensión (8–24V / 48V PoE)",
+    "connectivitySpec": "Cat6 exterior / bus 2 hilos",
+    "storageSpec": "No aplica (protección física)",
+    "installSpec": "Fachadas, ladrillo, piedra y SATE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger un cable exterior de timbre sin que se degrade con el sol ni entre agua en la pared debes combinar cuatro medidas: elegir canaleta o tubo PVC rígido con aditivo anti-UV (IP54–IP65) fijado con tacos inoxidables en lugar de cinta adhesiva interior, perforar el muro con una ligera pendiente ascendente desde fuera hacia dentro, formar un bucle antigoteo en forma de U antes de entrar en el pasamuros, y sellar con polímero MS o silicona neutra (nunca ácida cerca del cobre).",
+  "products": [
+    {
+      "name": "Canaleta Exterior PVC Anti-UV D-Line (perfil semicircular)",
+      "badge": "Acabado Limpio en Fachada",
+      "bestFor": "Disimular cables de timbre 8–24V o Cat6 exterior sobre ladrillo pintado, marcos de madera o PVC",
+      "powerSpec": "No aplica (protección pasiva UV)",
+      "connectivitySpec": "Compatible con cables 2 hilos y Ethernet",
+      "storageSpec": "No aplica",
+      "priceRange": "15–29 € / 16–32 $",
+      "keySpecs": [
+        "Perfil semicircular pintable en blanco, negro o marrón",
+        "Material PVC estabilizado para intemperie",
+        "Tapa abatible de cierre a presión para mantenimiento",
+        "Accesorios de codo 90°, unión y remate disponibles"
+      ],
+      "pros": [
+        "Se integra mejor en fachadas vistas que un tubo industrial gris",
+        "Permite abrir la tapa para cambiar un cable sin romper la pared"
+      ],
+      "cons": [
+        "En exteriores húmedos o rugosos conviene reforzarla con tornillos y tacos en lugar de depender solo del adhesivo"
+      ],
+      "analysis": "Un perfil semicircular tipo D-Line ofrece un equilibrio muy bueno entre discreción estética y protección frente al sol y pequeños roces junto a la puerta. Pintado en el tono exacto de la carpintería o fachada pasa prácticamente inadvertido.",
+      "queryES": "D-Line canaleta exterior cables PVC",
+      "queryUS": "D-Line outdoor cable cover raceway UV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-cable-expuesto",
+      "heading": "Los tres enemigos de un cable de timbre al aire libre",
+      "paragraphs": [
+        "Aunque los timbres trabajan con baja tensión (8–24V AC, 24V DC o PoE de 48V), un cable desnudo en fachada rara vez dura más de dos o tres años sin dar problemas. La radiación ultravioleta del sol cristaliza y agrieta las fundas de PVC interior hasta dejar el cobre al aire; el agua capilar resbala por la cubierta hacia el interior de los bornes provocando sulfatación verde y caídas de tensión; y los roces accidentales con escaleras, podas o incluso animales domésticos terminan partiendo los conductores.",
+        "La canaleta de interior adhesiva que se vende para salones no soluciona esto en exteriores: su pegamento se despega con el primer verano de calor y la tapa se amarillea y vuelve quebradiza en pocas estaciones."
+      ]
+    },
+    {
+      "id": "comparativa-canaletas-y-tubos",
+      "heading": "Qué canaleta o tubo elegir según tu fachada y exposición",
+      "paragraphs": [
+        "La elección correcta depende de si la fachada da a la calle con riesgo de vandalismo, si recibe sol de mediodía o si priorizas estética discreta:"
+      ],
+      "table": {
+        "caption": "Guía de materiales para canalizar cables de videotimbre en exterior",
+        "headers": [
+          "Protección",
+          "Resistencia UV / IP",
+          "Impacto (IK)",
+          "Fijación ideal",
+          "Dónde conviene usarla"
+        ],
+        "rows": [
+          [
+            "Canaleta PVC anti-UV (16×8 / 20×12)",
+            "Buena / IP44–IP54",
+            "Media (IK06)",
+            "Taco + tornillo inox",
+            "Marcos de puerta y porches"
+          ],
+          [
+            "Tubo rígido PVC M16 / M20",
+            "Muy alta / IP65",
+            "Alta (IK07–IK08)",
+            "Abrazaderas clip muro",
+            "Muros de jardín y chalets"
+          ],
+          [
+            "Tubo corrugado libre halógenos ext.",
+            "Alta (según clase)",
+            "Media",
+            "Grapas o enterrado",
+            "Zanjas y zonas ocultas"
+          ],
+          [
+            "Perfil aluminio / acero galvanizado",
+            "Máxima / IP65+",
+            "Muy alta (IK10)",
+            "Tornillería acero inox",
+            "A pie de calle o anti-vandálico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-bucle-y-taladro",
+      "heading": "Pendiente del taladro, bucle antigoteo y sellado sin corroer el cobre",
+      "paragraphs": [
+        "El error más frecuente al entrar el cable desde el exterior hacia el cuadro o el monitor es taladrar recto en horizontal —o peor aún, cuesta abajo hacia dentro—. Cualquier gota que se cuele tras el soporte del timbre usará el propio cable como tobogán hasta manchar la pared interior. Taladra siempre con una inclinación de 10° a 15° subiendo desde fuera hacia dentro de la vivienda.",
+        "Antes de introducir el conductor en el agujero o en el prensaestopas de una caja estanca IP65, forma una pequeña curva en forma de U hacia abajo (bucle antigoteo) de unos 5 cm. El agua escurrirá por el punto más bajo de la curva y caerá al suelo en vez de avanzar hacia la electrónica."
+      ],
+      "callout": {
+        "label": "Silicona neutra o polímero MS: nunca acética",
+        "text": "Evita la silicona sanitaria acética (la que huele fuerte a vinagre) para sellar cables o bornes de timbre: durante el curado libera ácido acético que ataca y oxida el cobre en pocos meses. Usa siempre silicona neutra o polímero MS pintable de exterior."
+      }
+    },
+    {
+      "id": "consejos-sate-y-normativa",
+      "heading": "Fachadas con aislamiento SATE, tornillería y separación de 230V",
+      "paragraphs": [
+        "En viviendas modernas con fachada SATE (aislamiento térmico exterior de poliestireno o lana mineral), los tacos de nylon normales se salen con un tirón suave. Necesitarás tacos espirales específicos para aislamiento que no aplasten el revestimiento y permitan fijar la canaleta o el tubo con sellado en la cabeza del tornillo inoxidable A2/A4.",
+        "Por seguridad y calidad de imagen en cables de red Cat6 PoE o buses de 2 hilos, nunca compartas la misma canaleta estrecha con una línea de fuerza de 230V/120V AC de un foco del porche o del motor del garaje. Mantén una separación física o un tabique divisor interno dentro del perfil para evitar interferencias electromagnéticas y riesgos eléctricos."
+      ]
+    },
+    {
+      "id": "resumen-mantenimiento-anual",
+      "heading": "Revisión rápida tras tormentas y elección del propio cable",
+      "paragraphs": [
+        "Una canaleta de calidad no compensa el uso de cable telefónico de interior sin protección exterior. Si la tirada va a recorrer sol o humedad incluso entubada, emplea manguera de cobre estañado con cubierta PE/PVC exterior (o cable Cat6 PE exterior para equipos PoE como Reolink D340P). Una inspección visual rápida al año —comprobando juntas de silicona y tapones de extremo— asegura décadas de funcionamiento sin falsas caídas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la canaleta autoadhesiva blanca en una fachada exterior al sol?",
+      "answer": "No es recomendable. El adhesivo acrílico barato pierde agarre con la dilatación térmica del sol y la lluvia. Aunque la canaleta incluya cinta de fábrica, refuérzala siempre con tacos y tornillos de acero inoxidable."
+    },
+    {
+      "question": "¿Puedo pintar la canaleta PVC del color del ladrillo o del marco de la puerta?",
+      "answer": "Sí, si eliges PVC pintable, limpias antes la grasa con alcohol isopropílico y aplicas una imprimación ligera o pintura acrílica exterior apta para plásticos."
+    },
+    {
+      "question": "¿Qué diámetro de tubo necesito para un cable Cat6 PoE con conector RJ45?",
+      "answer": "Si ya lleva el conector RJ45 engarzado, necesitarás mínimo un tubo rígido M20 o M25 (y curvas abiertas) para pasar la clavija sin forzarla. Si pasas el cable sin crimpar y engarzas el conector después, con M16 o canaleta de 16×8 mm sobra espacio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

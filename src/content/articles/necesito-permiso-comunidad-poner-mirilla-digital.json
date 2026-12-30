@@ -1,0 +1,159 @@
+{
+  "id": 49,
+  "slug": "necesito-permiso-comunidad-poner-mirilla-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "¿Hace Falta Permiso para Poner Mirilla Digital?",
+  "metaDescription": "Guía práctica sobre permiso comunidad mirilla digital legal: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "permiso comunidad mirilla digital legal",
+  "secondaryKeywords": [
+    "necesito permiso vecinos mirilla digital",
+    "sentencia supremo 592/2025 mirilla camara",
+    "mirilla digital con grabacion aepd comunidad"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre permiso comunidad mirilla digital legal, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / Pilas AA / AAA",
+    "connectivitySpec": "Sin WiFi o WiFi con máscaras",
+    "storageSpec": "Solo directo vs microSD / nube",
+    "installSpec": "Puerta privativa (comunidad)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España no necesitas permiso de la comunidad de propietarios para instalar una mirilla digital que únicamente muestra la imagen en una pantalla interior al pulsar un botón, porque sustituye la mirilla óptica tradicional en una puerta privativa. En cambio, si el equipo graba vídeos, envía alertas por movimiento al móvil o enfoca la puerta de un vecino, sí entra en juego la normativa de protección de datos (RGPD/LOPDGDD) y la doctrina del Tribunal Supremo (STS 592/2025), por lo que puede considerarse desproporcionada y obligarte a retirarla.",
+  "products": [
+    {
+      "name": "AYR 752 Mirilla Digital Electrónica",
+      "badge": "Opción sin grabación",
+      "bestFor": "Evitar cualquier conflicto legal en comunidades al ofrecer visualización directa sin almacenar imágenes",
+      "powerSpec": "2 pilas AAA integradas",
+      "connectivitySpec": "Sin WiFi (circuito cerrado local)",
+      "storageSpec": "No graba ni almacena vídeo",
+      "priceRange": "45–65 € / 49–69 $",
+      "keySpecs": [
+        "Pantalla LCD interior de 3,2 pulgadas",
+        "Instalación directa en el orificio de la mirilla clásica",
+        "Solo se activa manualmente desde dentro de la vivienda"
+      ],
+      "pros": [
+        "Cero tratamiento de datos personales y cero riesgos ante la AEPD",
+        "No requiere permiso de junta ni altera la estética exterior"
+      ],
+      "cons": [
+        "No envía notificaciones al móvil ni deja registro de visitas"
+      ],
+      "analysis": "Cuando hay vecinos sensibles a la privacidad o la puerta del vecino queda justo enfrente, una mirilla digital de solo visualización como la AYR 752 aporta pantalla grande para mayores y niños con total tranquilidad jurídica.",
+      "queryES": "AYR 752 mirilla digital electronica",
+      "queryUS": "digital peephole door viewer non recording LCD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-visualizacion-vs-grabacion",
+      "heading": "La frontera legal: ver en directo no es lo mismo que grabar el rellano",
+      "paragraphs": [
+        "Tanto la Agencia Española de Protección de Datos (AEPD) en resoluciones de archivo como la E/00266/2016 y la E/08332/2021 como los tribunales civiles trazan una línea muy clara entre sustituir una mirilla clásica por una pantalla interior y montar una cámara de videovigilancia encubierta orientada al pasillo común.",
+        "Cuando la mirilla electrónica carece de memoria, no tiene sensor de movimiento y únicamente enciende el LCD interior durante 10 segundos al pulsar desde dentro, cumple exactamente la misma función que el ojo de buey de cristal. No existe tratamiento de datos personales y la puerta suele considerarse elemento privativo siempre que no rompas la estética uniforme exigida en los estatutos."
+      ],
+      "table": {
+        "caption": "Situación jurídica orientativa según el tipo de dispositivo en España",
+        "headers": [
+          "Tipo de mirilla / cámara",
+          "¿Requiere permiso de junta?",
+          "Riesgo ante AEPD / tribunales",
+          "Clave técnica decisiva"
+        ],
+        "rows": [
+          [
+            "Digital solo visualización (sin grabar)",
+            "No (salvo estética estatutos)",
+            "Muy bajo / inexistente",
+            "Se activa solo manualmente desde dentro"
+          ],
+          [
+            "Digital con foto al tocar el timbre",
+            "No si no invade otra puerta",
+            "Bajo-Medio según encuadre",
+            "Sin detección automática ni nube continua"
+          ],
+          [
+            "Con sensor de movimiento y nube/microSD",
+            "Recomendable y revisable",
+            "Alto (STS 592/2025)",
+            "Puede captar entradas/salidas vecinas"
+          ],
+          [
+            "Cámara fijada en pared común del pasillo",
+            "Sí (mayoría 3/5 LPH)",
+            "Muy alto sin acuerdo",
+            "Afecta a elemento común de la finca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sentencia-supremo-592-2025",
+      "heading": "Qué cambió con la sentencia 592/2025 del Tribunal Supremo",
+      "paragraphs": [
+        "Hasta hace poco circulaba el mito de que colocar cualquier mirilla WiFi en la hoja de la puerta blindaba automáticamente al propietario porque la madera es suya. La sentencia 592/2025 del Tribunal Supremo (17 de julio de 2025) corrigió esa interpretación al ordenar retirar una mirilla con sensor de movimiento y grabación en la nube instalada en un piso de Madrid que enfocaba directamente la puerta y parte del interior del vecino de enfrente.",
+        "El fallo aplicó el triple test de proporcionalidad: idoneidad, necesidad y proporcionalidad estricta. Aunque la puerta sea privativa, la simple capacidad de registrar de manera automatizada horarios de entrada, salidas, visitas y paquetería del vecino lesiona el derecho a la intimidad del artículo 18.1 de la Constitución si no existe un riesgo previo acreditado ni medidas técnicas menos invasivas."
+      ]
+    },
+    {
+      "id": "lph-estatutos-y-puertas-uniformes",
+      "heading": "Cuándo entra la Ley de Propiedad Horizontal (LPH) en pisos",
+      "paragraphs": [
+        "Incluso con una mirilla sin grabación conviene revisar dos detalles de la Ley de Propiedad Horizontal: la estética exterior de las puertas y la prohibición de perforar elementos comunes. Si el bloque tiene todas las puertas de madera idénticas y colocas un bloque exterior voluminoso de color negro brillante o un videotimbre atornillado al marco comunitario de piedra, la comunidad sí puede exigir su retirada por alteración estética.",
+        "En Latinoamérica la lógica suele ser análoga bajo los reglamentos internos de copropiedad o propiedad horizontal (por ejemplo en México, Colombia, Perú o Argentina): se toleran reemplazos discretos del visor óptico existentes, pero la asamblea prohíbe cámaras exteriores que apunten al hall o graben a otros residentes sin autorización escrita."
+      ]
+    },
+    {
+      "id": "buenas-practicas-si-usas-wifi",
+      "heading": "Cómo configurar una mirilla o timbre inteligente para minimizar riesgos legales",
+      "paragraphs": [
+        "Si finalmente optas por una mirilla con cámara conectada porque sufres pérdidas reales de paquetería o necesitas atender entregas desde el trabajo, aplica criterios de privacidad desde el diseño antes de que surja cualquier queja vecinal:"
+      ],
+      "bullets": [
+        "Desactiva la grabación por movimiento genérico del rellano y limita la captura únicamente al momento en que alguien pulsa tu timbre físico.",
+        "Configura zonas de exclusión o máscaras de privacidad negras sobre la puerta del vecino, el ascensor y la zona de escaleras.",
+        "Reduce la retención de clips en microSD o nube al mínimo razonable (por ejemplo 7 días) y activa autenticación en dos pasos en la aplicación.",
+        "Mantén un ángulo lo más corto posible o inclinado hacia el umbral propio en lugar de un gran angular de 180° que barra todo el corredor.",
+        "En caso de que tu equipo realice grabación continua o sistemática de zona común por motivos de seguridad acreditados, coloca el cartel informativo de zona videovigilada conforme al artículo 22 de la LOPDGDD."
+      ],
+      "callout": {
+        "label": "Aviso importante",
+        "text": "Esta guía tiene carácter meramente informativo y técnico. Ante denuncias formales, sanciones administrativas (que en resoluciones de la AEPD parten de 300 € en infracciones leves retiradas a tiempo y escalan a miles de euros) o redacción de estatutos comunitarios, consulta siempre a un abogado especializado en propiedad horizontal y protección de datos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede la comunidad obligarme a quitar una mirilla digital que no graba?",
+      "answer": "En general no, siempre que sustituya el orificio existente sin dañar elementos comunes ni romper de forma evidente la uniformidad estética exterior de la puerta. Al no almacenar imágenes no existe infracción de protección de datos."
+    },
+    {
+      "question": "¿Qué ocurre si mi vecino de enfrente instala una mirilla WiFi grabando mi puerta?",
+      "answer": "Primero conviene solicitar por escrito (burofax o correo amistoso a través del administrador) que desactive la grabación por movimiento y aplique máscaras de privacidad. Si se niega, puedes presentar reclamación ante la AEPD aportando pruebas objetivas o acudir a la vía civil."
+    },
+    {
+      "question": "¿Es más legal un videotimbre que una mirilla digital con cámara?",
+      "answer": "No necesariamente. Para la ley manda la función, el encuadre y el tratamiento de datos, no el nombre comercial del producto. Un videotimbre con gran angular de 180° y grabación continua en el rellano plantea exactamente los mismos riesgos que una mirilla grabadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

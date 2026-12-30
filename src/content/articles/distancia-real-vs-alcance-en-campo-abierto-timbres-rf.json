@@ -1,0 +1,164 @@
+{
+  "id": 286,
+  "slug": "distancia-real-vs-alcance-en-campo-abierto-timbres-rf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Alcance en Campo Abierto vs Interior Real",
+  "metaDescription": "Guía práctica sobre alcance real timbre 300m muros: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "alcance real timbre 300m muros",
+  "secondaryKeywords": [
+    "guia alcance real timbre 300m muros",
+    "alcance real timbre 300m muros paso a paso",
+    "solucion alcance real timbre 300m muros"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre alcance real timbre 300m muros, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pila CR2032 / Cinético / AC enchufe",
+    "connectivitySpec": "RF 433,92 MHz vs 868 MHz",
+    "storageSpec": "No aplica (enlace radiofrecuencia)",
+    "installSpec": "Chalets, verjas y muros gruesos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 959,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un timbre inalámbrico anunciado con «300 m de alcance en campo abierto» suele rendir entre 25 y 70 metros reales en una vivienda habitual, y todavía menos si cruza muros de hormigón armado, piedra gruesa o una verja metálica. El dato de la caja se mide en línea de vista directa sin obstáculos ni interferencias; en la práctica, la banda de 868 MHz y un receptor repetidor a mitad de camino multiplican la fiabilidad.",
+  "products": [
+    {
+      "name": "Honeywell Home DC915N Serie 9",
+      "badge": "Mejor Alcance Real 868 MHz",
+      "bestFor": "Casas grandes, parcelas con jardín y paredes gruesas donde los modelos 433 MHz fallan",
+      "powerSpec": "Receptor 4× LR14 (C) o micro-USB · Pulsador CR2032",
+      "connectivitySpec": "Radiofrecuencia cifrada ActivLink 868 MHz",
+      "storageSpec": "No aplica (aviso acústico y LED)",
+      "priceRange": "59–79 € / 65–85 $",
+      "keySpecs": [
+        "Alcance nominal de 200 m (extensible a 400 m enlazando dos Serie 9)",
+        "Banda ActivLink 868 MHz mucho menos saturada que 433 MHz",
+        "Potencia acústica de 90 dB con anillo luminoso Halo"
+      ],
+      "pros": [
+        "Enlace mucho más estable frente a mandos de garaje e interferencias",
+        "Permite usar un segundo receptor como repetidor real a mitad del chalet"
+      ],
+      "cons": [
+        "Precio superior frente a kits genéricos de 433 MHz"
+      ],
+      "analysis": "Aunque sobre el papel un modelo económico anuncie 300 metros y el Honeywell DC915N declare 200, en condiciones reales con muros de ladrillo y puertas metálicas la banda cifrada de 868 MHz y la opción de enlace repetidor suelen entregar mayor alcance efectivo.",
+      "queryES": "Honeywell Home DC915N Serie 9",
+      "queryUS": "Honeywell Home DC915N Series 9 doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "atenuacion-por-material-de-pared",
+      "heading": "Cuánto recorta cada muro el alcance real de un timbre «300 m»",
+      "paragraphs": [
+        "Cuando un fabricante indica «300 metros» o «400 metros» en las especificaciones, la prueba se realiza al aire libre en un descampado despejado, con el transmisor y el receptor elevados sobre el suelo y sin ruido radioeléctrico alrededor. En cuanto interpones una fachada de ladrillo, un forjado de cemento o una chapa metálica, la señal cae exponencialmente."
+      ],
+      "table": {
+        "caption": "Pérdida estimada de señal RF (433 / 868 MHz) y alcance práctico aproximado",
+        "headers": [
+          "Obstáculo principal",
+          "Atenuación orientativa",
+          "Alcance real desde «300 m»",
+          "Riesgo de pérdida de pulsación"
+        ],
+        "rows": [
+          [
+            "Campo abierto en línea de vista",
+            "0 dB (referencia)",
+            "200–300 m",
+            "Muy bajo"
+          ],
+          [
+            "Tabique interior de pladur o madera",
+            "2–4 dB",
+            "120–180 m",
+            "Bajo"
+          ],
+          [
+            "Ladrillo hueco / tabiquería estándar",
+            "4–6 dB",
+            "60–110 m",
+            "Bajo–medio"
+          ],
+          [
+            "Piedra gruesa o ladrillo macizo",
+            "8–12 dB",
+            "30–60 m",
+            "Medio–alto"
+          ],
+          [
+            "Forjado de hormigón armado (plantas)",
+            "12–20 dB",
+            "15–35 m (1–2 plantas)",
+            "Alto"
+          ],
+          [
+            "Puerta/buzón de acero o papel aluminio",
+            "15–30 dB",
+            "5–20 m (efecto jaula)",
+            "Muy alto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-433-vs-868-mhz",
+      "heading": "433,92 MHz frente a 868 MHz (y 915 MHz): no todo es potencia bruta",
+      "paragraphs": [
+        "La inmensa mayoría de timbres baratos vendidos en Amazon operan en la banda libre de 433,92 MHz. Esa frecuencia tiene buena penetración en paredes, pero está completamente congestionada en urbanizaciones modernas por mandos de garaje, estaciones meteorológicas, alarmas antiguas, enchufes por radio y sensores de coche. Basta un emisor cercano ruidoso para que el receptor ignore una pulsación breve.",
+        "Por su parte, los sistemas europeos en 868 MHz (como Honeywell ActivLink) —y 915 MHz en buena parte de América— sufren muchísimo menos ruido de fondo y regulan el tiempo de transmisión de cada dispositivo. Además, las unidades buenas transmiten varias tramas redundantes cifradas en apenas milisegundos cada vez que pulsas, multiplicando la tasa de acierto aunque haya obstáculos."
+      ]
+    },
+    {
+      "id": "efecto-metal-y-ubicacion",
+      "heading": "Los errores de montaje que matan el alcance antes de salir de la verja",
+      "paragraphs": [
+        "Pegar un pulsador inalámbrico directamente sobre la hoja de una puerta de hierro, el buzón metálico o una columna de acero galvanizado detuna la pequeña antena interna de pista impresa y absorbe casi toda la energía hacia atrás. Un separador simple de plástico o madera de apenas 15 a 20 mm detrás del pulsador suele recuperar decenas de metros instantáneamente.",
+        "En el interior ocurre algo parecido: enchufar el receptor justo detrás del televisor, pegado a un microondas, al lado de un cuadro eléctrico metálico o a ras del suelo entre dos sofás hunde la recepción. Colocarlo en un enchufe intermedio a media altura y mirando en línea recta hacia la verja mejora mucho la estabilidad."
+      ],
+      "callout": {
+        "label": "Prueba antes de taladrar",
+        "text": "Antes de fijar el pulsador con tornillos en la verja exterior, sujétalo temporalmente con cinta en el punto elegido, cierra todas las puertas y ventanas metálicas y pide a alguien que pulse diez veces seguidas mientras escuchas el receptor más lejano de la casa."
+      }
+    },
+    {
+      "id": "soluciones-si-no-llega",
+      "heading": "Qué hacer cuando tu parcela o sótano supera la cobertura de un solo salto",
+      "paragraphs": [
+        "Si necesitas llevar el aviso hasta una planta alta, un taller al fondo de la parcela o un sótano de hormigón, aplica dos estrategias seguras. La primera es elegir una familia con función repetidora nativa (como dos Honeywell Serie 9 que saltan de 200 a 400 m nominales). La segunda consiste en emplear un timbre con enlace digital y base intermedia o instalar un par de hilos cableados desde la verja hasta un pequeño repetidor resguardado dentro de la entrada de la vivienda.",
+        "Recuerda también vigilar el estado de la pila del pulsador: una celda CR2032 al final de su vida útil reduce la tensión bajo carga de transmisión y acorta el alcance semanas antes de dejar de encender su piloto LED."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un timbre inalámbrico que funcionaba en verano falla en invierno con lluvia?",
+      "answer": "El agua sobre muros porosos y setos densos absorbe parte de la señal RF, y el frío intenso reduce temporalmente el voltaje que entrega una pila de botón CR2032 estándar durante la ráfaga de transmisión."
+    },
+    {
+      "question": "¿Sirve un timbre cinético sin pilas si tengo mucha distancia con muros gruesos?",
+      "answer": "La tecnología cinética es muy cómoda para evitar mantenimiento, pero genera un pulso de energía muy breve y limitado. En parcelas largas o muros de hormigón gruesos suelen ser más fiables los pulsadores con pila de litio de buena calidad y banda 868 MHz."
+    },
+    {
+      "question": "¿Puede un repetidor WiFi mejorar el alcance de un timbre RF de 433 o 868 MHz?",
+      "answer": "No. Los repetidores WiFi operan en 2,4 y 5 GHz y no entienden ni amplifican señales sub-GHz de timbres inalámbricos clásicos; necesitas un receptor compatible con función repetidora en la misma frecuencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": 47,
+  "slug": "ezviz-hp5-videoportero-wifi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Ezviz HP5: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Review técnica completa del Ezviz HP5 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto honesto.",
+  "primaryKeyword": "ezviz hp5 videoportero analisis",
+  "secondaryKeywords": [
+    "ezviz hp5 opiniones",
+    "ezviz hp5 precio amazon",
+    "ezviz hp5 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ezviz HP5) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ezviz HP5"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "24V DC / 1.5 A en monitor (2 hilos)",
+    "connectivitySpec": "2 hilos + WiFi 2.4 / 5 GHz",
+    "storageSpec": "microSD 512 GB + CloudPlay",
+    "installSpec": "Casa y chalet (reforma 2 hilos)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1583,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ezviz HP5 es el videoportero WiFi de 2 hilos más asequible de la marca con pantalla táctil de 7 pulgadas, ideal para sustituir un telefonillo viejo en casas o chalets sin gastar más de 180 €. Mantiene casi todas las virtudes clave de sus hermanos mayores —WiFi de doble banda, apertura remota de puerta y portón, 2 llaveros RFID y microSD hasta 512 GB—, recortando únicamente en resolución (1080p frente a 2K) y ángulo de visión (134° frente a 162°).",
+  "comparisonTable": {
+    "caption": "Ezviz HP5 frente a los modelos 2K de su misma marca y un kit profesional europeo",
+    "headers": [
+      "Modelo",
+      "Resolución y ángulo",
+      "Pantalla interior",
+      "Llaveros RFID",
+      "Almacenamiento",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ezviz HP5",
+        "1080p (1920×1080) · 134°",
+        "7\" táctil (1024×600)",
+        "Sí (2 incluidos)",
+        "microSD 512 GB / Nube",
+        "149–179 € / 159–189 $"
+      ],
+      [
+        "Ezviz CP7 2K",
+        "2K (2048×1296) · 162°",
+        "7\" táctil (1024×600)",
+        "Sí (3 incluidos)",
+        "microSD 512 GB / Nube",
+        "189–239 € / 199–259 $"
+      ],
+      [
+        "Ezviz HP7 2K",
+        "2K (2048×1296) · 162°",
+        "7\" táctil (1024×600)",
+        "Sí (3 incluidos)",
+        "microSD 512 GB / Nube",
+        "219–279 € / 229–289 $"
+      ],
+      [
+        "Fermax Way-Fi Plus 7\"",
+        "HD gran angular · profesional",
+        "7\" táctil mural",
+        "No en kit base",
+        "microSD / app móvil",
+        "299–380 € / Solo EU"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP5",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Casas independientes y chalets que priorizan precio contenido y monitor de 7\" sobre resolución 2K",
+      "powerSpec": "24V DC / 1.5 A en monitor (placa por 2 hilos)",
+      "connectivitySpec": "2 hilos digital (compatible 4 hilos) + WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "149–179 € / 159–189 $",
+      "keySpecs": [
+        "Cámara exterior Full HD 1080p",
+        "Ángulo diagonal de 134° (IR 6 m)",
+        "Monitor táctil en color de 7\" (1024×600)",
+        "Apertura remota de puerta y portón",
+        "Incluye 2 llaveros RFID inteligentes"
+      ],
+      "pros": [
+        "Precio notablemente inferior a Fermax, Bticino o los modelos 2K de la propia Ezviz",
+        "Monitor interior muy delgado con doble banda WiFi 2.4/5 GHz para evitar microcortes",
+        "Mismo soporte de microSD de hasta 512 GB sin cuota obligatoria y códec H.265",
+        "Mantiene apertura dual para cerradero peatonal y automatismo de garaje/cancela"
+      ],
+      "cons": [
+        "El ángulo de 134° es más estrecho que los 162° del CP7/HP7 para cubrir paquetes en el suelo",
+        "Resolución limitada a 1080p (correcta en corto alcance, justa si haces zoom a distancia)",
+        "Sin compatibilidad nativa RTSP/ONVIF para grabadores NVR ni HomeKit"
+      ],
+      "analysis": "El Ezviz HP5 resulta especialmente inteligente como puerta de entrada al mundo de los videoporteros WiFi de 2 hilos. A diferencia de recortar en pantalla o en conectividad —errores típicos de gamas económicas—, Ezviz mantiene intactos el monitor capacitivo de 7 pulgadas, el WiFi doble banda y la compatibilidad con tarjetas microSD de hasta 512 GB. Los recortes caen exactamente donde menos duelen en accesos frontales normales: resolución 1080p, óptica de 134° y dos llaveros RFID en lugar de tres. Para puertas de parcela estrechas o presupuestos alrededor de 160 €, difícilmente encontrarás un conjunto más completo.",
+      "queryES": "Ezviz HP5 videoportero wifi",
+      "queryUS": "EZVIZ HP5 1080p Video Doorphone"
+    },
+    {
+      "name": "Ezviz CP7 2K",
+      "badge": "Salto a 2K y 162°",
+      "bestFor": "Entradas anchas o portales donde necesitas mayor ángulo vertical/horizontal y nitidez 2K",
+      "powerSpec": "24V DC en monitor (2 hilos)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "189–239 € / 199–259 $",
+      "keySpecs": [
+        "Resolución 2K (2048×1296)",
+        "Lente ultra gran angular 162°",
+        "3 llaveros RFID y placa IP65"
+      ],
+      "pros": [
+        "Mayor detalle en matrículas y rostros a contraluz",
+        "El ángulo de 162° reduce puntos ciegos junto a la pared"
+      ],
+      "cons": [
+        "Suele costar entre 35 y 60 € más que el HP5 en Amazon"
+      ],
+      "analysis": "Si la diferencia de precio entre HP5 y CP7 cae por debajo de 35 euros en una oferta puntual, da el salto al CP7. La óptica de 162° con 2K marca diferencia real en entradas despejadas o jardines anchos.",
+      "queryES": "Ezviz CP7 2K videoportero",
+      "queryUS": "EZVIZ CP7 2K Smart Video Doorphone"
+    },
+    {
+      "name": "Fermax Way-Fi Plus 7\"",
+      "badge": "Alternativa profesional",
+      "bestFor": "Instalaciones eléctricas donde se busca soporte local de recambios europeos y fuente carril DIN dedicada",
+      "powerSpec": "Fuente carril DIN 32V DC (incluida en kit)",
+      "connectivitySpec": "2 hilos no polarizado + WiFi en monitor",
+      "storageSpec": "Memoria interna / microSD + app",
+      "priceRange": "299–380 € / Solo mercado EU",
+      "keySpecs": [
+        "Marca clásica con red técnica en España",
+        "Alimentador de carril DIN profesional",
+        "Monitor 7\" táctil manos libres"
+      ],
+      "pros": [
+        "Integración limpia en cuadro eléctrico sin adaptador enchufado a la vista",
+        "Servicio técnico presencial extendido entre electricistas españoles"
+      ],
+      "cons": [
+        "Casi el doble de precio que el Ezviz HP5 para un rendimiento doméstico comparable"
+      ],
+      "analysis": "Fermax sigue siendo el estándar preferido de muchos electricistas de obra en España por la facilidad de conseguir repuestos a largo plazo y su fuente DIN, pero pagas un sobreprecio importante frente al Ezviz HP5.",
+      "queryES": "Fermax Way-Fi Plus kit videoportero 7",
+      "queryUS": "2 wire WiFi video intercom 7 inch screen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ultrafino-y-placa-hp5",
+      "heading": "Diseño del monitor ultrafino de 7 pulgadas y acabado de la placa de calle",
+      "paragraphs": [
+        "Una de las virtudes estéticas más agradecidas del Ezviz HP5 frente a videoporteros clásicos voluminosos es el perfil estilizado de su pantalla táctil interior de 7 pulgadas (resolución 1024 × 600). En una pared blanca de recibidor moderno se integra casi como un pequeño cuadro tecnológico, sin el típico auricular colgante de plástico amarilleable de los equipos analógicos.",
+        "La placa exterior adopta un formato estrecho pensado para atornillar sobre pilastras de ladrillo o columnas metálicas finas donde apenas cabe un timbre convencional. Incluye visera de lluvia y resistencia para exteriores, aunque en orientaciones muy castigadas por sol directo o lluvia lateral conviene sellar con silicona neutra el contorno superior para proteger la entrada del cable."
+      ]
+    },
+    {
+      "id": "camara-1080p-angulo-134",
+      "heading": "Rendimiento real del sensor 1080p y sus límites de ángulo (134°)",
+      "paragraphs": [
+        "El HP5 integra un sensor CMOS de 1/2,7 pulgadas con lente de 2,0 mm y apertura generosa F1.6 que graba en 1920 × 1080 (Full HD). Frente a un portero de vídeo CVBS antiguo, la mejora es abismal: los rasgos faciales a metro y medio se distinguen perfectamente tanto de día como en oscuridad total gracias a los dos infrarrojos de 850 nm con alcance de hasta 6 metros.",
+        "Dónde sí se nota el ahorro respecto al CP7 y al HP7 es en la cobertura perimetral y el margen para recortar imagen. El ángulo diagonal de 134° basta si el visitante se planta frente al botón, pero si alguien se coloca escorado a un lado de la verja o deja una caja pequeña justo en el escalón pegado al muro, puede quedar fuera de plano. Conviene probar la altura ideal de montaje (en torno a 1,45 m) antes de hacer los taladros definitivos."
+      ]
+    },
+    {
+      "id": "instalacion-2-hilos-apertura-dual",
+      "heading": "Instalación rápida a 2 hilos, RFID y apertura de doble acceso",
+      "paragraphs": [
+        "Como el resto de la gama moderna de Ezviz, el HP5 se conecta mediante un bus digital de 2 hilos (compatible igualmente con instalaciones existentes de 4 hilos) capaz de cubrir tiradas largas de hasta 120 metros con par trenzado adecuado. Esto te permite jubilar un antiguo telefonillo o un pulsador cableado aprovechando exactamente el mismo corrugado interior.",
+        "Además de contestar desde la pantalla de 7 pulgadas o la aplicación móvil, permite desbloquear tanto el cerradero eléctrico de la puerta peatonal como una segunda cancela motorizada mediante relé independiente. En la caja incluye 2 llaveros RFID inteligentes para entrar sin llaves (una unidad menos que los tres incluidos en CP7 y HP7), permitiendo dar de baja un llavero perdido desde la propia pantalla sin cambiar el bombín."
+      ],
+      "callout": {
+        "label": "Consejo para cableados muy largos",
+        "text": "Si tu verja está a más de 40 metros del recibidor interior y vas a reutilizar cable antiguo, une conductores sobrantes en paralelo si dispones de 4 hilos o asegúrate de usar sección mínima de 1,0–1,5 mm² para evitar caídas de tensión durante la apertura del cerradero eléctrico."
+      }
+    },
+    {
+      "id": "wifi-doble-banda-audio-y-privacidad",
+      "heading": "Conectividad doble banda, cambio de voz y almacenamiento sin cuotas",
+      "paragraphs": [
+        "El monitor interior integra conectividad WiFi en las bandas de 2,4 y 5 GHz (con versiones recientes compatibles incluso con entornos WiFi 6 en el router), de modo que el enlace con la app móvil no sufre las paredes exteriores ni los portones metálicos. A la hora de atender una llamada desde la calle puedes activar la función de cambio de voz para reforzar la privacidad cuando hay niños solos en casa o desconocidos preguntando por horarios.",
+        "En materia de grabaciones mantiene el gran atractivo de Ezviz frente a Ring: admite tarjetas microSD de hasta 512 GB alojadas de forma segura dentro del monitor interior, combinadas con compresión H.265 para estirar meses el historial sin abonar suscripciones mensuales. El plan en la nube CloudPlay queda como un extra puramente opcional."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-hp5",
+      "heading": "Veredicto final: ¿cuándo elegir el Ezviz HP5 frente al CP7 o un kit Fermax?",
+      "paragraphs": [
+        "El Ezviz HP5 es la compra más racional si tu presupuesto se mueve alrededor de 150–175 euros, tienes un par de hilos existente hasta una puerta frontal normal y quieres disfrutar de pantalla táctil de 7\", control remoto desde el móvil, apertura de puerta y garaje y cero cuotas fijas.",
+        "Solo merece la pena pagar más por el Ezviz CP7 2K cuando necesitas ver los laterales de un jardín amplio o mayor nitidez al hacer zoom (162° y 2K), o invertir casi el doble en un Fermax Way-Fi Plus si exiges fuente profesional en carril DIN y red de recambios tradicional de electricista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Ezviz HP5 incluye fuente de alimentación o hay que comprarla aparte?",
+      "answer": "Sí incluye el adaptador de corriente de 24V DC / 1,5 A que alimenta el monitor interior, desde donde también viaja la energía hacia la placa exterior a través de los dos hilos."
+    },
+    {
+      "question": "¿Se puede añadir una cámara de seguridad Ezviz extra para verla en la pantalla del HP5?",
+      "answer": "Sí, la aplicación Ezviz permite gestionar todo bajo un mismo techo, aunque la experiencia más rápida y nativa de visualización automática en el monitor mural está centrada en la propia placa de calle y accesos vinculados."
+    },
+    {
+      "question": "¿Funciona el HP5 si el cerradero de mi puerta es de corriente alterna (AC) tradicional?",
+      "answer": "Comprueba siempre la especificación exacta de tu cerradero: la placa del HP5 admite cerraderos eléctricos de hasta 12V DC / 1,1 A (preferiblemente con memoria mecánica). Si el tuyo es antiguo de alto consumo o 24V AC, conviene intercalar un relé externo con fuente dedicada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los 2 llaveros RFID del HP5 y los del CP7?",
+      "answer": "La tecnología de proximidad es idéntica y permite añadir más etiquetas compatibles desde el menú del monitor. La única diferencia de fábrica es que el kit HP5 incluye 2 llaveros en la caja frente a los 3 que trae el CP7."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

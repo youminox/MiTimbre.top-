@@ -1,0 +1,159 @@
+{
+  "id": 193,
+  "slug": "como-ampliar-un-videoportero-a-un-segundo-monitor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Añadir un Segundo Monitor a tu Videoportero",
+  "metaDescription": "Guía práctica sobre conectar dos monitores videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "conectar dos monitores videoportero",
+  "secondaryKeywords": [
+    "guia conectar dos monitores videoportero",
+    "conectar dos monitores videoportero paso a paso",
+    "solucion conectar dos monitores videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre conectar dos monitores videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos / IP PoE / WiFi",
+    "connectivitySpec": "Cascada, estrella o red LAN",
+    "storageSpec": "Maestro + Esclavo / Intercom",
+    "installSpec": "Chalet de 2 o 3 plantas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1119,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un segundo monitor a un videoportero debes comprobar primero su topología: en kits de 2 hilos (Fermax Way-Fi Plus, Ezviz HP7, BTicino Classe 100) se cablea un par paralelo o en cascada respetando la dirección de maestro/esclavo (DIP switch) y el límite del alimentador; en sistemas IP PoE basta conectar la segunda pantalla a un switch PoE en la misma red LAN; y si no puedes pasar cables entre plantas, la alternativa directa es añadir una pantalla WiFi (Echo Show) o la app móvil.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi (con monitores ampliables)",
+      "badge": "Ecosistema 2 hilos sencillo",
+      "bestFor": "Casas de dos plantas que quieren pantalla de 7\" principal y control completo en móvil o segunda pantalla",
+      "powerSpec": "Bus 2 hilos + alimentador 24V DC incluido",
+      "connectivitySpec": "2 hilos + WiFi doble banda 2,4/5 GHz",
+      "storageSpec": "microSD hasta 512 GB en monitor interior",
+      "priceRange": "229–279 € / 249–299 $",
+      "keySpecs": [
+        "Resolución 2K con ángulo ultra amplio 162°",
+        "Monitor táctil de 7\" y apertura puerta/garaje",
+        "Compatible con desvío simultáneo a múltiples smartphones y Alexa"
+      ],
+      "pros": [
+        "Reutiliza cableado antiguo de 2 hilos con instalación muy directa",
+        "Permite contestar en paralelo desde el móvil o Echo Show en el piso superior"
+      ],
+      "cons": [
+        "Las pantallas interiores adicionales de 2 hilos deben ser compatibles con la misma serie"
+      ],
+      "analysis": "Antes de tirar rozas para subir un cable a la buhardilla o al dormitorio principal, evalúa si tu videoportero actual admite monitores adicionales de su misma gama o si resulta más económico combinar el monitor de la planta baja con una pantalla inteligente en la superior y notificaciones móviles sin cuota.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "EZVIZ HP7 2K video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-y-limites-por-sistema",
+      "heading": "Qué admite cada arquitectura antes de comprar una segunda pantalla",
+      "paragraphs": [
+        "Añadir un monitor no consiste simplemente en empalmar dos cables en cualquier punto del pasillo y esperar a que aparezca vídeo en ambas pantallas. Los videoporteros analógicos y digitales de 2 hilos imponen reglas estrictas sobre topología, impedancia de terminación, dirección lógica (para evitar que ambas pantallas colisionen) y consumo eléctrico máximo del alimentador DIN.",
+        "La siguiente tabla resume las posibilidades habituales y el límite máximo en los sistemas más frecuentes en España y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Requisitos para instalar un segundo monitor según la tecnología del videoportero",
+        "headers": [
+          "Tecnología",
+          "Cableado del 2.º monitor",
+          "Configuración necesaria",
+          "¿Suele requerir fuente extra?"
+        ],
+        "rows": [
+          [
+            "2 hilos Fermax Way-Fi Plus",
+            "Cascada o estrella (par ≥ 0,75–1 mm²)",
+            "ID de monitor (maestro / extensión 1–5)",
+            "No hasta 2 monitores extra (según modelo)"
+          ],
+          [
+            "2 hilos DUOX Plus (Fermax/Tegui)",
+            "Cascada + jumper final de línea (EOL)",
+            "Misma dirección vivienda, distinta extensión",
+            "Revisar amperaje total de la rama"
+          ],
+          [
+            "4+N analógico + coaxial vídeo",
+            "Bus 5 hilos + derivador de vídeo",
+            "Impedancia 75 Ω en último monitor",
+            "Casi siempre sí si supera 2 monitores"
+          ],
+          [
+            "Videoportero IP PoE (Hikvision/Dahua)",
+            "Cat5e/Cat6 al mismo switch PoE",
+            "IP fija + rol Indoor Extension en menú",
+            "No (cada puerto entrega PoE 802.3af)"
+          ],
+          [
+            "Videoportero 2 hilos WiFi (sin cable)",
+            "Sin cable hasta planta alta",
+            "App móvil / Echo Show / Tablet mural",
+            "Solo enchufe 5V–12V USB en planta alta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cableado-cascada-vs-estrella",
+      "heading": "Conexión en cascada frente a derivación en estrella y resistencia final de línea",
+      "paragraphs": [
+        "En la mayoría de videoporteros digitales de 2 hilos, la conexión recomendada es en cascada (daisy-chain): el cable sale de la placa o del alimentador hacia el borne de entrada del Monitor 1 y de ahí continúa hacia el Monitor 2. Así la señal viaja por un único camino limpio sin rebotes de alta frecuencia.",
+        "Cuando realizas una derivación en estrella (sacas un cable aparte desde una caja de empalmes en el recibidor hacia dos plantas distintas), la señal digital puede sufrir reflexiones provocando rayas horizontales, cortes de audio o pantalla en negro. En esos casos es obligatorio intercalar un distribuidor/derivador oficial de 2 hilos y ajustar la resistencia de fin de línea (normalmente un puente «EOL» o «75 Ω / 120 Ω» en posición ON únicamente en el monitor más alejado y OFF en el intermedio)."
+      ]
+    },
+    {
+      "id": "ajustes-maestro-esclavo-y-seccion",
+      "heading": "Direcciones maestro/esclavo, intercomunicación y caída de tensión",
+      "paragraphs": [
+        "Una vez tendido el par de cobre trenzado de al menos 0,75–1 mm² (cuanto más larga sea la tirada entre la planta baja y el piso superior, más sección necesitas), hay que definir la jerarquía de cada unidad mediante microinterruptores DIP traseros o en el menú táctil. El Monitor 1 queda como Maestro (ID 0 o 1) y el nuevo como Esclavo/Extensión (ID 2).",
+        "Esta numeración habilita una ventaja muy útil en casas grandes: la intercomunicación interna gratuita entre plantas (llamar desde la cocina al estudio sin gritar por la escalera) y el aviso simultáneo cuando alguien pulsa en la calle. Si el segundo monitor parpadea o se reinicia justo al sonar la melodía y activar el abrepuertas, significa que la fuente de alimentación DIN se queda corta en amperios y debes comprobar si el fabricante exige un alimentador adicional."
+      ],
+      "callout": {
+        "label": "Regla de oro para mezclar marcas",
+        "text": "Nunca conectes un monitor de segunda marca (por ejemplo un Tegui sobre un bus Fermax Way-Fi o un monitor barato genérico sobre un kit Hikvision de 2 hilos). Aunque ambos usen dos tornillos, sus modulaciones de vídeo digital son propietarias y pueden dañar la placa base."
+      }
+    },
+    {
+      "id": "alternativa-sin-obras-wifi",
+      "heading": "Cómo añadir una segunda pantalla sin tirar ni un metro de cable",
+      "paragraphs": [
+        "Si tu escalera no dispone de tubo corrugado libre para subir cable hasta el dormitorio o despacho, evita realizar rozas en paredes recién pintadas. Siempre que tu monitor principal tenga WiFi (como Fermax Way-Fi Plus, Ezviz HP7 o BTicino Classe 100X16E), puedes fijar una tablet Android de 8–10 pulgadas con cargador magnético en la pared de la planta superior ejecutando la app oficial en pantalla fija, o enlazar un Amazon Echo Show para recibir la alerta con vídeo y audio.",
+        "Esta alternativa cuesta menos que un monitor adicional oficial (que rara vez baja de 140–220 €), no recarga el bus de 2 hilos del portero ni requiere equilibrar resistencias de línea, y además te aporta funciones extra de reloj, agenda y domótica en la segunda planta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar el segundo monitor exactamente en paralelo con los mismos dos cables del primero?",
+      "answer": "En sistemas de 2 hilos modernos de corto recorrido suele funcionar si ambos monitores son de la misma serie y configuras el segundo con una dirección de extensión distinta (ID 2). Sin embargo, en tiradas largas o con más de dos pantallas se recomienda respetar la conexión en cascada o usar el distribuidor activo del fabricante."
+    },
+    {
+      "question": "¿Sonarán los dos monitores a la vez cuando alguien llame desde la calle?",
+      "answer": "Sí. Cuando el ID de vivienda coincide y solo cambia el número de extensión (Monitor 1 / Monitor 2), ambos timbres suenan simultáneamente y muestran la imagen. El primero en responder toma la llamada y el otro se apaga automáticamente."
+    },
+    {
+      "question": "¿Se puede poner un segundo monitor en un piso de comunidad sin pedir permiso?",
+      "answer": "En sistemas analógicos antiguos o buses comunitarios digitales de 2 hilos, añadir un monitor por tu cuenta puede desestabilizar la impedancia de toda la escalera o sobrecargar el alimentador común. Consulta siempre con el mantenedor de la comunidad antes de conectar equipos adicionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

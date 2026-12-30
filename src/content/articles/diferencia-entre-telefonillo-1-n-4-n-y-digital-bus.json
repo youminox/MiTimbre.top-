@@ -1,0 +1,169 @@
+{
+  "id": 38,
+  "slug": "diferencia-entre-telefonillo-1-n-4-n-y-digital-bus",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Telefonillo 1+N vs 4+N vs Digital: Cómo Distinguir",
+  "metaDescription": "Guía práctica sobre telefonillo 1+n vs 4+n vs digital: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "telefonillo 1+n vs 4+n vs digital",
+  "secondaryKeywords": [
+    "guia telefonillo 1+n vs 4+n vs digital",
+    "telefonillo 1+n vs 4+n vs digital paso a paso",
+    "solucion telefonillo 1+n vs 4+n vs digital"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre telefonillo 1+n vs 4+n vs digital, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Alimentación desde portal",
+    "connectivitySpec": "Analógico / BUS 2 hilos",
+    "storageSpec": "Compatibilidad recambios",
+    "installSpec": "Edificios y departamentos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 982,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para distinguir tu telefonillo abre la carcasa y cuenta los cables activos: si llegan cinco hilos (cuatro comunes más uno individual de llamada) tienes un sistema analógico 4+N; si llegan dos hilos en una placa sencilla sin microcontrolador suele ser 1+N; si llegan dos hilos (a veces tres en sistemas VDS) a una placa con microinterruptores DIP o chips digitales, es un bus digital moderno.",
+  "products": [
+    {
+      "name": "Ring Intercom (adaptador de telefonillo)",
+      "badge": "Convierte tu portero en smart",
+      "bestFor": "Recibir llamadas del portal en el móvil y abrir la puerta en remoto en pisos 4+N, 1+N o bus compatibles",
+      "powerSpec": "Batería recargable extraíble (incluye cable USB)",
+      "connectivitySpec": "WiFi 2.4 GHz (app Ring / Alexa)",
+      "storageSpec": "Solo audio e historial de eventos",
+      "priceRange": "79–99 € / No oficial en EE. UU.",
+      "keySpecs": [
+        "Compatible con listas amplias de Fermax, Tegui, Golmar y Comelit",
+        "Instalación interior sin tocar la placa comunitaria",
+        "Permite apertura automática verificada para repartidores Amazon"
+      ],
+      "pros": [
+        "Evita obras y permisos de comunidad al conectarse en paralelo al telefonillo interior",
+        "Funciona en muchos sistemas tanto analógicos como digitales (verificar antes)"
+      ],
+      "cons": [
+        "No añade cámara de vídeo al portal ni es compatible con todos los modelos antiguos"
+      ],
+      "analysis": "Antes de comprar un Ring Intercom o un telefonillo de sustitución, identificar si tu edificio emplea 4+N, 1+N o bus digital evita devoluciones y cortocircuitos en la escalera.",
+      "queryES": "Ring Intercom",
+      "queryUS": "Ring Intercom audio adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-son-intercambiables",
+      "heading": "Por qué un telefonillo universal barato falla en la mitad de los pisos",
+      "paragraphs": [
+        "Uno de los errores más frecuentes al reformar el recibidor consiste en comprar un telefonillo universal de 15 euros asumiendo que todos los porteros electrónicos de dos o cinco hilos funcionan igual. En realidad, el estándar físico depende de la tecnología que la comunidad tiene instalada en la fuente de alimentación del cuarto de contadores y en la placa de la calle.",
+        "Los telefonillos universales clásicos están diseñados exclusivamente para instalaciones analógicas 4+N. Si tu edificio emplea un sistema 1+N o un bus digital de dos hilos, un recambio 4+N quedará completamente mudo y podría incluso bloquear la comunicación de varios vecinos en la misma vertical."
+      ]
+    },
+    {
+      "id": "tabla-1n-4n-digital",
+      "heading": "Diferencias técnicas entre 1+N, 4+N y bus digital / VDS",
+      "paragraphs": [
+        "Esta tabla resume las tres familias de cableado más extendidas en España y edificios multifamiliares de Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Identificación rápida según cableado, electrónica y compatibilidad",
+        "headers": [
+          "Sistema",
+          "Cables en tu vivienda",
+          "Cómo viaja la llamada",
+          "¿Acepta universal 4+N?",
+          "Ejemplos habituales"
+        ],
+        "rows": [
+          [
+            "Analógico 4+N",
+            "5 hilos (4 comunes + llamada)",
+            "Hilo dedicado a cada piso",
+            "Sí (con tabla de bornes)",
+            "Fermax Citymax, Tegui T-71U, Golmar T-510R"
+          ],
+          [
+            "Analógico 1+N",
+            "2 hilos (común + individual)",
+            "Tensión/tono multiplexado",
+            "No (exige recambio 1+N)",
+            "Tegui 1+N, Golmar Uno, Comelit antiguo"
+          ],
+          [
+            "Digital 2 hilos / BUS",
+            "2 hilos (a menudo sin polaridad)",
+            "Paquetes digitales codificados",
+            "No (solo misma marca/bus)",
+            "Fermax DUOX, Golmar G2+, Tegui 2 Hilos"
+          ],
+          [
+            "Digital VDS / 3 hilos",
+            "3 hilos (bus + masa + llamada)",
+            "Trama digital + alimentación",
+            "No (solo protocolo VDS)",
+            "Fermax VDS"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reconocer-tu-sistema",
+      "heading": "Inspección visual en cuatro pasos antes de comprar nada",
+      "paragraphs": [
+        "Retira con cuidado la tapa frontal del telefonillo (normalmente mediante un tornillo inferior o unas pestañas a presión, sin soltar ningún cable) y fija la mirada en el circuito impreso y la regleta de bornes:"
+      ],
+      "bullets": [
+        "Cuenta los cables realmente conectados: cinco o seis cables apuntan casi siempre a 4+N (el sexto suele ser un timbre extra de la puerta del piso o segundo abrepuertas).",
+        "Si ves solo dos cables en una placa con resistencias, diodos y un pulsador mecánico muy simple sin integrados grandes ni interruptores DIP, probablemente sea 1+N.",
+        "Si llegan dos cables marcados como B/B, BUS, L1/L2 o + / - junto a un bloque de microinterruptores numerados del 1 al 8 (para fijar la dirección del piso), es un bus digital.",
+        "Anota siempre la referencia grabada en el plástico trasero (por ejemplo Ref. 3431, T-71E o Art. 6741W) y verifica qué ocurre si no ves marcas claras preguntando al administrador de fincas."
+      ]
+    },
+    {
+      "id": "compatibilidad-adaptadores-inteligentes",
+      "heading": "Qué implica cada sistema si quieres conectar el telefonillo al móvil",
+      "paragraphs": [
+        "La ventaja de las instalaciones 4+N es su enorme compatibilidad con recambios multimarca y con adaptadores WiFi como Ring Intercom o Nuki Opener. Al ser señales analógicas básicas (audio de bajada, audio de subida, masa, llamada y abrepuertas), el adaptador lee la llamada y cierra un relé sencillo.",
+        "En sistemas 1+N y buses digitales la compatibilidad es mucho más selectiva: el adaptador debe hablar exactamente el dialecto eléctrico del fabricante (tramas DUOX, Simplebus, G2+ o SCS de Bticino). Comprueba siempre el verificador oficial de compatibilidad por marca y modelo exacto antes de comprar."
+      ],
+      "callout": {
+        "label": "Precaución en comunidades de vecinos",
+        "text": "Antes de desconectar un telefonillo en un sistema de bus digital, haz una fotografía nítida de los bornes y evita que las puntas desnudas de los dos cables se toquen entre sí: un cortocircuito en el bus principal suele dejar sin timbre a todo el portal hasta que el técnico rearme el alimentador."
+      }
+    },
+    {
+      "id": "ventajas-modernizar-a-2-hilos",
+      "heading": "Por qué los edificios nuevos abandonan el 4+N por el bus digital",
+      "paragraphs": [
+        "Aunque el 4+N fue infalible durante décadas y resulta baratísimo de mantener, carece de privacidad de conversación en instalaciones antiguas y requiere mazos gruesos de cables subiendo por cada planta. Los sistemas digitales de dos hilos permiten pasar vídeo HD, intercomunicación privada, desvíos a aplicación móvil y apertura codificada reutilizando el par de cobre ya empotrado en la pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "En mi telefonillo entran cinco cables pero hay bornes vacíos: ¿es 4+N?",
+      "answer": "Sí, casi con total seguridad. Los modelos universales incluyen bornes adicionales para llamada por zumbador frente a electrónica, segundo abrepuertas o botón auxiliar que simplemente quedan libres cuando no se usan."
+    },
+    {
+      "question": "¿Puedo poner un videoportero WiFi de 2 hilos de Amazon (como Ezviz) en un piso comunitario?",
+      "answer": "No para sustituir el portero del portal. Los kits 2 hilos de consumo (Ezviz, Bticino unifamiliar) son circuitos cerrados independientes pensados para chalets; solo podrías conectarlo al rellano de tu puerta privada si la comunidad lo autoriza."
+    },
+    {
+      "question": "¿Por qué un telefonillo digital de otra marca no funciona aunque también tenga dos hilos?",
+      "answer": "Porque cada fabricante usa protocolos propietarios de modulación de datos y tensiones distintas en esos dos hilos (por ejemplo 18V DC, 24V DC o 32V DC). Dos marcas diferentes no se entienden sobre el mismo bus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

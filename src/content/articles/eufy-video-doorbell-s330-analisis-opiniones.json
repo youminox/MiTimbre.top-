@@ -1,0 +1,219 @@
+{
+  "id": 126,
+  "slug": "eufy-video-doorbell-s330-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Eufy Video Doorbell S330: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Eufy Video Doorbell S330 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "eufy video doorbell s330 analisis",
+  "secondaryKeywords": [
+    "eufy video doorbell s330 opiniones",
+    "eufy video doorbell s330 precio amazon",
+    "eufy video doorbell s330 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Eufy Video Doorbell S330) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Eufy Video Doorbell S330"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería integrada / 16–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz + HomeBase 2",
+    "storageSpec": "16 GB en HomeBase 2 (sin cuota)",
+    "installSpec": "Sin cables o hilo existente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1494,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Eufy Video Doorbell S330 (modelo T8213) fue el pionero de la doble cámara para controlar visitantes y paquetes en el suelo sin pagar suscripciones mensuales, apoyado en la base interior HomeBase 2 con 16 GB locales cifrados y doble sensor PIR + radar. Sigue siendo una compra sólida cuando encuentras el kit rebajado, aunque el Eufy E340 le supera en facilidad de recarga gracias a su batería extraíble y visión nocturna en color.",
+  "comparisonTable": {
+    "caption": "Eufy Video Doorbell S330 (T8213) frente a sus rivales directos de doble cámara y sin cuota",
+    "headers": [
+      "Modelo",
+      "Cámaras / Resolución",
+      "Batería",
+      "Almacenamiento base",
+      "Detección falsa alarma",
+      "Cuota mensual"
+    ],
+    "rows": [
+      [
+        "Eufy S330 (T8213)",
+        "2K frontal + 1080p suelo",
+        "Interna fija (3–6 meses)",
+        "16 GB en HomeBase 2",
+        "PIR + Radar dual",
+        "No (0 €/mes)"
+      ],
+      [
+        "Eufy E340 Dual Cam",
+        "2K frontal + 1080p suelo",
+        "Extraíble Quick Release",
+        "8 GB internos (+ S380)",
+        "PIR dual + IA",
+        "No (0 €/mes)"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP lente única 180°",
+        "10.000 mAh fija",
+        "microSD hasta 512 GB",
+        "PIR + IA local",
+        "Opcional (0 €/mes)"
+      ],
+      [
+        "Ring Battery Plus",
+        "1536p cuadrada (150°)",
+        "Extraíble Quick Release",
+        "Solo nube (sin local)",
+        "PIR avanzada",
+        "Sí (Ring Home)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell S330 Dual Cam (T8213)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Viviendas con entregas frecuentes que priorizan radar anti-falsas alarmas y almacenamiento seguro dentro de casa",
+      "powerSpec": "Batería fija o cableado 16–24V AC",
+      "connectivitySpec": "Enlace propietario 2.4 GHz a HomeBase 2",
+      "storageSpec": "16 GB eMMC cifrados (HomeBase 2 incluida)",
+      "priceRange": "159–199 € / 149–199 $",
+      "keySpecs": [
+        "Frontal 2K (2560×1920) HDR · 160° diag.",
+        "Inferior 1080p (1600×1200) · 120°–130°",
+        "Doble detección PIR + radar de microondas",
+        "HomeBase 2 (T8010X) con 16 GB y sirena",
+        "Protección IP65 (-20 °C a 50 °C)"
+      ],
+      "pros": [
+        "Las grabaciones se guardan dentro de la vivienda (HomeBase 2), inmunes al robo del timbre exterior",
+        "La combinación PIR + radar reduce drásticamente las alertas por ramas, coches o sombras",
+        "Función Delivery Guard que avisa si alguien se acerca a un paquete recién dejado",
+        "Cifrado AES-256 sin cuotas mensuales ni tarjeta microSD que comprar aparte"
+      ],
+      "cons": [
+        "Batería interna no extraíble: requiere desmontar toda la unidad para cargarla por micro-USB",
+        "Chasis grande (165 × 53 × 28 mm) que puede no caber en jambas estrechas",
+        "Sin soporte nativo para Apple HomeKit ni grabación continua 24/7 en modo batería"
+      ],
+      "analysis": "El Eufy Video Doorbell S330 destaca sobre todo por su arquitectura con base interior dedicada. A diferencia de los timbres que dependen de una microSD incrustada en la calle o de servidores de pago, el kit incluye la HomeBase 2 conectada por Ethernet al router. Toda la comunicación viaja cifrada en AES-256 hacia los 16 GB internos del hub, capaces de retener hasta unos 90 días de eventos con una media de 25 clips diarios de 15 segundos. A esto se suma una pareja óptica muy bien resuelta: un sensor superior 2K HDR de 160° diagonales (120° H × 90° V) y una cámara inferior 1080p inclinada hacia el felpudo para erradicar el clásico punto ciego de los paquetes. Donde acusa el paso de los años es en ergonomía de carga: frente al E340 más reciente, obliga a retirar el timbre entero del soporte con el pin metálico cada tres a seis meses.",
+      "queryES": "Eufy Video Doorbell S330 Dual Cam",
+      "queryUS": "Eufy Video Doorbell S330"
+    },
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Alternativa más práctica",
+      "bestFor": "Quienes quieren doble cámara Eufy sin desmontar el timbre para recargarlo y sin necesitar hub obligatorio",
+      "powerSpec": "Batería extraíble o 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz directo o HomeBase S380",
+      "storageSpec": "8 GB eMMC en timbre (+ HomeBase opcional)",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Batería de cambio rápido",
+        "Doble foco LED nocturno en color",
+        "Cámara frontal 2K + inferior 1080p"
+      ],
+      "pros": [
+        "La celda se extrae en segundos sin desconectar el cuerpo principal",
+        "Mejores colores de noche en el porche gracias al doble foco LED"
+      ],
+      "cons": [
+        "Sin HomeBase S380 aparte, los vídeos quedan en el propio timbre exterior"
+      ],
+      "analysis": "El E340 corrige el punto débil más criticado del S330: la batería fija. Si prefieres no depender del espacio que ocupa la HomeBase junto al router y valoras una batería intercambiable en caliente, el E340 suele ser mejor compra a precio similar. Solo cede terreno frente al S330 en la seguridad física de guardar los clips dentro de casa de serie.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Alternativa calidad-precio",
+      "bestFor": "Presupuestos más contenidos que priorizan una única lente de 180° y ranura microSD de gran capacidad",
+      "powerSpec": "Batería 10.000 mAh o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB / Tapo Care opcional",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "5MP 2K con óptica de 180°",
+        "Grabación continua 24/7 si se cablea",
+        "Certificación IP66"
+      ],
+      "pros": [
+        "Sensiblemente más barato que el kit S330 con HomeBase 2",
+        "Admite tarjetas microSD grandes y modo cableado 24/7"
+      ],
+      "cons": [
+        "Tampoco tiene batería extraíble y ofrece menor detección radar"
+      ],
+      "analysis": "Si tu objetivo es ahorrar entre 50 y 70 euros manteniendo visión de pies a cabeza sin cuota mensual, el Tapo D235 resuelve el encuadre con un solo sensor de 180° muy bien corregido. No iguala el doble sensor PIR + radar del S330 en calles muy transitadas, pero su relación prestaciones-precio es difícil de batir.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-dual-y-delivery-guard",
+      "heading": "Doble cámara 2K + 1080p y sistema Delivery Guard en uso real",
+      "paragraphs": [
+        "El encuadre del Eufy S330 combina un sensor principal 2K HDR (2560 × 1920) con un ángulo diagonal de 160° y una segunda óptica inferior en 1080p (1600 × 1200) calibrada específicamente para el suelo frente a la puerta. En la aplicación puedes alternar entre pantalla dividida horizontal o vista superpuesta, eliminando cualquier duda sobre si un paquete quedó apoyado en el ángulo muerto del marco.",
+        "Junto al hardware óptico trabaja el software local Delivery Guard: tras detectar una caja depositada en la zona definida, la inteligencia artificial en la base puede emitir un recordatorio si el paquete sigue fuera al cabo de unas horas y disparar un aviso prioritario —e incluso una respuesta de voz pregrabada— si una persona se acerca a recogerlo."
+      ]
+    },
+    {
+      "id": "deteccion-pir-radar-y-noche",
+      "heading": "Por qué su doble sensor PIR + radar supera al PIR clásico",
+      "paragraphs": [
+        "Los videotimbres económicos se apoyan solo en un detector infrarrojo pasivo (PIR) que confunde ráfagas de sol entre hojas o motores calientes con personas. El S330 incorpora un radar de microondas que mide desplazamiento y distancia real antes de despertar la cámara principal. Según el fabricante, esto recorta hasta en un 95 % las falsas alarmas; en entradas pegadas a aceras, la diferencia se nota tanto en notificaciones menos molestas como en semanas extra de batería.",
+        "De noche emplea cuatro LED infrarrojos junto a una pequeña luz blanca activada por movimiento en el porche que ilumina las cajas en el suelo. A menos de cuatro metros la lectura de rostros y etiquetas de mensajería es nítida, aunque la imagen nocturna sigue siendo mayoritariamente monocroma cuando no hay farola cercana."
+      ]
+    },
+    {
+      "id": "bateria-cableado-y-homebase-2",
+      "heading": "Autonomía, compatibilidad de cableado y el papel de la HomeBase 2",
+      "paragraphs": [
+        "Eufy anuncia entre 3 y 6 meses de autonomía por carga en uso normal (unos 10 a 25 eventos diarios). En viviendas con mucho paso o inviernos por debajo de 0 °C conviene esperar cifras más cercanas a los 2–3 meses. La instalación también admite conexión opcional a cableado existente de 16–24V AC (el fabricante vende además una variante exclusivamente cableada en algunos mercados, por lo que conviene verificar la referencia T8213 batería/híbrida antes de pulsar comprar).",
+        "Al usar la HomeBase 2 incluida (dimensiones aproximadas 83 × 83 × 133 mm) obtienes tres beneficios extra: actúa como campanilla acústica dentro de casa, almacena los vídeos a resguardo de vandalismo exterior y reduce el consumo energético del timbre al emplear un protocolo inalámbrico de baja potencia distinto al WiFi tradicional."
+      ],
+      "callout": {
+        "label": "Atención al instalar la HomeBase 2",
+        "text": "Si tu puerta está blindada o separada por tres muros de ladrillo del router, ubica la HomeBase 2 con el cable Ethernet más largo posible o vincula el S330 a una HomeBase 3 (S380) si ya la tienes. Una señal débil entre el timbre y la base eleva el tiempo de apertura del vídeo de 2 a 8 segundos."
+      }
+    },
+    {
+      "id": "veredicto-s330-vs-e340",
+      "heading": "Veredicto: ¿vale la pena comprar el Eufy S330 hoy?",
+      "paragraphs": [
+        "El Eufy S330 (T8213) mantiene un argumento muy fuerte: su kit completo incluye la HomeBase 2 con 16 GB locales y detección radar dual, ofreciendo una experiencia privada muy madura por cero euros al mes. Si su precio en oferta baja de los 160 euros o buscas específicamente que nadie pueda llevarse el historial arrancando el timbre de la pared, sigue siendo una opción totalmente recomendable.",
+        "En cambio, si priorizas comodidad de mantenimiento y quieres intercambiar la batería en segundos sin dejar la puerta vacía durante horas, el Eufy E340 o un modelo cableado continuo como el Tapo D130 encajan mejor en el uso cotidiano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Eufy Video Doorbell S330 funciona sin la HomeBase 2?",
+      "answer": "No. El S330 (T8213) requiere obligatoriamente enlazarse con la HomeBase 2 incluida en la caja (o una HomeBase 3/S380 compatible tras actualización) para conectarse a internet, emitir el timbre interior y guardar los clips locales."
+    },
+    {
+      "question": "¿Se puede conectar a los cables de un timbre de 8V o 12V existentes?",
+      "answer": "La versión híbrida a batería del S330 exige entre 16V y 24V AC si quieres usar cableado para carga continua de mantenimiento. Los transformadores antiguos europeos de 8V o 12V no suelen entregar suficiente potencia y obligarán a sustituir el transformador o usarlo solo con batería."
+    },
+    {
+      "question": "¿Cuánto dura el espacio de 16 GB de la HomeBase 2 antes de sobrescribirse?",
+      "answer": "Con un promedio de 25 grabaciones al día de unos 15 segundos cada una, los 16 GB cifrados de la HomeBase 2 permiten almacenar aproximadamente 90 días de historial antes de empezar a sobrescribir los clips más antiguos de forma automática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

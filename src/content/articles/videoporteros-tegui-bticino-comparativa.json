@@ -1,0 +1,225 @@
+{
+  "id": 204,
+  "slug": "videoporteros-tegui-bticino-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Videoporteros Tegui y BTicino: Classe 100 y EasyKit",
+  "metaDescription": "Cómo elegir entre monitores manos libres Classe 100X16E, kits EasyKit WiFi 2 hilos y recambios universales Tegui en Amazon.",
+  "primaryKeyword": "videoporteros tegui bticino comparativa",
+  "secondaryKeywords": [
+    "videoporteros tegui bticino comparativa amazon",
+    "cual elegir bticino classe 100x16e"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "BTicino Classe 100X16E",
+    "Tegui Sfera New",
+    "BTicino EasyKit 7"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos SCS (18–27V DC)",
+    "connectivitySpec": "WiFi 2.4 GHz (según modelo)",
+    "storageSpec": "Eventos app / Sin cuotas fijas",
+    "installSpec": "Vivienda unifamiliar y comunidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1508,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tegui y BTicino pertenecen al grupo Legrand y comparten la misma arquitectura digital SCS de 2 hilos en Europa y Latinoamérica. El BTicino Classe 100X16E es la mejor compra para actualizar tu monitor de piso con WiFi sin tocar la placa comunitaria; el sistema modular Tegui Sfera New es el estándar para placas exteriores de edificios y reformas; y el kit BTicino EasyKit 7 (317913) resuelve viviendas unifamiliares completas al mejor precio con pantalla de 7 pulgadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Tegui y BTicino disponible en Amazon",
+    "headers": [
+      "Modelo / Gama",
+      "Tipo de producto",
+      "Pantalla / Óptica",
+      "Conectividad app",
+      "Compatibilidad SCS",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "BTicino Classe 100X16E",
+        "Monitor interior conectado",
+        "5\" LCD color (no táctil)",
+        "WiFi · Home + Security",
+        "Sí (bus SCS 2 hilos)",
+        "Sustituir monitor antiguo en piso/chalet"
+      ],
+      [
+        "Tegui Sfera New",
+        "Placa exterior modular",
+        "Módulo cámara gran angular",
+        "Depende del monitor interior",
+        "Sí (bus SCS 2 hilos)",
+        "Comunidades y fachadas a medida (IP54/IK08)"
+      ],
+      [
+        "BTicino EasyKit 7 (317913)",
+        "Kit completo unifamiliar",
+        "7\" LCD color superficie",
+        "No (solo monitor interior)",
+        "Kit 2 hilos autónomo",
+        "Chalets 1–2 viviendas sin app móvil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTicino / Tegui Classe 100X16E WiFi (344682)",
+      "badge": "Mejor Actualización WiFi",
+      "bestFor": "Pisos en fincas BTicino o Tegui de 2 hilos que quieren desvío de llamadas al móvil sin obras",
+      "powerSpec": "Alimentación desde BUS SCS 18–27V DC",
+      "connectivitySpec": "WiFi 2.4 GHz + Bluetooth de emparejamiento",
+      "storageSpec": "Registro de llamadas en Home + Security",
+      "priceRange": "295–385 € / Solo EU",
+      "keySpecs": [
+        "Pantalla LCD 5 pulgadas con joystick lateral",
+        "2 teclas físicas + 3 táctiles + 4 programables",
+        "Bucle inductivo para audífonos integrado",
+        "Modo Estudio Profesional de autoapertura"
+      ],
+      "pros": [
+        "Compatible directo con instalaciones comunitarias existentes de 2 hilos SCS",
+        "Desvío al móvil gratuito sin cuotas mensuales en la app Home + Security",
+        "Teclas físicas claras y cómodas para usuarios mayores"
+      ],
+      "cons": [
+        "La pantalla no es táctil y se limita a resolución clásica del bus analógico-digital",
+        "No es compatible con kits económicos EasyKit ni con porteros antiguos 4+N"
+      ],
+      "analysis": "Dentro de cualquier videoporteros tegui bticino comparativa, el Classe 100X16E ocupa el punto más equilibrado del catálogo profesional de Legrand. Se instala en media hora sustituyendo un monitor BTicino o Tegui de dos hilos antiguos, conserva los configuradores numéricos de vivienda y abre el portal desde el móvil estés donde estés. Frente a la gama superior Classe 300EOS renuncia a la pantalla táctil y a Alexa integrada, pero ahorra más de 150 € manteniendo la misma fiabilidad eléctrica y ausencia de suscripciones.",
+      "queryES": "BTicino Tegui Classe 100X16E 344682",
+      "queryUS": "BTicino Classe 100X16E"
+    },
+    {
+      "name": "Tegui / BTicino Sfera New (Placa Modular 2 Hilos)",
+      "badge": "Estándar Exterior Comunidad",
+      "bestFor": "Comunidades de propietarios, chalets adosados y reformas que requieren placa robusta a medida",
+      "powerSpec": "Alimentación desde BUS SCS 27V DC",
+      "connectivitySpec": "BUS SCS no polarizado (cámara + audio)",
+      "storageSpec": "Sin memoria interna (la gestiona el monitor)",
+      "priceRange": "180–420 € según módulos",
+      "keySpecs": [
+        "Protección IP54 frente a lluvia/polvo e IK08/IK10 (Robur)",
+        "Diseño modular por columnas (1 a 3 columnas)",
+        "Admite lector RFID, teclado PIN y cámara gran angular",
+        "Repuestos individuales (frontal, chasis y electrónica)"
+      ],
+      "pros": [
+        "Disponibilidad de recambios oficiales garantizada durante décadas en España",
+        "Resiste sol, vandalismo ligero y lluvia mucho mejor que placas plásticas WiFi",
+        "Compatible de fábrica con todos los monitores Classe 100 y 300EOS"
+      ],
+      "cons": [
+        "Exige comprar por separado caja empotrada/superficie, soporte, frontal y electrónica",
+        "No funciona como equipo autónomo: requiere alimentador 346050 y monitor SCS"
+      ],
+      "analysis": "Cuando toca renovar la placa exterior en la calle —sea para un edificio de diez vecinos o para la verja de un chalet con teclado de códigos—, Tegui Sfera New (y su variante reforzada metálica Sfera Robur) supera en durabilidad a cualquier timbre de consumo. Su gran ventaja para electricistas es la modularidad: si un golpe daña únicamente el frontal exterior de un pulsador o el visor plástico de la cámara, se sustituye esa tapa concreta sin tirar la electrónica completa ni desprogramar el edificio.",
+      "queryES": "Tegui BTicino Sfera New placa calle",
+      "queryUS": "BTicino Sfera New outdoor station"
+    },
+    {
+      "name": "BTicino EasyKit 7 (Ref. 317913)",
+      "badge": "Mejor Kit Unifamiliar",
+      "bestFor": "Casas individuales o dúplex que necesitan renovar placa + monitor en un solo paquete económico",
+      "powerSpec": "Alimentador enchufable/DIN 2 hilos incluido",
+      "connectivitySpec": "Cableado 2 hilos (sin WiFi)",
+      "storageSpec": "No graba vídeo en la nube",
+      "priceRange": "219–289 € / Solo EU",
+      "keySpecs": [
+        "Monitor de superficie color de 7 pulgadas",
+        "Placa exterior metálica IP54 / IK07 con visera",
+        "Doble salida para puerta peatonal y portón de garaje",
+        "Ampliable hasta 3 monitores por vivienda"
+      ],
+      "pros": [
+        "Incluye todo en la caja listo para montar en un par de horas con 2 cables",
+        "Precio mucho más contenido que armar un kit profesional SCS por piezas",
+        "Excelente relación tamaño de pantalla/precio para personas que no usan app móvil"
+      ],
+      "cons": [
+        "No se conecta al móvil ni admite desvío WiFi",
+        "Usa bus propio de bricolaje: no es compatible con monitores profesionales Classe 100"
+      ],
+      "analysis": "Muchos compradores se confunden al ver el logotipo de BTicino en la caja del EasyKit 7 (317913) y piensan que podrán añadir un Classe 100X16E en la planta de arriba. La gama EasyKit se orienta al mercado residencial DIY: ofrece una pantalla enorme de 7 pulgadas, placa metálica con visera de lluvia y control de doble puerta a un precio muy competitivo, pero opera en un ecosistema cerrado de bricolaje sin integración con Home + Security ni con comunidades Tegui.",
+      "queryES": "BTicino EasyKit 317913 videoportero 7 pulgadas",
+      "queryUS": "BTicino EasyKit 7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tegui-vs-bticino-mismo-grupo",
+      "heading": "Tegui y BTicino: qué cambia realmente y qué comparten",
+      "paragraphs": [
+        "Desde la integración de ambas marcas en el grupo Legrand, Tegui y BTicino utilizan exactamente la misma plataforma técnica de 2 hilos digitales SCS en España y gran parte de Latinoamérica. A efectos prácticos, el chasis interior, los bornes, los configuradores numéricos y el protocolo de llamada son intercambiables.",
+        "La diferencia suele ser puramente comercial y estética: en edificios antiguos de España abunda el etiquetado Tegui en placas exteriores (Serie 7 o Sfera New), mientras que los monitores conectados modernos y los kits de bricolaje se comercializan mayoritariamente bajo marca BTicino."
+      ]
+    },
+    {
+      "id": "linea-profesional-vs-easykit",
+      "heading": "El error más caro: mezclar gama profesional SCS con gama EasyKit",
+      "paragraphs": [
+        "Antes de añadir nada al carrito de Amazon conviene distinguir dos líneas que jamás deben cruzarse en la misma instalación:"
+      ],
+      "bullets": [
+        "Gama profesional 2 hilos SCS (Sfera New, Línea 3000, Classe 100V16E / 100X16E, Classe 300EOS): emplea bus 18–27V DC no polarizado, configuradores N/M y alimentador modular 346050. Permite comunidades grandes, intercomunicación entre viviendas y app Home + Security.",
+        "Gama residencial EasyKit / EasyKit Connected: pensada como kit cerrado de bricolaje para chalets de 1 o 2 viviendas. Incluye alimentador propio y resulta mucho más barata de golpe, pero sus monitores no dialogan con placas Sfera New ni aceptan monitores Classe 100."
+      ],
+      "callout": {
+        "label": "Cómo saber qué sistema tienes en casa",
+        "text": "Desmonta suavemente tu monitor o telefonillo actual y mira la etiqueta interior: si ves bornes marcados como BUS, JMP y alojamientos para pequeñas clavijas verdes/azules (configuradores), tienes el sistema profesional 2 hilos SCS."
+      }
+    },
+    {
+      "id": "sfera-new-vs-sfera-robur",
+      "heading": "Sfera New frente a Sfera Robur en fachadas expuestas",
+      "paragraphs": [
+        "Si la placa exterior va en un portal tranquilo bajo techo, la serie Sfera New ofrece acabado aluminio elegante, protección IP54 y resistencia IK08 suficiente para el día a día. En cambio, para calles muy transitadas, zonas costeras con salitre o accesos con historial de vandalismo, merece la pena pagar el extra de los frontales Sfera Robur.",
+        "Robur eleva el chasis mecánico a protección IK10 reutilizando en muchos casos las mismas cajas empotradas y módulos electrónicos interiores de Sfera New, lo que permite reforzar una instalación existente sin picar la fachada."
+      ]
+    },
+    {
+      "id": "conectividad-sin-cuotas-home-security",
+      "heading": "App Home + Security: qué funciones tienes sin pagar suscripción",
+      "paragraphs": [
+        "Al instalar un BTicino Classe 100X16E o un Classe 300EOS, la aplicación Home + Security ofrece desvío de llamadas en tiempo real, apertura de cerradero principal y segunda puerta (garaje), encendido voluntario de cámaras exteriores e integración con los interruptores conectados de Legrand/Netatmo sin cobrar cuota mensual.",
+        "El único requisito técnico es confirmar que la señal WiFi de 2,4 GHz llega con estabilidad hasta el punto de la pared donde se cuelga el monitor: al tratarse de un equipo de empotramiento o superficie con antena interna, un muro grueso frente al router puede provocar cortes de voz si no se refuerza la cobertura con un nodo mesh."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida según tu tipo de vivienda",
+    "paragraphs": [
+      "Si vives en un piso dentro de un edificio comunitario que ya tiene porteros Tegui o BTicino de 2 hilos, no compres ningún kit completo: verifica la compatibilidad de tu modelo y elige directamente el monitor BTicino Classe 100X16E (o Classe 300EOS si quieres pantalla táctil y Alexa). Mantendrás la placa común intacta y tendrás llamadas en el móvil sin pedir obra en el portal.",
+      "Para un chalet en reforma o obra nueva, sopesa primero si necesitas conectividad móvil. Si te basta una pantalla grande muy legible en el recibidor para abrir puerta peatonal y cancela de coche al mejor precio, el EasyKit 7 (317913) ahorra dinero. Si planeas ampliar cámaras adicionales, teclados de acceso o domótica Netatmo en el futuro, invierte desde el principio en una placa Sfera New/Robur combinada con monitores profesionales Classe 100."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un monitor BTicino Classe 100X16E en un edificio con telefonillo Tegui antiguo de 5 hilos?",
+      "answer": "No directamente. Los sistemas analógicos antiguos de 5 hilos (4+N, como el Tegui T-71U de bus convencional) son incompatibles con monitores digitales 2 hilos SCS. En ese caso tendrías que valorar un adaptador inteligente como Ring Intercom o Nuki Opener."
+    },
+    {
+      "question": "¿Qué distancia máxima admite el cableado de 2 hilos en un kit BTicino EasyKit 7?",
+      "answer": "Con cable de sección adecuada (mínimo 0,5 a 1,0 mm² trenzado o par específico de videoportero), los kits EasyKit alcanzan sin problema los 80–100 metros hasta la verja exterior del chalet."
+    },
+    {
+      "question": "¿La app Home + Security de BTicino y Tegui cobra suscripción mensual?",
+      "answer": "No. Tanto el desvío de llamadas al móvil como la apertura remota y el registro básico de eventos en la nube de BTicino son gratuitos y no exigen planes mensuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

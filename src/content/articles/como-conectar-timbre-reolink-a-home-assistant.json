@@ -1,0 +1,167 @@
+{
+  "id": 95,
+  "slug": "como-conectar-timbre-reolink-a-home-assistant",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Cómo Integrar un Timbre PoE/WiFi en Home Assistant",
+  "metaDescription": "Guía práctica sobre conectar timbre reolink home assistant: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "conectar timbre reolink home assistant",
+  "secondaryKeywords": [
+    "guia conectar timbre reolink home assistant",
+    "conectar timbre reolink home assistant paso a paso",
+    "solucion conectar timbre reolink home assistant"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre conectar timbre reolink home assistant, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 802.3af / 12–24V AC",
+    "connectivitySpec": "RTSP · ONVIF · API local",
+    "storageSpec": "microSD / NVR / Frigate",
+    "installSpec": "Home Assistant OS / Docker"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un timbre Reolink PoE (D340P) o WiFi (D340W) a Home Assistant primero asigna una IP estática en el router, inicialízalo en la app o cliente de escritorio, habilita los protocolos RTSP (554), ONVIF (8000) y HTTP/HTTPS desde Red > Avanzado y añade la integración oficial de Reolink desde Ajustes > Dispositivos y servicios usando el usuario administrador. Tendrás flujo de vídeo local, sensor de pulsación instantáneo, detección IA y control de sirena sin pasar por la nube.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Certificado Works with HA",
+      "bestFor": "Usuarios de Home Assistant que desean integración local completa, latencia mínima y grabación 24/7 sin cuotas",
+      "powerSpec": "PoE IEEE 802.3af (48V)",
+      "connectivitySpec": "Ethernet RJ45 + RTSP/ONVIF",
+      "storageSpec": "microSD 256 GB / NVR / Frigate",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Certificación Works with Home Assistant",
+        "Sensor binary_sensor de visitante en tiempo real",
+        "Flujos Main (2K+) y Fluent (baja carga) simultáneos"
+      ],
+      "pros": [
+        "Funciona 100 % en LAN incluso con acceso a internet bloqueado en el cortafuegos",
+        "Expone sirena, infrarrojos, sensibilidad IA y mensajes rápidos como entidades nativas"
+      ],
+      "cons": [
+        "El audio bidireccional desde el panel de Lovelace requiere go2rtc o tarjeta WebRTC específica"
+      ],
+      "analysis": "Dentro del ecosistema de domótica local, el D340P sobresale porque su integración oficial con Home Assistant cuenta con soporte directo del fabricante. Permite aislar el timbre en una VLAN de cámaras sin salida WAN y aun así recibir alertas instantáneas de pulsación y personas en el móvil mediante la app Companion.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-red-y-puertos",
+      "heading": "Paso 1: inicializar credenciales y abrir puertos locales en el timbre",
+      "paragraphs": [
+        "Antes de tocar Home Assistant, el videotimbre debe quedar inicializado en la red doméstica con una reserva DHCP o dirección IP fija. Evitar cambios de IP tras un corte eléctrico ahorra reconexiones fallidas y desconfiguraciones del flujo RTSP en grabadores externos.",
+        "Abre el cliente de escritorio de Reolink o accede por navegador a la IP del equipo. En Configuración > Red > Avanzado > Configuración de puertos activa HTTP o HTTPS, ONVIF (puerto 8000) y RTSP (puerto 554). La integración oficial de Home Assistant se comunica contra la API local y suscribe eventos por ONVIF/HTTP, por lo que desactivar el servicio UID en la nube no afecta al funcionamiento doméstico."
+      ],
+      "table": {
+        "caption": "Puertos y protocolos que intervienen entre el timbre Reolink y Home Assistant",
+        "headers": [
+          "Protocolo",
+          "Puerto por defecto",
+          "Función dentro de HA",
+          "¿Obligatorio en local?"
+        ],
+        "rows": [
+          [
+            "HTTPS / HTTP (API Baichuan)",
+            "443 / 80",
+            "Autenticación, ajustes y control de entidades",
+            "Sí (HTTPS recomendado)"
+          ],
+          [
+            "RTSP",
+            "554",
+            "Vídeo H.264 Main y Sub para directo y Frigate",
+            "Sí para baja latencia"
+          ],
+          [
+            "RTMP / HTTP-FLV",
+            "1935 / 80",
+            "Alternativa de retransmisión para go2rtc",
+            "Opcional"
+          ],
+          [
+            "ONVIF",
+            "8000",
+            "Push instantáneo de botón, movimiento y personas",
+            "Sí (sin retrasos de polling)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alta-integracion-oficial",
+      "heading": "Paso 2: añadir la integración oficial y elegir el protocolo de streaming",
+      "paragraphs": [
+        "Dirígete a Ajustes > Dispositivos y servicios > Añadir integración y busca Reolink. En instalaciones en la misma subred suele detectarse solo; si lo ubicaste en una VLAN de seguridad separada, introduce manualmente la IP, el usuario admin y la contraseña (evita símbolos muy raros como ciertos acentos o caracteres de escape en la clave).",
+        "Al pulsar la rueda dentada de opciones de la integración podrás escoger entre RTSP, RTMP o FLV como transporte principal. Para el Reolink Video Doorbell PoE o WiFi, RTSP combinado con el flujo Sub (Fluent, 640×480) para la vista previa de tarjetas y Main (Clear, 2560×1920) al ampliar resulta equilibrado y evita saturar una Raspberry Pi 4 o mini PC."
+      ],
+      "bullets": [
+        "Entidad de cámara clara y fluida: camera.timbre_clear y camera.timbre_fluent para paneles rápidos.",
+        "Sensores binarios clave: binary_sensor.timbre_visitor (pulsación física), person, vehicle y motion.",
+        "Controles expuestos: sirena, luz infrarroja, grabación en microSD y selector de respuesta rápida pregrabada.",
+        "Si utilizas NVR de Reolink o Home Hub, añade la IP del grabador y el timbre aparecerá como canal hijo."
+      ]
+    },
+    {
+      "id": "automatizaciones-y-audio-bidireccional",
+      "heading": "Paso 3: automatizaciones útiles, notificaciones con foto y audio WebRTC",
+      "paragraphs": [
+        "Una automatización robusta con binary_sensor.timbre_visitor no se limita a enviar un texto plano: toma una instantánea mediante camera.snapshot a la carpeta /config/www/snapshots/ o la adjunta directamente desde /api/camera_proxy/ en una notificación enriquecida a tu móvil, enciende la luz del porche si el sol está bajo y baja el volumen de los altavoces del salón.",
+        "Ten en cuenta una limitación habitual: el reproductor nativo de Home Assistant (HLS) introduce entre 3 y 6 segundos de búfer y es unidireccional. Si deseas abrir el vídeo en menos de un segundo y hablar al visitante desde el dashboard, despliega go2rtc (integrado en Frigate o como add-on independiente) y emplea la tarjeta WebRTC Camera apuntando al flujo de backchannel RTSP."
+      ],
+      "callout": {
+        "label": "Seguridad y aislamiento VLAN",
+        "text": "Puedes bloquear el acceso saliente a internet del timbre en el router y mantener las actualizaciones manuales de firmware desde la web local. Home Assistant seguirá disparando notificaciones externas a través de tu instancia Nabu Casa, VPN WireGuard o proxy inverso."
+      }
+    },
+    {
+      "id": "errores-frecuentes-diagnostico",
+      "heading": "Fallos habituales al vincular Reolink con Home Assistant y cómo resolverlos",
+      "paragraphs": [
+        "El problema más frecuente en redes segmentadas consiste en que el vídeo carga pero el sensor visitor nunca cambia a on. Eso ocurre cuando el firewall permite tráfico de Home Assistant hacia el timbre (puerto 443 y 554), pero descarta la suscripción inversa HTTP/ONVIF que el timbre envía a Home Assistant cuando alguien pulsa el botón.",
+        "Otro contratiempo típico aparece con versiones antiguas de firmware de la serie D340: el flujo de audio o las respuestas rápidas pueden no figurar en la integración hasta actualizar el equipo manualmente con el archivo .pak oficial. Tras cada actualización conviene recargar la entrada de Reolink desde Dispositivos y servicios para que regenere las nuevas entidades."
+      ]
+    },
+    {
+      "id": "modelo-poe-vs-wifi-bateria-en-ha",
+      "heading": "Qué cambia entre PoE, WiFi cableado y la versión de batería en HA",
+      "paragraphs": [
+        "Mientras el D340P y el D340W admiten conexión directa permanente a Home Assistant, el modelo Reolink Battery Doorbell entra en reposo profundo para ahorrar carga. Por ello la versión a batería requiere un Reolink Home Hub o NVR compatible para responder con rapidez sin drenar la celda en pocos días mediante peticiones continuas.",
+        "Si el proyecto busca estabilidad absoluta en automatizaciones de entrada, cerraduras inteligentes o grabación en Frigate, la vía cableada Ethernet PoE ofrece la tasa más baja de pérdida de paquetes y mantiene el sensor de pulsación disponible incluso durante reinicios del punto de acceso WiFi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito cuenta en la nube de Reolink para usar Home Assistant?",
+      "answer": "No. Basta con inicializar el timbre en red local con una contraseña de administrador y habilitar RTSP/ONVIF en la configuración avanzada; nunca hace falta vincular UID ni suscripción."
+    },
+    {
+      "question": "¿Cómo evito el retraso de 4 segundos en el vídeo en directo?",
+      "answer": "Sustituye la transmisión HLS predeterminada por WebRTC usando go2rtc o la integración nativa go2rtc/WebRTC disponible en versiones recientes de Home Assistant; el retardo cae por debajo del segundo."
+    },
+    {
+      "question": "¿Se puede hacer sonar un Google Nest o Alexa cuando pulsan el timbre Reolink en HA?",
+      "answer": "Sí. Crea una automatización cuyo disparador sea binary_sensor.timbre_visitor pasando a on y cuya acción sea reproducir un archivo MP3 o anuncio TTS en tus altavoces media_player."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

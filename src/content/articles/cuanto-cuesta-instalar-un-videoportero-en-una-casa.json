@@ -1,0 +1,172 @@
+{
+  "id": 81,
+  "slug": "cuanto-cuesta-instalar-un-videoportero-en-una-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cuánto Cuesta Instalar un Videoportero en Casa",
+  "metaDescription": "Guía práctica sobre cuanto cuesta instalar videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cuanto cuesta instalar videoportero",
+  "secondaryKeywords": [
+    "guia cuanto cuesta instalar videoportero",
+    "cuanto cuesta instalar videoportero paso a paso",
+    "solucion cuanto cuesta instalar videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cuanto cuesta instalar videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos / IP PoE / WiFi",
+    "connectivitySpec": "Cableado bus o red Cat6",
+    "storageSpec": "Equipo + mano de obra",
+    "installSpec": "Chalet, adosado o vivienda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 976,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar un videoportero en una vivienda unifamiliar cuesta entre 250 y 650 € (o 250–700 $) en sustitución sobre cableado de 2 hilos existente, sumando equipo y mano de obra. Si no hay canalización previa y toca abrir regatas, pasar tubo corrugado o añadir un cerradero eléctrico nuevo, el presupuesto realista asciende a 650–1.200 € según metros de fachada y acabados.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Kit DIY rentable",
+      "bestFor": "Sustituir un portero viejo de 2 hilos sin gastar en programación compleja",
+      "powerSpec": "2 hilos (24V DC incluido)",
+      "connectivitySpec": "WiFi 2.4/5 GHz en monitor 7\"",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "249–299 € / 259–299 $",
+      "keySpecs": [
+        "Placa exterior 2K resistente IP65",
+        "Monitor táctil de 7 pulgadas",
+        "Apertura de puerta peatonal y cancela"
+      ],
+      "pros": [
+        "Aprovecha la pareja de cables antigua y ahorra obra",
+        "Incluye fuente de alimentación y tarjetas RFID"
+      ],
+      "cons": [
+        "Si hay más de 100 m hasta la valla exige cable grueso de 1,5 mm²"
+      ],
+      "analysis": "A la hora de controlar el presupuesto en una casa, elegir un kit de 2 hilos preparado para autoinstalación evita horas de técnico. El Ezviz HP7 permite reutilizar los hilos del telefonillo antiguo, añadir apertura de garaje por relé y guardar grabaciones en microSD sin cuotas.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-costes-escenarios",
+      "heading": "Desglose real del presupuesto según el estado de tu vivienda",
+      "paragraphs": [
+        "Hablar de una única cifra cerrada lleva a engaño porque el equipo suele representar apenas la mitad de la factura. Lo que dispara el gasto es la obra civil, el diámetro del tubo corrugado entre la cancela exterior y la casa, y si el cuadro eléctrico tiene hueco en el carril DIN para la fuente de alimentación.",
+        "Estos rangos orientativos reúnen el coste combinado de hardware y mano de obra habitual en España (y su equivalencia aproximada en dólares para Estados Unidos o instalaciones comparables en Latinoamérica, donde la mano de obra local varía por ciudad):"
+      ],
+      "table": {
+        "caption": "Presupuesto orientativo llave en mano para vivienda unifamiliar (1 línea)",
+        "headers": [
+          "Escenario de instalación",
+          "Equipo (kit)",
+          "Mano de obra",
+          "Material auxiliar / obra",
+          "Total estimado"
+        ],
+        "rows": [
+          [
+            "Cambio directo sobre 2 hilos sanos",
+            "180–320 €/$",
+            "90–180 €/$",
+            "0–30 €/$",
+            "270–530 €/$"
+          ],
+          [
+            "Marca profesional (Fermax / Tegui)",
+            "350–500 €/$",
+            "150–250 €/$",
+            "20–60 €/$",
+            "520–810 €/$"
+          ],
+          [
+            "Vivienda nueva sin tubo hasta la valla",
+            "220–400 €/$",
+            "260–450 €/$",
+            "120–300 €/$",
+            "600–1.150 €/$"
+          ],
+          [
+            "Sistema IP PoE con 2 monitores",
+            "450–750 €/$",
+            "240–420 €/$",
+            "80–180 €/$",
+            "770–1.350 €/$"
+          ],
+          [
+            "Cerradero eléctrico nuevo + puerta",
+            "N/A (kit aparte)",
+            "80–160 €/$",
+            "40–110 €/$",
+            "+120–270 €/$"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-encarecen-factura",
+      "heading": "Los cuatro imprevistos que más encarecen una instalación",
+      "paragraphs": [
+        "Antes de pedir presupuesto a un electricista o antenista, revisa estos cuatro puntos porque explican casi todos los sobrecostes de última hora en viviendas independientes:",
+        "En tiradas largas desde el chalet hasta la verja exterior (más de 40 metros) el cable fino telefónico sufre caída de tensión: el vídeo parpadea o la placa se apaga al activar la bobina del abrepuertas. Sustituirlo por cable paralelo de cobre libre de oxígeno de 1 mm² o 1,5 mm² encarece material y tiempo de guía pasacables.",
+        "También influye el montaje de la placa de calle. Sustituir una caja de empotrar estándar de Fermax o Golmar por una placa de distinta altura obliga a albañilería, espuma o marcos embellecedores de acero inoxidable. Instalar en superficie con visera antilluvia ahorra entre 60 y 150 euros de remates de fachada."
+      ],
+      "bullets": [
+        "Segundo monitor en planta alta: suma entre 130 y 260 € en hardware más la tirada interior de cable.",
+        "Cerradura eléctrica de 12V AC/DC o motor de cancela: requiere relé adicional o contacto seco.",
+        "Cobertura WiFi pobre en el monitor: añade un punto de acceso mesh si deseas contestar desde el móvil.",
+        "Desplazamiento rural o tarifas de urgencia: muchos instaladores facturan salida mínima de 40–70 €."
+      ]
+    },
+    {
+      "id": "bricolaje-vs-instalador",
+      "heading": "Cuándo hacerlo tú mismo y cuándo contratar electricista",
+      "paragraphs": [
+        "Si ya tienes un telefonillo antiguo alimentado en baja tensión, sabes manejar un polímetro básico para confirmar que no circulan 230V por el cajetín de la calle y el kit es de superficie en 2 hilos, la sustitución lleva entre una y dos horas. Solo debes desconectar el magnetotérmico correspondiente antes de manipular la fuente del cuadro.",
+        "Conviene contratar profesional cuando haya que empotrar la placa en piedra o ladrillo caravista, conectar dos accesos simultáneos (puerta peatonal y automatismo de garaje), intervenir en un cuadro eléctrico antiguo sin espacio DIN o pasar tubería subterránea entre el jardín y la vivienda."
+      ],
+      "callout": {
+        "label": "Ahorro real en Latinoamérica y España",
+        "text": "En capitales como Lima o Bogotá la mano de obra por cambiar un videoportero sobre cable existente suele resultar un 40–60 % menor que en Madrid o Valencia, mientras que el hardware importado suele costar algo más. Pide siempre el presupuesto desglosado entre equipo y montaje."
+      }
+    },
+    {
+      "id": "como-comparar-presupuestos",
+      "heading": "Qué comprobar antes de aceptar un presupuesto",
+      "paragraphs": [
+        "Exige que la hoja de presupuesto especifique el modelo exacto y referencia de fabricante, el tipo y sección del cable empleado, si incluye la fuente de alimentación DIN y si el precio contempla la configuración de la aplicación móvil y los mandos o llaveros RFID.",
+        "Revisa también las condiciones de garantía sobre la mano de obra y sobre las filtraciones de agua alrededor de la placa exterior. Una junta de silicona neutra mal aplicada junto al ladrillo provoca condensación en el objetivo en menos de un invierno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más barato instalar un timbre con cámara a batería que un videoportero?",
+      "answer": "Sí en costes iniciales, porque un timbre WiFi a batería cuesta entre 80 y 170 € y se instala sin mano de obra. Sin embargo, no abre la cancela eléctrica de la verja y exige recargas periódicas o suscripción en varias marcas."
+    },
+    {
+      "question": "¿Puedo reutilizar los cables de un portero antiguo de 4+N hilos?",
+      "answer": "Sí. Casi todos los kits modernos de 2 hilos funcionan usando únicamente dos conductores en buen estado del mazo antiguo, dejando los demás sin conectar o agrupados en paralelo para reducir la resistencia en distancias largas."
+    },
+    {
+      "question": "¿Cuánto tarda un técnico en instalar un videoportero nuevo?",
+      "answer": "En una sustitución directa sobre canalización existente, entre 1,5 y 3 horas incluyendo pruebas de apertura y emparejamiento WiFi. Si implica abrir zanja, colocar tubo o instalar un cerradero nuevo, suele llevar una jornada completa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

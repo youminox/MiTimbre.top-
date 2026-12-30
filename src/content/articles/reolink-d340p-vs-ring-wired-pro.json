@@ -1,0 +1,226 @@
+{
+  "id": 240,
+  "slug": "reolink-d340p-vs-ring-wired-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Reolink PoE D340P vs Ring Wired Pro: Sin Cuota",
+  "metaDescription": "Duelo directo entre Reolink D340P y Ring Wired Pro: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "reolink poe vs ring wired pro",
+  "secondaryKeywords": [
+    "diferencias reolink poe vs ring wired pro",
+    "reolink d340p o ring wired pro"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Reolink D340P y Ring Wired Pro.",
+  "amazonBrandsModels": [
+    "Reolink D340P",
+    "Ring Wired Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 802.3af vs 16–24V AC",
+    "connectivitySpec": "Ethernet RJ45 vs WiFi doble banda",
+    "storageSpec": "Local microSD/NVR vs Nube mensual",
+    "installSpec": "Cable Cat6 vs 2 hilos timbre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Reolink D340P PoE vence claramente en relación calidad-precio, privacidad y estabilidad: cuesta cerca de la mitad, utiliza cable Ethernet PoE inmune a cortes WiFi, graba 24/7 en microSD o NVR con cero cuotas mensuales y ofrece RTSP/ONVIF nativo. El Ring Wired Pro solo se justifica si no puedes pasar cable de red, tienes un jardín grande donde su radar 3D con vista aérea reduce falsas alarmas y ya vives rodeado de pantallas Alexa Echo Show.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Reolink Video Doorbell PoE (D340P) frente a Ring Wired Doorbell Pro",
+    "headers": [
+      "Parámetro",
+      "Reolink D340P (PoE)",
+      "Ring Wired Pro"
+    ],
+    "rows": [
+      [
+        "Precio aproximado Amazon",
+        "95–119 € / 99–119 $",
+        "199–249 € / 229–249 $"
+      ],
+      [
+        "Suscripción anual (1 timbre)",
+        "0 €/mes (sin cuota)",
+        "~40–50 €/año (Ring Home)"
+      ],
+      [
+        "Coste total a 3 años",
+        "~110 € + microSD",
+        "~340–390 €"
+      ],
+      [
+        "Resolución y relación",
+        "2K+ 5MP (2560×1920) · 4:3 o 3:4",
+        "1536p HD+ HDR · 1:1 (150°×150°)"
+      ],
+      [
+        "Conexión y alimentación",
+        "Ethernet PoE IEEE 802.3af",
+        "WiFi 2.4/5 GHz + 16–24V AC"
+      ],
+      [
+        "Grabación continua 24/7",
+        "Sí (microSD 256 GB / NVR)",
+        "No (solo eventos en nube)"
+      ],
+      [
+        "Detección avanzada",
+        "IA local personas/paquetes",
+        "Radar 3D + Bird's Eye View"
+      ],
+      [
+        "Visión nocturna",
+        "Infrarroja B/N nítida",
+        "Color con luz ambiente"
+      ],
+      [
+        "Chime interior en la caja",
+        "Sí (incluido)",
+        "No (se compra aparte o Echo)"
+      ],
+      [
+        "Home Assistant / RTSP / ONVIF",
+        "Sí (local y nativo)",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Ganador en coste y libertad",
+      "bestFor": "Quienes pueden llevar Ethernet hasta la entrada y rechazan pagar suscripciones",
+      "powerSpec": "PoE IEEE 802.3af (48V) o 12–24V AC",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps",
+      "storageSpec": "microSD hasta 256 GB + NVR / FTP",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "5 MP 2K+ HDR con diagonal 180°",
+        "Pre-roll de 6 s y grabación continua 24/7",
+        "Chime enchufable incluido en el kit",
+        "RTSP, ONVIF, RTMP y Home Assistant nativo",
+        "IP65 para lluvia y polvo"
+      ],
+      "pros": [
+        "Ahorra más de 230 euros en tres años frente a Ring Wired Pro + suscripción",
+        "Conexión cableada RJ45 completamente estable frente a saturación WiFi",
+        "Incluye campanilla interior regulable sin pagar extra",
+        "Privacidad total: funciona en LAN aislada sin subir nada a servidores externos"
+      ],
+      "cons": [
+        "Requiere cable Ethernet Cat5e/Cat6 desde un switch o inyector PoE",
+        "No tiene radar de distancia 3D ni visión nocturna en color",
+        "Sin soporte nativo de Apple HomeKit (requiere Scrypted)"
+      ],
+      "analysis": "En el plano puramente técnico resulta difícil justificar pagar el doble por un timbre inalámbrico dependiente de la nube cuando el Reolink D340P PoE entrega resolución superior de 5 megapíxeles, grabación continua 24/7, respuesta casi instantánea por cable y campanilla interior incluida por unos 105 euros. Donde verdaderamente brilla es en la propiedad de tus datos: lo conectas a tu red, apagas la nube si no la necesitas y lo integras sin fricciones con Home Assistant, Frigate o un NAS Synology. El único peaje real es tirar un cable de red si aún no existe.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE D340P"
+    },
+    {
+      "name": "Ring Wired Doorbell Pro",
+      "badge": "Ganador en Alexa y radar",
+      "bestFor": "Usuarios de Echo Show con cable de 16–24V AC y jardines amplios sin cable Ethernet",
+      "powerSpec": "Cableado 16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz",
+      "storageSpec": "Nube (requiere suscripción Ring Home)",
+      "priceRange": "199–249 € / 229–249 $",
+      "keySpecs": [
+        "Vídeo cuadrado 1536p HDR (150° × 150°)",
+        "Radar 3D para medir distancia exacta",
+        "Vista aérea satelital Bird's Eye View",
+        "Audio+ con cancelación avanzada de eco",
+        "Integración instantánea con Echo Show y Fire TV"
+      ],
+      "pros": [
+        "El radar 3D delimita perímetros en metros mejor que la detección por píxeles",
+        "Encuadre cuadrado 1:1 que vigila tanto rostros altos como paquetes bajos",
+        "Reutiliza los dos hilos de un timbre tradicional sin pasar cable de red",
+        "App muy pulida y soporte directo de Alexa Greetings (según región)"
+      ],
+      "cons": [
+        "Sin suscripción mensual no guarda ningún vídeo histórico ni capturas",
+        "Cuesta alrededor del doble y además no incluye Ring Chime en la caja",
+        "Totalmente cerrado a RTSP, ONVIF, NVR local o grabación 24/7"
+      ],
+      "analysis": "El Ring Wired Doorbell Pro (antes llamado Pro 2) es la cima de los videotimbres residenciales pensados para consumir sin complicarse la red doméstica. Su radar frontal de movimiento 3D resulta genuinamente útil en entradas abiertas con césped o senderos largos: le dices que solo avise cuando alguien entra a menos de 4 metros de la puerta y se acaban las alertas por sombras o árboles. Eso sí, el coste total de propiedad es alto y estás atado a la nube de Amazon para siempre; si cancelas Ring Home pasas a tener únicamente un visor en directo.",
+      "queryES": "Ring Wired Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-coste-3-anos",
+      "heading": "La matemática real a 3 años: hardware barato frente a nube cara",
+      "paragraphs": [
+        "Al comparar fichas en Amazon parece que solo separan unos 100 euros a ambos modelos, pero al incorporar los accesorios reales y el almacenamiento la brecha se dispara. Con el Reolink D340P compras el timbre (~105 € con chime incluido) más una tarjeta microSD High Endurance de 128 GB (~18 €) y, si no tienes switch PoE, un inyector 802.3af (~15 €). Coste total a tres años: unos 138 euros.",
+        "Con el Ring Wired Pro partes de unos 220 euros sin campanilla física, añades un Ring Chime (~35 € si no usas Echo) y sumas tres años del plan Ring Home Basic (~135–150 €). El desembolso asciende a casi 400 euros —casi el triple— sin dejarte ni un archivo descargado en local si un día das de baja la cuota."
+      ]
+    },
+    {
+      "id": "imagen-hdr-y-nocturna",
+      "heading": "Calidad de imagen, encuadre de paquetes y visión nocturna",
+      "paragraphs": [
+        "De día ambos resuelven matrículas cercanas y rostros con soltura. El Ring Wired Pro se apoya en su proporción cuadrada 1:1 (150° × 150°) muy homogénea, mientras que Reolink te obliga a elegir en el momento de comprar: el chasis negro ofrece 4:3 panorámico y el blanco 3:4 vertical para paquetes. Si el sol da de frente a contraluz, el HDR del Ring suele contener un poco mejor los brillos de la piel, aunque el 2K+ de 5 MP del Reolink conserva mayor nitidez fina.",
+        "Por la noche la filosofía difiere: Ring activa visión nocturna en color aprovechando la luz de la farola del porche, lo cual aporta pistas útiles como el color de una chaqueta. Reolink prefiere infrarrojos clásicos en blanco y negro, que evitan ruido granulado y destellos en caras cercanas."
+      ]
+    },
+    {
+      "id": "radar-3d-vs-deteccion-ia",
+      "heading": "Radar 3D y Bird's Eye View frente a la IA local de Reolink",
+      "paragraphs": [
+        "Aquí reside la única ventaja técnica genuina del Ring Wired Pro sobre el Reolink D340P: el radar de 3D Motion Detection mide distancia física y ángulo, generando un trazado cenital (Bird's Eye View) sobre imagen de mapa de tu parcela. En chalets con camino delantero largo reduce falsos avisos mejor que un análisis puro de vídeo.",
+        "Reolink compensa en la mayoría de puertas urbanas combinando zonas de exclusión dibujadas en pantalla con detección IA integrada en el chip (persona y paquete) y grabación continua 24/7. Aunque te llegue un aviso extra al mes, siempre tienes el clip completo y los 6 segundos previos en local."
+      ],
+      "callout": {
+        "label": "Diferencia en robo físico",
+        "text": "Si alguien arranca el timbre de la pared, el vídeo del Ring ya está a salvo en la nube de Amazon. En el Reolink solo lograrás la misma inmunidad si activas grabación remota en un NVR, NAS o servidor FTP dentro de casa (algo fácil gracias a su puerto Ethernet)."
+      }
+    },
+    {
+      "id": "compatibilidad-domotica-y-cableado",
+      "heading": "Integración en Alexa, Google Home y Home Assistant",
+      "paragraphs": [
+        "Si tu casa gira alrededor de Amazon Echo Show y Fire TV, Ring es imbatible en simplicidad: no tocas un solo ajuste de red y la cámara aparece en dos segundos cuando llaman. Reolink también integra bien con Alexa y Google Nest Hub para mostrar imagen bajo demanda, pero donde arrasa es en Home Assistant, Scrypted y grabadores ONVIF sin depender de internet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "A quién le compensa cada modelo",
+    "paragraphs": [
+      "Elige el Reolink D340P PoE si tienes o puedes instalar cable Ethernet hasta la entrada, si buscas pagar cero cuotas mensuales o si quieres usar Home Assistant y un grabador doméstico. Es la compra técnicamente superior en relación calidad-precio.",
+      "Elige el Ring Wired Pro únicamente si dependes de dos hilos de 16–24V AC sin posibilidad de pasar cable de red, si valoras el radar 3D para un jardín grande y si prefieres delegar la seguridad y las notificaciones en el ecosistema Alexa pagando la cuota Ring Home."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ring Wired Pro funciona por PoE como el Reolink D340P?",
+      "answer": "No. El Ring Wired Pro requiere un transformador de 16–24V AC y se conecta exclusivamente por WiFi (2.4 o 5 GHz). Si buscas un Ring con PoE tendrías que subir al modelo empotrable Ring Video Doorbell Elite, mucho más caro."
+    },
+    {
+      "question": "¿Qué diferencia de nitidez real hay entre 5 MP (2K+) de Reolink y 1536p de Ring?",
+      "answer": "Ambos ofrecen excelente definición en distancias de 1 a 4 metros. Reolink entrega algo más de detalle horizontal en su versión 4:3 (2560×1920), mientras Ring destaca por su encuadre cuadrado 1:1 de cuerpo entero."
+    },
+    {
+      "question": "¿Sirve el Reolink D340P con el timbre mecánico ding-dong de mi pasillo?",
+      "answer": "No, y el Ring Wired Pro tampoco lo activa en todas las configuraciones de España sin kit dedicado. Reolink soluciona esto incluyendo gratis un Chime enchufable en la caja; Ring exige comprar el Chime aparte o usar altavoces Echo."
+    },
+    {
+      "question": "¿Cuánto cuesta mantener ambos durante cinco años?",
+      "answer": "El Reolink D340P sigue costando únicamente su compra inicial más una microSD de reposición eventual (~130–150 € en total). El Ring Wired Pro sumando cinco años de suscripción supera fácilmente los 450–490 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

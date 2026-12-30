@@ -1,0 +1,227 @@
+{
+  "id": 112,
+  "slug": "google-nest-doorbell-cableado-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Google Nest Doorbell Cableado 2a Gen: Análisis y Opiniones",
+  "metaDescription": "Análisis de Google Nest Doorbell Cableado 2a Gen en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "google nest doorbell cableado analisis",
+  "secondaryKeywords": [
+    "google nest doorbell cableado 2a gen opiniones",
+    "google nest doorbell cableado 2a gen precio amazon",
+    "google nest doorbell cableado 2a gen especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Google Nest Doorbell Cableado 2a Gen) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Google Nest Doorbell Cableado 2a Gen"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cableado 16–24V AC (10–40 VA)",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz + Google Home",
+    "storageSpec": "3 h gratis + Nest Aware (24/7)",
+    "installSpec": "Cableado existente + Chime Puck"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Google Nest Doorbell Cableado (2ª gen) destaca por su diseño ultracompacto, su procesado HDR de referencia a contraluz, detección local muy afinada de personas y paquetes, y 3 horas gratuitas de historial en la nube sin pagar cuota. A cambio, se queda en resolución 960×1280 (3:4), exige transformador 16–24V AC y carece de ranura microSD para grabación local continua.",
+  "comparisonTable": {
+    "caption": "Google Nest Doorbell Cableado 2ª Gen frente a rivales cableados de su categoría",
+    "headers": [
+      "Modelo",
+      "Resolución y ratio",
+      "Alimentación",
+      "Gratis sin cuota",
+      "Grabación 24/7",
+      "Ecosistema estrella"
+    ],
+    "rows": [
+      [
+        "Nest Doorbell Cableado 2ª Gen",
+        "960×1280 HDR · 3:4",
+        "16–24V AC (10–40 VA)",
+        "3 h de eventos + IA",
+        "Con Nest Aware Plus",
+        "Google Home / Nest Hub"
+      ],
+      [
+        "Reolink Video Doorbell WiFi",
+        "2K+ 5MP (2560×1920)",
+        "12–24V AC / 24V DC",
+        "Total (microSD / NVR)",
+        "Sí (microSD 256 GB)",
+        "RTSP / Home Assistant"
+      ],
+      [
+        "Ring Wired Doorbell Pro",
+        "1536p HD+ (1:1)",
+        "16–24V AC",
+        "Solo directo y llamadas",
+        "Solo eventos (nube)",
+        "Alexa / Echo Show"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP · 180°",
+        "8–24V AC o batería",
+        "Total (microSD 512 GB)",
+        "Sí (cableado)",
+        "App Tapo / Alexa / Google"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Google Nest Doorbell Cableado 2a Gen",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Hogares integrados en Google Home y Android que priorizan diseño estrecho, HDR y 3 h gratis",
+      "powerSpec": "16–24V AC, 50/60 Hz (10–40 VA)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz (802.11a/b/g/n/ac)",
+      "storageSpec": "3 h gratis en nube + Nest Aware / Aware Plus",
+      "priceRange": "159–199 € / 149–179 $",
+      "keySpecs": [
+        "Sensor 1.3 MP vertical 960×1280 (ratio 3:4) hasta 30 fps",
+        "Ángulo diagonal de 145° con HDR excelente",
+        "Detección local de personas, paquetes, animales y vehículos",
+        "Respaldo local temporal en caso de caída WiFi (hasta 1 h)",
+        "Compatible con campanilla mecánica (incluye conector Chime)"
+      ],
+      "pros": [
+        "Cuerpo muy estilizado (41 mm de ancho) ideal para jambas estrechas",
+        "Tres horas de eventos recientes gratis sin suscripción obligatoria",
+        "Mejor manejo de contraluces intensos que varios modelos 2K económicos",
+        "Mantiene la compatibilidad con Nest Hub, Android y relojes Wear OS"
+      ],
+      "cons": [
+        "Resolución 960×1280 modesta si buscas hacer zoom en matrículas o caras lejanas",
+        "Sin ranura microSD ni acceso RTSP/ONVIF para NVR",
+        "No compatible con transformadores de 8V o 12V AC muy comunes en Europa"
+      ],
+      "analysis": "Frente a la carrera por los megapíxeles, Google tomó un camino distinto con el Nest Doorbell Cableado de 2ª generación: reducir el chasis al tamaño de un timbre tradicional, afinar el HDR para entradas muy soleadas y ofrecer un procesador dedicado capaz de distinguir personas, mascotas, coches y paquetes sin depender de servidores externos. En el día a día eso reduce muchísimo las falsas alertas frente a modelos baratos que confunden sombras de árboles con visitas. Su mayor peaje está fuera de la lente: no permite guardar vídeos en microSD, no se lleva bien con los transformadores europeos antiguos de 8V AC y exige Nest Aware Plus si quieres grabación continua 24/7 en la nube.",
+      "queryES": "Google Nest Doorbell Cableado 2 Gen",
+      "queryUS": "Google Nest Doorbell Wired 2nd Gen"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Alternativa 2K sin cuotas",
+      "bestFor": "Quienes prefieren nitidez 2K+, grabación 24/7 en microSD y cero suscripción",
+      "powerSpec": "12–24V AC / 24V DC",
+      "connectivitySpec": "WiFi doble banda",
+      "storageSpec": "microSD hasta 256 GB + NVR",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 5MP 2K+",
+        "RTSP y ONVIF nativos",
+        "Chime interior incluido"
+      ],
+      "pros": [
+        "Cuadruplica prácticamente el detalle frente a 1.3 MP y cuesta menos",
+        "Cero cuotas anuales y compatible con 12V AC o 24V DC"
+      ],
+      "cons": [
+        "No activa el ding-dong mecánico clásico de pared"
+      ],
+      "analysis": "Si no dependes de Nest Hub ni de la app Google Home, el Reolink D340W ofrece mucho más hardware por menos dinero: sensor 5MP, soporte local 24/7 y compatibilidad amplia de voltajes. Pierde en diseño minimalista y en la integración nativa dentro del ecosistema Android/Google.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Ring Wired Doorbell Pro",
+      "badge": "Rival directo en Alexa",
+      "bestFor": "Casas centradas en Alexa y Echo Show que buscan radar de movimiento 3D",
+      "powerSpec": "16–24V AC",
+      "connectivitySpec": "WiFi doble banda",
+      "storageSpec": "Nube (Ring Home)",
+      "priceRange": "199–249 € / 229–249 $",
+      "keySpecs": [
+        "Vídeo 1536p cuadrado",
+        "Detección por radar 3D",
+        "Integración instantánea con Echo Show"
+      ],
+      "pros": [
+        "Mayor resolución y alertas espaciales muy precisas",
+        "Experiencia sobresaliente junto a Echo Show y Fire TV"
+      ],
+      "cons": [
+        "Cero historial gratuito si cancelas Ring Home"
+      ],
+      "analysis": "Es el espejo exacto del Nest Cableado pero dentro del mundo Amazon Alexa. Gana claramente en nitidez (1536p) y zonas de radar 3D, aunque pierde frente a Google al no incluir ni siquiera 3 horas gratuitas de eventos cuando se cancela la suscripción.",
+      "queryES": "Ring Wired Video Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-acabado-jambas-estrechas",
+      "heading": "Un chasis diminuto pensado para marcos estrechos donde otros no caben",
+      "paragraphs": [
+        "Con 131 mm de alto, apenas 41 mm de ancho y 28 mm de fondo, el Nest Doorbell Cableado 2ª generación es bastante más compacto que su hermano de batería (160 mm) y cabe sin problemas en marcos de madera estrechos o columnas laterales de aluminio. Además, su cuerpo sellado elimina la batería de ion-litio del interior, reduciendo el riesgo de fallos en invierno (opera desde -20 °C hasta 40 °C).",
+        "En la caja incluye una cuña angular de 20° para desviar el encuadre horizontal hacia el centro del pasillo cuando el cable sale pegado a una pared lateral, además de la llave de liberación y el conector metálico que se instala junto al timbre interior."
+      ]
+    },
+    {
+      "id": "video-hdr-3-4-vs-2k",
+      "heading": "Vídeo 960×1280 (3:4): por qué importa más el HDR que el número de megapíxeles",
+      "paragraphs": [
+        "Sobre el papel, ver «960×1280» (1.3 MP) en una ficha técnica de casi doscientos euros choca frente a rivales 2K de cien euros. Sin embargo, el enfoque vertical 3:4 y los 145° de ángulo diagonal están muy bien aprovechados para ver a la vez la cara del visitante y la caja depositada en el suelo a menos de medio metro de la puerta.",
+        "Donde realmente marca diferencias frente a sensores económicos es en el procesado HDR: en portales oscuros con sol fuerte de espaldas, la cara no queda convertida en una silueta negra. La contrapartida es real si quieres distinguir detalles pequeños a 6 o 8 metros (como leer una matrícula en la calzada): ahí el zoom digital de 6× se pixelará antes que en un sensor de 5 MP."
+      ]
+    },
+    {
+      "id": "electricidad-16-24v-ac-chime",
+      "heading": "Exigencia eléctrica en España y Latinoamérica: cuidado con el voltaje",
+      "paragraphs": [
+        "El Google Nest Doorbell Cableado 2ª generación se diseñó originalmente para el estándar norteamericano de transformadores de 16–24V AC con una capacidad de 10 a 40 VA. En Estados Unidos y México muchos chalets ya cumplen esa especificación; en España y buena parte de Europa, sin embargo, abundan los transformadores antiguos de 8V o 12V AC que provocan reinicios constantes o impiden encender la unidad.",
+        "Antes de pedirlo conviene medir los dos bornes con multímetro. Si tu instalación entrega menos de 16V AC, necesitarás sustituir el transformador del cuadro eléctrico por uno de carril DIN de 16–24V AC (30 VA). Si instalas el Chime Connector incluido sobre la campanilla mecánica, evitarás zumbidos fantasma y asegurarás el funcionamiento del ding-dong físico de pared."
+      ],
+      "callout": {
+        "label": "Matiz importante: 1ª gen vs 2ª gen",
+        "text": "Aunque comparten nombre comercial, el Nest Doorbell Cableado de 2ª generación solo funciona dentro de la app Google Home (no en la antigua app Nest) y únicamente admite 16–24V AC; no es compatible con adaptadores DC genéricos."
+      }
+    },
+    {
+      "id": "suscripcion-nest-aware-y-privacidad",
+      "heading": "Qué obtienes gratis, qué desbloquea Nest Aware y caída de WiFi",
+      "paragraphs": [
+        "Una ventaja frente a Ring es que el timbre procesa localmente la inteligencia artificial: identifica personas, paquetes, animales y vehículos gratis desde el primer día y conserva en la nube las últimas 3 horas de eventos recientes. Si alguien deja un paquete mientras estás comprando, lo ves al llegar sin pagar cuota.",
+        "Otra protección práctica es la memoria de respaldo local ante cortes de internet o router: si se cae el WiFi, el dispositivo guarda aproximadamente hasta una hora de eventos grabados en su buffer interno y los sincroniza al volver la conexión. Para historial de 30 días (Nest Aware) o grabación continua 24/7 de 10 días (Nest Aware Plus) sí toca pagar suscripción por hogar."
+      ]
+    },
+    {
+      "id": "conclusion-quien-debe-comprarlo",
+      "heading": "Balance final: para qué vivienda encaja mejor este Nest Cableado",
+      "paragraphs": [
+        "Es la elección más cómoda y discreta para hogares que ya utilizan pantallas Google Nest Hub, teléfonos Android o relojes Wear OS, valoran notificaciones rápidas y fiables y quieren conservar su campanilla mecánica de pared sin suscripciones obligatorias para el historial inmediato de tres horas.",
+        "No merece la pena comprarlo si tu prioridad es cero nube con tarjeta microSD, si quieres grabar en un servidor doméstico Frigate/NVR por RTSP o si pretendes reconocer rostros y matrículas a distancia media en un jardín grande."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Google Nest Doorbell Cableado 2ª Gen funciona con la app antigua de Nest?",
+      "answer": "No. La segunda generación cableada se configura y visualiza exclusivamente desde la aplicación Google Home (en Android, iOS y web home.google.com)."
+    },
+    {
+      "question": "¿Funciona este timbre con pantallas Echo Show de Alexa?",
+      "answer": "Sí tiene integración mediante la skill de Google Nest en Alexa para avisar en altavoces y mostrar el vídeo en Echo Show, aunque la experiencia más rápida y completa se obtiene en pantallas Google Nest Hub."
+    },
+    {
+      "question": "¿Puedo conectar el Nest Doorbell Cableado a un transformador de 12V AC?",
+      "answer": "No de forma garantizada. Google especifica un rango estricto de 16–24V AC (10–40 VA); con 12V AC el dispositivo suele fallar al conectar al WiFi o al sonar la campanilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

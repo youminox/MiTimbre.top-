@@ -1,0 +1,160 @@
+{
+  "id": 243,
+  "slug": "como-apagar-el-zumbador-del-telefonillo-por-la-noche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Cómo Silenciar el Telefonillo de Noche sin Desmontar",
+  "metaDescription": "Guía práctica sobre silenciar telefonillo edificio noche: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "silenciar telefonillo edificio noche",
+  "secondaryKeywords": [
+    "guia silenciar telefonillo edificio noche",
+    "silenciar telefonillo edificio noche paso a paso",
+    "solucion silenciar telefonillo edificio noche"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre silenciar telefonillo edificio noche, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Baja tensión (sin riesgo 230V)",
+    "connectivitySpec": "Analógico 4+N / Digital 2 hilos",
+    "storageSpec": "No aplica (ajuste acústico)",
+    "installSpec": "Pisos, bebés y turno noche"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para silenciar un telefonillo de edificio por la noche sin abrir la carcasa, revisa primero el lateral inferior o derecho en busca de una rueda de volumen o interruptor de tres posiciones (normal, bajo, silencio/campana tachada). Si tu modelo antiguo carece de control externo, puedes amortiguar el zumbador desde fuera con cinta de espuma acústica reversible o sustituir el aparato por un telefonillo universal con desconexión —o añadir Ring Intercom para gestionar el silencio por horario desde el móvil.",
+  "products": [
+    {
+      "name": "Fermax Loft Universal / Telefonillo con regulador",
+      "badge": "Con interruptor de silencio",
+      "bestFor": "Sustituir un telefonillo analógico 4+N antiguo sin control de volumen por uno silencioso",
+      "powerSpec": "Alimentado por el propio sistema del portal",
+      "connectivitySpec": "Cableado 4+N analógico compatible",
+      "storageSpec": "No aplica",
+      "priceRange": "28–45 € / 30–49 $",
+      "keySpecs": [
+        "Compatible con múltiples marcas analógicas de comunidad",
+        "Control físico de llamada (3 posiciones o regulador lateral)",
+        "Carcasa ABS de fácil limpieza y montaje sobre caja existente",
+        "Permite apagar la llamada sin interferir en el resto de vecinos"
+      ],
+      "pros": [
+        "Solución limpia y económica cuando duerme un bebé o trabajas de noche",
+        "No requiere permiso de la comunidad siempre que sea compatible con la placa",
+        "Conserva intacta la apertura del portal y el audio"
+      ],
+      "cons": [
+        "No sirve en sistemas digitales de 2 hilos propietarios (comprueba antes tus bornes)",
+        "No programa el silencio automáticamente según la hora"
+      ],
+      "analysis": "Si vives en un piso antiguo con el clásico telefonillo que suena a todo volumen cada vez que alguien se equivoca de botón de madrugada, cambiar únicamente el aparato interior por un telefonillo universal con interruptor de silencio lateral resuelve el problema en veinte minutos por poco más de treinta euros —siempre tras confirmar que tu comunidad usa sistema analógico 4+N y no un bus digital propietario.",
+      "queryES": "telefonillo universal con silenciador Fermax Tegui",
+      "queryUS": "universal apartment intercom handset mute switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-esta-el-silenciador-por-marca",
+      "heading": "Dónde esconden el selector de silencio las marcas más comunes",
+      "paragraphs": [
+        "Antes de inventar remedios caseros, ilumina con la linterna del móvil el borde inferior, el lateral derecho y el hueco donde apoya el auricular. Muchos telefonillos instalados en los últimos quince años ya incluyen una rueda de volumen o un interruptor deslizante pintado del mismo blanco que el plástico, pasando completamente desapercibido.",
+        "Esta tabla recoge la ubicación habitual en los modelos más extendidos en comunidades de España y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Localización rápida del control de silencio o volumen según marca",
+        "headers": [
+          "Marca / Serie habitual",
+          "¿Incluye silencio nativo?",
+          "Dónde está el control",
+          "Cómo se reconoce"
+        ],
+        "rows": [
+          [
+            "Fermax Loft / VEO",
+            "Sí (en la mayoría de versiones)",
+            "Base inferior o lateral derecho",
+            "Ruleta de 3 niveles o campana tachada"
+          ],
+          [
+            "Tegui T-71 / Serie 8 / Classe 100",
+            "Sí (según revisión)",
+            "Lateral bajo o frontal táctil",
+            "LED rojo fijo al activar silencio"
+          ],
+          [
+            "Comelit Mini / Style",
+            "Sí",
+            "Lateral o frontal superior",
+            "Deslizador rojo/verde o icono altavoz"
+          ],
+          [
+            "Urmet Miro / Signo",
+            "Sí (versiones recientes)",
+            "Borde lateral bajo el auricular",
+            "Selector 3 posiciones (0 / medio / alto)"
+          ],
+          [
+            "Telefonillo analógico >25 años",
+            "No habitualmente",
+            "Carece de selector externo",
+            "Solo lleva zumbador mecánico interno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-sin-desmontar-y-alquiler",
+      "heading": "Trucos reversibles sin herramientas si vives de alquiler",
+      "paragraphs": [
+        "El error más extendido en pisos antiguos es dejar el auricular descolgado por la noche pensando que así no sonará el timbre. No hagas eso: en muchos sistemas analógicos 4+N antiguos dejar un teléfono descolgado bloquea la línea de audio del portal entero y deja incomunicados a todos tus vecinos hasta la mañana siguiente.",
+        "Si el aparato no trae interruptor externo y no puedes cambiarlo porque estás de alquiler, usa una solución acústica reversible: coloca una tira de burlete de espuma densa autoadhesiva (o un trozo de silicona acústica) cubriendo la rejilla inferior por donde sale el zumbador, sujetándola sin dañar la pintura. No lo enmudece al 100 %, pero rebaja unos 10 a 15 dB suficientes para que no despierte al bebé en la habitación contigua."
+      ],
+      "callout": {
+        "label": "Regla comunitaria esencial",
+        "text": "Nunca dejes el telefonillo descolgado durante la madrugada ni puentes cables sin saber qué borne es el común: una avería o bloqueo en un único piso de un sistema en bus común puede dejar sin portero automático a toda la escalera."
+      }
+    },
+    {
+      "id": "solucion-inteligente-horaria",
+      "heading": "Cómo automatizar el modo No Molestar por horario (y no olvidar activarlo)",
+      "paragraphs": [
+        "Incluso cuando tu telefonillo trae botón físico de silencio, el problema cotidiano es olvidarlo apagado al día siguiente y perder el paquete de Amazon a las once de la mañana. Quienes prefieren automatizarlo tienen dos salidas: comprobar si su modelo es compatible con Ring Intercom (que envía alertas al móvil permitiéndote usar el modo No Molestar automático por franja horaria, aunque el zumbador físico de pared se mantiene aparte salvo que tu modelo lo silencie o lo desconectes con interruptor propio); o sustituir la placa interior por un monitor compatible con programación nocturna."
+      ]
+    },
+    {
+      "id": "que-no-tocar-dentro",
+      "heading": "Por qué no debes cortar el cable del timbre a ciegas si decides sustituirlo",
+      "paragraphs": [
+        "Si un familiar con nociones eléctricas abre la carcasa buscando el altavoz interno, conviene extremar la precaución en sistemas digitales de 2 hilos (BUS): en esos modelos no existe un cable exclusivo para el zumbador, ya que el mismo altavoz interior reproduce la llamada electrónica y la voz. Si desconectas el altavoz te quedarás también sin audio bidireccional. En analógicos 4+N sí suele haber un hilo de llamada dedicado (borne 4 o similar), donde un electricista puede intercalar un pequeño interruptor basculante en la carcasa —siempre con permiso del propietario del piso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dejar descolgado el telefonillo por la noche evita que suene?",
+      "answer": "En algunos equipos sí corta la llamada, pero es una mala práctica: en sistemas analógicos compartidos y en varios digitales ocupa la línea de voz y bloquea el telefonillo de otros vecinos o deja un pitido continuo en el portal."
+    },
+    {
+      "question": "¿Si apago el zumbador con el interruptor lateral me quedo también sin abrir el portal?",
+      "answer": "No. Los selectores de silencio integrados en marcas como Fermax, Tegui, Comelit o Urmet anulan únicamente el sonido de la llamada entrante; siguen permitiéndote oír y abrir el portal si alguien te avisa por teléfono."
+    },
+    {
+      "question": "¿Puedo poner un interruptor externo en un telefonillo de alquiler?",
+      "answer": "Solo si el casero te autoriza expresamente, ya que implica taladrar o manipular la carcasa y su cableado. Si no quieres modificar nada, la mejor alternativa reversible es amortiguar la rejilla acústica con espuma densa removible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

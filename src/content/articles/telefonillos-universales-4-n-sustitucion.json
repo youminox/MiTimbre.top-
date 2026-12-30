@@ -1,0 +1,223 @@
+{
+  "id": 194,
+  "slug": "telefonillos-universales-4-n-sustitucion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mejores Telefonillos Universales 4+N de Sustitución",
+  "metaDescription": "Comparativa de mejores telefonillos universales 4+n en Amazon: analizamos Fermax Loft Universal 3399 y Tegui T-71U con tabla técnica y guía de compra.",
+  "primaryKeyword": "mejores telefonillos universales 4+n",
+  "secondaryKeywords": [
+    "mejores telefonillos universales 4+n amazon",
+    "mejores opciones fermax loft universal 3399"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Fermax Loft Universal 3399",
+    "Tegui T-71U",
+    "Golmar T-510R"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Central comunitaria 4+N (sin pilas)",
+    "connectivitySpec": "Cableado analógico 5 hilos",
+    "storageSpec": "No aplica (terminal de voz)",
+    "installSpec": "Edificios y pisos antiguos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1534,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor telefonillo universal 4+N para sustituir un aparato roto sin complicaciones es el Fermax Loft Universal 3399, gracias a su completa tabla multimarca, selectores de masa/llamada y potenciómetros de audio. El Tegui T-71U (ref. 374240) destaca por su estética compacta y alta compatibilidad en instalaciones Tegui/BTicino, mientras que el Golmar T-510R suele ser la opción más económica y directa en fincas de corte clásico.",
+  "comparisonTable": {
+    "caption": "Comparativa de los tres mejores telefonillos universales 4+N disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Llamada compatible",
+      "Selector de masas",
+      "Regulación audio",
+      "Tabla equivalencias",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Fermax Loft Universal 3399",
+        "Electrónica + Zumbador",
+        "Sí (común / separada)",
+        "Sí (subida y bajada)",
+        "Muy completa (impresa)",
+        "29–45 € / 35–55 $"
+      ],
+      [
+        "Tegui T-71U (Ref. 374240)",
+        "Electrónica + Zumbador",
+        "Sí (mediante puente)",
+        "Sí (altavoz/micrófono)",
+        "Amplia (PDF fabricante)",
+        "24–38 € / 28–45 $"
+      ],
+      [
+        "Golmar T-510R",
+        "Electrónica + Zumbador",
+        "Sí (configuración bornes)",
+        "Sí (ganancia mic/altavoz)",
+        "Estándar (buena en Golmar)",
+        "22–34 € / 25–40 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fermax Loft Universal 3399",
+      "badge": "Más completo y versátil",
+      "bestFor": "Sustituir casi cualquier telefonillo analógico antiguo sin conocer a fondo la marca del edificio",
+      "powerSpec": "Alimentado desde la central comunitaria 4+N (5 hilos)",
+      "connectivitySpec": "Bornes universales 1, 2, 3, 4, 6",
+      "storageSpec": "No aplica",
+      "priceRange": "29–45 € / 35–55 $",
+      "keySpecs": [
+        "Compatible con llamada electrónica y zumbador mecánico",
+        "Interruptor SW1 para masa común o masas separadas",
+        "Interruptor SW2 para seleccionar tipo de llamada",
+        "Potenciómetros de volumen de subida y bajada",
+        "Carcasa blanca ABS con pulsador abrepuertas grande"
+      ],
+      "pros": [
+        "Manual en papel clarísimo con tablas de equivalencia para decenas de marcas",
+        "Regulación cómoda para eliminar pitidos de acople (efecto Larsen)",
+        "Compatible directamente con adaptadores WiFi como Ring Intercom"
+      ],
+      "cons": [
+        "No sirve para porteros digitales de 2 hilos (DUOX, BUS2, etc.)",
+        "Tamaño ligeramente más alto que un telefonillo minimalista"
+      ],
+      "analysis": "El Fermax Loft Universal 3399 se ha ganado el título de estándar de bolsillo entre los instaladores españoles porque reduce al mínimo el margen de error. En su placa interior incluye dos interruptores deslizantes muy claros: uno selecciona si el audio de tu finca trabaja con masa común o masas separadas, y el otro alterna entre llamada electrónica y zumbador electromecánico. Acompañado de una guía visual que traduce directamente los números de bornes de Tegui, Golmar, Auta, Comelit, Urmet o Elvox a sus bornes 1-2-3-4-6, permite completar la sustitución en veinte minutos con un destornillador plano fino.",
+      "queryES": "Fermax Loft Universal 3399",
+      "queryUS": "Fermax Loft Universal 3399"
+    },
+    {
+      "name": "Tegui T-71U (Ref. 374240)",
+      "badge": "Mejor estética y recambio Tegui",
+      "bestFor": "Pisos con instalación clásica Tegui o BTicino que prefieren un diseño compacto de líneas limpias",
+      "powerSpec": "Alimentado desde la central comunitaria 4+N",
+      "connectivitySpec": "Bornes universales 4+N de tornillo",
+      "storageSpec": "No aplica",
+      "priceRange": "24–38 € / 28–45 $",
+      "keySpecs": [
+        "Diseño blanco limpio de la serie 7 de Tegui",
+        "Admite llamada electrónica o zumbador",
+        "Regulación de volumen en conversación",
+        "Botón de apertura de puerta integrado y discreto"
+      ],
+      "pros": [
+        "Carcasa compacta y robusta de gran durabilidad mecánica",
+        "Precio habitualmente algo más bajo que el Fermax Loft 3399",
+        "Equivalencia inmediata en edificios con placa exterior Tegui"
+      ],
+      "cons": [
+        "El ajuste de masa/llamada mediante puentes exige leer atentamente el esquema",
+        "No incluye interruptor físico exterior de silencio de llamada en la versión básica"
+      ],
+      "analysis": "El Tegui T-71U es el rival natural del Fermax 3399 y una compra sobresaliente cuando tu edificio monta placa Tegui o cuando buscas un teléfono que no desentone en un recibidor reformado. Su estética recuerda más a un terminal moderno de oficina que a un aparato clásico de los años ochenta. Al igual que el Loft, cubre tanto sistemas de zumbador de alterna como de llamada electrónica, aunque conviene descargar la tabla PDF oficial de Tegui antes de empezar si el aparato antiguo es de una marca italiana como BPT o Urmet.",
+      "queryES": "Tegui T-71U 374240 telefonillo universal",
+      "queryUS": "Tegui T-71U universal intercom handset"
+    },
+    {
+      "name": "Golmar T-510R",
+      "badge": "Opción económica fiable",
+      "bestFor": "Presupuestos ajustados o sustituciones directas en fincas con central Golmar o Urmet",
+      "powerSpec": "Alimentado desde la central comunitaria 4+N",
+      "connectivitySpec": "Regleta interna 4+N con ajustes de ganancia",
+      "storageSpec": "No aplica",
+      "priceRange": "22–34 € / 25–40 $",
+      "keySpecs": [
+        "Carcasa en plástico ABS pulido blanco para montaje mural",
+        "Compatible con llamada electrónica o zumbador",
+        "Ajustes independientes de ganancia de micrófono y altavoz",
+        "Cable rizado de auricular con conectores telefónicos extraíbles"
+      ],
+      "pros": [
+        "Suele ser el recambio universal de marca reconocida más barato en Amazon",
+        "Cable del auricular desmontable tipo RJ para sustituirlo fácilmente si se rompe"
+      ],
+      "cons": [
+        "Estética más tradicional y documentación menos visual que la de Fermax",
+        "Acabado brillante que marca ligeramente más las huellas"
+      ],
+      "analysis": "Si únicamente necesitas recuperar la voz y la apertura del portal gastando lo mínimo en una vivienda de alquiler o una segunda residencia, el Golmar T-510R cumple exactamente su cometido. Ofrece construcción sólida, zumbador integrado para instalaciones muy antiguas, llamada electrónica y dos ruedecitas internas para calibrar la ganancia si el sonido acopla o suena demasiado bajo en la calle.",
+      "queryES": "Golmar T-510R telefonillo universal 4+N",
+      "queryUS": "Golmar T-510R universal intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "confirmar-si-es-4-n",
+      "heading": "Primero lo esencial: cómo saber en 30 segundos si tu piso es 4+N",
+      "paragraphs": [
+        "Los telefonillos universales de esta comparativa funcionan única y exclusivamente en sistemas analógicos convencionales 4+N (cuatro hilos comunes para micrófono, altavoz, masa y abrepuertas, más un quinto hilo individual de llamada para tu piso). Por tanto, al abrir la tapa de tu aparato viejo debes contar normalmente 5 cables conectados (o 4 si comparte un retorno, o 6 si lleva un pulsador extra de luz de escalera).",
+        "Si por el contrario ves únicamente 2 cables conectados a un bloque electrónico repleto de chips, microinterruptores DIP o pantalla de vídeo, tu comunidad utiliza un sistema digital de 2 hilos (DUOX Plus, Tegui 2 Hilos, Golmar G2+, Comelit Simplebus). En ese escenario ninguno de estos tres telefonillos universales funcionará y podrías provocar un cortocircuito en el bus común si lo conectas."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de soltar ningún cable",
+        "text": "Haz tres fotografías nítidas del interior del telefonillo viejo donde se lean claramente las letras o números grabados junto a cada tornillo. Jamás te fíes únicamente de los colores de la manguera: cada electricista antiguo utilizaba el código que tenía a mano."
+      }
+    },
+    {
+      "id": "que-significa-masas-y-llamada",
+      "heading": "Masa común vs masas separadas y llamada electrónica vs zumbador",
+      "paragraphs": [
+        "El motivo por el que un telefonillo universal reemplaza con éxito decenas de marcas reside en dos parámetros internos. El primero es el tipo de llamada: las fincas de los años 70 y 80 empleaban un zumbador mecánico vibratorio (alimentado normalmente con 12V AC al pulsar desde el portal), mientras que los equipos de los años 90 en adelante generan un tono melódico electrónico por el propio altavoz del auricular.",
+        "El segundo parámetro es la arquitectura de masas: en sistemas de masa común un único hilo negativo sirve tanto para el audio como para el abrepuertas; en los de masas separadas (menos habituales), ambos circuitos llevan retornos aislados. Si tras montar tu nuevo telefonillo puedes abrir el portal y oír la llamada pero el micrófono no funciona —o viceversa—, basta cambiar la posición del selector de masas."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-sustitucion",
+      "heading": "Solución rápida a los tres fallos clásicos tras el cambio",
+      "paragraphs": [
+        "1. Pitido agudo continuo (efecto Larsen): sucede cuando la ganancia de micrófono y altavoz está demasiado alta y el sonido se retroalimenta entre la placa de calle y tu vivienda. Gira muy despacio los potenciómetros internos hacia el signo menos hasta que desaparezca el chillido.",
+        "2. El timbre suena con el auricular descolgado pero no colgado: casi siempre indica que se han intercambiado los hilos de llamada y de masa/cuelgue (por ejemplo bornes 4 y 6 en Fermax). Revisa la tabla de equivalencias con calma.",
+        "3. Se oye la voz pero no abre la puerta: confirma que el puente metálico entre masa y el pulsador abrepuertas (si tu sistema antiguo era de masa común) está colocado correctamente o que no has dejado suelto el cable del abrepuertas."
+      ]
+    },
+    {
+      "id": "anadir-inteligencia-despues",
+      "heading": "Cómo convertir un telefonillo 4+N recién puesto en inteligente",
+      "paragraphs": [
+        "Una vez que tu telefonillo universal nuevo funciona correctamente de forma local, puedes dar el salto a recibir avisos en el móvil y abrir el portal desde fuera añadiendo un adaptador inteligente como Ring Intercom o Nuki Opener conectado en paralelo a los mismos bornes.",
+        "Estos tres modelos (especialmente el Fermax Loft 3399 y el Tegui T-71U) aparecen ampliamente documentados en los asistentes de cableado de Ring y Nuki, de modo que la instalación posterior resulta mucho más limpia que intentar adaptar un telefonillo envejecido de hace treinta años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu marca original y habilidad técnica",
+    "paragraphs": [
+      "Si desconoces la marca exacta de la placa del portal o quieres la máxima facilidad de montaje gracias a sus interruptores claros y guía impresa completa, elige el Fermax Loft Universal 3399. Es también el más cómodo si el telefonillo viejo dejaba un hueco grande o marcas de pintura en la pared.",
+      "Elige el Tegui T-71U si tu comunidad es Tegui/BTicino o valoras una estética ligeramente más compacta y sobria. Si el piso es de alquiler y buscas invertir el mínimo manteniendo compatibilidad real de marca profesional, el Golmar T-510R resuelve el problema gastando algo menos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un telefonillo universal 4+N para sustituir un videoportero antiguo?",
+      "answer": "En la inmensa mayoría de casos no. Los videoporteros antiguos combinan hilos de vídeo coaxial o bus digital con tensiones distintas. Estos tres modelos están diseñados únicamente para porteros automáticos analógicos de solo voz de sistema 4+N."
+    },
+    {
+      "question": "¿Tengo que cortar la electricidad del edificio para cambiar mi telefonillo?",
+      "answer": "Al trabajar con baja tensión (habitualmente 12V), el riesgo de descarga grave es bajo, pero un cortocircuito accidental entre los cables de alimentación de tu piso puede dejar sin servicio o fundir el fusible de toda la escalera. Procura encintar o sujetar los hilos uno a uno conforme los trasladas al nuevo borne sin que se toquen entre sí."
+    },
+    {
+      "question": "¿Por qué no funciona un telefonillo universal con mi puerta si tiene solo dos cables?",
+      "answer": "Porque una instalación de solo dos hilos es un sistema digital (como Fermax DUOX, Golmar G2+ o Tegui Bus 2 Hilos), que transmite voz y señal de apertura codificadas. Necesitas un telefonillo o monitor específico de esa misma marca y protocolo digital."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

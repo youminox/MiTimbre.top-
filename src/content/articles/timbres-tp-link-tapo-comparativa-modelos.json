@@ -1,0 +1,259 @@
+{
+  "id": 244,
+  "slug": "timbres-tp-link-tapo-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Timbres TP-Link Tapo: D230S1 vs D235 vs D210 vs D130",
+  "metaDescription": "Comparativa clara entre los videotimbres TP-Link Tapo con Hub H200, batería 10.000 mAh o cableados con tarjeta microSD local.",
+  "primaryKeyword": "timbres tp-link tapo comparativa",
+  "secondaryKeywords": [
+    "timbres tp-link tapo comparativa amazon",
+    "cual elegir tapo d230s1"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Tapo D230S1",
+    "Tapo D235",
+    "Tapo D210",
+    "Tapo D130"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 6400–10000 mAh / 8–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz + Hub H200 Sub-GHz",
+    "storageSpec": "microSD hasta 512 GB (0 €/mes)",
+    "installSpec": "Puerta sin suscripción mensual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "TP-Link Tapo ofrece actualmente la gama con mejor relación calidad-precio sin cuotas mensuales en Amazon. El Tapo D235 es el más completo al reunir batería de 10.000 mAh, opción cableada 24/7, óptica 2K 5MP de 180° y microSD directa de hasta 512 GB. El Tapo D230S1 resulta preferible si priorizas batería extraíble y guardar el vídeo a salvo dentro de casa en el Hub H200; el D210 es el rey del ahorro sin cables; y el D130 está hecho exclusivamente para instalaciones cableadas.",
+  "comparisonTable": {
+    "caption": "Comparativa completa de videotimbres TP-Link Tapo disponibles en Amazon",
+    "headers": [
+      "Modelo Tapo",
+      "Resolución y ángulo",
+      "Alimentación / Batería",
+      "Dónde se guarda microSD",
+      "Hub H200 incluido",
+      "Grabación 24/7"
+    ],
+    "rows": [
+      [
+        "Tapo D235",
+        "2K 5MP (2560×1920) · 180°",
+        "Batería 10.000 mAh o 8–24V AC",
+        "En el timbre (hasta 512 GB)",
+        "No (chime en kit habitual)",
+        "Sí (al cablear)"
+      ],
+      [
+        "Tapo D230S1",
+        "2K 5MP (2560×1920) · 160°",
+        "Batería extraíble 6.700 mAh",
+        "En Hub H200 interior (512 GB)",
+        "Sí (incluido)",
+        "No (solo eventos)"
+      ],
+      [
+        "Tapo D210",
+        "2K 3MP (2304×1296) · 160°",
+        "Batería integrada 6.400 mAh",
+        "En el timbre (hasta 512 GB)",
+        "No (incluye chime)",
+        "No (solo eventos)"
+      ],
+      [
+        "Tapo D130",
+        "2K 5MP (2560×1920) · 180°",
+        "Solo cableado 8–24V AC",
+        "En el timbre (hasta 512 GB)",
+        "No (incluye chime)",
+        "Sí (nativa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "Más completo de la marca",
+      "bestFor": "Quienes desean máxima autonomía sin cables o grabación 24/7 cableada con vista 180°",
+      "powerSpec": "Batería integrada 10.000 mAh o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz (WPA2/WPA3)",
+      "storageSpec": "microSD hasta 512 GB + H200/H500 opcional",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 2K 5MP con ángulo diagonal completo de 180°",
+        "Protección exterior IP66 contra lluvia y polvo",
+        "Detección IA local de personas, vehículos, mascotas y paquetes",
+        "Visión nocturna en color con foco integrado"
+      ],
+      "pros": [
+        "Cubre de cabeza a pies y paquetes en el suelo gracias a la óptica de 180°",
+        "Funciona sin hub obligatorio y permite grabar 24/7 si lo conectas a 8–24V AC",
+        "Batería masiva de 10.000 mAh con carga rápida cuando lo desmontas",
+        "Detección IA gratuita sin suscripción obligatoria"
+      ],
+      "cons": [
+        "La batería está sellada dentro del cuerpo (hay que desengancharlo para cargar)",
+        "No soporta bandas WiFi de 5 GHz"
+      ],
+      "analysis": "El Tapo D235 representa el punto dulce absoluto de TP-Link. Reúne la óptica 5MP de 180° del D130 cableado junto a una batería de 10.000 mAh que rinde cómodamente entre cinco y siete meses en un portal doméstico normal. Además incorpora certificación IP66 (un escalón por encima de los IP64/IP65 habituales) y deja abierta la puerta a conectarlo al cableado existente de 8–24V AC en cualquier momento para desbloquear grabación continua 24/7.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    },
+    {
+      "name": "TP-Link Tapo D230S1 (con Hub H200)",
+      "badge": "Más seguro contra robo",
+      "bestFor": "Puertas exteriores expuestas donde prefieres guardar la microSD dentro de casa",
+      "powerSpec": "Batería extraíble recargable de 6.700 mAh",
+      "connectivitySpec": "Enlace Sub-GHz al Hub H200 (por Ethernet/WiFi)",
+      "storageSpec": "microSD hasta 512 GB dentro del Hub H200",
+      "priceRange": "89–119 € / 89–119 $",
+      "keySpecs": [
+        "Sensor Starlight 2K 5MP con ángulo 160° diagonal",
+        "Incluye Hub H200 con sirena de 90 dB y ranura microSD",
+        "Batería extraíble intercambiable en segundos",
+        "Certificación IP64"
+      ],
+      "pros": [
+        "Si un intruso arranca el timbre de la pared, todos los vídeos quedan intactos en casa",
+        "Batería desmontable que evita desmontar el soporte ni dejar la pared vacía",
+        "El enlace Sub-GHz de bajo consumo atraviesa mejor muros gruesos que el WiFi normal"
+      ],
+      "cons": [
+        "No se puede cablear para recarga continua ni grabación 24/7",
+        "Ángulo de 160° algo más estrecho verticalmente que los 180° del D235"
+      ],
+      "analysis": "El D230S1 sigue teniendo un argumento imbatible frente al D235: su arquitectura con Hub interior H200. Toda la grabación viaja en tiempo real por radiofrecuencia Sub-GHz hacia el hub enchufado junto a tu router, donde se guarda en la tarjeta microSD. Si alguien vandaliza el botón exterior, la prueba del incidente permanece dentro del salón. Sumado a su batería extraíble de 6.700 mAh y al sensor Starlight de gran luminosidad nocturna, es el modelo ideal para chalets o portales urbanos sin cableado.",
+      "queryES": "TP-Link Tapo D230S1",
+      "queryUS": "TP-Link Tapo D230S1"
+    },
+    {
+      "name": "TP-Link Tapo D210",
+      "badge": "Mejor económico a batería",
+      "bestFor": "Pisos y presupuestos ajustados que buscan 2K, chime y cero cuotas",
+      "powerSpec": "Batería integrada 6.400 mAh (admite panel solar)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB (o nube opcional)",
+      "priceRange": "55–79 € / 55–69 $",
+      "keySpecs": [
+        "Resolución 2K 3MP (2304×1296) · 160° diagonal",
+        "Visión nocturna en color con focos LED e IR 850 nm",
+        "Incluye Tapo Doorbell Chime enchufable",
+        "Protección IP65 (-20 °C a 45 °C)"
+      ],
+      "pros": [
+        "Precio difícil de batir incluyendo ya el chime interior en la caja",
+        "Sin suscripción obligatoria gracias a la ranura microSD de 512 GB",
+        "Compatible con panel solar Tapo para olvidarse de recargar"
+      ],
+      "cons": [
+        "Batería interna no extraíble y de menor capacidad que el D235",
+        "No admite conexión fija a transformador 8–24V AC ni grabación continua 24/7"
+      ],
+      "analysis": "El Tapo D210 demuestra que ya no hace falta pagar una cuota mensual ni bajar a 1080p en la gama económica. Por poco más de sesenta euros entrega sensor 2K de 3 MP, 160° de ángulo diagonal, resistencia IP65, visión nocturna en color, inteligencia artificial básica y chime interior en el paquete. Es perfecto para puertas con tráfico bajo o medio donde recargar su batería de 6.400 mAh cada tres o cuatro meses no supone ninguna molestia.",
+      "queryES": "TP-Link Tapo D210",
+      "queryUS": "TP-Link Tapo D210"
+    },
+    {
+      "name": "TP-Link Tapo D130",
+      "badge": "Mejor solo cableado",
+      "bestFor": "Viviendas que ya cuentan con cables 8–24V AC y desean cuerpo compacto 24/7",
+      "powerSpec": "Solo cableado fijo 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz (WPA2/WPA3)",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "75–99 € / 69–99 $",
+      "keySpecs": [
+        "Cámara 2K 5MP (2560×1920) con diagonal 180°",
+        "Cuerpo más delgado al no llevar batería interna",
+        "Grabación continua 24/7 y detección de cruce de línea",
+        "Incluye Tapo Doorbell Chime y cuñas angular/vertical"
+      ],
+      "pros": [
+        "Diseño estilizado y discreto en marcos estrechos",
+        "Cero degradación de batería por frío extremo o calor de verano",
+        "Admite RTSP/ONVIF en determinados flujos y microSD 512 GB sin cuotas"
+      ],
+      "cons": [
+        "Obliga a tener transformador 8–24V AC con potencia suficiente",
+        "Solo funciona en WiFi de 2.4 GHz (sin Ethernet PoE)"
+      ],
+      "analysis": "Cuando ya tienes dos cables de timbre saliendo junto al marco y no planeas usar batería nunca, el Tapo D130 ahorra tamaño, peso y dinero frente al D235. Conserva el mismo sensor excelente de 5 MP con diagonal de 180°, añade protección IP65, trae chime enchufable en la caja y graba 24/7 en microSD sin pagar suscripción Tapo Care. Al prescindir de celdas de litio, aguanta mucho mejor inviernos helados y fachadas soleadas.",
+      "queryES": "TP-Link Tapo D130",
+      "queryUS": "TP-Link Tapo D130"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tapo-hub-h200-vs-directo",
+      "heading": "Hub H200 (D230S1) frente a WiFi directo con microSD en el timbre",
+      "paragraphs": [
+        "Esta es la bifurcación principal dentro de TP-Link Tapo. En el D230S1, el timbre no se conecta directamente al router WiFi: se enlaza mediante radiofrecuencia Sub-GHz de bajo consumo al Hub H200 situado en el interior de tu vivienda. Ese diseño ofrece dos ventajas notables: mayor penetración a través de ladrillos gruesos y custodia física del vídeo dentro de tu salón (si roban el timbre no pierdes los clips).",
+        "Por su parte, los modelos D235, D210 y D130 funcionan de forma autónoma sobre WiFi 2.4 GHz guardando directamente en una tarjeta microSD insertada en el propio timbre (aunque hoy el D235 también permite vincularse opcionalmente a los hubs H200 o H500 para copia interna)."
+      ],
+      "callout": {
+        "label": "Tapo Care es 100 % opcional",
+        "text": "Todos los videotimbres Tapo graban gratis en microSD (hasta 512 GB) con detección de personas, vehículos y paquetes. La cuota Tapo Care solo aporta copias en la nube y vista previa animada (snapshot) en la notificación push."
+      }
+    },
+    {
+      "id": "bateria-fija-vs-extraible-y-solar",
+      "heading": "Energía y recargas: batería fija o extraíble",
+      "paragraphs": [
+        "El D230S1 libera su batería de 6.700 mAh en segundos. D235 y D210 llevan celda integrada y se desmontan para cargar por USB, aunque los 10.000 mAh del D235 alargan los ciclos a unos 5–7 meses y D235/D130 admiten cableado 8–24V AC."
+      ]
+    },
+    {
+      "id": "angulo-180-vs-160-paquetes",
+      "heading": "Óptica 180° frente a 160° para paquetes",
+      "paragraphs": [
+        "Los 180° diagonales de D235 y D130 muestran rostro y cajas en el suelo simultáneamente. D230S1 y D210 (160°) cubren bien puertas normales, pudiendo necesitar la cuña angular en rellanos estrechos."
+      ]
+    },
+    {
+      "id": "compatibilidad-alexa-google-y-nvr",
+      "heading": "Alexa, Google Home y NVR local",
+      "paragraphs": [
+        "Los cuatro funcionan con Alexa y Google Assistant, pero ninguno con Apple HomeKit nativo. Si buscas RTSP/ONVIF hacia NVR local, los modelos cableados 24/7 (D130 y D235 cableado) ofrecen mayor margen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Tapo comprar según tu puerta",
+    "paragraphs": [
+      "Elige D235 como opción más completa (10.000 mAh, IP66, 180° y futuro cableado). Apuesta por D230S1 si te preocupa el robo y prefieres el Hub H200 con batería extraíble. Con cables 8–24V AC elige D130; para ahorro sin cables, D210."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Tapo D230S1 y Tapo D235?",
+      "answer": "El D230S1 incluye Hub H200 (la microSD se guarda dentro de casa), tiene batería extraíble de 6.700 mAh, 160° e IP64. El D235 sube a 10.000 mAh internos, ángulo de 180°, IP66 y permite cablearse a 8–24V AC para grabar 24/7."
+    },
+    {
+      "question": "¿Es obligatorio pagar Tapo Care para ver los vídeos del mes pasado?",
+      "answer": "No. Con una tarjeta microSD High Endurance de hasta 512 GB puedes consultar todo el historial directamente desde la app Tapo sin pagar ni un euro al mes."
+    },
+    {
+      "question": "¿El Tapo D210 se puede conectar a los cables de mi timbre viejo?",
+      "answer": "No, el D210 funciona solo con su batería de 6.400 mAh o panel solar opcional. Para usar cables de 8–24V AC dentro de Tapo debes comprar el D235 o el D130."
+    },
+    {
+      "question": "¿Incluyen todos los modelos Tapo la campanilla interior?",
+      "answer": "Sí: el D230S1 usa el propio Hub H200 como sirena y campanilla interior; los D210, D130 y las versiones habituales del D235 incluyen un Tapo Doorbell Chime enchufable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

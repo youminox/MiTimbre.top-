@@ -1,0 +1,165 @@
+{
+  "id": 165,
+  "slug": "cuantos-decibelios-necesita-un-timbre-para-casas-grandes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Cuántos Decibelios (dB) Necesita tu Timbre",
+  "metaDescription": "Guía práctica sobre cuantos decibelios timbre casa grande: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cuantos decibelios timbre casa grande",
+  "secondaryKeywords": [
+    "guia cuantos decibelios timbre casa grande",
+    "cuantos decibelios timbre casa grande paso a paso",
+    "solucion cuantos decibelios timbre casa grande"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cuantos decibelios timbre casa grande, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Receptores enchufables AC o pilas",
+    "connectivitySpec": "RF 433 / 868 MHz o WiFi",
+    "storageSpec": "80 dB a 115 dB regulables",
+    "installSpec": "Distribución multi-receptor por planta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una casa grande o chalet de varias plantas necesitas entre 85 y 105 dB reales medidos a un metro del receptor, y preferiblemente dos o tres campanillas repartidas en lugar de un único altavoz al máximo de 115 dB. Cada puerta cerrada y cada planta atenúan entre 15 y 25 dB, de modo que subir un solo timbre en el recibidor deja sordos a quienes están cerca sin llegar bien al patio o al sótano.",
+  "products": [
+    {
+      "name": "AVANTEK D-3B Kit Inalámbrico (1 Pulsador + 2 Receptores)",
+      "badge": "Mejor Potencia y Cobertura",
+      "bestFor": "Viviendas de dos plantas, jardines o talleres que necesitan alto volumen (hasta 115 dB) en dos estancias simultáneas",
+      "powerSpec": "CR2032 en pulsador / AC 110–260V en receptores",
+      "connectivitySpec": "Radiofrecuencia 433,92 MHz (400 m abierto)",
+      "storageSpec": "No aplica (52 tonos + LED estroboscópico)",
+      "priceRange": "19–29 € / 19–29 $",
+      "keySpecs": [
+        "Altavoz estéreo de 40 mm regulable en 5 niveles (0–115 dB)",
+        "Dos receptores de enchufe para repartir sonido por planta",
+        "Indicador LED luminoso útil en entornos ruidosos o pérdida auditiva"
+      ],
+      "pros": [
+        "Volumen sobresaliente con modo silencio incluido para dormitorios",
+        "Fácil ampliación con receptores adicionales AVANTEK RB-1 o CR-1"
+      ],
+      "cons": [
+        "Al máximo nivel (115 dB) resulta estridente si el receptor queda a un metro de la cabeza"
+      ],
+      "analysis": "En lugar de forzar un solo chime de 115 dB en el pasillo, el kit D-3B te permite enchufar uno en la planta baja y otro arriba a un volumen mucho más agradable (85–90 dB), garantizando que el aviso se oiga en toda la casa.",
+      "queryES": "AVANTEK D-3B timbre inalambrico 2 receptores",
+      "queryUS": "AVANTEK D-3B wireless doorbell 2 receivers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-decibelios-por-estancia",
+      "heading": "Cuántos decibelios hacen falta realmente según el tamaño y ruido de la casa",
+      "paragraphs": [
+        "La escala de decibelios es logarítmica, no lineal: aumentar 10 dB se percibe aproximadamente como el doble de volumen sonoro. Al mismo tiempo, la ley del inverso del cuadrado hace que el sonido pierda unos 6 dB cada vez que duplicas la distancia al altavoz en espacio libre, además del bloqueo físico de tabiques y puertas macizas.",
+        "Esta tabla sirve como punto de partida realista antes de elegir la potencia nominal de una campanilla enchufable o un chime WiFi:"
+      ],
+      "table": {
+        "caption": "Nivel de presión sonora recomendado por tipo de vivienda y distancia",
+        "headers": [
+          "Entorno doméstico o laboral",
+          "Ruido ambiente típico",
+          "dB recomendados (a 1 m)",
+          "Configuración óptima",
+          "Extra útil"
+        ],
+        "rows": [
+          [
+            "Piso pequeño o apartamento",
+            "35–45 dB",
+            "75–82 dB",
+            "1 receptor en pasillo central",
+            "Modo silencio nocturno"
+          ],
+          [
+            "Casa 2 plantas / adosado",
+            "40–55 dB",
+            "85–95 dB",
+            "2 receptores (1 por planta)",
+            "Tonos graves penetrantes"
+          ],
+          [
+            "Chalet con jardín o piscina",
+            "50–65 dB",
+            "95–105 dB",
+            "2–3 receptores + terraza cubierta",
+            "Luz LED intermitente"
+          ],
+          [
+            "Taller, garaje o almacén",
+            "70–85 dB",
+            "105–115 dB",
+            "Receptor dedicado junto a banco",
+            "Flash estroboscópico visible"
+          ],
+          [
+            "Persona con pérdida auditiva",
+            "40–50 dB",
+            "95–110 dB",
+            "Receptor portátil en mesa/sillón",
+            "Vibración o LED de alta intensidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-decibelios-fabricantes",
+      "heading": "Por qué «115 dB» en la caja no siempre suena el doble de fuerte",
+      "paragraphs": [
+        "En Amazon abundan kits inalámbricos económicos que anuncian 110 o 115 dB en el título. Sin embargo, rara vez indican a qué distancia realizaron la medición: muchos fabricantes miden a 10–30 centímetros en lugar de al metro estándar de laboratorio. A un metro real esa misma campanilla entrega entre 88 y 96 dB.",
+        "También influye enormemente la frecuencia del tono. Las melodías agudas de tipo flauta o campana fina de 3.000 Hz rebotan en las paredes y se apagan enseguida al cerrar la puerta de la cocina; en cambio, un ding-dong con cuerpo en frecuencias medias-bajas (entre 500 Hz y 1.200 Hz) atraviesa mucho mejor tabiques de ladrillo y se distingue por encima del sonido de una televisión o una campana extractora."
+      ]
+    },
+    {
+      "id": "mas-receptores-mejor-que-mas-volumen",
+      "heading": "Regla acústica de oro: mejor repartir receptores que gritar desde el recibidor",
+      "paragraphs": [
+        "En un chalet de 200 m², un solo chime puesto a 110 dB junto a la puerta principal asusta a quien esté cruzando el pasillo y, sin embargo, apenas llega a 55 dB en el dormitorio del piso de arriba con la puerta cerrada y el aire acondicionado encendido.",
+        "La solución confortable y profesional consiste en repartir al menos un receptor por planta o zona ruidosa (salón, cocina, dormitorio principal o despacho) ajustándolos a un nivel medio de 80–88 dB. Casi todas las familias de timbres RF (como AVANTEK o Honeywell Home) permiten emparejar múltiples receptores a un único pulsador exterior, e incluso añadir un timbre portátil a pilas para bajarlo contigo al jardín o la barbacoa."
+      ],
+      "callout": {
+        "label": "Señal visual para ruido alto o hipoacusia",
+        "text": "Si usas aspiradora, herramientas eléctricas o escuchas música con auriculares, los decibelios por sí solos no siempre bastan. Un receptor con flash LED perimetral o un aviso en smartwatch/móvil garantiza enterarte incluso con más de 80 dB de ruido ambiente."
+      }
+    },
+    {
+      "id": "donde-colocar-receptor",
+      "heading": "Errores de ubicación que roban hasta 20 dB a tu timbre",
+      "paragraphs": [
+        "Enchufar el receptor detrás del sofá, dentro de un mueble bajo o en el rincón oculto de la nevera absorbe los tonos medios y agudos antes de salir al pasillo. Colócalo siempre en un enchufe despejado a media altura o a la vista en el corredor central que conecta varias habitaciones.",
+        "Evita también ubicarlo pegado a la rejilla del timbre mecánico antiguo si este tiene transformador zumbando o junto a un altavoz doméstico que emita música alta. En casas con dos puertas (principal y lateral), asigna melodías distintas a cada pulsador para saber al instante hacia qué entrada dirigirte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos decibelios pierde el sonido de un timbre al cerrar una puerta de madera hueca?",
+      "answer": "Una puerta interior estándar de madera atenúa entre 15 y 22 dB. Si se trata de una puerta maciza con junta perimetral o de un forjado de hormigón entre plantas, la pérdida supera fácilmente los 25 a 35 dB."
+    },
+    {
+      "question": "¿Un timbre de 115 dB puede resultar molesto o dañar el oído?",
+      "answer": "Si suena solo unos segundos a varios metros de distancia no causa daño, pero resulta desagradable justo al lado de bebés dormidos o mascotas. Usa siempre modelos con al menos 4 o 5 niveles regulables y modo silencio."
+    },
+    {
+      "question": "¿Puedo medir cuántos dB reales da mi timbre actual con el teléfono?",
+      "answer": "Sí, de forma aproximada. Sitúa el móvil a 1 metro exacto frente al altavoz usando una app de sonómetro (dBA) en modo pico; aunque los micrófonos de smartphone no sustituyen a un sonómetro calibrado, te permiten comparar tonos y ubicaciones con facilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

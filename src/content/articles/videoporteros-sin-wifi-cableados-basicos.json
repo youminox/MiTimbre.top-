@@ -1,0 +1,224 @@
+{
+  "id": 242,
+  "slug": "videoporteros-sin-wifi-cableados-basicos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Mejores Videoporteros Cableados Sin WiFi Ni App",
+  "metaDescription": "Comparativa de videoportero cableado sin wifi basico en Amazon: analizamos Tegui Sfera New y Comelit Quadra Mini con tabla técnica y guía de compra.",
+  "primaryKeyword": "videoportero cableado sin wifi basico",
+  "secondaryKeywords": [
+    "videoportero cableado sin wifi basico amazon",
+    "mejores opciones tegui sfera new"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Tegui Sfera New",
+    "Comelit Quadra Mini",
+    "SCS Sentinel"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos (fuente DIN / enchufe)",
+    "connectivitySpec": "100 % cableado (cero WiFi / cero app)",
+    "storageSpec": "Sin nube ni cuotas",
+    "installSpec": "Vivienda habitual y mayores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1436,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si prefieres un videoportero que simplemente funcione durante quince años sin aplicaciones, cuentas en la nube ni actualizaciones de router, los kits cableados de 2 hilos siguen siendo insuperables. El Tegui Sfera New (junto a monitor Serie 8 o Classe 100V16B) ofrece la mayor longevidad y disponibilidad de repuestos en España; el Comelit Quadra Mini destaca por diseño compacto y calidad de fabricación italiana; y el SCS Sentinel VisioDoor 7+ es la opción más económica y fácil de montar uno mismo.",
+  "comparisonTable": {
+    "caption": "Mejores videoporteros cableados sin WiFi ni suscripciones en Amazon",
+    "headers": [
+      "Modelo / Kit",
+      "Monitor interior",
+      "Cableado",
+      "Placa exterior",
+      "Apertura auxiliar / Extra",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Tegui Sfera New (Serie 8 / V16B)",
+        "4,3\" con auricular o 5\" manos libres",
+        "2 hilos BUS (no polarizado)",
+        "Modular aluminio anodizado",
+        "Botón puerta + luz escalera",
+        "Durabilidad y repuestos 15+ años"
+      ],
+      [
+        "Comelit Quadra Mini (6721W)",
+        "4,3\" manos libres compacto",
+        "2 hilos Simplebus2",
+        "Aluminio fundido IP54 / IK08",
+        "Mando silencioso y luz/cancela",
+        "Estética minimalista y alta fiabilidad"
+      ],
+      [
+        "SCS Sentinel VisioDoor 7+",
+        "7\" color sin auricular",
+        "2 hilos sin polaridad",
+        "Compacta IP55 (opción RFID)",
+        "Control peatonal + portón motor",
+        "Mejor precio para bricolaje DIY"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tegui Sfera New (Kit 2 hilos sin WiFi)",
+      "badge": "Referencia en durabilidad",
+      "bestFor": "Propietarios que desean el estándar de electricistas europeos con repuestos garantizados",
+      "powerSpec": "Fuente de alimentación carril DIN incluida",
+      "connectivitySpec": "Bus digital 2 hilos Tegui / Bticino",
+      "storageSpec": "No aplica (uso en tiempo real)",
+      "priceRange": "320–450 € / 350–490 $",
+      "keySpecs": [
+        "Placa modular Sfera New con frontal de aluminio",
+        "Opciones con monitor Serie 8 (auricular) o Classe 100V16B/E (5\" manos libres)",
+        "Botones físicos grandes para abrir puerta y autoencendido",
+        "Compatible con múltiples monitores secundarios en la misma casa"
+      ],
+      "pros": [
+        "Repuestos oficiales y módulos de ampliación fáciles de encontrar durante décadas",
+        "Excelente volumen y nitidez de voz pensados para personas mayores",
+        "Cero contraseñas, cero apps que dejen de recibir soporte y cero riesgos de ciberataque"
+      ],
+      "cons": [
+        "Precio superior a los kits económicos de bricolaje",
+        "Instalación orientada a caja de cuadro DIN (suele montarlo un electricista)",
+        "No guarda fotos automáticas en la nube ni avisa al móvil fuera de casa"
+      ],
+      "analysis": "Tegui (integrada en el grupo Legrand junto a Bticino) es sinónimo de portero que sigue funcionando impecable quince años después. El kit Sfera New sin WiFi prescinde deliberadamente de módulos de internet: en el día a día eso significa pulsar un botón físico grande, ver a la visita al instante sin pantallas de carga y apretar la llave para abrir la puerta. Puedes elegirlo con monitor Serie 8 con auricular —muy cómodo para personas con problemas de audición que prefieren apoyar el teléfono al oído— o con monitor Classe 100 manos libres de 5 pulgadas. Además, si en diez años cambias de opinión y quieres móvil, solo tendrás que sustituir el monitor interior por la versión conectada Classe 100X sin tocar la placa exterior ni el cableado.",
+      "queryES": "Tegui Sfera New kit videoportero 2 hilos",
+      "queryUS": "Bticino Tegui Sfera 2-wire kit"
+    },
+    {
+      "name": "Comelit Quadra Mini (Kit 2 hilos sin WiFi)",
+      "badge": "Mejor diseño compacto",
+      "bestFor": "Fachadas modernas que buscan una placa estrecha robusta y monitor discreto",
+      "powerSpec": "Alimentador Simplebus2 de carril DIN",
+      "connectivitySpec": "2 hilos Simplebus2 no polarizados",
+      "storageSpec": "Sin nube (totalmente local)",
+      "priceRange": "340–460 € / 360–490 $",
+      "keySpecs": [
+        "Placa exterior Quadra en aluminio inyectado IP54 e IK08",
+        "Cámara gran angular de 120° con LED de iluminación frontal",
+        "Monitor interior Mini de 4,3 pulgadas sin auricular (versión no WiFi)",
+        "Controles táctiles con indicador luminoso e interruptor de silencio"
+      ],
+      "pros": [
+        "Chasis compacto y muy elegante que resiste mejor golpes que carcasas de plástico",
+        "Montaje en superficie muy limpio sobre pilares estrechos de entrada",
+        "Fiabilidad eléctrica contrastada en viviendas unifamiliares y pequeños edificios"
+      ],
+      "cons": [
+        "Atención al comprar en Amazon: verifica que sea el modelo sin WiFi (Mini 6721W) y no el más caro con app",
+        "Pantalla de 4,3 pulgadas algo justa frente a monitores de 7 pulgadas"
+      ],
+      "analysis": "Comelit diseñó la serie Quadra pensando en puertas donde las placas antiguas no caben o se ven toscas. Su cuerpo de aluminio fundido encierra un objetivo gran angular protegido y un altavoz nítido en apenas unos centímetros de anchura. Combinado con el monitor Mini clásico sin WiFi (evitando pagar el sobrecoste de la versión conectada), resulta un sistema sólido, rápido y completamente ajeno a caídas de internet. También permite silenciar el timbre desde un control directo frontal con LED rojo de aviso para no olvidar reactivarlo por la mañana.",
+      "queryES": "Comelit Quadra Mini videoportero 2 hilos",
+      "queryUS": "Comelit Quadra Mini 2-wire kit"
+    },
+    {
+      "name": "SCS Sentinel VisioDoor 7+ (2 hilos)",
+      "badge": "Mejor precio DIY",
+      "bestFor": "Reemplazos económicos en casas particulares donde se busca pantalla grande de 7\"",
+      "powerSpec": "Adaptador de corriente incluido (interior)",
+      "connectivitySpec": "2 hilos sin polaridad (hasta 100 m)",
+      "storageSpec": "No requiere tarjeta ni suscripción",
+      "priceRange": "139–189 € / 149–199 $",
+      "keySpecs": [
+        "Monitor interior panorámico de 7 pulgadas",
+        "Placa exterior con protección IP55 y visión nocturna infrarroja",
+        "Doble salida para cerradero peatonal y motor de garaje",
+        "Disponible también en variante VisioDoor 7+ RFID"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que Tegui o Comelit",
+        "Montaje muy sencillo con fuente enchufable pensada para bricolaje doméstico",
+        "Pantalla generosa de 7 pulgadas muy fácil de ver desde lejos"
+      ],
+      "cons": [
+        "Acabado de plásticos y soporte inferior al aluminio profesional de gama alta",
+        "Menor disponibilidad de piezas sueltas a largo plazo si se estropea en 8 años"
+      ],
+      "analysis": "Si buscas simplemente saber quién toca el timbre de la verja y abrir la puerta desde la cocina sin gastar 400 euros ni configurar una red WiFi, el SCS Sentinel VisioDoor 7+ ofrece una relación coste-utilidad sobresaliente. Se alimenta directamente mediante un adaptador interior enchufable (sin abrir el cuadro eléctrico general), aprovecha dos hilos existentes sin importar la polaridad y añade control para abrir tanto el pestillo eléctrico como una cancela motorizada. Incluso cuenta con una edición VisioDoor 7+ RFID si quieres añadir llaveros de proximidad sin salir de lo estrictamente analógico-local.",
+      "queryES": "SCS Sentinel VisioDoor 7+ videoportero 2 hilos",
+      "queryUS": "SCS Sentinel VisioDoor 7 wired intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-un-videoportero-sin-wifi",
+      "heading": "Por qué mucha gente sigue huyendo del WiFi y las apps en su portero",
+      "paragraphs": [
+        "Un videotimbre inteligente en la nube exige buen alcance WiFi en la verja, una app móvil actualizada, contraseñas y —a menudo— pagos recurrentes. Al cabo de cuatro o cinco años, el fabricante puede cambiar su política de servidores, lanzar una actualización que introduce retardos de 6 segundos al sonar o simplemente dejar sin soporte un modelo antiguo.",
+        "En un videoportero cableado puro de 2 hilos, la respuesta desde que alguien presiona en la calle hasta que ves su cara en la cocina es instantánea (<0,5 segundos). Nunca se queda sin batería en invierno, funciona perfectamente aunque el router se rompa o caiga la fibra óptica y cualquier persona mayor o cuidador puede usarlo al primer intento sin aprender menús táctiles complejos."
+      ]
+    },
+    {
+      "id": "auricular-vs-manos-libres",
+      "heading": "Monitor con auricular físico o manos libres: acierto clave para mayores",
+      "paragraphs": [
+        "La moda impone pantallas extraplanas manos libres, pero en hogares con personas mayores o con pérdida auditiva leve el auricular clásico (como en el Tegui Serie 8) sigue teniendo ventajas decisivas: acerca el sonido directamente al oído eliminando ruido ambiental de la televisión o cocina, impide los pitidos por acople en pasillos pequeños y da una sensación física clara de cuándo la llamada está colgada o activa.",
+        "Por su parte, los monitores manos libres (Comelit Mini o SCS Sentinel VisioDoor 7+) ganan en comodidad cuando llevas bolsas en la mano y ofrecen siluetas mucho más delgadas y discretas sobre la pared del recibidor."
+      ],
+      "callout": {
+        "label": "Privacidad por diseño",
+        "text": "Un videoportero cableado sin WiFi ni ranura microSD no graba de forma permanente ni transmite imágenes fuera de tu vivienda. En accesos cercanos a la acera o rellanos compartidos resulta mucho más sencillo de encajar legalmente con normativas de protección de datos."
+      }
+    },
+    {
+      "id": "instalacion-cuadro-din-vs-enchufe",
+      "heading": "Alimentador DIN o transformador enchufable",
+      "paragraphs": [
+        "Tegui y Comelit llevan fuente modular para carril DIN (pared limpia, montaje habitual por electricista). SCS Sentinel usa adaptador enchufable interior para instalarlo en una tarde sin abrir el cuadro."
+      ]
+    },
+    {
+      "id": "como-ampliar-a-un-segundo-monitor",
+      "heading": "Segundo monitor o paso futuro a WiFi",
+      "paragraphs": [
+        "Los tres admiten un segundo monitor en paralelo. Además, Tegui y Comelit permiten sustituir años después únicamente el monitor interior por un modelo WiFi (como Classe 100X) conservando cableado y placa exterior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía directa para elegir tu videoportero sin WiFi",
+    "paragraphs": [
+      "Para 15+ años y repuestos en cualquier almacén elige Tegui Sfera New (o Comelit Quadra Mini si quieres placa estrecha de aluminio). Si buscas ahorro DIY con pantalla de 7 pulgadas, SCS Sentinel VisioDoor 7+."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un videoportero cableado sin WiFi sigue funcionando si se va internet?",
+      "answer": "Sí, completamente. No usa ni router ni servidores en la nube; únicamente depende de la corriente eléctrica doméstica (230V convertidos a baja tensión por su fuente)."
+    },
+    {
+      "question": "¿Puedo convertir más adelante un Tegui Sfera New básico en WiFi?",
+      "answer": "Sí. Una gran ventaja del bus de 2 hilos de Tegui/Bticino y Comelit es que el cableado y la placa exterior son compatibles con sus monitores conectados (como Classe 100X), así que puedes añadir app móvil años después cambiando solo la pantalla interior."
+    },
+    {
+      "question": "¿Hace falta un cable especial o vale el del timbre viejo?",
+      "answer": "En distancias habituales de hasta 40–50 metros suele bastar aprovechar dos hilos en buen estado del portero o timbre antiguo (siempre que no estén sulfatados). Para tirajes largos o cerca de motores de cancela conviene cable trenzado de 0,75–1 mm²."
+    },
+    {
+      "question": "¿Incluyen estos kits el cerradero eléctrico de la puerta?",
+      "answer": "No. Ningún kit de videoportero incluye el cerradero ni la bobina de la puerta; se conectan al abrepuertas eléctrico de 12V ya instalado en el marco (o comprado aparte)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

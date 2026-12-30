@@ -1,0 +1,158 @@
+{
+  "id": 86,
+  "slug": "por-que-suena-solo-un-timbre-inalambrico-interferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Por Qué Suena Solo tu Timbre Inalámbrico",
+  "metaDescription": "Guía práctica sobre timbre inalambrico suena solo solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre inalambrico suena solo solucion",
+  "secondaryKeywords": [
+    "guia timbre inalambrico suena solo solucion",
+    "timbre inalambrico suena solo solucion paso a paso",
+    "solucion timbre inalambrico suena solo solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre inalambrico suena solo solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Banda 433 MHz vs 868 MHz",
+    "connectivitySpec": "Radiofrecuencia RF sin WiFi",
+    "storageSpec": "Diagnóstico y solución",
+    "installSpec": "Viviendas, oficinas y talleres"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un timbre inalámbrico suena solo casi siempre por una de estas tres causas: colisión de código en la banda de 433 MHz provocada por mandos de garaje o timbres vecinos, humedad o condensación dentro del pulsador exterior que cierra el contacto eléctrico, o una pila agotada enviando tramas corruptas al receptor. Borrar la memoria y volver a emparejar en un canal distinto —o migrar a 868 MHz cifrado— resuelve el problema de raíz.",
+  "products": [
+    {
+      "name": "Honeywell Home DC313N Serie 3",
+      "badge": "Solución anti-interferencias",
+      "bestFor": "Sustituir timbres baratos de 433 MHz que se disparan solos en edificios o adosados",
+      "powerSpec": "Receptor 4×AA / Botón CR2032",
+      "connectivitySpec": "RF 868 MHz ActivLink cifrada",
+      "storageSpec": "Sin vídeo",
+      "priceRange": "32–45 € / 35–49 $",
+      "keySpecs": [
+        "Protocolo ActivLink inmune a mandos 433 MHz",
+        "Alcance nominal 150 m y 84 dB",
+        "Modo Sleep 3/6/9/12 horas"
+      ],
+      "pros": [
+        "Elimina prácticamente los timbrazos fantasma en entornos urbanos densos",
+        "Pulsador sellado IP55 con testigo LED de envío"
+      ],
+      "cons": [
+        "El receptor portátil requiere 4 pilas AA no incluidas"
+      ],
+      "analysis": "Si tras resetear y secar el pulsador tu timbre genérico vuelve a sonar a las tres de la madrugada, cambiar a un sistema en 868 MHz con emparejamiento digital como el DC313N (o la versión enchufable DC313S) corta el problema de forma definitiva.",
+      "queryES": "Honeywell Home DC313N Serie 3",
+      "queryUS": "Honeywell Home DC313N wireless doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-reales-falsos-timbrazos",
+      "heading": "Tabla de diagnóstico: identifica en dos minutos por qué se dispara solo",
+      "paragraphs": [
+        "Antes de tirar el equipo a la basura conviene aislar si el disparo nace del transmisor exterior, de la red eléctrica o de una señal de radio ajena. Observar el momento exacto en que suena te entrega la pista principal:"
+      ],
+      "table": {
+        "caption": "Síntomas típicos de un timbre fantasma y causa más probable",
+        "headers": [
+          "Cuándo suena solo",
+          "Causa probable",
+          "Prueba rápida",
+          "Solución eficaz"
+        ],
+        "rows": [
+          [
+            "En horas pico o al abrir portones",
+            "Interferencia RF en 433 MHz",
+            "Retira la pila del pulsador 24 h",
+            "Resetear/re-emparejar o cambiar a 868 MHz"
+          ],
+          [
+            "Tras lluvia fuerte o niebla matinal",
+            "Condensación o agua en placa",
+            "Abre el pulsador e inspecciona óxido",
+            "Secar con alcohol isopropílico y añadir visera"
+          ],
+          [
+            "Suena seguido tras un año de uso",
+            "Pila del botón baja o botón pegado",
+            "Mide voltaje (CR2032 < 2,7V)",
+            "Sustituir pila y limpiar goma de silicona"
+          ],
+          [
+            "Al encender caldera o microondas",
+            "Ruido eléctrico en el receptor",
+            "Cambia el receptor a otro enchufe",
+            "Alejar de regletas y fuentes conmutadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-de-la-pila-paso-a-paso",
+      "heading": "Cómo aislar el fallo en cinco pasos sin herramientas especiales",
+      "paragraphs": [
+        "La comprobación definitiva separa las averías físicas del pulsador de las interferencias de radiofrecuencia procedentes de la calle o de otro piso:"
+      ],
+      "bullets": [
+        "Saca la pila del botón exterior durante al menos un día entero dejando el receptor conectado dentro de casa.",
+        "Si el timbre sigue sonando con el botón sin pila, la causa es al 100 % externa: otro transmisor comparte tu código fijo en 433 MHz o la fuente del enchufe capta picos de la red.",
+        "Si deja de sonar por completo, el culpable es el pulsador: busca gotas de humedad, sulfatación verde en el portapilas, insectos pequeños o una junta de silicona deformada.",
+        "Limpia el circuito impreso con alcohol isopropílico (nunca agua ni limpiacontactos aceitosos), coloca una pila CR2032 nueva y comprueba que la membrana táctil hace clic limpio.",
+        "Haz un borrado completo de memoria en el receptor (normalmente manteniendo pulsado el botón de volumen o música entre 5 y 10 segundos) y empareja de nuevo en otro instante."
+      ]
+    },
+    {
+      "id": "colisiones-433-mhz-vs-codigo-rodante",
+      "heading": "Por qué los timbres económicos de 433 MHz suenan con mandos vecinos",
+      "paragraphs": [
+        "Muchos timbres baratos emplean modulación sencilla OOK/ASK en 433,92 MHz con muy pocos bits de identificación (a menudo apenas 16 a 24 combinaciones o chips de código fijo PT2262). En una urbanización con decenas de mandos de garaje, persianas motorizadas, estaciones meteorológicas y termostatos compartiendo exactamente la misma frecuencia, tarde o temprano otro aparato emite un pulso equivalente o una trama que el receptor interpreta como válida.",
+        "Cuando cambias a un modelo con código digital de mayor longitud o directamente saltas a la banda de 868 MHz (como Honeywell ActivLink o modelos cinéticos bien codificados), el receptor solo acepta el paquete encriptado de tu propio pulsador y descarta ruido ambiental. En viviendas adosadas también merece la pena comprobar si algún vecino instaló el mismo kit económico semanas antes: restablecer ambos equipos por separado con unos minutos de diferencia suele asignar direcciones distintas en los modelos con aprendizaje automático."
+      ]
+    },
+    {
+      "id": "errores-evitar-reparacion",
+      "heading": "Errores típicos de montaje que provocan fallos cada invierno",
+      "paragraphs": [
+        "El error número uno consiste en pegar un pulsador IP44 directamente bajo la lluvia sin visera superior o sellarlo con cinta aislante común: la humedad entra por el tornillo trasero, queda atrapada y condensa justo cuando cae la temperatura nocturna.",
+        "Tampoco conviene apretar demasiado el tornillo sobre una fachada irregular de piedra o gotelé porque alabea la carcasa trasera y presiona permanentemente el microinterruptor interior. Coloca siempre una base plana o burlete de espuma fina en el perímetro superior, evitando sellar el pequeño orificio inferior de drenaje por donde escapa la condensación térmica."
+      ],
+      "callout": {
+        "label": "Regla para receptores enchufables",
+        "text": "Evita conectar el receptor en la misma regleta que cargadores USB baratos, motores de nevera o adaptadores PLC de internet por corriente eléctrica: el ruido conducido por la fase puede provocar reinicios y pitidos espurios."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede el WiFi del router hacer que suene solo mi timbre inalámbrico?",
+      "answer": "Es muy poco frecuente porque el WiFi opera en 2,4 y 5 GHz mientras los timbres tradicionales trabajan en 433 u 868 MHz. Lo que sí puede interferir son los mandos de garaje, alarmas domésticas, enchufes RF y estaciones meteorológicas."
+    },
+    {
+      "question": "¿Por qué suena el timbre justo cuando cambio la pila o se va la luz?",
+      "answer": "Algunos receptores emiten un tono de cortesía al recibir alimentación o al recuperar la corriente tras un microcorte. Si ocurre varias veces al día sin cortes visibles, revisa el enchufe o cambia el receptor de toma."
+    },
+    {
+      "question": "¿Es mejor un timbre cinético sin pilas para evitar falsos avisos?",
+      "answer": "Los timbres cinéticos eliminan los fallos causados por pilas agotadas y sulfatación, aunque conviene verificar que trabajen con código digital robusto (idealmente en 868 MHz o buen filtrado en 433 MHz) y sigan protegidos frente al agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

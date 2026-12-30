@@ -1,0 +1,215 @@
+{
+  "id": 250,
+  "slug": "ezviz-hp7-vs-fermax-way-fi-plus",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Ezviz HP7 vs Fermax Way-Fi Plus: Duelo 2 Hilos",
+  "metaDescription": "Duelo directo entre Ezviz HP7 y Fermax Way-Fi Plus: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "ezviz hp7 vs fermax way-fi plus",
+  "secondaryKeywords": [
+    "diferencias ezviz hp7 vs fermax way-fi plus",
+    "ezviz hp7 o fermax way-fi plus"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Ezviz HP7 y Fermax Way-Fi Plus.",
+  "amazonBrandsModels": [
+    "Ezviz HP7",
+    "Fermax Way-Fi Plus"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos (24V DC vs DIN6 29V DC)",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz vs 2.4 GHz",
+    "storageSpec": "microSD 512 GB vs 5.000 eventos",
+    "installSpec": "Viviendas unifamiliares y chalets"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ezviz HP7 gana en relación prestaciones-precio si priorizas cámara 2K de 162°, WiFi de doble banda 2,4/5 GHz, almacenamiento en microSD de hasta 512 GB y llaveros RFID por unos 219–279 €. El Fermax Way-Fi Plus (1571) cuesta casi el doble (399–499 €), pero justifica la diferencia en reformas profesionales que buscan alimentador en carril DIN de 29V DC (Ref. 15701), bus no polarizado de gran robustez, códigos QR temporales para invitados, soporte con Alexa/Google Home y red española de repuestos.",
+  "comparisonTable": {
+    "caption": "Duelo parámetro por parámetro: Ezviz HP7 frente a Fermax Way-Fi Plus (1571)",
+    "headers": [
+      "Característica",
+      "Ezviz HP7",
+      "Fermax Way-Fi Plus (1571)"
+    ],
+    "rows": [
+      [
+        "Precio orientativo",
+        "219–279 € / 249–299 $",
+        "399–499 € / 430–540 $"
+      ],
+      [
+        "Resolución cámara",
+        "2K 3 MP (2048×1296) · 162°",
+        "Full HD gran angular con visera"
+      ],
+      [
+        "Monitor interior",
+        "Táctil a color 7 pulgadas",
+        "Táctil 7\" extrafino (11,5 mm)"
+      ],
+      [
+        "Alimentación",
+        "24V DC enchufable en monitor",
+        "Fuente DIN6 29V DC / 2 A (Ref. 15701)"
+      ],
+      [
+        "Topología 2 hilos",
+        "Bus digital 2 hilos",
+        "2 hilos no polarizados"
+      ],
+      [
+        "WiFi del monitor",
+        "Doble banda 2,4 / 5 GHz",
+        "2,4 GHz"
+      ],
+      [
+        "Acceso sin llave",
+        "Llaveros RFID en placa calle",
+        "Códigos QR temporales desde app"
+      ],
+      [
+        "Almacenamiento",
+        "microSD hasta 512 GB + nube",
+        "Interno / microSD hasta 5.000 capturas"
+      ],
+      [
+        "Asistentes de voz",
+        "Alexa / Google básicos",
+        "Alexa y Google Home integrados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Propietarios que hacen instalación DIY o quieren 2K, RFID y 512 GB de vídeo por menos de 280 €",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Cámara 2K (3 MP) con 162° y detección humana IA",
+        "Monitor táctil 7\" con WiFi doble banda",
+        "Control dual: cerradero 12V y portón motorizado",
+        "Llaveros RFID incluidos con nombres en app",
+        "Modificador de voz en llamadas bidireccionales"
+      ],
+      "pros": [
+        "Cuesta cerca de 180–220 € menos que el Fermax Way-Fi Plus",
+        "Óptica 2K más nítida y conectividad WiFi de 5 GHz en el monitor",
+        "Almacenamiento cifrado de larga duración con microSD de 512 GB sin cuota",
+        "Los llaveros RFID evitan sacar el móvil al llegar cargado de bolsas"
+      ],
+      "cons": [
+        "Alimentador de 24V externo conectado al monitor en lugar de carril DIN",
+        "Red de servicio técnico y repuestos sueltos más limitada que Fermax en España"
+      ],
+      "analysis": "Para el comprador medio de Amazon que sustituye un telefonillo viejo en su chalet, el Ezviz HP7 ofrece una ficha técnica extraordinariamente difícil de batir. Su cámara 2K con ángulo de 162° cubre la entrada al completo, el monitor de 7 pulgadas soporta redes WiFi de 5 GHz evitando saturación en pisos y chalets urbanos, y la gestión de llaveros RFID desde la app aporta una comodidad inmediata para niños o familiares. Solo pierde puntos cuando buscas integración eléctrica en cuadro general con carril DIN o soporte de electricista tradicional a diez años vista.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 Video Doorphone 2K"
+    },
+    {
+      "name": "Fermax Way-Fi Plus 1571",
+      "badge": "Estándar Instalador",
+      "bestFor": "Viviendas unifamiliares en España, alquileres turísticos con QR y quienes exigen servicio técnico local",
+      "powerSpec": "Alimentador DIN6 29V DC / 2 A (Ref. 15701)",
+      "connectivitySpec": "Bus 2 hilos no polarizados + WiFi 2.4 GHz",
+      "storageSpec": "Memoria/microSD hasta 5.000 fotos y vídeos",
+      "priceRange": "399–499 € / 430–540 $",
+      "keySpecs": [
+        "Monitor Ref. 1572 táctil 7\" extrafino (222×154×11,5 mm)",
+        "Placa exterior Ref. 1573 con visera antilluvia",
+        "Salida 12V DC (250 mA) + relé libre potencial garaje",
+        "Códigos QR de acceso y desvío a app sin cuota"
+      ],
+      "pros": [
+        "Alimentación limpia en carril DIN6 (29V DC / 2 A) para cuadros eléctricos",
+        "2 hilos sin polaridad que simplifican el montaje y protegen frente a errores",
+        "Códigos QR temporales muy útiles para apartamentos turísticos o limpieza",
+        "Marca líder en España con stock de placas, monitores y fuentes durante años"
+      ],
+      "cons": [
+        "Precio entre 400 y 500 €, casi el doble que el Ezviz HP7",
+        "Solo WiFi 2,4 GHz y sin llaveros RFID nativos de la misma sencillez en caja"
+      ],
+      "analysis": "El Fermax Way-Fi Plus refleja el enfoque de un fabricante histórico de porteros automáticos: instalación limpia en el cuadro eléctrico gracias al alimentador de carril DIN6 (Ref. 15701), placa exterior robusta (Ref. 1573) con visera de lluvia de serie, y un monitor extrafino de 11,5 mm que se integra con elegancia sobre la pared. Su función de invitaciones mediante códigos QR en la app Way-Fi Plus resuelve entregas o estancias cortas sin repartir copias de llaves ni tags físicos.",
+      "queryES": "Fermax Way-Fi Plus 1571 videoportero",
+      "queryUS": "Fermax Way-Fi Plus video intercom kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-smart-home-vs-ferreteria-electrica",
+      "heading": "Electrónica de consumo 2K frente a videoportero de instalador",
+      "paragraphs": [
+        "Aunque ambos equipos usan dos hilos y traen pantallas táctiles de 7 pulgadas, nacen de culturas de ingeniería muy distintas. Ezviz (respaldada por Hikvision) concibe el HP7 como un dispositivo de videovigilancia inteligente adaptado a dos hilos: máxima resolución de sensor, compresión eficiente H.265, detección de silueta humana con IA y una app llena de notificaciones y grabación local amplia.",
+        "Fermax diseña el Way-Fi Plus como la evolución conectada del portero de chalet español clásico. Su prioridad no es grabar un historial interminable de pájaros cruzando el jardín, sino ofrecer una llamada de voz clara con latencia mínima, apertura fiable del cerradero eléctrico y del portón durante más de una década y facilidad para encontrar una fuente o monitor de repuesto en cualquier almacén de material eléctrico."
+      ]
+    },
+    {
+      "id": "instalacion-electrica-din-vs-monitor",
+      "heading": "Alimentación en cuadro DIN (29V DC) frente a enchufe en monitor (24V DC)",
+      "paragraphs": [
+        "Este punto suele decidir la obra en reformas nuevas. El Fermax Way-Fi Plus incluye la fuente Ref. 15701 para carril DIN de 6 módulos (29V DC y 2 A), que queda escondida dentro del cuadro eléctrico general; hacia el monitor y hacia la placa exterior solo suben y bajan dos hilos de cobre sin polaridad.",
+        "En cambio, el Ezviz HP7 incluye un adaptador de pared de 24V DC que se enchufa cerca del monitor táctil interior. Si vas a sustituir un monitor viejo donde ya había un cable de 2 hilos pero no hay enchufe de 230V cerca de la pantalla, tendrás que esconder la fuente en el registro o adaptar un transformador de 24V DC adecuado en el cuadro para evitar cables vistos por la pared."
+      ],
+      "callout": {
+        "label": "Compatibilidad comunitaria importante",
+        "text": "Ni el Ezviz HP7 ni el Fermax Way-Fi Plus sirven para pisos dentro de una finca con portero comunitario compartido. El Way-Fi Plus es un kit exclusivo de vivienda unifamiliar, independiente del bus comunitario Duox Plus de Fermax."
+      }
+    },
+    {
+      "id": "llaveros-rfid-vs-codigos-qr",
+      "heading": "Acceso diario: llaveros RFID físicos frente a códigos QR temporales",
+      "paragraphs": [
+        "Para familias con niños pequeños o personas mayores que no llevan smartphone encima, los llaveros RFID del Ezviz HP7 resultan más rápidos e intuitivos: basta acercar el tag a la placa de la calle para abrir el cerradero peatonal y registrar la entrada en la aplicación.",
+        "El Fermax Way-Fi Plus destaca en un escenario diferente: viviendas de alquiler vacacional, estudios o acceso de personal doméstico puntual. Generar un código QR desde la app y enviarlo por WhatsApp al huésped o técnico permite restringir el acceso a franjas concretas de fecha y hora sin entregar ninguna llave física."
+      ]
+    },
+    {
+      "id": "durabilidad-exterior-y-repuestos",
+      "heading": "Visera antilluvia, soporte técnico y coste a diez años",
+      "paragraphs": [
+        "La placa Ref. 1573 de Fermax trae visera protectora bien dimensionada y recambios oficiales en almacenes eléctricos de España y buena parte de Europa; además su bus no polarizado de 2 hilos perdona errores de cruce durante el montaje y resiste muy bien interferencias en muros largos de parcela.",
+        "Por su parte, el Ezviz HP7 aguanta oficialmente de -30 °C a 60 °C con sellado IP65, pero su acabado negro brillante y óptica gran angular expuesta agradecen especialmente una visera adicional si el pilar recibe sol intenso de mediodía o lluvia frontal. En coste total, incluso si en seis años sustituyes un kit Ezviz completo por otro nuevo, apenas habrás igualado el gasto inicial de un único Way-Fi Plus."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: cuándo pagar el doble por Fermax y cuándo elegir Ezviz",
+    "paragraphs": [
+      "Elige el Ezviz HP7 si buscas la mejor compra DIY en Amazon: pagas cerca de 200 € menos, te llevas vídeo 2K más detallado, WiFi de 5 GHz, microSD de hasta 512 GB y llaveros RFID listos desde el primer día. Ten únicamente previsto dónde ocultar la fuente de 24V DC del monitor interior.",
+      "Elige el Fermax Way-Fi Plus (1571) si un electricista está haciendo la reforma integral de tu vivienda, prefieres la fuente limpia en carril DIN6 de 29V DC, necesitas compartir códigos QR temporales para visitantes y valoras la tranquilidad de comprar repuestos sueltos de una marca consolidada en España."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Fermax Way-Fi Plus cobra suscripción por desviar llamadas al móvil?",
+      "answer": "No. Tanto el desvío de videollamadas a la app Way-Fi Plus como la apertura remota y los códigos QR temporales funcionan sin cuota mensual obligatoria."
+    },
+    {
+      "question": "¿El Ezviz HP7 soporta más de un monitor interior?",
+      "answer": "Sí, Ezviz permite ampliar en configuración de viviendas grandes (verifica la versión exacta de kit/monitor secundario), aunque en la caja básica viene una placa exterior y un monitor de 7 pulgadas."
+    },
+    {
+      "question": "¿Qué diferencia de consumo o distancia máxima existe con el cableado viejo?",
+      "answer": "Ambos pueden aprovechar un par de cobre existente de 0,5 a 1,5 mm² si está sano y sin empalmes sulfatados. Para tiradas largas de 60 a 100 m hasta el portón exterior conviene usar siempre mínimo 1,0–1,5 mm² en cualquiera de los dos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

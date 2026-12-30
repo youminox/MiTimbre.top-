@@ -1,0 +1,172 @@
+{
+  "id": 220,
+  "slug": "que-calibre-de-cable-awg-se-necesita-para-24v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Calibre de Cable (mm² / AWG) para Timbres 24V",
+  "metaDescription": "Guía práctica sobre calibre cable awg 24v timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "calibre cable awg 24v timbre",
+  "secondaryKeywords": [
+    "guia calibre cable awg 24v timbre",
+    "calibre cable awg 24v timbre paso a paso",
+    "solucion calibre cable awg 24v timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre calibre cable awg 24v timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "16–24V AC / 24V DC (0,5–1,5 A)",
+    "connectivitySpec": "Cobre rígido o trenzado OFC",
+    "storageSpec": "No aplica (cableado eléctrico)",
+    "installSpec": "Tiradas de 5 m a 45 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de videotimbres cableados de 24 V AC (distancias de hasta 25 metros con consumos de 1 A), el estándar seguro es cable de cobre de 18 AWG (0,82 mm², o 1 mm² en métrica europea). En tiradas cortas inferiores a 12 m funciona 20 AWG (0,52 mm²), mientras que entre 30 y 45 m conviene subir a 16 AWG (1,31 mm² / 1,5 mm²) para mantener la caída de tensión por debajo del 10 %.",
+  "products": [
+    {
+      "name": "Newhouse Hardware 24V 40VA Transformador de Timbre",
+      "badge": "Fuente recomendada 24V",
+      "bestFor": "Sustituir transformadores antiguos de 8–10 VA incapaces de sostener un videotimbre WiFi con WiFi y LED IR",
+      "powerSpec": "Salida 24V AC · 40 VA (1,66 A máx.)",
+      "connectivitySpec": "Bornes atornillados compatibles 18–14 AWG",
+      "storageSpec": "No aplica (alimentación)",
+      "priceRange": "20–32 € / 20–28 $",
+      "keySpecs": [
+        "Potencia nominal de 40 VA a 24 V AC",
+        "Válido para Ring Pro, Nest Wired, Reolink WiFi y Ecobee",
+        "Protección térmica contra sobrecarga",
+        "Admite cables 18 AWG y 16 AWG sin forzar bornes"
+      ],
+      "pros": [
+        "Holgura suficiente para alimentar dos timbres o un timbre más campanilla mecánica",
+        "Elimina reinicios súbitos al encender infrarrojos o durante el arranque WiFi"
+      ],
+      "cons": [
+        "Formato americano para caja eléctrica; en Europa conviene un equivalente de carril DIN 230/24V 30–40 VA"
+      ],
+      "analysis": "Cambiar el cable fino por 18 AWG resuelve la caída de voltaje en el trayecto, pero no sirve de nada si el transformador de origen entrega solo 8 o 10 VA. Un modelo sobredimensionado de 24 V y 40 VA entrega hasta 1,66 A continuos sin calentarse ni caer de tensión durante los picos de llamada.",
+      "queryES": "Transformador timbre 24V 40VA",
+      "queryUS": "Newhouse Hardware 24V 40VA transformer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-awg-mm2-distancia",
+      "heading": "Tabla de calibre AWG, sección en mm² y distancia máxima a 24 V",
+      "paragraphs": [
+        "Al calcular cables de baja tensión siempre se contabiliza el circuito completo de ida y vuelta (el doble de la distancia lineal desde el cuadro hasta el marco de la puerta). Un hilo de 20 metros supone en realidad 40 metros de cobre atravesados por la corriente.",
+        "La siguiente tabla toma como referencia una caída máxima admisible del 8 % (aproximadamente 1,9 V en una línea de 24 V, evitando que el voltaje caiga bajo los 16 V mínimos exigidos por muchos timbres durante el pico de arranque con infrarrojos):"
+      ],
+      "table": {
+        "caption": "Sección de cobre recomendada (ida y vuelta) para línea de 24 V con caída ≤ 1,9 V",
+        "headers": [
+          "Calibre AWG",
+          "Equivalencia mm²",
+          "Resistencia bucle / 100 m",
+          "Distancia máx. a 0,5 A",
+          "Distancia máx. a 1,0 A",
+          "Uso típico"
+        ],
+        "rows": [
+          [
+            "24 AWG",
+            "0,20 mm²",
+            "17,5 Ω",
+            "22 m",
+            "11 m",
+            "Par trenzado Cat5e (doblar pares si > 10 m)"
+          ],
+          [
+            "22 AWG",
+            "0,33 mm²",
+            "10,6 Ω",
+            "36 m",
+            "18 m",
+            "Preinstalación timbre antiguo corto"
+          ],
+          [
+            "20 AWG",
+            "0,52 mm²",
+            "6,7 Ω",
+            "57 m",
+            "28 m",
+            "Pisos y tiradas cortas (hasta 15–20 m)"
+          ],
+          [
+            "18 AWG",
+            "0,82 mm² (≈ 1 mm²)",
+            "4,3 Ω",
+            "89 m",
+            "44 m",
+            "Estándar recomendado para videotimbres"
+          ],
+          [
+            "16 AWG",
+            "1,31 mm² (≈ 1,5 mm²)",
+            "2,7 Ω",
+            "142 m",
+            "71 m",
+            "Verjas lejanas o dos timbres en línea"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-caida-tension",
+      "heading": "La fórmula rápida de caída de tensión (ΔV) explicada sin rodeos",
+      "paragraphs": [
+        "Si prefieres comprobar una tirada concreta antes de comprar el rollo de cable, la ley de Ohm aplicada a cobre a 20 °C (resistividad ρ = 0,0175 Ω·mm²/m) se resume en ΔV = (2 × L × I × 0,0175) / S, donde L es la distancia en metros en un solo sentido, I es la intensidad en amperios y S es la sección del conductor en mm².",
+        "Hagamos un ejemplo frecuente: un videotimbre cableado con LED nocturnos y relé WiFi consume picos de 1 A a lo largo de 25 metros con un cable antiguo de 0,33 mm² (22 AWG). El resultado es (50 × 1 × 0,0175) / 0,33 = 2,65 V perdidos solo en el cobre. Si además la bobina de la campanilla mecánica está en serie y el transformador rinde 18 V reales bajo carga, al pulsador le llegan apenas 15,3 V y empiezan los reinicios o el zumbido constante."
+      ]
+    },
+    {
+      "id": "par-cat6-y-aluminio-cobreado",
+      "heading": "Por qué evitar cable CCA y cómo aprovechar un Cat5e/Cat6 existente",
+      "paragraphs": [
+        "Uno de los errores silenciosos más caros al reformar un portal es comprar cable barato marcado como CCA (aluminio recubierto de cobre). Su resistencia eléctrica es casi un 60 % superior a la del cobre puro libre de oxígeno (OFC), se fractura fácilmente al apretar el borne del timbre y dispara la caída de tensión en tiradas largas. Exige siempre cobre 100 % puro en bobinas 18/2 o 2×1 mm².",
+        "Si por el tubo corrugado ya pasa un cable de red Cat5e o Cat6 (conductores de 24 AWG o 23 AWG) y decides instalar un timbre de 24 V en lugar de PoE, nunca uses un solo par fino. Retuerce juntos los tres pares naranja/marrón/verde (o agrupa cuatro hilos para positivo y cuatro para negativo): cuadruplicas la sección equivalente hasta rozar un 18 AWG real de 0,8 mm² con mínima pérdida."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica en bornes",
+        "text": "Aunque 24 V es baja tensión de seguridad (SELV), nunca metas cable de timbre en la misma funda de empalme ni apretado sin aislamiento junto a conductores de 230 V/120 V de alumbrado. Respeta canalizaciones separadas o cable con cubierta certificada para convivencia."
+      }
+    },
+    {
+      "id": "sintomas-cable-insuficiente",
+      "heading": "Síntomas claros de que tu cable es demasiado fino para 24 V",
+      "paragraphs": [
+        "El síntoma típico es que el timbre enciende bien durante el día con el móvil conectado, pero se reinicia justo al caer la noche cuando se activan los LED infrarrojos o cuando alguien pulsa el botón y solicita abrir el audio bidireccional. En ese instante la demanda instantánea salta de 0,25 A a casi 1 A y la tensión cae de golpe.",
+        "Otros dos indicios habituales son una campanilla mecánica interior que vibra ligeramente (hum) de forma permanente y un botón exterior que pierde brillo en el anillo LED cada vez que se escucha el ding-dong. Medir el voltaje directamente en los dos bornes traseros del videotimbre con un polímetro —en modo AC o DC según el transformador— mientras alguien pulsa el botón te confirmará el diagnóstico en diez segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar cable de 14 AWG (2,5 mm²) si tengo una bobina sobrante de enchufes?",
+      "answer": "Eléctricamente es excelente porque la caída de tensión será casi nula, pero su rigidez complica muchísimo alojar los dos conductores dentro de la placa trasera estrecha de un videotimbre compacto. Suele ser más cómodo transicionar con regleta Wago a un trozo corto de 18 AWG flexible."
+    },
+    {
+      "question": "¿Sirve el mismo calibre si mi transformador es de 24 V DC en vez de 24 V AC?",
+      "answer": "Sí, la fórmula de resistencia óhmica en tramos domésticos es idéntica para 24 V continuos y alternos. La única precaución extra con 24 V DC es respetar la polaridad (+ y -) que indique el manual del equipo."
+    },
+    {
+      "question": "¿Cuántos metros máximos soporta un timbre de 24 V sin relé adicional?",
+      "answer": "Con cable de cobre puro de 16 AWG (1,5 mm²) puedes superar sin problemas los 50 metros para un timbre moderno de 0,8 A. Más allá de 60 metros suele convenir pasar a Ethernet PoE o alimentación local cercana a la cancela."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

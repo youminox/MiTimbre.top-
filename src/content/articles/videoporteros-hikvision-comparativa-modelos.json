@@ -1,0 +1,222 @@
+{
+  "id": 214,
+  "slug": "videoporteros-hikvision-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Videoporteros Hikvision IP y 2 Hilos: Kits y Control",
+  "metaDescription": "Repaso completo a los kits IP PoE, 2 hilos y terminales de control de acceso facial/RFID Hikvision para viviendas y empresas.",
+  "primaryKeyword": "videoporteros hikvision comparativa",
+  "secondaryKeywords": [
+    "videoporteros hikvision comparativa amazon",
+    "cual elegir hikvision ds-kis603-p"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Hikvision DS-KIS603-P",
+    "Hikvision DS-K1T341AMF"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 802.3af / 2 hilos / 12V DC",
+    "connectivitySpec": "Ethernet RJ45 + WiFi + Hik-Connect",
+    "storageSpec": "microSD + NVR / iVMS-4200",
+    "installSpec": "Chalets, comunidades y oficinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama Hikvision, el kit IP PoE DS-KIS603-P(C) es la referencia más completa y asequible para chalets y oficinas que pueden tender cable Ethernet y desean pantalla táctil de 7 pulgadas, lector RFID y control desde la app Hik-Connect sin cuotas. Para accesos corporativos con reconocimiento facial y huella en menos de 0,2 segundos destaca el terminal DS-K1T341AMF; y si necesitas reutilizar dos cables antiguos del portero, conviene elegir el kit digital de 2 hilos DS-KIS702Y.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales equipos Hikvision de videoportería y control de acceso",
+    "headers": [
+      "Modelo / Kit",
+      "Arquitectura",
+      "Pantalla / Óptica",
+      "Control de acceso",
+      "Gestión / App",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Hikvision DS-KIS603-P(C)",
+        "IP PoE (Ethernet) + WiFi",
+        "7\" táctil + cámara 2 MP",
+        "Tarjeta Mifare (RFID)",
+        "Hik-Connect / iVMS-4200",
+        "Chalets, villas y pymes con Cat6"
+      ],
+      [
+        "Hikvision DS-K1T341AMF",
+        "IP Ethernet + RS-485/Wiegand",
+        "4,3\" táctil + doble lente 2 MP",
+        "Facial, huella, Mifare, PIN",
+        "iVMS-4200 / Hik-Connect",
+        "Oficinas, clínicas y control horario"
+      ],
+      [
+        "Hikvision DS-KIS702Y",
+        "Bus digital 2 hilos + IP hub",
+        "7\" táctil + placa 2 MP IR",
+        "Relé doble + módulos ext.",
+        "Hik-Connect / iVMS-4200",
+        "Reformas reutilizando 2 hilos viejos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hikvision DS-KIS603-P(C) Kit Videoportero IP PoE",
+      "badge": "Ganador Vivienda y Pyme",
+      "bestFor": "Casas unifamiliares, estudios y reformas con cableado de red Cat5e/Cat6 hasta la entrada",
+      "powerSpec": "PoE IEEE 802.3af (o fuentes 12V DC incluidas)",
+      "connectivitySpec": "Ethernet RJ45 + WiFi monitor interior",
+      "storageSpec": "microSD en monitor DS-KH6320 + integración NVR",
+      "priceRange": "249–329 € / 259–349 $",
+      "keySpecs": [
+        "Placa DS-KV6113-WPE1(C) IP65 con cámara 2 MP True WDR",
+        "Ángulo horizontal 131° × vertical 78° con IR 3 m",
+        "Monitor táctil capacitivo 7 pulgadas DS-KH6320-WTE1",
+        "Lector integrado de tarjetas RFID Mifare 13,56 MHz"
+      ],
+      "pros": [
+        "Desvío al móvil gratuito en Hik-Connect y cero suscripciones mensuales",
+        "Se integra como una cámara más dentro de un NVR Hikvision para grabación 24/7",
+        "Permite ampliar monitores adicionales y placas secundarias sin licencias",
+        "Incluye placas, monitor táctil, fuentes y soporte en la misma caja"
+      ],
+      "cons": [
+        "Configuración inicial algo más técnica que un Ezviz o Ring doméstico (vía SADP / iVMS-4200)",
+        "No incluye switch PoE en la mayoría de paquetes básicos (incluye 2 fuentes DC)"
+      ],
+      "analysis": "En cualquier videoporteros hikvision comparativa, el DS-KIS603-P(C) es el kit estrella porque combina fiabilidad de seguridad profesional con un precio muy cercano al de kits residenciales cerrados. La placa exterior DS-KV6113 soporta lluvia directa (IP65), ofrece True WDR para resolver contraluces duros en entradas soleadas y abre un cerradero eléctrico de 12V directamente desde su relé o mediante llaveros Mifare. Además, el monitor interior de 7 pulgadas sirve también para ver cámaras IP Hikvision del jardín y gestionar alarmas básicas.",
+      "queryES": "Hikvision DS-KIS603-P videoportero IP",
+      "queryUS": "Hikvision DS-KIS603-P IP video intercom kit"
+    },
+    {
+      "name": "Hikvision DS-K1T341AMF Terminal Facial/RFID",
+      "badge": "Ganador Empresas y Accesos",
+      "bestFor": "Oficinas, gimnasios, clínicas y almacenes que combinan control horario, huella y rostro",
+      "powerSpec": "12V DC / 2 A (fuente no incluida)",
+      "connectivitySpec": "Ethernet Gigabit + RS-485 + Wiegand",
+      "storageSpec": "3.000 rostros, 3.000 huellas, 3.000 tarjetas, 150.000 eventos",
+      "priceRange": "179–249 € / 189–269 $",
+      "keySpecs": [
+        "Pantalla táctil capacitiva de 4,3 pulgadas",
+        "Doble cámara 2 MP con anti-spoofing facial",
+        "Velocidad de reconocimiento <0,2 s (0,3 a 1,5 m)",
+        "Protección IP65 (-30 °C a 60 °C), 172,5 × 83,2 × 22,7 mm"
+      ],
+      "pros": [
+        "Sustituye relojes de fichaje y teclados RFID en un único terminal compacto",
+        "Algoritmo anti-suplantación que bloquea intentos con fotos o pantallas de móvil",
+        "Admite salida de relé para cerradura, botón de salida y sensor de puerta abierta",
+        "Funciona también como intercomunicador hacia la app Hik-Connect o monitor interior"
+      ],
+      "cons": [
+        "Campo de visión estrecho (41,5° H) optimizado para rostros frontales, no para vigilar la calle",
+        "Requiere alimentador externo de 12V DC / 2A aparte (no admite PoE directo)",
+        "Implantar biometría de empleados exige cumplir normativa estricta de protección de datos"
+      ],
+      "analysis": "El DS-K1T341AMF no compite como timbre doméstico corriente, sino como terminal profesional de control de acceso y asistencia que incorpora funciones de llamada de vídeo. Su capacidad para 3.000 rostros, huellas y tarjetas Mifare con registro de hasta 150.000 eventos lo convierte en un superventas para oficinas medianas, estudios y accesos restringidos de almacén. Gracias a su doble lente infrarroja reconoce rostros en menos de 200 milisegundos incluso con poca luz y evita trucos con fotografías impresas.",
+      "queryES": "Hikvision DS-K1T341AMF control acceso facial",
+      "queryUS": "Hikvision DS-K1T341AMF face recognition terminal"
+    },
+    {
+      "name": "Hikvision DS-KIS702Y Kit Digital 2 Hilos",
+      "badge": "Mejor Reforma sin Cable Red",
+      "bestFor": "Chalets que sustituyen un videoportero antiguo reutilizando el par de cables existente",
+      "powerSpec": "Concentrador DS-KAD704Y + 2 hilos",
+      "connectivitySpec": "2 hilos digitales + WiFi en monitor",
+      "storageSpec": "microSD hasta 128 GB en monitor interior",
+      "priceRange": "339–439 € / 359–449 $",
+      "keySpecs": [
+        "Placa modular DS-KD8003Y-IME2 de 2 MP (180° diag.)",
+        "Monitor 7 pulgadas DS-KH6320Y-WTE2 (1024×600)",
+        "2 salidas de relé para puerta y garaje",
+        "Protocolo SIP 2.0 y RTSP para integración"
+      ],
+      "pros": [
+        "Evita obras cuando es imposible pasar cable Cat6 hasta la verja exterior",
+        "Conserva doble relé y calidad digital IP convertida sobre dos conductores",
+        "Admite expansión modular con lectores de tarjetas o teclados numéricos"
+      ],
+      "cons": [
+        "Precio sensiblemente mayor que el kit IP DS-KIS603-P",
+        "Obliga a alojar el hub conversor DS-KAD704Y en el cuadro o armario interior"
+      ],
+      "analysis": "Cuando una vivienda ya cuenta con cableado de dos hilos enterrado bajo el jardín desde la calle, el DS-KIS702Y resuelve el salto a tecnología IP y app móvil sin levantar adoquines. Su placa modular DS-KD8003Y-IME2 ofrece gran angular de 180° diagonales y dos relés independientes para controlar puerta peatonal y cancela de vehículo desde el monitor táctil de 7 pulgadas o Hik-Connect.",
+      "queryES": "Hikvision DS-KIS702Y kit 2 hilos",
+      "queryUS": "Hikvision DS-KIS702Y 2-wire video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ip-poe-vs-2-hilos-hikvision",
+      "heading": "Elegir entre arquitectura IP PoE y 2 hilos en el catálogo Hikvision",
+      "paragraphs": [
+        "La decisión fundamental dentro del catálogo de Hikvision no está en el tamaño de pantalla —casi todos los kits emplean monitores capacitivos de 7 pulgadas con 1024×600—, sino en el cableado que atraviesa tu fachada. Si estás en obra nueva o puedes meter cable Cat6 por el tubo existente, la serie IP PoE (como DS-KIS603-P o placas modulares DS-KD8003-IME1) es más barata, admite switch PoE centralizado y escala sin límites por VLAN.",
+        "La gama de 2 hilos (DS-KIS702Y y sus sucesores serie Y) reutiliza exactamente el mismo entorno de software Hik-Connect, pero intercala un concentrador distribuidor que inyecta energía y datos digitales modulados sobre dos cables antiguos. Resulta algo más cara, aunque ahorra cientos de euros en albañilería."
+      ]
+    },
+    {
+      "id": "ecosistema-hik-connect-y-nvr",
+      "heading": "Integración unificada con cámaras CCTV, NVR y app Hik-Connect",
+      "paragraphs": [
+        "Una ventaja contundente de Hikvision frente a marcas puramente domésticas como Ring o Ezviz es la convergencia profesional. Tanto la placa DS-KV6113 como el monitor DS-KH6320 conviven dentro de la misma aplicación gratuita Hik-Connect y del software de escritorio iVMS-4200 junto a grabadores NVR y cámaras ColorVu o AcuSense.",
+        "Desde la propia pantalla táctil del salón puedes abrir en directo las cámaras del garaje o el patio, recibir llamadas del exterior, abrir ambos relés y revisar instantáneas guardadas en la tarjeta microSD sin pagar ninguna cuota mensual."
+      ],
+      "callout": {
+        "label": "Puesta en marcha sin dolores de cabeza",
+        "text": "Antes de fijar la placa con tornillos en la pared exterior, conecta la placa y el monitor sobre una mesa con latiguillos cortos, actívalos con el programa gratuito SADP de Hikvision y actualiza ambos firmwares a la misma versión de rama. Así evitas incompatibilidades de protocolo de llamada."
+      }
+    },
+    {
+      "id": "cuando-anadir-terminal-biometrico",
+      "heading": "Cuándo complementar el videoportero con un terminal facial/huella",
+      "paragraphs": [
+        "En una vivienda unifamiliar basta de sobra el lector RFID Mifare integrado en la placa del DS-KIS603-P. En cambio, si gestionas una empresa con rotación de empleados, una clínica privada o un espacio coworking, el DS-K1T341AMF resuelve tareas que una placa residencial no cubre: horarios diferenciados por grupo de trabajadores, bloqueo fuera de turno, registro exportable de 150.000 accesos y verificación biométrica rápida sin compartir llaves físicas."
+      ]
+    },
+    {
+      "id": "seguridad-de-red-y-rgpd",
+      "heading": "Buenas prácticas de ciberseguridad y privacidad en equipos Hikvision",
+      "paragraphs": [
+        "Como cualquier dispositivo IP de seguridad profesional, conviene aislar placas y monitores en una VLAN dedicada sin apertura manual de puertos (nunca hagas port-forwarding directo del puerto 8000 o RTSP hacia internet), desactivar servicios heredados innecesarios y utilizar contraseñas largas únicas. Si instalas el terminal facial DS-K1T341AMF en una oficina europea para empleados, documenta siempre la alternativa no biométrica (tarjeta RFID o PIN) conforme a los criterios vigentes de protección de datos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al elegir tu equipo Hikvision según tu instalación",
+    "paragraphs": [
+      "Si tu vivienda o pequeño negocio dispone de cable Ethernet Cat5e/Cat6 o estás reformando, elige directamente el kit DS-KIS603-P(C): ofrece la mejor relación entre prestaciones, lector RFID, app sin cuotas y precio. Añade un switch PoE económico de 5 puertos si además vas a montar cámaras exteriores Hikvision.",
+      "Si no puedes cablear red pero tienes dos conductores operativos desde el portal, opta por el DS-KIS702Y. Por último, elige el terminal DS-K1T341AMF exclusivamente para control de acceso de personal o socios en empresas, oficinas y clínicas donde se necesite gestión multiusuario, anti-suplantación facial y auditoría detallada de entradas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los videoporteros Hikvision requieren suscripción mensual para recibir llamadas en el móvil?",
+      "answer": "No. La aplicación oficial Hik-Connect permite recibir videollamadas, hablar en directo y abrir la puerta remotamente de forma gratuita sin cuotas mensuales."
+    },
+    {
+      "question": "¿El kit DS-KIS603-P funciona con Home Assistant o protocolos RTSP/SIP?",
+      "answer": "Sí. La placa exterior DS-KV6113 expone flujo RTSP local (compatible con Frigate y NVR) y permite integrarse en Home Assistant mediante la integración comunitaria Hikvision Next o eventos ISAPI para automatizar notificaciones y aperturas."
+    },
+    {
+      "question": "¿El terminal facial DS-K1T341AMF se puede instalar a la intemperie bajo lluvia?",
+      "answer": "Sí, cuenta con certificación IP65 y rango térmico de -30 °C a 60 °C, aunque siempre se recomienda instalarlo con una pequeña visera protectora para evitar reflejos solares directos sobre la cámara facial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

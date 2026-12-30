@@ -1,0 +1,167 @@
+{
+  "id": 291,
+  "slug": "como-sustituir-un-portero-de-audio-por-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cambiar Portero de Audio por Videoportero",
+  "metaDescription": "Guía práctica sobre cambiar portero audio por videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cambiar portero audio por videoportero",
+  "secondaryKeywords": [
+    "guia cambiar portero audio por videoportero",
+    "cambiar portero audio por videoportero paso a paso",
+    "solucion cambiar portero audio por videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cambiar portero audio por videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos (24V DC en monitor)",
+    "connectivitySpec": "WiFi dual en pantalla interior",
+    "storageSpec": "Reutilización de cableado previo",
+    "installSpec": "Chalet vs edificio comunitario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes cambiar un portero de audio por un videoportero sin picar paredes siempre que seas propietario único de la placa de calle (chalet o vivienda individual): los kits modernos de 2 hilos digitales envían energía, vídeo 2K, audio y apertura por el par de cobre existente. En un edificio comunitario no puedes cambiar solo tu telefonillo por un videoportero universal si la placa del portal carece de cámara y protocolo compatible.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Reemplazo 2 Hilos Ideal",
+      "bestFor": "Sustituir un portero de audio antiguo en casas unifamiliares aprovechando solo dos cables hasta la verja",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor interior)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz desde la pantalla",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Cámara 2K (3 MP) con 162° y detección humana",
+        "Monitor táctil a color de 7 pulgadas",
+        "Salida dual: cerradero 12V (1,1 A) y automatismo de portón",
+        "Apertura exterior con llaveros RFID incluidos"
+      ],
+      "pros": [
+        "Reutiliza 2 hilos existentes hasta 100–120 m según sección",
+        "La antena WiFi reside en el monitor interior, evitando cortes en la verja"
+      ],
+      "cons": [
+        "No sirve para comunidades multipulsador de edificios",
+        "Incluye alimentador mural de enchufe en lugar de carril DIN"
+      ],
+      "analysis": "Al actualizar un viejo portero de voz en un chalet, el mayor obstáculo suele ser tirar cable nuevo por el jardín. El Ezviz HP7 elimina esa obra gracias al bus de 2 hilos no polarizados y traslada el WiFi de doble banda y la tarjeta microSD al monitor interior de 7 pulgadas.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chalet-vs-comunidad",
+      "heading": "Primero separa tu caso: vivienda unifamiliar frente a comunidad de vecinos",
+      "paragraphs": [
+        "La viabilidad de cambiar un portero de audio por videoportero no depende tanto del presupuesto como de quién controla la placa exterior del portal. En un chalet, adosado o oficina con acceso propio, sustituyes tanto la unidad de calle como el monitor interior y pasas a disfrutar de vídeo al instante.",
+        "En un bloque de pisos, en cambio, la cámara tiene que existir en el portal común y hablar exactamente el mismo idioma eléctrico que tu piso. Si tu comunidad solo tiene un portero de audio antiguo 4+N o un bus digital de voz (Fermax VDS/ADS, Tegui, Golmar), colgar un monitor de vídeo por tu cuenta en el salón no generará imagen mágicamente: se requieren acuerdos de junta para sustituir la placa o pasar a una solución complementaria como una mirilla digital WiFi más un adaptador inteligente para el telefonillo."
+      ]
+    },
+    {
+      "id": "evaluar-el-cableado-existente",
+      "heading": "Cómo saber si tus cables viejos soportan vídeo sin abrir rozas",
+      "paragraphs": [
+        "Antes de comprar el kit, abre el telefonillo interior y la placa de calle para comprobar cuántos conductores llegan, si están oxidados y qué grosor aproximado tienen. Muchos porteros de los años ochenta y noventa emplean cuatro o cinco hilos de 0,5 mm²: si solo necesitas un kit moderno de 2 hilos, puedes seleccionar los dos conductores en mejor estado o incluso unirlos por parejas (dos para el polo A y dos para el polo B) para duplicar la sección efectiva y reducir la caída de tensión en distancias largas.",
+        "Desconfía de los cables telefónicos rígidos muy finos (0,22 mm² o menos) en jardines de más de 25 o 30 metros, así como de mangueras que compartan tubo corrugado con cables de 230V del alumbrado exterior, pues inducen parpadeos e interferencias en la señal digital del vídeo."
+      ],
+      "bullets": [
+        "Mide continuidad y resistencia entre los dos hilos escogidos (desconectados de todo): en 20 m no debería superar unos pocos ohmios.",
+        "Comprueba que la cubierta exterior no esté quebradiza ni muestre marcas verdes de humedad en la caja de registro del jardín.",
+        "Anota la alimentación del cerradero eléctrico actual: casi todos trabajan a 12V AC/DC, pero algunos pestillos antiguos superan 1 A de consumo."
+      ]
+    },
+    {
+      "id": "tabla-escenarios-reemplazo",
+      "heading": "Qué solución encaja según tu sistema actual",
+      "paragraphs": [
+        "Esta referencia cruza los cuatro escenarios más frecuentes al actualizar un portero clásico de voz:"
+      ],
+      "table": {
+        "caption": "Opciones viables al pasar de portero de audio a videoportero",
+        "headers": [
+          "Sistema existente",
+          "Tipo de vivienda",
+          "¿Sirve un kit de 2 hilos?",
+          "Trabajo requerido"
+        ],
+        "rows": [
+          [
+            "Portero 4+N o 5 hilos",
+            "Chalet / casa individual",
+            "Sí (usando 2 hilos o pares doblados)",
+            "Cambiar placa exterior, monitor y fuente"
+          ],
+          [
+            "Timbre clásico 2 hilos",
+            "Chalet / puerta a calle",
+            "Sí, si la sección ≥0,5 mm²",
+            "Sustituir pulsador por placa y añadir monitor interior"
+          ],
+          [
+            "Portero 4+N solo voz",
+            "Piso en comunidad",
+            "No (falta cámara en portal)",
+            "Mirilla digital en puerta + adaptador tipo Ring Intercom"
+          ],
+          [
+            "BUS digital con cámara comunitaria",
+            "Piso en comunidad",
+            "Solo monitor oficial de esa marca",
+            "Confirmar referencia exacta (ej. Fermax Duox Plus / Tegui)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-cambio-en-casa",
+      "heading": "Secuencia segura para hacer la sustitución paso a paso",
+      "paragraphs": [
+        "Empieza cortando el transformador antiguo del portero —suele ir en el cuadro general o en una caja de paso— y retíralo para no inyectar 12V AC en el nuevo bus de 24V DC.",
+        "Monta la placa exterior entre 1,45 y 1,55 m de altura para encuadrar adultos y paquetes. El cerradero eléctrico se cablea a los bornes propios de la placa de calle y la cancela motorizada al contacto seco auxiliar."
+      ],
+      "callout": {
+        "label": "Prueba antes de taladrar",
+        "text": "Conecta placa y monitor en una mesa con un metro de cable para validar imagen, audio y WiFi antes de subir al muro."
+      }
+    },
+    {
+      "id": "cerradero-y-remates",
+      "heading": "Cerradero eléctrico y sellado exterior",
+      "paragraphs": [
+        "Si el cerradero zumba sin soltar, suele pedir más de los 1,1 A que entrega la placa o rozar en el marco: usa un transformador de 12V con relé auxiliar.",
+        "Sella arriba y los lados con silicona neutra dejando abierta la arista inferior para evacuar condensación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un videoportero en mi piso si el portal solo tiene portero de audio?",
+      "answer": "No directamente en el telefonillo comunitario, porque no existe cámara en la calle ni señal de vídeo en el cableado. La alternativa sin permiso de obra es combinar un adaptador inteligente para el telefonillo con una mirilla digital en la puerta de tu piso."
+    },
+    {
+      "question": "¿Necesito respetar polaridad al conectar un videoportero moderno de 2 hilos?",
+      "answer": "La mayoría de los kits digitales modernos de 2 hilos (como Ezviz HP7, Fermax Duox Plus o BTicino 2 hilos) no tienen polaridad en el bus de comunicación, pero sí debes respetar positivo y negativo en la entrada del alimentador y en cerraderos de corriente continua."
+    },
+    {
+      "question": "¿Qué hago si mi antiguo portero solo tenía un hilo hacia el cerradero y no tengo espacio para más?",
+      "answer": "Los kits de 2 hilos alimentan el cerradero eléctrico desde la propia placa de calle. Si el pestillo está en la misma verja que la placa exterior, solo necesitas un tramo corto de dos hilos entre la placa y el marco de la puerta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

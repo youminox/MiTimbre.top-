@@ -1,0 +1,285 @@
+{
+  "id": 178,
+  "slug": "videoporteros-ezviz-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Videoporteros Ezviz: HP7, CP7, HP5, DP2C y CP4",
+  "metaDescription": "Diferencias entre los videoporteros de 2 hilos, videotimbres solares y mirillas digitales Ezviz para viviendas unifamiliares y pisos.",
+  "primaryKeyword": "videoporteros ezviz comparativa",
+  "secondaryKeywords": [
+    "videoporteros ezviz comparativa amazon",
+    "cual elegir ezviz hp7"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Ezviz HP7",
+    "Ezviz CP7",
+    "Ezviz HP5",
+    "Ezviz DP2C",
+    "Ezviz CP4"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos 24V DC / Batería 4.600 mAh",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz según familia",
+    "storageSpec": "microSD hasta 512 GB + CloudPlay",
+    "installSpec": "Chalets (HP7/CP7/HP5) y pisos (DP2C/CP4)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de videoporteros y mirillas de Ezviz se divide claramente en dos familias: los sistemas cableados de 2 hilos con monitor táctil de 7 pulgadas y apertura de puertas/portones (HP7, CP7 y HP5) para casas y chalets, y las mirillas digitales inalámbricas con pantalla interior de 4,3 pulgadas y batería de 4.600 mAh (DP2C y CP4) para pisos y apartamentos. El HP7 es el buque insignia 2K con estética más cuidada y el CP7 suele ser su gemelo técnico algo más barato; el HP5 recorta a 1080p para ahorrar; y entre las mirillas, la CP4 añade mayor ángulo y actualización a USB-C/512 GB en revisiones recientes.",
+  "comparisonTable": {
+    "caption": "Comparativa completa de la gama actual de videoporteros y mirillas digitales Ezviz",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Resolución y ángulo",
+      "Pantalla interior",
+      "Apertura puerta / RFID",
+      "microSD máx."
+    ],
+    "rows": [
+      [
+        "Ezviz HP7",
+        "Videoportero 2 hilos",
+        "2K (3 MP) · 162°",
+        "Táctil 7\" (WiFi 2,4/5 GHz)",
+        "Sí: puerta + portón + RFID",
+        "512 GB"
+      ],
+      [
+        "Ezviz CP7",
+        "Videoportero 2 hilos",
+        "2K (2048×1296) · 162°",
+        "Táctil 7\" (WiFi 2,4/5 GHz)",
+        "Sí: puerta + portón + RFID",
+        "512 GB"
+      ],
+      [
+        "Ezviz HP5",
+        "Videoportero 2 hilos",
+        "1080p Full HD · 134°",
+        "Táctil 7\" (WiFi 2,4/5 GHz)",
+        "Sí: puerta + portón + RFID",
+        "512 GB"
+      ],
+      [
+        "Ezviz DP2C",
+        "Mirilla digital batería",
+        "1080p · 155° diag.",
+        "LCD 4,3\" no táctil (2,4 GHz)",
+        "No (solo puerta de piso)",
+        "256 GB (512 rev.)"
+      ],
+      [
+        "Ezviz CP4",
+        "Mirilla digital batería",
+        "1080p · 155°–166°",
+        "Táctil color 4,3\" (2,4 GHz)",
+        "No (solo puerta de piso)",
+        "256 / 512 GB (según fw)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Tope de Gama Chalet",
+      "bestFor": "Casas con cámara 2K, monitor táctil 7\" y RFID",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "2K (3 MP) · 162° + detección humana",
+        "Monitor táctil 7\" a color",
+        "Control dual: cerradero 12V y portón",
+        "Llaveros RFID incluidos"
+      ],
+      "pros": [
+        "Gran ángulo y nitidez para entradas amplias",
+        "Reutiliza cableado de 2 hilos existente",
+        "Cambiador de voz y apertura remota"
+      ],
+      "cons": [
+        "20–40 € más caro que el CP7 siendo casi idéntico",
+        "Alimentador conectado al monitor interior"
+      ],
+      "analysis": "El HP7 resume el éxito de Ezviz: pantalla táctil de 7\", microSD de hasta 512 GB sin cuota, WiFi doble banda en el monitor y control de cerradero peatonal más portón. Los llaveros RFID agilizan el acceso diario de la familia con registro visual en la app.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 Video Doorphone 2K"
+    },
+    {
+      "name": "Ezviz CP7 2K",
+      "badge": "Mejor Relación Precio 2K",
+      "bestFor": "Chalet que busca lo mismo que el HP7 gastando menos",
+      "powerSpec": "24V DC en monitor (placa por 2 hilos)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "189–239 € / 199–259 $",
+      "keySpecs": [
+        "2K CMOS 1/2.7\" (2048×1296)",
+        "Óptica gran angular 162°",
+        "Placa exterior IP65 (-30 °C a 60 °C)",
+        "Monitor 7\" H.265"
+      ],
+      "pros": [
+        "Mismo sensor 2K, bus 2 hilos y doble relé que HP7",
+        "Ofertas frecuentes en Amazon retail"
+      ],
+      "cons": [
+        "Acabado frontal algo más sobrio que la serie HP"
+      ],
+      "analysis": "En Ezviz, la serie C corresponde al canal retail y la H al instalador. El CP7 replica la óptica 2K de 162°, el cableado de 2 hilos, los llaveros RFID y la doble apertura del HP7; si cuesta menos el día de compra, es la opción más lógica.",
+      "queryES": "Ezviz CP7 Videoportero 2K",
+      "queryUS": "Ezviz CP7 Video Doorphone"
+    },
+    {
+      "name": "Ezviz HP5",
+      "badge": "2 Hilos Económico",
+      "bestFor": "Casas que priorizan monitor 7\" y ahorro con vídeo 1080p",
+      "powerSpec": "24V DC / 1,5 A en monitor (2 hilos)",
+      "connectivitySpec": "2 hilos (comp. 4 hilos) + WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "149–179 € / 159–189 $",
+      "keySpecs": [
+        "Cámara exterior 1080p (134°, IR 6 m)",
+        "Monitor táctil 7\" (1024×600)",
+        "2 llaveros RFID incluidos",
+        "Apertura remota puerta y portón"
+      ],
+      "pros": [
+        "Ahorra 50–90 € manteniendo pantalla 7\" y RFID",
+        "Placa compacta para pilares estrechos"
+      ],
+      "cons": [
+        "Ángulo de 134° más cerrado que el 162° del HP7"
+      ],
+      "analysis": "El HP5 encaja muy bien en accesos frontales estrechos donde bajar de 2K a 1080p y de 162° a 134° apenas afecta, conservando la misma app, microSD de 512 GB, RFID y control dual de puertas.",
+      "queryES": "Ezviz HP5 Videoportero WiFi",
+      "queryUS": "Ezviz HP5 Video Doorphone"
+    },
+    {
+      "name": "Ezviz DP2C Mirilla Digital",
+      "badge": "Mirilla más Popular",
+      "bestFor": "Pisos con puerta blindada y mirilla óptica previa",
+      "powerSpec": "Batería litio recargable 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 256 GB (512 rev.) + CloudPlay",
+      "priceRange": "99–125 € / 109–139 $",
+      "keySpecs": [
+        "1080p · 155° diagonal + IR 5 m",
+        "LCD interior de 4,3 pulgadas",
+        "PIR 110° hasta 6 m",
+        "Puertas 35–105 mm / orificio 16,5–50 mm"
+      ],
+      "pros": [
+        "Instalación sin taladros aprovechando la mirilla",
+        "Muy fiable para mayores y niños en casa"
+      ],
+      "cons": [
+        "Pantalla no táctil y Micro-USB en lotes antiguos"
+      ],
+      "analysis": "La DP2C lidera ventas en Amazon para apartamentos gracias a sus 2–3 meses de autonomía real, exterior metálico antimanipulación y monitor interior de encendido rápido sin depender del móvil.",
+      "queryES": "Ezviz DP2C Mirilla Digital WiFi",
+      "queryUS": "Ezviz DP2C Smart Peephole"
+    },
+    {
+      "name": "Ezviz CP4",
+      "badge": "Mirilla Pantalla Táctil",
+      "bestFor": "Departamentos que buscan pantalla táctil 4,3\" y USB-C",
+      "powerSpec": "Batería litio 4.600 mAh (USB-C rev. nueva)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB (fw V5.3.3+) o 256 GB",
+      "priceRange": "115–145 € / 129–159 $",
+      "keySpecs": [
+        "1080p · 155°–166° según rev.",
+        "Pantalla táctil color de 4,3\"",
+        "Aleación de zinc exterior",
+        "Puertas 35–105 mm / mirilla 16,5–50 mm"
+      ],
+      "pros": [
+        "Monitor táctil moderno y USB-C en lotes recientes",
+        "Ángulo ampliado y cambiador de voz"
+      ],
+      "cons": [
+        "Lotes antiguos con Micro-USB y límite de 256 GB"
+      ],
+      "analysis": "La CP4 mejora la DP2C manteniendo la batería de 4.600 mAh (hasta 90 días en espera), añadiendo control táctil en el monitor de 4,3\", cuerpo en aleación de zinc y mayor ángulo en sus últimas revisiones.",
+      "queryES": "Ezviz CP4 Mirilla Digital WiFi",
+      "queryUS": "Ezviz CP4 Peephole Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-hp-vs-cp",
+      "heading": "Qué significan las siglas HP y CP en Ezviz",
+      "paragraphs": [
+        "El número señala la gama (4 = mirilla táctil, 5 = 2 hilos 1080p, 7 = 2 hilos 2K) y la letra suele distinguir el canal comercial junto a leves retoques cosméticos en el marco o color del monitor. En HP7 y CP7 la electrónica interna, la cámara 2K con ángulo de 162°, el bus de 2 hilos, el soporte WiFi doble banda y el doble relé para puerta y portón son prácticamente idénticos: decide siempre por estética y mejor precio el día de la compra.",
+        "En las mirillas la diferencia sí va un paso más allá: la CP4 actualiza el monitor interior a pantalla táctil a color, incorpora cuerpo exterior en aleación de zinc e incluye puerto USB-C y soporte microSD de 512 GB en sus revisiones recientes, mientras que la DP2C conserva un enfoque más sobrio con botón físico y gran fiabilidad contrastada."
+      ]
+    },
+    {
+      "id": "cuando-elegir-2-hilos-vs-mirilla",
+      "heading": "Videoportero de 2 hilos o mirilla digital según tu vivienda",
+      "paragraphs": [
+        "Los kits HP7, CP7 y HP5 requieren una vivienda unifamiliar, adosada o negocio independiente con un par de cables propios entre la verja exterior y la pared donde colgarás el monitor. No pueden conectarse directamente al bus comunitario de un edificio con varios vecinos, ya que cada placa de calle usa un protocolo digital punto a punto y una alimentación de 24V DC suministrada desde el monitor.",
+        "Respecto al cableado, con hilo de 0,75–1 mm² de buena calidad es posible cubrir tiradas de hasta 100–120 metros sin degradar la imagen 2K ni el audio. En pisos comunitarios, en cambio, las mirillas DP2C y CP4 aprovechan el orificio existente (16,5–50 mm en puertas de 35–105 mm de grosor) sin alterar la instalación común ni pedir permiso para picar paredes."
+      ],
+      "callout": {
+        "label": "Cobertura WiFi real del monitor",
+        "text": "En HP7/CP7/HP5 quien se conecta al router WiFi es el monitor interior y no la placa exterior de la calle, lo que garantiza una señal excelente incluso cuando la verja queda a 25 metros de la casa."
+      }
+    },
+    {
+      "id": "almacenamiento-y-privacidad-ezviz",
+      "heading": "microSD en el interior frente a CloudPlay",
+      "paragraphs": [
+        "Los cinco modelos admiten funcionamiento con cero euros de cuota mensual alojando la ranura microSD dentro de casa (en el monitor de 7 pulgadas o en la pantalla interior de 4,3 pulgadas). Si alguien vandaliza o arranca el módulo exterior, los vídeos ya grabados permanecen intactos en tu recibidor.",
+        "Gracias a la compresión H.265 de Ezviz, una tarjeta High Endurance de 128 GB retiene semanas o meses de clips por detección de personas. La suscripción CloudPlay opcional solo compensa si buscas respaldo cifrado externo ante robos en el interior de la vivienda."
+      ]
+    },
+    {
+      "id": "rfid-y-control-de-accesos",
+      "heading": "Llaveros RFID y control remoto de accesos",
+      "paragraphs": [
+        "HP7, CP7 y HP5 incluyen llaveros RFID inteligentes para entrar sin llaves mecánicas y permiten abrir la puerta peatonal (12V) o la cancela del garaje desde el móvil con notificación al instante. Las mirillas DP2C y CP4 carecen de relé de apertura, centrándose en vigilancia PIR, cambiador de voz para mayor privacidad y atención remota desde cualquier lugar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué modelo Ezviz comprar",
+    "paragraphs": [
+      "Para un chalet o casa con verja y puerta de garaje, compra el HP7 o el CP7 (el que tenga mejor oferta en Amazon ese día), o baja al HP5 si te basta 1080p en un acceso frontal estrecho para ahorrar unos 60 € manteniendo monitor táctil de 7\" y RFID.",
+      "Para un piso o apartamento con puerta blindada, opta por la DP2C si priorizas sencillez y precio ajustado, o por la CP4 si prefieres pantalla interior táctil, mayor ángulo y carga USB-C en las partidas actuales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia técnica real entre Ezviz HP7 y Ezviz CP7?",
+      "answer": "Prácticamente ninguna en hardware principal: ambos son videoporteros 2K de 2 hilos con ángulo de 162°, monitor táctil de 7 pulgadas, WiFi doble banda, RFID y doble control de puerta y portón. Solo varían sutilmente el acabado estético y el canal comercial."
+    },
+    {
+      "question": "¿Puedo instalar un Ezviz HP7 en un piso comunitario conectado al telefonillo del portal?",
+      "answer": "No. El HP7 es un sistema propietario individual de 2 hilos que incluye su propia placa de calle. Conectarlo al bus comunitario del edificio no funcionará y podría provocar averías en la línea común."
+    },
+    {
+      "question": "¿Cuánto dura la batería de las mirillas Ezviz DP2C y CP4?",
+      "answer": "Ambas montan una batería de 4.600 mAh con hasta 90 días en modo espera de laboratorio. En un rellano normal con unas cuantas detecciones diarias, lo habitual es recargar cada 6 a 10 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

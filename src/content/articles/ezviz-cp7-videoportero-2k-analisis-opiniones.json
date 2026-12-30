@@ -1,0 +1,230 @@
+{
+  "id": 45,
+  "slug": "ezviz-cp7-videoportero-2k-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Ezviz CP7 2K: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Review técnica completa del Ezviz CP7 2K en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto honesto.",
+  "primaryKeyword": "ezviz cp7 videoportero analisis",
+  "secondaryKeywords": [
+    "ezviz cp7 2k opiniones",
+    "ezviz cp7 2k precio amazon",
+    "ezviz cp7 2k especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ezviz CP7 2K) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ezviz CP7 2K"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "24V DC en monitor (2 hilos)",
+    "connectivitySpec": "2 hilos + WiFi 2.4 / 5 GHz",
+    "storageSpec": "microSD 512 GB + CloudPlay",
+    "installSpec": "Chalet y casa (IP65)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1349,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ezviz CP7 2K (CS-CP7) es uno de los videoporteros de 2 hilos más equilibrados para chalets y viviendas unifamiliares que quieren modernizar un portero antiguo sin picar paredes. Combina cámara 2K con ángulo diagonal de 162°, pantalla táctil interior de 7 pulgadas, doble salida para peatonal y cancela motorizada, tres llaveros RFID, WiFi de doble banda y grabación local en microSD de hasta 512 GB sin suscripción obligatoria.",
+  "comparisonTable": {
+    "caption": "Ezviz CP7 2K frente a sus tres alternativas directas de videoportero a 2 hilos",
+    "headers": [
+      "Modelo",
+      "Resolución y ángulo",
+      "Pantalla interior",
+      "Llaveros RFID",
+      "Almacenamiento",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ezviz CP7 2K",
+        "2K (2048×1296) · 162°",
+        "7\" táctil (1024×600)",
+        "Sí (3 incluidos)",
+        "microSD 512 GB / Nube",
+        "189–239 € / 199–259 $"
+      ],
+      [
+        "Ezviz HP7 2K",
+        "2K (2048×1296) · 162°",
+        "7\" táctil (1024×600)",
+        "Sí (3 incluidos)",
+        "microSD 512 GB / Nube",
+        "219–279 € / 229–289 $"
+      ],
+      [
+        "Ezviz HP5",
+        "1080p (1920×1080) · 134°",
+        "7\" táctil (1024×600)",
+        "Sí (2 incluidos)",
+        "microSD 512 GB / Nube",
+        "149–179 € / 159–189 $"
+      ],
+      [
+        "Reolink D340W (WiFi)",
+        "2K+ 5MP · 180°",
+        "No (solo app / chime)",
+        "No",
+        "microSD 256 GB + RTSP",
+        "99–129 € / 99–129 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz CP7 2K",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Viviendas unifamiliares, adosados y chalets con cableado de 2 o 4 hilos que buscan apertura de peatonal y portón",
+      "powerSpec": "24V DC en monitor (placa alimentada por bus de 2 hilos)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "189–239 € / 199–259 $",
+      "keySpecs": [
+        "Sensor 2K CMOS 1/2.7\" (2048×1296)",
+        "Óptica ultra gran angular de 162°",
+        "Placa exterior IP65 (-30 °C a 60 °C)",
+        "Monitor táctil de 7\" con H.265",
+        "Control independiente de puerta y cancela"
+      ],
+      "pros": [
+        "Reutiliza el antiguo par de cables hasta 100–120 m sin abrir rozas en la fachada",
+        "Permite abrir cerradero eléctrico y portón motorizado desde pantalla, app o llavero RFID",
+        "Doble banda WiFi 2.4/5 GHz en el monitor interior para minimizar retardos al recibir llamadas",
+        "Almacenamiento local de hasta 512 GB sin cuota mensual y cifrado AES-128/TLS"
+      ],
+      "cons": [
+        "Sin soporte nativo RTSP/ONVIF ni integración oficial en Apple HomeKit",
+        "El alimentador de 24V DC va enchufado al monitor interior y requiere toma cercana",
+        "La visión nocturna infrarroja es en blanco y negro (hasta 6 m), no a color"
+      ],
+      "analysis": "El Ezviz CP7 acierta de pleno en el problema real que comparten millones de casas independientes: hay un par de cables viejo enterrado hasta la verja, pero ningún cable Ethernet ni ganas de depender de baterías que se descargan cada invierno. La calidad 2K con lente de 162° permite distinguir claramente al visitante y buena parte del acceso, mientras que la pantalla interior de 7 pulgadas ofrece autonomía total a niños o personas mayores aunque no tengan el teléfono a mano. En la práctica su rival más incómodo está dentro de la propia casa: el HP7 comparte casi idéntica arquitectura técnica y suele diferenciarse principalmente por disponibilidad de canal, estética de placa y pequeñas variaciones de kit en Amazon.",
+      "queryES": "Ezviz CP7 2K videoportero",
+      "queryUS": "EZVIZ CP7 2K Smart Video Doorphone"
+    },
+    {
+      "name": "Ezviz HP7 2K",
+      "badge": "Alternativa hermana",
+      "bestFor": "Quienes buscan opciones de expansión bifamiliar (2-Family Kit) o prefieren el diseño frontal de la serie HP",
+      "powerSpec": "24V DC en monitor (2 hilos)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 229–289 $",
+      "keySpecs": [
+        "Misma resolución 2K y 162°",
+        "Versiones de 1 y 2 viviendas",
+        "3 llaveros RFID incluidos"
+      ],
+      "pros": [
+        "Ecosistema consolidado con recambios y variantes para dos entradas o dos familias",
+        "Idéntica calidad óptica 2K, app fluida y compresión H.265"
+      ],
+      "cons": [
+        "Suele costar 20–40 € más que el CP7 en ofertas puntuales por prestaciones casi gemelas"
+      ],
+      "analysis": "Si encuentras el CP7 rebajado frente al HP7, elige el más barato para una vivienda individual de un único acceso. El HP7 cobra especial sentido cuando necesitas el kit oficial para dos viviendas independientes con monitores separados.",
+      "queryES": "Ezviz HP7 2K videoportero",
+      "queryUS": "EZVIZ HP7 2K Video Doorphone"
+    },
+    {
+      "name": "Ezviz HP5",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos más ajustados en entradas estrechas donde no necesitas 2K ni 162° de ángulo",
+      "powerSpec": "24V DC / 1.5 A en monitor (2 hilos)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "149–179 € / 159–189 $",
+      "keySpecs": [
+        "Resolución Full HD 1080p",
+        "Ángulo diagonal de 134°",
+        "2 llaveros RFID incluidos"
+      ],
+      "pros": [
+        "Ahorra entre 40 y 60 € manteniendo monitor de 7 pulgadas y apertura doble",
+        "Mantiene la misma instalación sencilla a 2 hilos y almacenamiento local"
+      ],
+      "cons": [
+        "Menor nitidez al ampliar caras a contraluz y cobertura lateral más estrecha"
+      ],
+      "analysis": "El HP5 es una opción sensata para patios estrechos o puertas secundarias, pero en entradas anchas donde los paquetes o vehículos quedan a un lado merece la pena invertir el extra del CP7 por su ángulo de 162° y resolución 2K.",
+      "queryES": "Ezviz HP5 videoportero wifi",
+      "queryUS": "EZVIZ HP5 1080p Video Doorphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-pantalla-cp7",
+      "heading": "Construcción exterior IP65 y experiencia con el monitor táctil de 7 pulgadas",
+      "paragraphs": [
+        "El kit del Ezviz CP7 incluye una placa exterior compacta (161 × 87 × 20 mm) con visera y un monitor interior de 180 × 111 × 15 mm con pantalla táctil capacitiva de 7 pulgadas (1024 × 600). En fachada ofrece certificación IP65 y rango de -30 °C a 60 °C.",
+        "El pulsador retroiluminado orienta a las visitas por la noche y el lector RFID acepta los tres llaveros incluidos. Además integra alarma antisabotaje. Dentro de casa, la pantalla responde rápido para elegir melodías, activar el modulador de voz o abrir cualquiera de las dos puertas."
+      ]
+    },
+    {
+      "id": "video-2k-vision-nocturna-ia",
+      "heading": "Calidad de vídeo 2K, óptica de 162° y detección inteligente de personas",
+      "paragraphs": [
+        "Su sensor CMOS de 1/2,7\" con lente de 2,0 mm (F2.2) graba en 2K real (2048 × 1296) con compresión H.265, reduciendo el consumo de tarjeta microSD y acelerando la carga por 4G fuera de casa.",
+        "El ángulo diagonal de 162° cubre al visitante de pies a cabeza si se monta a 1,45–1,55 m. De noche emplea dos infrarrojos de 850 nm hasta 6 m en blanco y negro, sin foco blanco deslumbrante. La detección de silueta humana y merodeo filtra con eficacia falsos avisos de coches o ramas."
+      ]
+    },
+    {
+      "id": "cableado-2-hilos-y-puertas",
+      "heading": "Instalación a 2 hilos y apertura independiente de puerta peatonal y cancela",
+      "paragraphs": [
+        "Transmite energía, vídeo, audio y control por solo 2 hilos (compatible con 4 hilos). Admite hasta 50 m con cable de 2 × 0,75 mm², 100 m con 2 × 1,5 mm² y 120 m con par trenzado.",
+        "Incluye dos salidas de apertura independientes: cerradero eléctrico de hasta 12V / 1,1 A (mejor con memoria mecánica) y contacto seco libre de potencial (12V / 2 A) para activar una cancela motorizada o puerta de garaje."
+      ],
+      "callout": {
+        "label": "Nota eléctrica sobre la fuente de 24V DC",
+        "text": "El adaptador de 24V DC (8 W medios, 24 W máx.) se conecta al monitor interior, nunca a la placa exterior. Prevé un enchufe cercano o una fuente DIN equivalente de 24V DC."
+      }
+    },
+    {
+      "id": "wifi-almacenamiento-y-domotica",
+      "heading": "Conectividad doble banda, grabación local y límites en domótica",
+      "paragraphs": [
+        "Alojando la radio WiFi 2.4/5 GHz dentro del monitor interior se evitan los cortes típicos de timbres exteriores tras muros gruesos o rejas metálicas.",
+        "La ranura microSD (hasta 512 GB, no incluida) también reside dentro de casa con cifrado AES-128 y TLS, protegiendo las grabaciones ante sabotajes en calle. Su principal límite es la ausencia de RTSP/ONVIF nativo y Apple HomeKit: la integración externa se ciñe a comandos básicos de Alexa y Google Home."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-es-cp7",
+      "heading": "¿Para quién es realmente el Ezviz CP7 2K y cuándo conviene otro equipo?",
+      "paragraphs": [
+        "Ideal para chalets, adosados y pequeños despachos con cable de dos hilos que necesiten abrir peatonal y cancela sin cuotas mensuales y valorar una pantalla fija de 7\". Descártalo en pisos comunitarios o si exiges RTSP/Home Assistant nativo (mejor Reolink D340P PoE)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia real existe entre el Ezviz CP7 2K y el Ezviz HP7 2K?",
+      "answer": "Ambos comparten cámara 2K de 162°, monitor táctil de 7 pulgadas, 2 hilos, WiFi doble banda, microSD de hasta 512 GB, 3 llaveros RFID y doble apertura. Suelen diferenciarse en estética y en que el HP7 cuenta con kits oficiales específicos para dos viviendas independientes; para una sola casa compra el que encuentres mejor de precio."
+    },
+    {
+      "question": "¿Puedo instalar el Ezviz CP7 usando un cable de 4 hilos ya puesto en mi casa?",
+      "answer": "Sí. Es totalmente compatible con instalaciones de 4 hilos: simplemente utilizas dos conductores (o los pares unidos en paralelo para mejorar la sección en tiradas largas) y dejas los restantes aislados."
+    },
+    {
+      "question": "¿Sigue abriendo la puerta con los llaveros RFID si se corta internet?",
+      "answer": "Sí. La lectura RFID y la comunicación entre la placa de calle y el monitor de 7 pulgadas funcionan de forma local sobre los dos hilos de cobre aunque no tengas internet en el router. Solo perderás los avisos fuera de casa en la app móvil."
+    },
+    {
+      "question": "¿Necesito pagar Ezviz CloudPlay para guardar las grabaciones de las visitas?",
+      "answer": "No es obligatorio. Basta insertar una tarjeta microSD de buena calidad (High Endurance recomendada) de hasta 512 GB en el monitor interior para almacenar vídeos localmente sin cuotas mensuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

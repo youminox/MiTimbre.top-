@@ -1,0 +1,256 @@
+{
+  "id": 202,
+  "slug": "timbres-camara-compatible-home-assistant",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Mejores Timbres Inteligentes para Home Assistant (RTSP)",
+  "metaDescription": "Comparativa de timbres compatibles home assistant rtsp en Amazon: analizamos Reolink D340P PoE y Reolink D340W WiFi con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbres compatibles home assistant rtsp",
+  "secondaryKeywords": [
+    "timbres compatibles home assistant rtsp amazon",
+    "mejores opciones reolink d340p poe"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Reolink D340P PoE",
+    "Reolink D340W WiFi",
+    "Amcrest AD410",
+    "Ubiquiti G4 Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 802.3af o 12–24V AC",
+    "connectivitySpec": "Ethernet RJ45 / WiFi doble banda",
+    "storageSpec": "RTSP + ONVIF + microSD / NVR",
+    "installSpec": "Integración 100% local"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1356,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor timbre compatible con Home Assistant mediante RTSP y ONVIF es el Reolink D340P PoE por su integración oficial local, estabilidad Ethernet y detección de personas sin nube. Si solo tienes dos hilos de cobre, elige el Reolink D340W WiFi; si deseas conservar tu campanilla mecánica de pared usa el Amcrest AD410; y para instalaciones UniFi Protect con doble lente de paquetes destaca el Ubiquiti G4 Doorbell Pro.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de timbres compatibles con Home Assistant en control local",
+    "headers": [
+      "Modelo",
+      "Protocolos locales",
+      "Integración HA",
+      "Alimentación",
+      "Resolución y FOV",
+      "Campanilla mecánica"
+    ],
+    "rows": [
+      [
+        "Reolink D340P PoE",
+        "RTSP, ONVIF, RTMP, HTTPS",
+        "Oficial (nativa)",
+        "PoE 802.3af / 12–24V",
+        "5 MP 2K+ · 180° diag.",
+        "No (incluye chime)"
+      ],
+      [
+        "Reolink D340W WiFi",
+        "RTSP, ONVIF, RTMP, HTTPS",
+        "Oficial (nativa)",
+        "12–24V AC / 24V DC",
+        "5 MP 2K+ · 180° diag.",
+        "No (incluye chime)"
+      ],
+      [
+        "Amcrest AD410",
+        "RTSP, ONVIF, HTTP API",
+        "Dahua / Amcrest2MQTT",
+        "16–24V AC (30 VA)",
+        "4 MP 2K · 164° diag.",
+        "Sí (kit incluido)"
+      ],
+      [
+        "Ubiquiti G4 Doorbell Pro",
+        "RTSP vía UniFi Protect",
+        "Oficial UniFi Protect",
+        "PoE (kit) o 16–24V AC",
+        "2K HDR + cámara paquetes",
+        "Sí (versión WiFi)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Ganador Home Assistant",
+      "bestFor": "Instalaciones con cable Ethernet Cat5e/Cat6 que buscan latencia mínima y cero nube",
+      "powerSpec": "PoE IEEE 802.3af (48V)",
+      "connectivitySpec": "Ethernet RJ45 cableado",
+      "storageSpec": "microSD 256 GB + Frigate / NVR",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "5 MP (2560×1920) con HDR y pre-roll 6 s",
+        "Integración oficial Reolink en Home Assistant",
+        "Substream H.264 ligero para paneles Lovelace",
+        "Chime RF incluido en la caja"
+      ],
+      "pros": [
+        "Expone botón de timbre, detección de persona/vehículo, sirena y respuestas rápidas localmente",
+        "Funciona totalmente aislado en una VLAN sin acceso a internet",
+        "Precio muy inferior al ecosistema UniFi sin exigir consola propietaria"
+      ],
+      "cons": [
+        "No acciona timbres mecánicos ding-dong de pared directamente",
+        "Requiere audio bidireccional vía go2rtc/WebRTC para fluidez total en navegador"
+      ],
+      "analysis": "Dentro de la comunidad de domótica local, el Reolink D340P PoE se ha convertido en el estándar de facto para timbres compatibles home assistant rtsp. La integración oficial de Home Assistant se comunica directamente por LAN usando HTTPS y ONVIF sin pasar por servidores externos: basta activar los puertos de red en la configuración web del timbre para obtener entidades binarias inmediatas al pulsar el botón o detectar una persona. Al emparejar su flujo secundario H.264 con Frigate o WebRTC Camera, puedes mostrar la imagen en directo en una tablet mural o televisor en menos de medio segundo.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Mejor sin Cable Ethernet",
+      "bestFor": "Viviendas con dos hilos de 12–24V AC que no pueden tirar cable de red RJ45",
+      "powerSpec": "12–24V AC o adaptador 24V DC incluido",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD 256 GB + RTSP/ONVIF",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Misma óptica 5 MP y ángulo diagonal 180°",
+        "Integración oficial Reolink idéntica al D340P",
+        "Chime enchufable incluido con 10 tonos",
+        "Grabación continua 24/7 en NVR"
+      ],
+      "pros": [
+        "Aprovecha el cableado clásico del timbre evitando taladrar para red Ethernet",
+        "Soporte de banda de 5 GHz para descongestionar entornos urbanos saturados"
+      ],
+      "cons": [
+        "Dependiente de la cobertura WiFi al otro lado de puertas blindadas",
+        "Tampoco activa la campanilla electromecánica existente"
+      ],
+      "analysis": "Si vives en una casa ya terminada donde pasar un cable Cat6 resulta inviable, el D340W conserva exactamente el mismo hardware óptico y software abierto que su hermano PoE. Alimentado desde un transformador de 12–24V AC (o desde un enchufe interior con su fuente de 24V DC), mantiene grabación continua 24/7 hacia Frigate, Synology Surveillance Station o un NVR compatible sin penalizar ninguna entidad dentro de Home Assistant. Solo conviene asegurarse de tener buena señal WiFi junto al marco exterior antes de fijarlo.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Amcrest AD410 (2K WiFi Pro)",
+      "badge": "Mejor con Timbre Mecánico",
+      "bestFor": "Usuarios técnicos con 16–24V AC que quieren mantener su campanilla ding-dong tradicional",
+      "powerSpec": "16–24V AC (≥30 VA recomendado)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD 128 GB + RTSP / ONVIF",
+      "priceRange": "119–159 € / 129–149 $",
+      "keySpecs": [
+        "Sensor 4 MP (2560×1920 @ 15 fps)",
+        "Ángulo diagonal de 164°",
+        "Kit bypass incluido para timbre mecánico",
+        "API HTTP local (OEM Dahua)"
+      ],
+      "pros": [
+        "Único de la comparativa en formato WiFi que mantiene la campanilla de pared clásica",
+        "Excelente compatibilidad con el complemento Dahua/Amcrest2MQTT y Blue Iris"
+      ],
+      "cons": [
+        "Exige 16–24V AC (muchos transformadores europeos antiguos de 8–12V no valen)",
+        "Tope de tarjeta microSD de 128 GB y 15 fps máximos"
+      ],
+      "analysis": "Fabricado sobre base Dahua, el Amcrest AD410 sigue teniendo un lugar ganado en instalaciones domóticas que se niegan a sustituir el timbre mecánico de toda la vida. Gracias al kit bypass que va dentro de la caja de la campanilla, alimenta el módulo exterior sin disparar zumbidos indeseados y expone eventos de llamada instantáneos a través de la integración comunitaria de Dahua o Amcrest2MQTT. Frente a Reolink requiere un poco más de configuración técnica y un transformador más potente, pero ofrece audio y API muy sólidos.",
+      "queryES": "Amcrest AD410 Video Doorbell 4MP",
+      "queryUS": "Amcrest AD410 Video Doorbell"
+    },
+    {
+      "name": "Ubiquiti UniFi G4 Doorbell Pro",
+      "badge": "Ecosistema Pro UniFi",
+      "bestFor": "Redes completas UniFi Protect que quieren doble lente para paquetes y máximo acabado",
+      "powerSpec": "PoE (variante PoE) o 16–24V AC",
+      "connectivitySpec": "Ethernet PoE o WiFi doble banda",
+      "storageSpec": "Consola UniFi Protect (NVR/UDM Pro)",
+      "priceRange": "299–389 € / 299–379 $",
+      "keySpecs": [
+        "Cámara frontal 2K HDR + lente inferior paquetes",
+        "Mini pantalla OLED personalizable",
+        "Integración oficial UniFi Protect en HA",
+        "Resistencia IPX4 con carcasa robusta"
+      ],
+      "pros": [
+        "Lente secundaria dedicada al felpudo y pantalla frontal para mensajes a repartidores",
+        "Integración oficial rapidísima con detección de huellas y NFC en versiones recientes"
+      ],
+      "cons": [
+        "Obliga a poseer una consola UniFi Protect (UDM Pro, CloudKey+ o UNVR)",
+        "Precio tres veces superior al Reolink D340P"
+      ],
+      "analysis": "Para quienes ya administran su red doméstica con un switch y router de Ubiquiti, el G4 Doorbell Pro entrega la experiencia más pulida dentro de Home Assistant. Aunque no expone RTSP directamente desde la cámara sin pasar por la consola Protect, la propia consola reemite los flujos RTSPS locales y la integración oficial de Home Assistant importa ambos sensores ópticos, mensajes OLED y eventos de pulsación sin latencia ni cuotas. Solo resulta justificable si ya estás dentro del ecosistema UniFi.",
+      "queryES": "Ubiquiti G4 Doorbell Pro",
+      "queryUS": "Ubiquiti UniFi G4 Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-nubes-en-ha",
+      "heading": "Por qué las nubes cerradas fallan en automatizaciones reales",
+      "paragraphs": [
+        "Los puentes comunitarios para Ring, Blink o Arlo sufren retardos de varios segundos, caducidad de tokens 2FA y dependencia de servidores externos. Un timbre RTSP/ONVIF entrega el flujo H.264/H.265 en tu LAN: pulsar el botón pausa el televisor, envía una captura por Telegram o la Companion App y enciende el porche incluso sin internet."
+      ]
+    },
+    {
+      "id": "arquitectura-frigate-go2rtc",
+      "heading": "Flujo dual, Frigate y go2rtc para latencia mínima",
+      "paragraphs": [
+        "Usa el doble stream de la cámara: flujo principal 2K para grabar en NVR o microSD y flujo secundario (640×480 o 720p) para detección en Frigate y paneles Lovelace. Añadiendo go2rtc conviertes el audio RTSP en WebRTC de baja latencia para hablar desde el navegador sin abrir la app del fabricante."
+      ],
+      "callout": {
+        "label": "Aislamiento recomendado",
+        "text": "Coloca el timbre en una VLAN sin salida a internet y permite solo el tráfico hacia Home Assistant y tu servidor NTP local."
+      }
+    },
+    {
+      "id": "automatizaciones-utiles-timbre",
+      "heading": "Tres automatizaciones prácticas más allá del aviso móvil",
+      "paragraphs": [
+        "Con el sensor del botón expuesto en local puedes disparar acciones útiles:"
+      ],
+      "bullets": [
+        "Captura con botones de acción para abrir una cerradura Nuki o lanzar una respuesta rápida.",
+        "Modo noche silencioso que apaga el chime interior y parpadea una lámpara del salón.",
+        "Apertura automática del vídeo WebRTC durante 25 segundos en Android TV o tablet mural."
+      ]
+    },
+    {
+      "id": "por-que-no-bateria-en-ha",
+      "heading": "Cuidado con los timbres a batería en Home Assistant",
+      "paragraphs": [
+        "Casi todos los timbres alimentados solo por batería entran en suspensión profunda y no exponen RTSP permanente 24/7. Para dashboards en vivo y Frigate, elige siempre PoE o transformador cableado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al elegir tu timbre local para Home Assistant",
+    "paragraphs": [
+      "Si puedes pasar cable Cat6 desde un switch PoE, el Reolink D340P PoE gana en precio, estabilidad y soporte nativo sin consolas caras. Con solo dos hilos antiguos, mide el voltaje antes de optar entre el D340W (12–24V AC) y el Amcrest AD410 (16–24V AC).",
+      "Si quieres conservar tu campanilla mecánica de pasillo, compra el Amcrest AD410; si prefieres automatizar el silencio nocturno y los tonos desde Home Assistant, el chime RF de Reolink resulta mucho más flexible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Reolink D340P requiere estar conectado a la nube de Reolink para funcionar en Home Assistant?",
+      "answer": "No. Tras la configuración inicial local (puedes usar la app de escritorio o navegador vía IP local), es posible desactivar el UID/P2P y mantener RTSP, ONVIF y eventos funcionando 100% dentro de tu red doméstica."
+    },
+    {
+      "question": "¿Puedo hablar por el altavoz del timbre desde la app de Home Assistant?",
+      "answer": "Sí, combinando el stream mediante go2rtc y una tarjeta WebRTC o la tarjeta avanzada de Frigate (Advanced Camera Card), es posible habilitar audio bidireccional en navegadores modernos bajo HTTPS."
+    },
+    {
+      "question": "¿Necesito un NVR aparte si ya tengo Home Assistant en una Raspberry Pi o mini PC?",
+      "answer": "No es obligatorio. El timbre puede grabar de forma autónoma en su propia tarjeta microSD mientras Home Assistant recibe eventos y alertas; solo conviene añadir Frigate en un mini PC con disco SSD aparte si quieres retención 24/7 centralizada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

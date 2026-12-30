@@ -1,0 +1,234 @@
+{
+  "id": 135,
+  "slug": "intercomunicadores-grandstream-fanvil-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Videoporteros SIP Grandstream y Fanvil para Pymes",
+  "metaDescription": "Comparativa de sistemas VoIP/SIP profesionales con audio HD, RFID, relevadores dobles y PoE para centralitas IP de oficina.",
+  "primaryKeyword": "intercomunicadores sip grandstream fanvil",
+  "secondaryKeywords": [
+    "intercomunicadores sip grandstream fanvil amazon",
+    "cual elegir grandstream gds3710"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Grandstream GDS3710",
+    "Grandstream GDS3712",
+    "Fanvil i16SV"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE IEEE 802.3af / 12–24V DC",
+    "connectivitySpec": "Ethernet RJ45 · VoIP/SIP",
+    "storageSpec": "ONVIF/NVR o tarjeta TF local",
+    "installSpec": "Oficinas, naves y PBX (3CX/Asterisk)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1515,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En centralitas VoIP/SIP de oficina, el Grandstream GDS3710 lidera cuando necesitas cámara hemisférica 1080p de 180°, lector RFID integrado y gestión de tarjetas desde GDS Manager sin licencias. Si no requieres RFID y priorizas certificación antivandálica IK10 máxima, el Grandstream GDS3712 simplifica el acceso. Por su parte, el Fanvil i16SV destaca en exteriores ruidosos o portones industriales gracias a su altavoz de 3 W, ranura TF local y amplia compatibilidad con 3CX y Asterisk.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de videoporteros SIP PoE para oficinas y pymes",
+    "headers": [
+      "Modelo",
+      "Cámara y ángulo",
+      "Lector RFID",
+      "Relés / Entradas",
+      "Protección",
+      "Extras clave"
+    ],
+    "rows": [
+      [
+        "Grandstream GDS3710",
+        "1080p · 180° hemisférico",
+        "Sí integrado",
+        "2 relés / 2 alarm in",
+        "IP66 / IK09",
+        "Triple stream H.264 + HTTP API"
+      ],
+      [
+        "Grandstream GDS3712",
+        "1080p · 180°×150°",
+        "No",
+        "2 relés / 2 alarm in",
+        "IP66 / IK10",
+        "4 cuentas SIP + altavoz 2 W AEC"
+      ],
+      [
+        "Fanvil i16SV",
+        "2 MP 1080p · 126° D + IR",
+        "No",
+        "2 short-in / 2 relés",
+        "IP65 / IK10",
+        "Altavoz 3 W + TF card + Line-out"
+      ],
+      [
+        "Grandstream GDS3725 (Ref.)",
+        "4 MP HDR · 127° H",
+        "Según serie 3720",
+        "2 relés / entradas",
+        "IP66 / IK10",
+        "Generación más reciente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Grandstream GDS3710 HD IP Video Door System",
+      "badge": "Más completo con RFID",
+      "bestFor": "Oficinas, coworkings y clínicas que quieren controlar la entrada de personal con tarjeta RFID y llamadas SIP a recepción",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet RJ45 + SIP/VoIP + HTTP API",
+      "storageSpec": "ONVIF / NVR / FTP (sin cuota)",
+      "priceRange": "289–369 € / 299–379 $",
+      "keySpecs": [
+        "Cámara hemisférica 1080p 180°",
+        "Lector RFID integrado para empleados",
+        "Carcasa metálica IP66 / IK09 (173×80×36 mm)",
+        "Software gratuito GDS Manager",
+        "Operación de -30 °C a 60 °C"
+      ],
+      "pros": [
+        "Unifica videoportero, cámara CCTV de entrada y control de acceso por tarjeta en un solo PoE",
+        "Triple flujo H.264: 1080p para NVR, 720p para videoteléfonos SIP y 240p para móvil",
+        "Gestión centralizada de horarios y registros de tarjetas con GDS Manager gratuito",
+        "API HTTP abierta ideal para integraciones de recepción o software propio"
+      ],
+      "cons": [
+        "Requiere fuente o switch PoE; carece de conectividad WiFi de respaldo",
+        "Su lente hemisférica distorsiona ligeramente en los extremos si la placa queda muy alta"
+      ],
+      "analysis": "El Grandstream GDS3710 es probablemente el equipo SIP más desplegado en pymes hispanohablantes gracias a que resuelve tres necesidades a la vez por un único cable Cat6. Su sensor de 1080p cubre 180 grados de pared a pared, eliminando la necesidad de añadir una cámara superior en el vestíbulo. Desde la utilidad gratuita GDS Manager el administrador da de alta tarjetas RFID, configura calendarios de apertura y audita eventos. Al llamar, enruta vídeo y audio bidireccional simultáneamente hacia teléfonos IP Grandstream GXP/GXV, extensiones de centralitas 3CX/Asterisk/UCM y la app GS-Wave.",
+      "queryES": "Grandstream GDS3710 videoportero IP",
+      "queryUS": "Grandstream GDS3710"
+    },
+    {
+      "name": "Grandstream GDS3712 HD IP Intercom",
+      "badge": "Alternativa IK10 sin RFID",
+      "bestFor": "Puertas exteriores expuestas a vandalismo o acceso de proveedores donde no hace falta lector de tarjetas",
+      "powerSpec": "PoE IEEE 802.3af Class 3 o 12V DC/1A",
+      "connectivitySpec": "Fast Ethernet RJ45 · Hasta 4 cuentas SIP",
+      "storageSpec": "ONVIF / NVR / FTP / email snapshot",
+      "priceRange": "249–319 € / 259–329 $",
+      "keySpecs": [
+        "Cámara 1080p 30 fps (180°×150°)",
+        "Blindaje metálico IP66 e IK10",
+        "Altavoz 2 W con cancelación AEC",
+        "2 entradas alarma y 2 relés de salida",
+        "4 máscaras de privacidad configurables"
+      ],
+      "pros": [
+        "Sube la resistencia al impacto de IK09 a IK10 respecto al GDS3710",
+        "Admite hasta 4 cuentas SIP independientes para enrutar a múltiples departamentos",
+        "Ahorra coste respecto al modelo con RFID cuando ya usas llaves o lector aparte"
+      ],
+      "cons": [
+        "No incluye lector RFID ni teclado numérico para códigos PIN",
+        "Su distribución se está reduciendo en favor de la nueva serie GDS3720 en algunos mayoristas"
+      ],
+      "analysis": "Cuando tu empresa ya cuenta con un lector biométrico o control de acceso separado —o simplemente necesita un intercomunicador duro para una rampa de carga—, el Grandstream GDS3712 conserva exactamente el motor óptico hemisférico de 1080p, los dos relés y las entradas de sensor de puerta, pero elimina el módulo RFID y refuerza la carcasa hasta nivel IK10. Su micrófono capta voz hasta a 1,5 metros (5 pies) apoyado en un altavoz de 2 W con cancelación de eco acústico avanzada.",
+      "queryES": "Grandstream GDS3712 videoportero SIP",
+      "queryUS": "Grandstream GDS3712"
+    },
+    {
+      "name": "Fanvil i16SV SIP Audio/Video Intercom",
+      "badge": "Mejor audio industrial",
+      "bestFor": "Almacenes, garajes, entradas ruidosas y centralitas 3CX/Asterisk que priorizan potencia sonora y megafonía",
+      "powerSpec": "PoE IEEE 802.3af Class 3 o 12–24V DC/1A",
+      "connectivitySpec": "Ethernet RJ45 · 2 líneas SIP + multicast",
+      "storageSpec": "Ranura TF card local + salida grabación",
+      "priceRange": "199–269 € / 199–279 $",
+      "keySpecs": [
+        "Cámara 2 MP CMOS 1/2,8\" (1080p/720p) + IR",
+        "Ángulo 126° D / 98° H / 65° V · 0,1 lux",
+        "Altavoz HD de 3 W + salida Line-out externa",
+        "2 relés (MAX 30V DC / 2A, 12V/500mA activo)",
+        "Alarma antisabotaje (tamper) + IP65/IK10"
+      ],
+      "pros": [
+        "Altavoz de 3 W y salida Line-out para acoplar una bocina exterior en entornos de tráfico",
+        "Ranura TF interna para locuciones offline y registro local sin depender del servidor",
+        "Certificado y ampliamente probado en 3CX, Asterisk, Broadsoft, Elastix y Avaya",
+        "Suele costar bastante menos que la serie GDS371x de Grandstream"
+      ],
+      "cons": [
+        "Ángulo de visión más estrecho (98° H) frente a los 180° hemisféricos de Grandstream",
+        "No incorpora lector RFID integrado ni múltiples pulsadores en la versión estándar 1 tecla"
+      ],
+      "analysis": "El Fanvil i16SV brilla en accesos industriales, parkings o muelles donde los motores de furgonetas dificultan escuchar un timbre doméstico. Su cuerpo en aleación de aluminio con grado IP65/IK10 aloja un altavoz de 3 W muy contundente, salida de línea de audio para megafonía activa, salida dedicada para grabación de llamadas y un interruptor tamper que alerta si alguien manipula la tapa frontal. Además, un relé puede entregar salida activa de 12V/500mA DC, simplificando el cableado de cerraderos ligeros.",
+      "queryES": "Fanvil i16SV videoportero SIP",
+      "queryUS": "Fanvil i16SV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-opticas-y-audio-sip",
+      "heading": "Lente hemisférica de 180° frente a óptica direccional con infrarrojos",
+      "paragraphs": [
+        "La primera diferencia práctica entre ambas marcas está en cómo ven la entrada. Los Grandstream GDS3710 y GDS3712 apuestan por ópticas hemisféricas de 180° que abarcan prácticamente todo el zaguán incluso si el visitante se pega al marco lateral. A cambio, la deformación ojo de pez es visible en las esquinas y su iluminación nocturna se apoya en LEDs blancos.",
+        "Fanvil en el i16SV adopta un enfoque más clásico: ángulo horizontal de 98° (126° diagonal) con distorsión mínima, sensor de 0,1 lux e iluminación infrarroja discreta. Además, permite conectar una cámara de videovigilancia exterior adicional si deseas ver todo el parking mientras usas el i16SV únicamente como punto de voz HD."
+      ]
+    },
+    {
+      "id": "relevadores-cerraderos-y-alimentacion-poe",
+      "heading": "Control de puertas con dos relés: qué vigilar al cablear cerraderos",
+      "paragraphs": [
+        "Los tres equipos integran dos entradas de alarma (para contactos magnéticos de puerta abierta o pulsador interior de salida REX) y dos salidas de relé que permiten accionar independientemente la puerta peatonal y una barrera o portón de vehículos enviando tonos DTMF desde cualquier teléfono IP (por ejemplo, marcando '#1' o '00').",
+        "Nunca alimentes directamente un electroimán pesado o motor de portón a través del PoE del switch. En el Fanvil i16SV los contactos de relé soportan un máximo de 30V DC / 2 A (y solo uno ofrece 12V/500mA activo); para cerraderos potentes o electroimanes fail-safe de 12V/24V emplea siempre una fuente auxiliar externa protegida con diodo flyback."
+      ],
+      "callout": {
+        "label": "Aislamiento VLAN obligatorio en oficinas",
+        "text": "Sitúa siempre los videoporteros exteriores en una VLAN de voz/seguridad separada del resto de equipos de la oficina con filtrado MAC (802.1X o ACL en el switch). Como el cable RJ45 sale a la calle, evitarás que alguien desmonte la placa para conectarse a tu red corporativa."
+      }
+    },
+    {
+      "id": "integracion-pbx-3cx-asterisk-ucm",
+      "heading": "Integración con centralitas IP: Grandstream UCM, 3CX y Asterisk",
+      "paragraphs": [
+        "Si tu oficina ya opera una PBX Grandstream serie UCM63xx, el emparejamiento automático Zero Config con el GDS3710 o GDS3712 ahorra horas de configuración de códecs H.264/G.722. En entornos mixtos basados en 3CX, FreePBX/Asterisk o centralitas en la nube, tanto Grandstream como Fanvil funcionan mediante registro SIP estándar, admiten llamadas IP directas sin PBX y aceptan transmisión multicast para avisos de emergencia.",
+        "Antes de decidirte por un modelo antiguo de la serie GDS371x para una obra grande nueva, confirma también stock y ciclo de soporte frente a la gama más reciente GDS3720 (como el GDS3725 de 4 MP HDR)."
+      ]
+    },
+    {
+      "id": "coste-total-y-mantenimiento",
+      "heading": "Ventaja económica frente a videoporteros residenciales de marca",
+      "paragraphs": [
+        "A diferencia de soluciones residenciales atadas a apps en la nube con suscripción, un videoportero SIP profesional se amortiza rápidamente porque utiliza la red Ethernet PoE y los teléfonos que tu empresa ya tiene sobre cada escritorio. No hay cuotas anuales por usuario, se integra en grabadores NVR compatibles con ONVIF y permite abrir la puerta desde recepción, contabilidad o el móvil del encargado usando extensiones con reglas horarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre GDS3710, GDS3712 y Fanvil i16SV para tu empresa",
+    "paragraphs": [
+      "Escoge Grandstream GDS3710 si buscas una solución todo en uno con cámara de 180° y control de entrada mediante tarjetas RFID para plantilla y visitantes frecuentes.",
+      "Apuesta por Grandstream GDS3712 si prefieres resistencia IK10 máxima sin lector de tarjetas dentro de un entorno Grandstream. Y elige Fanvil i16SV cuando el acceso esté junto a calles ruidosas, necesites megafonía potente de 3 W o busques el menor coste por punto en 3CX y Asterisk."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un monitor interior dedicado para usar Grandstream GDS3710 o Fanvil i16SV?",
+      "answer": "No. Al usar protocolo SIP/VoIP estándar pueden llamar directamente a teléfonos IP de sobremesa con pantalla, a aplicaciones softphone en PC/móvil o a pantallas interiores SIP de la propia marca."
+    },
+    {
+      "question": "¿Puedo abrir dos puertas diferentes desde el mismo intercomunicador SIP?",
+      "answer": "Sí. Tanto los GDS3710/3712 como el Fanvil i16SV integran dos salidas de relé independientes que se disparan mediante códigos DTMF diferentes durante la llamada (por ejemplo, puerta peatonal y acceso de garaje)."
+    },
+    {
+      "question": "¿Qué códec de vídeo debo activar para ver la imagen en teléfonos IP?",
+      "answer": "H.264 (perfil Baseline o Main) es el estándar universal aceptado por 3CX, Grandstream UCM, Yealink y Fanvil. Conviene limitar la resolución del stream secundario de llamada SIP a 720p y unos 512–1024 kbps para evitar retardo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

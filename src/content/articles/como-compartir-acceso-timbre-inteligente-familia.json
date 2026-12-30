@@ -1,0 +1,166 @@
+{
+  "id": 221,
+  "slug": "como-compartir-acceso-timbre-inteligente-familia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Cómo Compartir un Timbre Inteligente con tu Familia",
+  "metaDescription": "Guía práctica sobre compartir acceso timbre inteligente familia: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "compartir acceso timbre inteligente familia",
+  "secondaryKeywords": [
+    "guia compartir acceso timbre inteligente familia",
+    "compartir acceso timbre inteligente familia paso a paso",
+    "solucion compartir acceso timbre inteligente familia"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre compartir acceso timbre inteligente familia, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Aplica a batería, 24V y PoE",
+    "connectivitySpec": "Apps iOS / Android con 2FA",
+    "storageSpec": "Control de borrado y permisos",
+    "installSpec": "Parejas, hijos, cuidadores o pisos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca entregues la contraseña principal de tu cuenta del videotimbre: cada miembro debe crear su propia cuenta gratuita y recibir invitación por correo desde el menú \"Usuarios compartidos\" o \"Hogar\". Así mantienes la verificación en dos pasos (2FA) individual, recibes alertas simultáneas en todos los móviles e impides que un invitado borre grabaciones, cambie ajustes de privacidad o te expulse del dispositivo.",
+  "products": [
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Gestión clara de invitados",
+      "bestFor": "Familias que quieren compartir acceso en varios teléfonos sin pagar suscripción ni arriesgar borrados",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz + App Tapo",
+      "storageSpec": "microSD hasta 512 GB (sin cuota)",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Compartición directa por correo electrónico dentro de Tapo",
+        "Control independiente de alertas push en cada teléfono",
+        "Los usuarios invitados no pueden formatear la microSD",
+        "Soporte de verificación en dos pasos (2FA) por cuenta"
+      ],
+      "pros": [
+        "Permite revocar el acceso de un cuidador o compañero de piso en dos segundos",
+        "Todos los miembros atienden llamadas de vídeo sin pagar plan multiusuario"
+      ],
+      "cons": [
+        "La app exige diferenciar entre \"Compartir dispositivo\" y \"Miembro de hogar\" según permisos"
+      ],
+      "analysis": "TP-Link separa de manera sensata el rol de propietario del rol de invitado: al invitar por correo desde \"Compartir dispositivo\", la otra persona responde llamadas y consulta clips recientes en la microSD local, pero no puede cambiar zonas de privacidad ni resetear la cámara.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-permisos-marcas",
+      "heading": "Permisos reales por marca: qué puede hacer un invitado en cada app",
+      "paragraphs": [
+        "Aunque todas las aplicaciones permiten avisar a varios móviles cuando suena el timbre, el nivel de control varía drásticamente entre fabricantes. Google Home, por ejemplo, otorga privilegios casi totales a cualquier miembro añadido a la casa, mientras que Ring y Ezviz permiten limitar opciones delicadas como el borrado de historial o la apertura de un cerradero eléctrico.",
+        "Revisa esta matriz antes de enviar invitaciones a niños, niñeras o inquilinos temporales:"
+      ],
+      "table": {
+        "caption": "Nivel de control para usuarios compartidos en las cinco apps más habituales",
+        "headers": [
+          "Plataforma",
+          "Rol de invitado",
+          "¿Ve historial grabado?",
+          "¿Puede borrar vídeos?",
+          "¿Puede cambiar ajustes/WiFi?"
+        ],
+        "rows": [
+          [
+            "Ring",
+            "Usuario compartido",
+            "Sí (con plan Ring Home)",
+            "No",
+            "No (solo silencio propio)"
+          ],
+          [
+            "Eufy Security",
+            "Invitado / Admin",
+            "Sí (en ambos roles)",
+            "Solo Admin",
+            "Solo Admin"
+          ],
+          [
+            "TP-Link Tapo",
+            "Dispositivo compartido",
+            "Sí (microSD o nube)",
+            "No (sin formateo)",
+            "No"
+          ],
+          [
+            "Google Home (Nest)",
+            "Miembro del hogar",
+            "Sí (3 h o Nest Aware)",
+            "Sí (acceso amplio)",
+            "Sí (alta capacidad)"
+          ],
+          [
+            "Ezviz",
+            "Permisos por casilla",
+            "Configurable",
+            "Configurable",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-invitacion-segura",
+      "heading": "Cómo invitar correctamente paso a paso (sin compartir contraseñas)",
+      "paragraphs": [
+        "El motivo por el que conviene evitar una cuenta común en tres móviles va más allá de la ciberseguridad: cuando dos personas entran con el mismo usuario, la app suele cerrar la sesión de una de ellas por conflicto de token, o el código 2FA por SMS llega únicamente al propietario mientras el otro familiar está esperando al repartidor en la puerta.",
+        "El flujo limpio se resume en tres pasos idénticos en casi todos los fabricantes: primero pide a cada familiar que instale la app oficial y registre su propio correo activando la verificación en dos pasos; segundo, desde la cuenta dueña entra en Ajustes del timbre → Compartir dispositivo / Usuarios compartidos → Añadir correo; tercero, ajusta qué privilegios concedes (solo directo y audio, o también reproducción) y confirma que cada teléfono active notificaciones críticas en iOS o sin ahorro de batería en Android."
+      ]
+    },
+    {
+      "id": "alertas-y-llamadas-simultaneas",
+      "heading": "Qué ocurre si dos familiares responden a la vez",
+      "paragraphs": [
+        "Cuando alguien pulsa el timbre exterior, todos los teléfonos invitados vibran casi simultáneamente. En ecosistemas como Ring, Eufy o Ezviz, el primero que descuelga toma el canal bidireccional exclusivo para que el visitante no escuche ecos ni voces superpuestas desde dos móviles distintos.",
+        "Si vives con horarios distintos (por ejemplo, alguien trabaja de noche y duerme por la mañana), la ventaja de tener cuentas separadas es que cada usuario silencia los avisos push o el modo No molestar en su propio teléfono sin afectar al resto de la vivienda. Conviene verificar además un ajuste olvidado en teléfonos secundarios: en Android desactivar la optimización agresiva de batería (modo Doze) para la app del timbre, y en iOS habilitar \"Alertas urgentes\" o \"Avisos inmediatos\" dentro de los modos de concentración; de lo contrario, el familiar invitado recibirá la llamada perdida varios minutos tarde."
+      ]
+    },
+    {
+      "id": "errores-seguridad-y-privacidad",
+      "heading": "Errores críticos al dar acceso a cuidadores, inquilinos o familiares",
+      "paragraphs": [
+        "En Google Home, añadir a un cuidador temporal o un amigo como \"Miembro del hogar\" es un error habitual porque esa figura puede gestionar enchufes, termostatos e incluso eliminar dispositivos completos o consultar todo el historial de cámaras interiores. En esos casos conviene recurrir al timbre físico o a una cuenta Ring/Ezviz con permisos limitados estrictamente a la puerta exterior.",
+        "Finalmente, realiza una auditoría trimestral de la lista de acceso: cuando termina un contrato de limpieza, se marcha un compañero de piso o vendes una vivienda, revocar el correo compartido tarda segundos y evita fugas de privacidad que podrían vulnerar derechos de imagen en el domicilio."
+      ],
+      "callout": {
+        "label": "Nota para pisos compartidos",
+        "text": "Si instalas un videotimbre en una vivienda con varios inquilinos, recuerda que las zonas de grabación y el ángulo de la puerta solo deben cubrir el umbral común autorizado y no grabar la vida privada de quien entre sin aviso."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tiene coste adicional añadir a mi pareja o hijos a la app del timbre?",
+      "answer": "No. Ring, Eufy, Tapo, Google Nest y Ezviz permiten invitar a familiares con cuentas independientes de forma gratuita; únicamente en ciertos servicios profesionales de oficina existen límites de usuarios."
+    },
+    {
+      "question": "¿Un usuario compartido puede abrir la cerradura inteligente o puerta del videoportero?",
+      "answer": "Depende de la marca. En videoporteros como Ezviz HP7 puedes marcar o desmarcar explícitamente el permiso de desbloqueo al compartir el equipo; en otras apps conviene restringir la apertura remota solo a administradores."
+    },
+    {
+      "question": "¿Qué hago si le dejé mi correo y contraseña a alguien hace tiempo?",
+      "answer": "Cambia la contraseña de inmediato, cierra sesión en todos los dispositivos conectados desde el panel de seguridad de la app, activa 2FA por aplicación autenticadora y después reenvía una invitación nominal como usuario compartido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": 37,
+  "slug": "diferencia-entre-radiofrecuencia-433-mhz-y-868-mhz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Frecuencia 433 MHz vs 868 MHz en Timbres RF",
+  "metaDescription": "Guía práctica sobre timbre 433 mhz vs 868 mhz diferencias: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre 433 mhz vs 868 mhz diferencias",
+  "secondaryKeywords": [
+    "guia timbre 433 mhz vs 868 mhz diferencias",
+    "timbre 433 mhz vs 868 mhz diferencias paso a paso",
+    "solucion timbre 433 mhz vs 868 mhz diferencias"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre 433 mhz vs 868 mhz diferencias, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Pila 3V / Cinético sin pilas",
+    "connectivitySpec": "RF Sub-GHz 433 / 868 MHz",
+    "storageSpec": "Sin nube ni WiFi",
+    "installSpec": "Casa, parcela y nave"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 981,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Europa, los timbres de 868 MHz ofrecen mayor fiabilidad frente a falsos disparos y saturación porque operan en una banda menos concurrida y bajo reglas estrictas de ciclo de trabajo ETSI. La banda de 433 MHz resulta más barata y atraviesa ligeramente mejor los muros gruesos por su mayor longitud de onda, pero comparte espectro con mandos de garaje, estaciones meteorológicas y enchufes económicos.",
+  "products": [
+    {
+      "name": "Honeywell Home Serie 5 (DC515SL)",
+      "badge": "Estabilidad 868 MHz",
+      "bestFor": "Evitar falsos timbrazos de vecinos y alcanzar hasta 150 m en parcelas o casas de varias plantas",
+      "powerSpec": "Pulsador pila 3V (hasta 2 años) / Receptor a pilas",
+      "connectivitySpec": "RF 868 MHz ActivLink",
+      "storageSpec": "No aplica (sin cámara)",
+      "priceRange": "39–55 € / 45–59 $",
+      "keySpecs": [
+        "Protocolo ActivLink en 868 MHz",
+        "Alcance nominal de 150 m",
+        "Volumen 84 dB + luz Halo estroboscópica"
+      ],
+      "pros": [
+        "Casi inmune a mandos de garaje y sensores meteorológicos de 433 MHz",
+        "Incluye modo silencio programable y melodía diferenciada por pulsador"
+      ],
+      "cons": [
+        "Cuesta más del doble que un kit genérico de 433 MHz"
+      ],
+      "analysis": "Cuando un timbre barato de 433 MHz suena solo a medianoche o no llega desde la cancela del jardín, saltar a la serie DC515 de Honeywell en 868 MHz resuelve ambos problemas sin depender del router WiFi.",
+      "queryES": "Honeywell Home DC515 868 MHz",
+      "queryUS": "Honeywell Home Series 5 Wireless Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-propagacion-subghz",
+      "heading": "Física de ondas: por qué 433 MHz y 868 MHz superan al WiFi en alcance",
+      "paragraphs": [
+        "Tanto 433,92 MHz como 868,3 MHz pertenecen al espectro Sub-GHz libre de licencia en Europa (bandas ISM/SRD). Frente a los 2.400 MHz del WiFi doméstico, su longitud de onda es entre tres y cinco veces mayor, lo que reduce drásticamente la atenuación al cruzar paredes de ladrillo macizo, verjas de hierro forjado y forjados de hormigón.",
+        "Al comparar ambas entre sí, 433 MHz conserva una ligera ventaja teórica de difracción tras esquinas y setos densos en campo abierto. Sin embargo, en entornos urbanos y urbanizaciones adosadas el verdadero enemigo no es la distancia, sino el ruido electromagnético acumulado."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-rf",
+      "heading": "Comparativa técnica: 433 MHz frente a 868 MHz y WiFi 2.4 GHz",
+      "paragraphs": [
+        "La elección correcta depende tanto de la ubicación de tu vivienda como de la normativa radioeléctrica de tu país (en América suele utilizarse 915 MHz bajo normativa FCC en lugar de 868 MHz):"
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre bandas sub-GHz y WiFi para timbres sin cable",
+        "headers": [
+          "Parámetro",
+          "433 MHz",
+          "868 MHz (Europa)",
+          "WiFi 2.4 GHz"
+        ],
+        "rows": [
+          [
+            "Saturación en ciudad",
+            "Alta (mandos, alarmas, clima)",
+            "Baja (banda regulada)",
+            "Muy alta (routers vecinos)"
+          ],
+          [
+            "Penetración de muros",
+            "Muy alta",
+            "Alta",
+            "Media"
+          ],
+          [
+            "Límite ciclo trabajo ETSI",
+            "Hasta 10 % (en subbandas)",
+            "≤ 1 % (muy limpio)",
+            "No aplica (gestión CSMA)"
+          ],
+          [
+            "Autonomía de pila",
+            "1–2 años (o cinético)",
+            "2–5 años",
+            "2–4 meses"
+          ],
+          [
+            "Riesgo de falsos disparos",
+            "Moderado si código fijo",
+            "Muy bajo (código digital)",
+            "Nulo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "saturacion-etis-codificacion",
+      "heading": "La regla del 1 % de ciclo de trabajo y el problema de los códigos fijos",
+      "paragraphs": [
+        "Bajo la normativa europea ETSI EN 300 220, los transmisores de 868 MHz solo pueden emitir durante un porcentaje mínimo del tiempo (normalmente el 1 % por hora). Aunque parece una restricción, beneficia directamente al usuario: ningún dispositivo vecino puede bloquear el canal transmitiendo de forma continua.",
+        "Muchos timbres económicos de 433 MHz no solo comparten frecuencia con miles de mandos de portón y sensores de temperatura, sino que emplean códigos cortos de aprendizaje sencillo. Cuando la señal de un mando cercano coincide en trama o satura el receptor de banda ancha, el timbre del pasillo suena a las tres de la madrugada sin que nadie haya tocado la puerta."
+      ],
+      "bullets": [
+        "Busca siempre emparejamiento digital codificado (como ActivLink o rolling code) antes que pequeños interruptores DIP.",
+        "En bloques de pisos o urbanizaciones densas, 868 MHz evita prácticamente todas las interferencias cotidianas.",
+        "Para timbres cinéticos sin pilas (que convierten la fuerza del dedo en energía eléctrica), 433 MHz sigue siendo el estándar mayoritario por su bajo coste de chip transmisor."
+      ]
+    },
+    {
+      "id": "nota-america-latina-y-usa",
+      "heading": "¿Qué ocurre en Estados Unidos y Latinoamérica?",
+      "paragraphs": [
+        "Antes de importar un timbre RF de Europa conviene revisar la normativa local. La banda de 868 MHz es estándar en la Unión Europea y buena parte de África y Asia, mientras que en Estados Unidos, México, Perú y gran parte de Latinoamérica la banda ISM equivalente es 915 MHz (o 315/433 MHz en mandos antiguos).",
+        "En uso doméstico el equipo funcionará físicamente, pero podrías interferir con telefonía rural, lectores industriales o redes LoRa locales si utilizas una frecuencia no asignada en tu región. Verifica siempre el marcado CE o FCC en la caja."
+      ],
+      "callout": {
+        "label": "Truco para duplicar el alcance real",
+        "text": "Evita atornillar el pulsador inalámbrico directamente sobre un marco metálico grueso o una caja de chapa sin separador: el metal actúa como plano de tierra y puede reducir el alcance tanto en 433 MHz como en 868 MHz a menos de la mitad. Usa un pequeño suplemento plástico de 5–10 mm o cinta de espuma densa."
+      }
+    },
+    {
+      "id": "cuando-elegir-cada-frecuencia",
+      "heading": "Cuándo te conviene 433 MHz y cuándo compensa pagar por 868 MHz",
+      "paragraphs": [
+        "Un kit de 433 MHz resulta suficiente y muy económico para el rellano de un apartamento interior, una consulta pequeña o una puerta secundaria a menos de 15 metros del receptor, especialmente si buscas tecnología cinética sin pilas.",
+        "En cambio, si tu verja exterior queda a 30–100 metros atravesando varios muros, vives frente a un garaje comunitario o necesitas tranquilidad absoluta contra falsos avisos, invierte en un timbre de 868 MHz con receptor enchufable o portátil de marca contrastada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los timbres de 868 MHz gastan menos pila que los de 433 MHz?",
+      "answer": "En la práctica sí suelen durar más (2 años o más), no solo por la frecuencia sino porque los fabricantes de 868 MHz emplean circuitos de mayor eficiencia, ráfagas digitales más cortas y menor necesidad de repeticiones."
+    },
+    {
+      "question": "¿Puedo mezclar un pulsador de 433 MHz con una campanilla receptora de 868 MHz?",
+      "answer": "No. Sus antenas, filtros y demoduladores están sintonizados a frecuencias distintas y nunca se escucharán entre sí, incluso si son del mismo fabricante."
+    },
+    {
+      "question": "¿Un timbre RF funciona si se corta internet en casa?",
+      "answer": "Sí. Ninguno depende del router WiFi ni de servidores externos: la comunicación va directa por radio entre el pulsador de la calle y el receptor interior, funcionando siempre que ambos tengan pilas o corriente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

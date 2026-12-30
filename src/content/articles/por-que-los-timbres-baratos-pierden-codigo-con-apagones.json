@@ -1,0 +1,153 @@
+{
+  "id": 261,
+  "slug": "por-que-los-timbres-baratos-pierden-codigo-con-apagones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Por Qué Algunos Timbres se Desconfiguran",
+  "metaDescription": "Guía práctica sobre timbre inalambrico pierde memoria apagon: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre inalambrico pierde memoria apagon",
+  "secondaryKeywords": [
+    "guia timbre inalambrico pierde memoria apagon",
+    "timbre inalambrico pierde memoria apagon paso a paso",
+    "solucion timbre inalambrico pierde memoria apagon"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre inalambrico pierde memoria apagon, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Receptor 230V/120V AC o pilas",
+    "connectivitySpec": "Radiofrecuencia 433 MHz / 868 MHz",
+    "storageSpec": "EEPROM no volátil vs RAM volátil",
+    "installSpec": "Viviendas con cortes eléctricos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un timbre inalámbrico barato pierde el código tras un apagón cuando almacena el emparejamiento en memoria volátil mantenida por un condensador o en circuitos sin protección contra picos de tensión (brownouts). Los modelos fiables graban el identificador único de 433 MHz o 868 MHz en una memoria EEPROM o Flash no volátil y añaden filtrado capacitivo y varistores, conservando el enlace aunque la vivienda pase días sin corriente eléctrica.",
+  "products": [
+    {
+      "name": "Honeywell Home Series 3 / DC313",
+      "badge": "Memoria Persistente Fiable",
+      "bestFor": "Casas con microcortes eléctricos frecuentes que exigen enlace estable de largo alcance",
+      "powerSpec": "Receptor 4 pilas LR6 (AA) + pulsador CR2032",
+      "connectivitySpec": "ActivLink 868 MHz (hasta 150 m)",
+      "storageSpec": "EEPROM persistente cifrada",
+      "priceRange": "32–49 € / 35–55 $",
+      "keySpecs": [
+        "Protocolo 868 MHz menos saturado que 433 MHz",
+        "No pierde vinculación al quitar pilas ni tras apagones",
+        "Volumen hasta 84 dB y modo descanso programable",
+        "Indicador visual LED en el receptor"
+      ],
+      "pros": [
+        "Totalmente inmune a apagones y subidas de red al ir a pilas con protocolo robusto",
+        "Casi cero interferencias con mandos de garaje o termostatos vecinos"
+      ],
+      "cons": [
+        "Precio superior al de kits genéricos enchufables de 12 €"
+      ],
+      "analysis": "Si estás harto de volver a emparejar el pulsador cada vez que salta el diferencial o vuelve la luz tras una tormenta, dar el salto a un kit de 868 MHz con memoria no volátil como el Honeywell Home DC313 elimina el problema de raíz.",
+      "queryES": "Honeywell Home timbre inalambrico DC313",
+      "queryUS": "Honeywell Home Series 3 wireless doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ram-vs-eeprom-que-ocurre-por-dentro",
+      "heading": "Qué sucede en la placa electrónica durante un corte de luz",
+      "paragraphs": [
+        "Cada vez que pulsas el botón de emparejamiento en un timbre inalámbrico sin WiFi, el receptor escucha el código numérico único transmitido por el pulsador exterior (frecuencias habituales de 433,92 MHz o 868 MHz) y lo guarda para ignorar los timbres de las casas vecinas. La diferencia entre un equipo de 10 euros y uno diseñado para durar diez años está exactamente en el tipo de memoria donde se guarda ese número.",
+        "Los diseños ultrabaratos reducen costes al máximo empleando microcontroladores de aprendizaje alimentados mediante fuente capacitiva sin transformador. En varios lotes económicos, la clave emparejada reside en registros internos de RAM o en un bloque EEPROM de baja resistencia que solo recibe energía estable cuando la tensión de red es limpia. Un corte seco o una caída parcial de voltaje (brownout) provoca que la placa reinicie a medio escribir o pierda el contenido, dejando el receptor sordo al pulsador y restableciendo la melodía de fábrica."
+      ]
+    },
+    {
+      "id": "causas-comparadas-perdida-codigo",
+      "heading": "Fallos eléctricos reales que borran el emparejamiento",
+      "paragraphs": [
+        "No todas las desconfiguraciones obedecen a un apagón limpio; muchas veces el responsable es el transitorio que llega segundos después al restablecerse la red o un condensador seco en la fuente interna. Esta tabla resume los escenarios más frecuentes y cómo reconocerlos sin abrir el aparato:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de timbres inalámbricos que pierden la memoria",
+        "headers": [
+          "Síntoma tras corte o pico",
+          "Causa técnica probable",
+          "Solución definitiva"
+        ],
+        "rows": [
+          [
+            "Pierde botón y vuelve a la melodía 1",
+            "Almacenamiento en RAM o reset por voltaje inestable",
+            "Cambiar a modelo con EEPROM / Flash declarada"
+          ],
+          [
+            "El botón no responde pero suena un tono raro",
+            "Corrupción parcial de EEPROM durante microcorte",
+            "Reemparejar tras vaciar condensador 30 s; añadir regleta"
+          ],
+          [
+            "Se activa solo cuando vuelve la luz",
+            "Pulsador atascado por humedad o receptor sin código único",
+            "Usar codificación rolling/digital de 868 MHz"
+          ],
+          [
+            "Funciona 2 días y vuelve a fallar",
+            "Condensador de fuente capacitiva degradado",
+            "Sustituir el receptor o pasar a receptor a pilas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "brownouts-y-fuentes-capacitivas",
+      "heading": "El peligro silencioso de las caídas de tensión y las regletas sin filtro",
+      "paragraphs": [
+        "Las fuentes de alimentación capacitivas —muy comunes en timbres enchufables de bajo coste— usan un condensador de poliéster en serie con la red de 230V o 120V en lugar de un convertidor conmutado aislado. Cuando ocurre un microcorte de medio segundo seguido de un pico de arranque (por ejemplo, al encenderse el frigorífico o el aire acondicionado de la vivienda), el rizado llega casi sin amortiguar al microcontrolador.",
+        "Algunos microcontroladores carecen de circuito Brown-Out Detect (BOD) activado por firmware. Mientras la tensión cae lentamente de 5V a 2,1V, el chip entra en una zona errática en la que ejecuta instrucciones basura y puede sobrescribir la dirección de memoria donde vivía el código del pulsador exterior. Por eso un receptor parece sobrevivir a una desconexión manual del enchufe, pero se borra sin explicación tras una tormenta eléctrica."
+      ],
+      "callout": {
+        "label": "Prueba casera de 2 minutos",
+        "text": "Desenchufa tu receptor durante 60 segundos y vuelve a conectarlo en una toma estable. Si conserva la melodía personalizada y el enlace con el botón, la memoria es no volátil y probablemente el culpable sea un pico transitorio; si vuelve a la melodía por defecto, la memoria es volátil o la placa sufre un fallo."
+      }
+    },
+    {
+      "id": "paso-a-paso-recuperar-y-proteger",
+      "heading": "Pasos para recuperar el enlace y evitar que vuelva a desconfigurarse",
+      "paragraphs": [
+        "Antes de desechar el timbre actual, ejecuta una secuencia limpia: retira la pila del pulsador exterior durante 30 segundos, desenchufa el receptor de la pared un minuto para descargar por completo los condensadores y revisa que no haya óxido en el muelle de la pila CR2032 o 12V A23 del botón. Al volver a energizar el receptor, realiza el emparejamiento manteniendo el pulsador a menos de un metro.",
+        "Si vives en una zona rural o en un edificio con cortes habituales, protege la toma donde enchufas el timbre con un protector individual contra sobretensiones transitorias o opta directamente por un receptor alimentado a pilas alcalinas AA. Cuando un receptor no cuelga de la red eléctrica de la casa, ningún apagón ni conmutación de fase alcanza jamás su electrónica interna."
+      ],
+      "bullets": [
+        "Evita enchufar el timbre en la misma regleta que motores de gran consumo (lavadora, compresor, bomba de agua).",
+        "Comprueba que el pulsador cinético sin pilas sea de la misma generación que el receptor; los protocolos antiguos sufren colisiones al reiniciar.",
+        "Si requieres alcance largo con estabilidad absoluta, prioriza banda de 868 MHz (ActivLink o equivalentes) frente a receptores genéricos de 433 MHz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los timbres cinéticos sin pilas pierden el código más fácilmente que los de pila?",
+      "answer": "El problema casi nunca está en el pulsador cinético, sino en el receptor enchufable que guarda el código. Sin embargo, al emitir un pulso de radiofrecuencia muy corto, un receptor con fuente degradada tras varios años conectado puede ignorar el código incluso sin haberse borrado la memoria."
+    },
+    {
+      "question": "¿Cuánto dura un receptor a pilas para no depender de enchufes?",
+      "answer": "En modelos bien optimizados como los Honeywell Home Series 3 o equivalentes de 868 MHz, cuatro pilas alcalinas AA suelen ofrecer entre uno y dos años de autonomía normal sin sufrir jamás microcortes ni reinicios por sobretensión."
+    },
+    {
+      "question": "¿Es normal que el timbre del vecino haga sonar el mío tras un apagón?",
+      "answer": "Sí ocurre en timbres antiguos con interruptores DIP o aprendizaje débil: si tu receptor vuelve a un estado genérico o modo de aprendizaje abierto tras un pico eléctrico, puede capturar accidentalmente la señal de cualquier pulsador de 433 MHz cercano. Borra la memoria y repite el emparejamiento privado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

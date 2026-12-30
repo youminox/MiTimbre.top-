@@ -1,0 +1,230 @@
+{
+  "id": 230,
+  "slug": "videoporteros-wifi-con-teclado-rfid",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Mejores Videoporteros WiFi con Lector RFID y Tarjetas",
+  "metaDescription": "Comparativa de videoportero wifi con lector rfid en Amazon: analizamos Ezviz HP7 2K y Ezviz CP7 con tabla técnica y guía de compra.",
+  "primaryKeyword": "videoportero wifi con lector rfid",
+  "secondaryKeywords": [
+    "videoportero wifi con lector rfid amazon",
+    "mejores opciones ezviz hp7 2k"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Ezviz HP7 2K",
+    "Ezviz CP7",
+    "Hikvision DS-KIS603-P"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos 24V DC / PoE 802.3af",
+    "connectivitySpec": "WiFi 2.4/5 GHz + Ethernet RJ45",
+    "storageSpec": "microSD hasta 512 GB / 32 GB",
+    "installSpec": "Chalet, portón y garaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para entrar con llavero de proximidad y abrir desde el móvil sin llaves, el Ezviz HP7 2K es la opción más equilibrada en Amazon: va por 2 hilos, incluye pantalla táctil de 7 pulgadas, tarjetas RFID y doble relé para puerta y cancela. Si prefieres arquitectura IP profesional con Mifare y PoE, elige el Hikvision DS-KIS603-P.",
+  "comparisonTable": {
+    "caption": "Videoporteros WiFi con lector RFID disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Óptica",
+      "Cableado",
+      "RFID",
+      "Relés",
+      "Almacenamiento"
+    ],
+    "rows": [
+      [
+        "Ezviz HP7 2K",
+        "2K 3MP · 162°",
+        "2 hilos",
+        "Tarjetas incluidas",
+        "2 (peatonal + portón)",
+        "microSD 512 GB"
+      ],
+      [
+        "Ezviz CP7",
+        "2K 3MP · 162°",
+        "2 hilos",
+        "Tarjetas RFID",
+        "2 (peatonal + portón)",
+        "microSD 512 GB"
+      ],
+      [
+        "Hikvision DS-KIS603-P",
+        "1080p WDR · 129° H",
+        "PoE 802.3af / 12V",
+        "Mifare 13,56 MHz",
+        "1 relé (ampliable)",
+        "microSD 32 GB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP7 2K",
+      "badge": "Más completo para casas",
+      "bestFor": "Chalets con dos hilos que desean abrir puerta peatonal y cancela",
+      "powerSpec": "24V DC (2 hilos)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz (en monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay opcional",
+      "priceRange": "249–299 € / 249–299 $",
+      "keySpecs": [
+        "Monitor táctil 7 pulgadas",
+        "Cámara 2K de 162° con IR de 5 m",
+        "Placa exterior IP65 con visera",
+        "Apertura por RFID, monitor y app"
+      ],
+      "pros": [
+        "Reutiliza el par antiguo sin cable de red",
+        "Doble salida para cerradero y cancela",
+        "Alta y baja rápida de llaveros RFID",
+        "Doble banda WiFi estable en el monitor"
+      ],
+      "cons": [
+        "Sin teclado numérico físico para códigos PIN",
+        "Cerraderos >1 A piden fuente de 12V aparte",
+        "Sin RTSP/ONVIF abierto para NVR"
+      ],
+      "analysis": "El Ezviz HP7 2K moderniza un telefonillo viejo sin abrir rozas: la comunicación exterior usa dos hilos sin polaridad y el enlace a internet lo gestiona el monitor interior por WiFi 2.4 o 5 GHz. Su lector RFID frontal facilita el acceso de niños o mayores sin llaves mecánicas, y si un llavero se pierde se borra en segundos desde la pantalla. Antes de montarlo, comprueba que el cable existente no tenga empalmes sulfatados para evitar caídas de tensión nocturnas.",
+      "queryES": "Ezviz HP7 2K videoportero",
+      "queryUS": "EZVIZ HP7 2K video intercom"
+    },
+    {
+      "name": "Ezviz CP7",
+      "badge": "Alternativa muy similar",
+      "bestFor": "Misma plataforma que el HP7 a mejor precio puntual en Amazon",
+      "powerSpec": "24V DC (2 hilos)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz en monitor",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "229–279 € / 229–279 $",
+      "keySpecs": [
+        "Pantalla táctil 7 pulgadas",
+        "Sensor 2K 3MP con detección humana",
+        "Tarjetas RFID de usuario",
+        "Audio bidireccional con cambiador de voz"
+      ],
+      "pros": [
+        "Misma sencillez de 2 hilos y app Ezviz",
+        "Suele rebajarse frente al HP7",
+        "Control dual de puerta y portón"
+      ],
+      "cons": [
+        "Carece de teclado PIN numérico físico",
+        "Repuestos de visera menos uniformes"
+      ],
+      "analysis": "El Ezviz CP7 comparte la electrónica del HP7: resolución 2K de 3 MP, angular de 162°, monitor táctil de 7 pulgadas, tarjetas RFID y gestión de dos puertas. La diferencia se limita al diseño frontal y al canal de venta, así que conviene elegir el más barato ese día en Amazon. Revisa únicamente que la caja incluya la clavija correcta para tu país y las tarjetas de proximidad.",
+      "queryES": "Ezviz CP7 videoportero 2 hilos",
+      "queryUS": "EZVIZ CP7 video intercom"
+    },
+    {
+      "name": "Hikvision DS-KIS603-P",
+      "badge": "Mejor IP profesional",
+      "bestFor": "Oficinas y viviendas con cableado Ethernet que priorizan PoE y Mifare",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet RJ45 + WiFi en monitor KH6320",
+      "storageSpec": "microSD hasta 32 GB en monitor",
+      "priceRange": "240–320 € / 245–330 $",
+      "keySpecs": [
+        "Placa DS-KV6113-WPE1 IP65 con lector Mifare",
+        "Full HD 1080p con WDR real",
+        "Monitor DS-KH6320-WTE1 de 7 pulgadas",
+        "Gestión en Hik-Connect e iVMS-4200"
+      ],
+      "pros": [
+        "Estabilidad industrial mediante PoE cableado",
+        "Estándar Mifare 13,56 MHz con llaveros baratos",
+        "WDR solvente frente a sol frontal",
+        "Integra cámaras IP Hikvision en la pantalla"
+      ],
+      "cons": [
+        "Configuración IP y tarjetas más técnica",
+        "Ranura microSD limitada a 32 GB",
+        "Un solo relé de serie"
+      ],
+      "analysis": "El kit Hikvision DS-KIS603-P pasa del entorno doméstico al control de accesos profesional. Une la placa exterior DS-KV6113-WPE1 (IP65, lector Mifare) con el monitor táctil DS-KH6320-WTE1 de 7 pulgadas. Al trabajar sobre PoE IEEE 802.3af por cable Cat6 elimina interferencias WiFi en muros gruesos o verjas metálicas. Desde Hik-Connect o iVMS-4200 puedes recibir llamadas, vigilar cámaras CCTV y revocar llaveros con nombre propio.",
+      "queryES": "Hikvision DS-KIS603-P videoportero IP",
+      "queryUS": "Hikvision DS-KIS603-P IP intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rfid-vs-teclado-pin-diferencias",
+      "heading": "Lector RFID frente a teclado PIN: seguridad y desgaste real",
+      "paragraphs": [
+        "Muchas comparativas mezclan videoporteros con lector de tarjetas RFID y placas con teclado numérico físico, pero en el uso diario cumplen funciones complementarias. Un teclado numérico PIN facilita enviar códigos temporales a repartidores, personal de limpieza o huéspedes de alquiler turístico sin entregar ningún objeto físico ni obligarles a descargar una aplicación. Sin embargo, las teclas más pulsadas acaban marcándose con la grasa de los dedos y exponen la combinación ante cualquiera que observe desde la acera.",
+        "El lector RFID mediante tarjetas o llaveros de proximidad ofrece mayor comodidad diaria, rapidez de acceso con las manos ocupadas y cero desgaste mecánico por fricción. Fíjate siempre en la frecuencia de trabajo antes de comprar: los llaveros de 125 kHz (estándar EM) son baratos pero fáciles de clonar con duplicadores portátiles; en cambio, los sistemas Mifare o tarjetas CPU de 13,56 MHz —como el lector que monta Hikvision o las tarjetas cifradas suministradas con Ezviz— añaden autenticación por sector mucho más difícil de copiar."
+      ],
+      "callout": {
+        "label": "Aviso de seguridad",
+        "text": "Guarda la tarjeta maestra (Master Card) en un cajón cerrado dentro de casa, nunca en el llavero de uso diario: quien posea esa tarjeta puede registrar llaveros nuevos en segundos sin conocer tu contraseña de la app."
+      }
+    },
+    {
+      "id": "cableado-2-hilos-vs-ip-poe",
+      "heading": "2 hilos o Ethernet PoE: cómo decidir según tu tubería",
+      "paragraphs": [
+        "La elección entre Ezviz (2 hilos) y Hikvision (IP/PoE) suele dictarla el tubo corrugado existente en tu fachada. Si hasta la caja exterior llegan únicamente dos conductores de un timbre o portero antiguo de 0,75 o 1 mm², un kit de 2 hilos se monta en una tarde sin obras. Si estás reformando y puedes pasar cable Cat6 de exterior por un tubo libre de 20 mm, la arquitectura PoE ofrece mayor inmunidad frente al ruido eléctrico de motores de cancela o líneas de 230V paralelas.",
+        "Al cablear cerraderos eléctricos (strike locks) de 12V, protege siempre el relé de la placa con un diodo de rueda libre 1N4007 (en corriente continua) o un varistor adecuado (en corriente alterna) para absorber el pico inductivo de retorno que, tras unos meses, acaba reiniciando la placa exterior o soldando los contactos del relé."
+      ]
+    },
+    {
+      "id": "gestion-llaveros-y-registro-eventos",
+      "heading": "Alta, baja y auditoría de accesos por usuario",
+      "paragraphs": [
+        "Comprueba siempre antes de comprar si puedes borrar un llavero concreto sin resetear toda la lista de usuarios. En placas económicas sin pantalla ni software de gestión, perder unas llaves obliga a borrar toda la memoria y volver a registrar uno por uno los llaveros de toda la familia.",
+        "En Hikvision DS-KIS603-P asignas nombre propio a cada tarjeta desde iVMS-4200 o la interfaz web local, facilitando revocar un único llavero en caso de extravío en un despacho o comunidad pequeña. En Ezviz HP7 y CP7 el borrado se hace desde el propio monitor táctil de 7 pulgadas, combinando cada apertura RFID con la hora exacta y la captura en la tarjeta microSD."
+      ]
+    },
+    {
+      "id": "visera-y-ubicacion-del-lector",
+      "heading": "Altura de montaje, visera y lectura a través de fundas",
+      "paragraphs": [
+        "La altura ideal para equilibrar encuadre facial de adultos y uso cómodo del lector RFID por niños se sitúa entre 1,40 y 1,50 metros respecto al suelo terminado. En fachadas expuestas al sol de tarde o lluvia frontal añade siempre una visera metálica para evitar que la carcasa supere los 55 °C y degrade prematuramente el sellado de goma o los LED infrarrojos.",
+        "Por último, recuerda que las carteras con bloqueo RFID o varios abonos de transporte pegados al mismo llavero pueden interferir en la lectura a 13,56 MHz: conviene llevar el llavero en el anillo exterior o acercarlo de forma directa al símbolo iluminado durante un segundo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un videoportero con lector RFID",
+    "paragraphs": [
+      "Verifica primero el tipo de cable que llega hoy a tu puerta exterior y la corriente nominal de tu cerradero: si la bobina supera 500–800 mA o instalas un electroimán de retención, intercala siempre un relé auxiliar y una fuente dedicada de 12V DC en lugar de alimentar la cerradura directamente desde la placa.",
+      "Comprueba también que el paquete de Amazon incluya la fuente de alimentación oficial para tu enchufe y al menos tres llaveros originales compatibles. Si además necesitas teclado numérico físico para dar códigos PIN temporales a huéspedes o repartidores, conviene saltar a estaciones IP metálicas con protocolo SIP/Wiegand como Grandstream GDS3710."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Ezviz HP7 o CP7 traen teclado físico para códigos PIN?",
+      "answer": "No. Ambos abren con tarjetas RFID, monitor táctil o app móvil Ezviz, pero no incorporan teclado numérico físico en la placa exterior."
+    },
+    {
+      "question": "¿Funciona el lector RFID si se cae internet?",
+      "answer": "Sí. La lectura de tarjetas y el disparo del relé son locales; entrarás con tu llavero aunque falle el router."
+    },
+    {
+      "question": "¿Vale cualquier tarjeta Mifare o de transporte?",
+      "answer": "En lectores Mifare de 13,56 MHz (Hikvision) algunas tarjetas no cifradas registran su UID, pero lo más seguro es usar llaveros vírgenes compatibles con el fabricante."
+    },
+    {
+      "question": "¿Qué distancia máxima admite un videoportero de 2 hilos con RFID?",
+      "answer": "Con cobre trenzado de 0,75–1 mm² en buen estado suelen alcanzar 80–100 m; con cable fino de 0,5 mm² conviene acortar tiraje o doblar pares."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

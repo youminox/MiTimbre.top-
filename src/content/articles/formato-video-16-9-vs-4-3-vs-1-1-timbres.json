@@ -1,0 +1,165 @@
+{
+  "id": 141,
+  "slug": "formato-video-16-9-vs-4-3-vs-1-1-timbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Formato 16:9 vs 4:3 vs 3:4 en Timbres con Cámara",
+  "metaDescription": "Guía práctica sobre formato 16 9 vs 4 3 timbre camara: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "formato 16 9 vs 4 3 timbre camara",
+  "secondaryKeywords": [
+    "guia formato 16 9 vs 4 3 timbre camara",
+    "formato 16 9 vs 4 3 timbre camara paso a paso",
+    "solucion formato 16 9 vs 4 3 timbre camara"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre formato 16 9 vs 4 3 timbre camara, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Válido batería, 24V y PoE",
+    "connectivitySpec": "WiFi / Ethernet sin impacto",
+    "storageSpec": "Relación ancho × alto de sensor",
+    "installSpec": "Porches, pasillos y fachadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 986,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La relación de aspecto importa más que los megapíxeles en la puerta de entrada: el formato panorámico 16:9 cubre aceras y jardines anchos pero suele cortar los paquetes del suelo; el 4:3 equilibra anchura y altura en porches estándar; el cuadrado 1:1 cubre cuerpo entero y suelo con naturalidad; y el vertical 3:4 o 9:16 resulta ideal en pasillos estrechos y entregas a ras de puerta.",
+  "products": [
+    {
+      "name": "TP-Link Tapo D235 (Formato 4:3 / 180°)",
+      "badge": "Encuadre completo 180°",
+      "bestFor": "Ver visitantes de cabeza a pies y paquetes en el felpudo con un solo sensor 2K",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB local",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 5 MP 2560 × 1920 (4:3)",
+        "180° diagonal con óptica ultra gran angular",
+        "Visión nocturna en color",
+        "Sin suscripción obligatoria"
+      ],
+      "pros": [
+        "Reúne la amplitud lateral del 4:3 con altura vertical real de suelo a cabeza",
+        "Compatible con grabación continua si lo cableas a 8–24V AC"
+      ],
+      "cons": [
+        "En pasillos muy angostos recoge bastante pared lateral sin interés"
+      ],
+      "analysis": "Gracias a su lente ojo de pez corregida de 180° en proporción 4:3 de 5 MP, el Tapo D235 demuestra que no hace falta sacrificar los laterales para comprobar si han apoyado una caja en el suelo frente a tu puerta.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-optica-fov-vs-proporcion",
+      "heading": "Por qué anunciar «180° diagonales» no garantiza ver el suelo",
+      "paragraphs": [
+        "Muchos compradores caen en la trampa de comparar únicamente el ángulo diagonal impreso en la caja. Un sensor horizontal 16:9 con 160° diagonales puede superar los 135° en horizontal pero quedarse por debajo de 75° en vertical. En la práctica, si instalas ese timbre a 1,25 metros de altura, verás de sobra la valla del vecino y la acera, pero una caja de Amazon apoyada junto al marco desaparecerá por debajo del borde inferior.",
+        "Al reducir la anchura relativa frente a la altura —pasando de 16:9 a 4:3, 1:1 o 3:4— se redistribuyen los píxeles del sensor CMOS hacia el eje vertical, que es justo donde se encuentran los rostros de personas muy altas, los niños pequeños y los paquetes dejados sobre el felpudo."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-formatos-timbres",
+      "heading": "Comparativa técnica de formatos de vídeo habituales en Amazon",
+      "paragraphs": [
+        "Cada fabricante apuesta por una relación de aspecto distinta según el diseño del sensor y el tipo de vivienda para el que concibe su timbre. Esta tabla contrasta qué ves realmente en cada formato y qué modelos lo representan mejor:"
+      ],
+      "table": {
+        "caption": "Relaciones de aspecto en videotimbres: cobertura vertical, puntos ciegos y ejemplos",
+        "headers": [
+          "Formato",
+          "Resoluciones típicas",
+          "Prioridad de encuadre",
+          "¿Ve paquetes en suelo?",
+          "Ejemplos reales"
+        ],
+        "rows": [
+          [
+            "16:9 panorámico",
+            "1920 × 1080 / 2560 × 1440",
+            "Anchura (jardín, garaje, acera)",
+            "Deficiente sin cuña inclinada",
+            "Ezviz DB1C, Blink (parcial), cámaras IP"
+          ],
+          [
+            "4:3 clásico",
+            "2560 × 1920 (5 MP)",
+            "Equilibrio ancho + cuerpo entero",
+            "Sí (con óptica ≥ 160°–180°)",
+            "Reolink D340P negro, Tapo D235"
+          ],
+          [
+            "1:1 cuadrado",
+            "1536 × 1536 / 1440 × 1440",
+            "Cobertura simétrica total",
+            "Muy buena a 1,15–1,25 m",
+            "Ring Battery Plus, Ring Wired Pro"
+          ],
+          [
+            "3:4 vertical",
+            "960 × 1280 / 1920 × 2560",
+            "Persona completa y suelo cercano",
+            "Excelente desde 0,3 m del marco",
+            "Google Nest Doorbell, Reolink blanco"
+          ],
+          [
+            "9:16 retrato",
+            "1080 × 1920",
+            "Pasillos y puertas de bloque",
+            "Excelente (poca pared lateral)",
+            "Netatmo Smart Video Doorbell"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pantalla-tv-y-smart-displays",
+      "heading": "Cómo se ve cada relación de aspecto en móvil, Echo Show y TV",
+      "paragraphs": [
+        "El formato del timbre también condiciona cómo aprovechas las pantallas donde recibes la alerta. En un teléfono móvil sostenido en vertical, un flujo 3:4 o 9:16 ocupa casi toda la pantalla sin necesidad de girar la muñeca ni pellizcar para ampliar el rostro del visitante.",
+        "En cambio, al enviar la imagen a un Echo Show, un Google Nest Hub o una televisión mediante Fire TV y Chromecast (cuyos paneles son horizontales 16:9), una grabación 9:16 deja franjas negras laterales gruesas. El compromiso más amable para pantallas apaisadas sin perder el felpudo es el 4:3 de 5 MP o el cuadrado 1:1 de alta resolución, que conservan un buen tamaño central en monitores de sobremesa y al mismo tiempo resultan cómodos en el móvil."
+      ]
+    },
+    {
+      "id": "como-corregir-un-formato-inadecuado",
+      "heading": "Trucos de montaje: cuñas verticales y altura según tu proporción",
+      "paragraphs": [
+        "Si ya compraste un timbre 16:9 y descubres que se pierden los paquetes, no hace falta reemplazarlo. Montar una cuña de inclinación vertical de 5° a 10° hacia abajo recupera entre 30 y 50 cm de visibilidad en el umbral, aunque a costa de recortar algo de cielo en la parte superior y vigilar que no queden cortadas cabezas de adultos altos situados muy cerca.",
+        "Para entradas con entregas constantes de paquetería en porches cubiertos, la solución definitiva cuando el espacio lo permite es una doble lente independiente como la del Eufy E340 o el Ubiquiti G4 Pro PoE: el sensor principal mantiene un encuadre limpio hacia la persona y la segunda lente mira casi en picado hacia el felpudo sin deformación de ojo de pez."
+      ],
+      "callout": {
+        "label": "Regla rápida antes de elegir",
+        "text": "Si tu entrada es un pasillo de menos de 1,5 metros de ancho, prioriza 3:4, 9:16 o 1:1 para evitar quemar la exposición con las paredes blancas laterales. Si vigila un jardín o acceso frontal despejado, elige 4:3 gran angular de 180°."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde calidad o privacidad en un timbre 4:3 frente a un 16:9?",
+      "answer": "No se pierde calidad: un sensor 4:3 de 5 MP (2560 × 1920) entrega más píxeles totales que un 1080p 16:9. En materia de privacidad, un formato más vertical como 3:4 o 9:16 incluso ayuda en comunidades porque enfoca menos fachadas vecinas y puertas de enfrente."
+    },
+    {
+      "question": "¿Por qué el Reolink D340P tiene versión negra y blanca con distinta proporción?",
+      "answer": "La variante negra monta la óptica en orientación horizontal (4:3, pensado para ver entradas anchas y senderos), mientras que la variante blanca gira la orientación hacia formato vertical (3:4) para cubrir de cabeza a pies y detectar paquetes junto al zócalo."
+    },
+    {
+      "question": "¿Un vídeo vertical 9:16 gasta más espacio en microSD o nube?",
+      "answer": "No depende de la orientación sino del número total de píxeles y de la tasa de bits (bitrate) del códec H.264 o H.265. Un flujo 1080 × 1920 consume prácticamente lo mismo que uno 1920 × 1080 a igual fps y compresión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

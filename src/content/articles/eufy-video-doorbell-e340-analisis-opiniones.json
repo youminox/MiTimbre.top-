@@ -1,0 +1,226 @@
+{
+  "id": 1,
+  "slug": "eufy-video-doorbell-e340-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Eufy Video Doorbell E340: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Eufy Video Doorbell E340 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "eufy video doorbell e340 analisis",
+  "secondaryKeywords": [
+    "eufy video doorbell e340 opiniones",
+    "eufy video doorbell e340 precio amazon",
+    "eufy video doorbell e340 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Eufy Video Doorbell E340) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Eufy Video Doorbell E340"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería extraíble / 16–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+    "storageSpec": "8 GB eMMC + HomeBase opcional",
+    "installSpec": "Porche, puerta principal o chalet"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1476,
+  "requiresImage": true,
+  "image": "/images/articles/eufy-video-doorbell-e340-analisis-opiniones.webp",
+  "imageAlt": "Eufy Video Doorbell E340 de doble cámara instalado en ladrillo terracota junto a un paquete en el porche",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Eufy Video Doorbell E340 destaca como el videotimbre inalámbrico más completo para vigilar tanto el rostro de la visita como los paquetes en el suelo sin pagar suscripción mensual. Integra doble cámara (frontal 2K y sensor inferior 1080p), visión nocturna en color con doble foco LED, batería extraíble de liberación rápida y 8 GB de memoria interna cifrada ampliable con HomeBase S380.",
+  "comparisonTable": {
+    "caption": "Eufy Video Doorbell E340 frente a dos rivales clave en Amazon sin y con suscripción",
+    "headers": [
+      "Modelo",
+      "Óptica y resolución",
+      "Alimentación",
+      "Almacenamiento",
+      "Cuota mensual",
+      "Batería extraíble"
+    ],
+    "rows": [
+      [
+        "Eufy Video Doorbell E340",
+        "2K frontal + 1080p suelo",
+        "Batería / 16–24V AC (30 VA)",
+        "8 GB eMMC + HomeBase",
+        "No (0 €/mes)",
+        "Sí"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP lente única 180°",
+        "Batería 10.000 mAh / 8–24V",
+        "microSD 512 GB",
+        "Opcional (0 €/mes)",
+        "No"
+      ],
+      [
+        "Ring Battery Plus",
+        "1536p cuadrada 150°×150°",
+        "Batería / 8–24V AC",
+        "Solo nube Ring Home",
+        "Sí (historial)",
+        "Sí"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Casas y chalets con entregas frecuentes que rechazan suscripciones recurrentes",
+      "powerSpec": "Batería extraíble / 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC integrada (ampliable)",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble sensor: 2K principal + 1080p suelo",
+        "Doble foco LED nocturno a color",
+        "Batería extraíble USB-C",
+        "8 GB locales sin cuotas",
+        "Compatible con Alexa y Google"
+      ],
+      "pros": [
+        "Elimina el punto ciego inferior sin distorsión ojo de pez",
+        "Visión nocturna en color nítida hasta 5 metros",
+        "No obliga a comprar hub para grabar desde el primer día",
+        "Batería de cambio rápido sin desatornillar el soporte"
+      ],
+      "cons": [
+        "Solo banda WiFi 2.4 GHz (sin 5 GHz)",
+        "En cableado exige 16–24V AC con 30 VA",
+        "Sin HomeBase, robar la placa implica perder los clips locales"
+      ],
+      "analysis": "Al probar el Eufy E340 frente a modelos de lente única queda claro su éxito en Amazon. La cámara superior entrega nitidez 2K para rostros y la inferior enfoca el felpudo en 1080p sin curvar en exceso los bordes. Ambas imágenes se integran en una vista vertical muy cómoda dentro de la app Eufy Security. Su doble foco LED blanco se enciende al detectar movimiento nocturno para distinguir colores de ropa y etiquetas de paquetes. Carece de Apple HomeKit y de WiFi 5 GHz, por lo que en entradas alejadas conviene revisar la señal de 2.4 GHz.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Alternativa más económica",
+      "bestFor": "Quienes buscan microSD hasta 512 GB y menor gasto inicial",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD 512 GB + Hub H200",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Lente única 2K 5MP (180°)",
+        "Batería interna 10.000 mAh",
+        "Chime incluido en kit"
+      ],
+      "pros": [
+        "Entre 40 y 50 € más barato con gran nitidez",
+        "Admite microSD barata y grabación 24/7 por cable"
+      ],
+      "cons": [
+        "Batería sellada: se desmonta la unidad para recargar"
+      ],
+      "analysis": "El TP-Link Tapo D235 es su rival más duro porque cubre de cabeza a pies con una sola óptica 2K muy angular y suele incluir campanilla interior. Sacrifica la batería extraíble y la naturalidad del doble objetivo de Eufy, pero ahorra dinero y habilita grabación continua si lo cableas.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    },
+    {
+      "name": "Ring Battery Video Doorbell Plus",
+      "badge": "Alternativa para Alexa",
+      "bestFor": "Casas con Echo Show que priorizan rapidez en notificaciones",
+      "powerSpec": "Batería extraíble / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz",
+      "storageSpec": "Nube (requiere Ring Home)",
+      "priceRange": "119–149 € / 129–179 $",
+      "keySpecs": [
+        "Vídeo cuadrado 1536p",
+        "Batería intercambiable",
+        "Integración nativa Echo Show"
+      ],
+      "pros": [
+        "Apertura instantánea en pantallas Echo Show",
+        "Gran catálogo de soportes y paneles solares"
+      ],
+      "cons": [
+        "Sin cuota Ring Home no guarda vídeos ni alertas de paquetes"
+      ],
+      "analysis": "Si toda tu casa usa Alexa y Echo Show, la experiencia del Ring Battery Plus resulta ligeramente más inmediata que Eufy. A cambio, tres años de plan Ring Home elevan notablemente el coste total frente al almacenamiento local gratuito del E340.",
+      "queryES": "Ring Battery Video Doorbell Plus",
+      "queryUS": "Ring Battery Video Doorbell Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-camara-y-vision-nocturna",
+      "heading": "Sistema de doble cámara y visión nocturna en color",
+      "paragraphs": [
+        "El argumento decisivo del Eufy E340 reside en su arquitectura Dual Cam. El sensor superior registra rostros en resolución 2K con ajuste WDR equilibrado para no quemar cielos brillantes ni sombras profundas bajo el porche, mientras el objetivo inferior de 1080p vigila en ángulo descendente el escalón donde los mensajeros dejan cajas, sobres o bolsas de compra.",
+        "De noche el salto respecto a los sensores infrarrojos tradicionales se aprecia en el primer segundo. En lugar de lavar la imagen en blanco y negro plano, el E340 enciende dos focos LED regulables situados en el borde superior e inferior de la carcasa, produciendo color natural hasta unos cinco metros de distancia. Si prefieres discreción total en rellanos compartidos o portales con vecinos cerca, puedes conmutar al modo infrarrojo clásico desde los ajustes de vídeo de la aplicación."
+      ]
+    },
+    {
+      "id": "bateria-extraible-y-cableado-16-24v",
+      "heading": "Autonomía con batería extraíble y requisitos de cableado",
+      "paragraphs": [
+        "Aunque la ficha comercial promete hasta seis meses de autonomía, en portales reales con entre diez y veinte eventos diarios conviene esperar entre dos y cuatro meses por carga, algo menos en inviernos fríos donde la química de litio rinde peor. Lo realmente cómodo es su mecanismo de liberación rápida: utilizas el pin metálico incluido, abres la tapa trasera y retiras únicamente el bloque de batería para enchufarlo por USB-C sin desmontar el soporte mural. Con una segunda batería de repuesto tu entrada nunca queda desprotegida.",
+        "En modo cableado el E340 mantiene la batería cargada de forma continua y puede activar tu campanilla mecánica clásica del pasillo. Sin embargo, exige un transformador de entre 16 y 24V AC con al menos 30 VA: los modelos antiguos europeos de 8V o 12V no entregan energía suficiente para sostener la electrónica WiFi, los focos LED nocturnos y el pre-roll de cuatro segundos previos a la detección de movimiento."
+      ],
+      "callout": {
+        "label": "Dato eléctrico clave",
+        "text": "Si tu cuadro monta un transformador de 8V o 12V, el E340 seguirá descargando la batería poco a poco aunque conectes los cables. Mide la tensión antes con un multímetro o instala uno modular de 24V / 30 VA."
+      }
+    },
+    {
+      "id": "almacenamiento-8gb-vs-homebase-s380",
+      "heading": "Memoria interna de 8 GB frente a añadir la HomeBase S380",
+      "paragraphs": [
+        "A diferencia de Ring o Google Nest, el E340 no bloquea el historial tras una cuota mensual obligatoria. Sus 8 GB internos cifrados alojan cómodamente entre cuatro y ocho semanas de grabaciones de eventos según tráfico y duración de clips. Ten en cuenta que la caja básica no incluye chime enchufable: si no vas a cablearlo al timbre antiguo, podrás usar altavoces Alexa, comprar el receptor oficial aparte o recibir la alerta en el reloj y el móvil.",
+        "Emparejarlo con la base interior Eufy HomeBase S380 (HomeBase 3) lleva la seguridad un paso más allá: los vídeos pasan a guardarse cifrados dentro de la vivienda (a salvo si arrancan la placa exterior), el espacio se amplía hasta 16 TB mediante disco duro o SSD SATA de 2,5 pulgadas y se desbloquea el reconocimiento facial local BionicMind para distinguir familiares de repartidores o desconocidos sin enviar imágenes a servidores externos."
+      ]
+    },
+    {
+      "id": "instalacion-app-y-opinion-honesta",
+      "heading": "Instalación, fluidez de la app y mejoras pendientes",
+      "paragraphs": [
+        "La puesta en marcha rara vez supera los veinte minutos gracias a la placa trasera, la cuña angular de 15° para paredes laterales, los prolongadores metálicos de bornes y la llave de extracción. Al trabajar en la banda WiFi de 2,4 GHz atraviesa puertas metálicas y ladrillo algo mejor que 5 GHz, aunque en chalets con muros muy gruesos sigue siendo aconsejable contar con un nodo mesh cerca del recibidor. Las notificaciones push llegan en uno a tres segundos con vista previa en miniatura y respuestas rápidas de voz pregrabadas.",
+        "Entre sus aspectos mejorables conviene señalar el cuerpo ligeramente más alto y grueso que un pulsador convencional, la falta de compatibilidad nativa con Apple HomeKit Secure Video y la imposibilidad de exponer flujo RTSP/ONVIF abierto para grabadores NVR externos o usuarios avanzados de Home Assistant."
+      ]
+    },
+    {
+      "id": "para-quien-compensa-el-e340",
+      "heading": "Veredicto honesto: ¿para quién compensa el Eufy E340?",
+      "paragraphs": [
+        "El Eufy Video Doorbell E340 es la compra más equilibrada para viviendas unifamiliares, adosados y plantas bajas con entregas frecuentes que rechazan pagar una suscripción fija cada mes. Su doble lente sin distorsión, la iluminación nocturna en color y la batería desmontable resuelven justo las tres frustraciones habituales de los videotimbres económicos.",
+        "Por el contrario, conviene valorar otro candidato si toda tu rutina depende exclusivamente de pantallas Echo Show, si ya dispones de cable Ethernet PoE hasta la fachada (donde gana claramente el Reolink D340P) o si tu presupuesto máximo ronda los cien euros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos rápidos antes de comprar el Eufy E340 en Amazon",
+    "paragraphs": [
+      "Comprueba siempre en la ficha del vendedor si el pack incluye campanilla interior (chime) o solo el videotimbre; si no la trae, planifica usar un altavoz Echo o el timbre cableado existente.",
+      "En fachadas sin tejadillo expuestas al sol directo de verano o a lluvia intensa horizontal, valora instalar una pequeña visera superior para reducir reflejos y evitar que la batería detenga la carga por temperatura elevada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Eufy Video Doorbell E340 necesita HomeBase para funcionar?",
+      "answer": "No. Trabaja solo por WiFi 2.4 GHz grabando en sus 8 GB internos. La HomeBase S380 es opcional para guardar copias bajo techo, ampliar espacio o usar reconocimiento facial."
+    },
+    {
+      "question": "¿Funciona el Eufy E340 con Echo Show o Google Nest Hub?",
+      "answer": "Sí, dispone de skill oficial para Alexa y Google Assistant para anunciar llamadas y ver la imagen en directo, pero carece de soporte nativo para Apple HomeKit."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Eufy E340 y el S330?",
+      "answer": "El E340 tiene batería extraíble, luz LED en color y funciona sin hub. El S330 incluye HomeBase obligatoria, batería sellada e infrarrojos clásicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

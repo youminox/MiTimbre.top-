@@ -1,0 +1,223 @@
+{
+  "id": 215,
+  "slug": "ezviz-dp2c-vs-cp4-mirilla",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Ezviz DP2C vs CP4: Qué Mirilla Digital Comprar",
+  "metaDescription": "Duelo directo entre Ezviz DP2C y Ezviz CP4: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "ezviz dp2c vs cp4",
+  "secondaryKeywords": [
+    "diferencias ezviz dp2c vs cp4",
+    "ezviz dp2c o ezviz cp4"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Ezviz DP2C y Ezviz CP4.",
+  "amazonBrandsModels": [
+    "Ezviz DP2C",
+    "Ezviz CP4"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería litio 4.600 mAh (5V DC)",
+    "connectivitySpec": "WiFi 2.4 GHz + pantalla 4,3\"",
+    "storageSpec": "microSD local / CloudPlay opcional",
+    "installSpec": "Mirilla puerta 35–105 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre Ezviz DP2C y Ezviz CP4, el CP4 gana en comodidad y óptica en la revisión europea actual: incorpora pantalla táctil de 4,3\", sensor más luminoso de 1/2,7\" con apertura F2.0, ángulo diagonal de 166° (según lote regional) y soporte para microSD de hasta 512 GB. El DP2C mantiene la misma batería de 4.600 mAh, vídeo 1080p y detección PIR, pero recurre a botones físicos y suele costar entre 25 y 40 €/$ menos.",
+  "comparisonTable": {
+    "caption": "Duelo técnico parámetro por parámetro: Ezviz DP2C frente a Ezviz CP4",
+    "headers": [
+      "Parámetro",
+      "Ezviz DP2C (CS-DP2C)",
+      "Ezviz CP4 (CS-CP4)"
+    ],
+    "rows": [
+      [
+        "Sensor óptico y apertura",
+        "1/3\" CMOS progresivo · F2.2",
+        "1/2,7\" CMOS · F2.0 (1/3\" F2.2 en lotes CA/EE.UU.)"
+      ],
+      [
+        "Resolución y compresión",
+        "1080p Full HD (15 fps) · H.265",
+        "1080p Full HD (15 fps) · H.265"
+      ],
+      [
+        "Campo de visión diagonal",
+        "155° (lente 2,0 mm)",
+        "Hasta 166° (155° en revisión anterior)"
+      ],
+      [
+        "Pantalla interior",
+        "4,3\" color no táctil (botón físico)",
+        "4,3\" color táctil capacitiva"
+      ],
+      [
+        "Diámetro de orificio / grosor",
+        "16,5–50 mm / puertas 35–105 mm",
+        "14–50 mm (o 16,5–50 mm) / 35–105 mm"
+      ],
+      [
+        "Batería y autonomía standby",
+        "4.600 mAh recargable (hasta 90 días)",
+        "4.600 mAh recargable (hasta 90 días)"
+      ],
+      [
+        "Almacenamiento local",
+        "microSD hasta 256 GB (512 GB en rev. reciente)",
+        "microSD hasta 512 GB (256 GB en rev. base)"
+      ],
+      [
+        "Audio y privacidad",
+        "Bidireccional + cambiador de voz",
+        "Bidireccional + cambiador de voz"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "99–139 € / 109–149 $",
+        "139–179 € / 149–189 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz DP2C (CS-DP2C)",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Pisos de alquiler o familias que solo necesitan ver quién llama con botón físico y bajo coste",
+      "powerSpec": "Batería litio 4.600 mAh (DC 5V)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 256 GB + nube opcional",
+      "priceRange": "99–139 € / 109–149 $",
+      "keySpecs": [
+        "Resolución 1080p con lente 2,0 mm F2.2",
+        "Pantalla interior de 4,3\" en color con botón físico",
+        "Visión nocturna IR automática hasta 5 metros",
+        "Detección PIR de silueta humana con alerta al móvil",
+        "Botón exterior metálico con 3 melodías/tonos integrados"
+      ],
+      "pros": [
+        "Botón físico más fiable y claro para personas mayores que un menú táctil",
+        "Suele encontrarse en oferta por debajo de los 120 € en Amazon",
+        "Misma autonomía real de 4.600 mAh y códec H.265 que el modelo superior",
+        "Instalación reversible sin taladrar ni pasar cables eléctricos"
+      ],
+      "cons": [
+        "Sensor 1/3\" F2.2 ligeramente menos luminoso en rellanos oscuros sin luz de cortesía",
+        "El orificio mínimo exigido es de 16,5 mm en la mayoría de puertas",
+        "Pantalla no táctil menos ágil si revisas clips grabados desde la propia puerta"
+      ],
+      "analysis": "El Ezviz DP2C sigue siendo el referente económico en mirillas conectadas: cuerpo exterior metálico, batería de 4.600 mAh y vídeo Full HD en la app Ezviz. Su pantalla interior de 115,5 × 85,5 × 24,5 mm responde con un único botón mecánico, ideal para personas mayores o niños. Su óptica de 1/3\" F2.2 (155°) pide algo de luz en el rellano antes de conmutar a infrarrojos, pero a bajo coste cumple con solvencia.",
+      "queryES": "Ezviz DP2C mirilla digital",
+      "queryUS": "Ezviz DP2C peephole camera"
+    },
+    {
+      "name": "Ezviz CP4 (CS-CP4)",
+      "badge": "Ganador en óptica y ergonomía",
+      "bestFor": "Pantalla táctil ágil, mejor ángulo y acceso directo a la galería",
+      "powerSpec": "Batería litio 4.600 mAh (DC 5V)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB + nube opcional",
+      "priceRange": "139–179 € / 149–189 $",
+      "keySpecs": [
+        "Pantalla táctil 4,3\" con encendido PIR",
+        "Sensor 1/2,7\" F2.0 y hasta 166° (rev. EU)",
+        "Audio bidireccional con cambiador de voz",
+        "microSD hasta 512 GB sin cuota",
+        "Timbre integrado con 5 melodías"
+      ],
+      "pros": [
+        "El panel táctil agiliza revisar clips y silenciar tonos",
+        "Mayor cobertura lateral en rellanos estrechos (lente 166°)",
+        "Encendido automático al detectar presencia tras la puerta",
+        "Cinco tonos configurables frente a tres en DP2C"
+      ],
+      "cons": [
+        "Cuesta 30–40 €/$ más compartiendo la misma batería",
+        "Lotes de importación montan sensor 1/3\" y 155°",
+        "Puerto micro-USB en unidades antiguas"
+      ],
+      "analysis": "El Ezviz CP4 pule la experiencia diaria de la familia DP2C manteniendo el diámetro discreto de 71 mm en la fachada. El panel interior táctil facilita revisar el último aviso o mutear tonos con dos toques. Los lotes europeos recientes suman sensor de 1/2,7\" F2.0 y ángulo de 166°, reduciendo grano en portales tenues. Conviene comprobar la etiqueta de Amazon antes de pagar, ya que en América circulan unidades CS-CP4 con óptica de 1/3\" muy parecida al DP2C.",
+      "queryES": "Ezviz CP4 mirilla digital wifi",
+      "queryUS": "Ezviz CP4 peephole doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-rellanos-oscuros",
+      "heading": "Óptica, sensor y visibilidad real en rellanos oscuros",
+      "paragraphs": [
+        "Ambas graban a 1080p y 15 fps en H.265, reduciendo el ancho de banda frente a H.264 cuando el router queda lejos. La mejora llega con poca luz: el CP4 europeo monta sensor de 1/2,7\" y lente F2.0 frente al conjunto de 1/3\" y F2.2 del DP2C.",
+        "Ese paso de F2.2 a F2.0 capta alrededor de un 20 % más de luz antes de activar el infrarrojo ICR, conservando color facial más tiempo cuando el pasillo tarda en encenderse."
+      ],
+      "callout": {
+        "label": "Ojo con los lotes regionales",
+        "text": "Antes de pagar la diferencia frente al DP2C, confirma en Amazon si el CS-CP4 anuncia sensor de 1/2,7\" (166° y microSD 512 GB) o la revisión base de 1/3\" (155° y 256 GB)."
+      }
+    },
+    {
+      "id": "pantalla-y-uso-diario",
+      "heading": "Pantalla de 4,3\": botón mecánico contra panel táctil",
+      "paragraphs": [
+        "El DP2C activa vídeo y cuelga mediante un único botón físico bajo la pantalla: apenas acumula huellas y resulta infalible para personas mayores.",
+        "El CP4 recurre a cristal táctil capacitivo con encendido automático PIR al detectar presencia. Resulta cómodo para vigilar el pasillo sin tocar nada, aunque mantener la pantalla encendida con cada vecino acorta drásticamente los 90 días teóricos."
+      ]
+    },
+    {
+      "id": "compatibilidad-puerta-blindada",
+      "heading": "Medidas en puertas blindadas y acorazadas",
+      "paragraphs": [
+        "Ambas atraviesan el agujero original mediante tornillos métricos y cable plano flex (FPC), cubriendo espesores de 35 a 105 mm con los accesorios de la caja.",
+        "En puertas con taladro estrecho de 14–15 mm está la diferencia clave: el cañón del DP2C parte de 16,5 mm, mientras que la versión europea del CP4 entra desde 14 mm sin taladrar la chapa en pisos de alquiler."
+      ]
+    },
+    {
+      "id": "bateria-almacenamiento-privacidad",
+      "heading": "Autonomía real, grabación local y privacidad",
+      "paragraphs": [
+        "La batería interna de 4.600 mAh (máx. 2,2 W) rinde entre 45 y 75 días con tres a cinco alertas diarias. Como no es extraíble sin descolgar la pantalla, conviene recargarla con powerbank para no dejar el hueco vacío.",
+        "Ninguna exige cuota CloudPlay: la ranura microSD ubicada en la pantalla interior resguarda los vídeos dentro de tu vivienda incluso si dañan la cámara exterior.",
+        "Conviene instalar siempre una tarjeta microSD de gama High Endurance (pensada para escritura continua de videovigilancia) en lugar de una tarjeta básica de móvil, que suele fallar al cabo de meses tras miles de ciclos cortos. Asimismo, recuerda que la propia chapa metálica de una puerta acorazada reduce la señal WiFi de 2,4 GHz unos 8–12 dB: si el router queda al fondo de la vivienda, un pequeño repetidor en el pasillo asegura que la videollamada entre en dos segundos sin cortes de audio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu puerta y presupuesto",
+    "paragraphs": [
+      "Elige el Ezviz DP2C si tu orificio mide entre 16,5 y 50 mm, prefieres botón físico sencillo y buscas la opción más económica sin cuotas.",
+      "Salta al Ezviz CP4 si el agujero parte de 14 mm, valoras pantalla táctil directa y verificas que el lote incluya lente F2.0 de 166°. Consulta las normas de tu comunidad antes de grabar movimiento continuo en rellanos compartidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ezviz DP2C y el CP4 graban si no pago la nube CloudPlay?",
+      "answer": "Sí. Ambos integran ranura microSD en la pantalla interior (dentro de la vivienda) y permiten reproducir clips y recibir avisos en la app Ezviz sin suscripción mensual."
+    },
+    {
+      "question": "¿Se puede apagar el anillo luminoso exterior para que los vecinos no noten la cámara?",
+      "answer": "Desde los ajustes avanzados de la app Ezviz es posible desactivar el LED de estado del pulsador exterior para mantener una apariencia lo más discreta posible, aunque la luz infrarroja nocturna emite un tenue punto rojizo si el rellano está totalmente a oscuras."
+    },
+    {
+      "question": "¿Cuánto tarda realmente en llegar la notificación al móvil cuando alguien llama?",
+      "answer": "Con señal WiFi de 2,4 GHz estable en la entrada (por encima de -65 dBm), el aviso entra en el teléfono entre 1,5 y 3 segundos después de pulsar el timbre exterior."
+    },
+    {
+      "question": "¿Es compatible alguno de los dos con redes WiFi de 5 GHz?",
+      "answer": "No. Tanto DP2C como CP4 operan exclusivamente en la banda de 2,4 GHz porque penetra mejor el blindaje metálico de la puerta y los tabiques de ladrillo del pasillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

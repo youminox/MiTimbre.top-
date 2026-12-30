@@ -1,0 +1,159 @@
+{
+  "id": 239,
+  "slug": "como-configurar-grabacion-continua-sin-llenar-microsd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Cómo Configurar Bucle de Grabación en microSD",
+  "metaDescription": "Guía práctica sobre grabacion continua microsd timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "grabacion continua microsd timbre",
+  "secondaryKeywords": [
+    "guia grabacion continua microsd timbre",
+    "grabacion continua microsd timbre paso a paso",
+    "solucion grabacion continua microsd timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre grabacion continua microsd timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Requiere alimentación fija (PoE / AC)",
+    "connectivitySpec": "Local microSD High Endurance",
+    "storageSpec": "Sobrescritura en bucle (loop)",
+    "installSpec": "Tapo, Reolink y Eufy C31"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 949,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar 24/7 en tu timbre sin que la tarjeta microSD se llene ni se queme en pocos meses, activa la opción de grabación en bucle (sobrescritura automática), elige obligatoriamente una tarjeta High Endurance o Max Endurance (de 128 GB a 256 GB) y reduce ligeramente el bitrate o la tasa de cuadros nocturna. Así el sistema borra automáticamente los bloques más antiguos dejando siempre entre 4 y 12 días de historial continuo.",
+  "products": [
+    {
+      "name": "SanDisk High Endurance microSDXC 256 GB",
+      "badge": "Diseñada para 24/7",
+      "bestFor": "Timbres Reolink D340P/D340W, Tapo D130/D235 y cámaras exteriores en bucle",
+      "powerSpec": "No aplica (memoria flash)",
+      "connectivitySpec": "Clase 10 · U3 · V30 · A2",
+      "storageSpec": "256 GB (hasta 20.000 h declaradas)",
+      "priceRange": "24–34 € / 25–35 $",
+      "keySpecs": [
+        "Celdas optimizadas para escritura continua 24/7",
+        "Resistencia térmica de -25 °C a 85 °C",
+        "Impermeable, a prueba de golpes y rayos X",
+        "Compatible con grabación en bucle H.264/H.265"
+      ],
+      "pros": [
+        "Multiplica por 5 a 10 la vida útil frente a una microSD normal de móvil",
+        "Mantiene escritura sostenida sin corromper archivos al sobrescribir",
+        "Soporta veranos tórridos en fachadas expuestas al sol"
+      ],
+      "cons": [
+        "No incluye garantía válida para uso en servidores de vídeo industrial extremos",
+        "Verifica antes el tope máximo que soporta tu timbre (128, 256 o 512 GB)"
+      ],
+      "analysis": "El motivo número uno por el que un timbre dice «tarjeta llena o dañada» a los cuatro meses es meter una microSD barata pensada para fotos de móvil. La serie High Endurance tolera miles de ciclos de sobrescritura continua y soporta temperaturas extremas de exterior, asegurando que cuando necesites revisar un incidente real del martes pasado, el archivo esté legible y sin sectores defectuosos.",
+      "queryES": "SanDisk High Endurance microSD 256GB",
+      "queryUS": "SanDisk High Endurance microSD 256GB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantos-dias-dura-cada-microsd",
+      "heading": "Cálculo real: cuántos días almacena cada tarjeta grabando 24/7",
+      "paragraphs": [
+        "En grabación continua, el espacio consumido depende directamente de la tasa de bits (bitrate) del códec de vídeo, no solo de la resolución comercial. Un timbre 2K+ en H.264 típico como el Reolink D340P usa entre 3 y 5 Mbps (unos 32 a 54 GB por día). En cambio, si ajustas el bitrate a 2–3 Mbps o tu cámara codifica en H.265, reduces casi a la mitad el desgaste y duplicas los días guardados.",
+        "Ten en cuenta que una tarjeta marcada como 128 GB ofrece alrededor de 116–119 GiB útiles tras el formateo FAT32 o exFAT y las reservas del sistema de archivos del firmware."
+      ],
+      "table": {
+        "caption": "Autonomía estimada de grabación continua 24/7 en bucle según bitrate",
+        "headers": [
+          "Capacidad microSD",
+          "1080p (~2 Mbps)",
+          "2K (~3,5 Mbps)",
+          "2K+ / 5MP (~5 Mbps)",
+          "Ciclos de escritura al año"
+        ],
+        "rows": [
+          [
+            "64 GB (~58 GB útiles)",
+            "~2,7 días",
+            "~1,5 días",
+            "~1,0 día",
+            "Muy alto (se desgasta rápido)"
+          ],
+          [
+            "128 GB (~117 GB útiles)",
+            "~5,4 días",
+            "~3,1 días",
+            "~2,2 días",
+            "Alto (solo recomendado Endurance)"
+          ],
+          [
+            "256 GB (~234 GB útiles)",
+            "~10,8 días",
+            "~6,2 días",
+            "~4,3 días",
+            "Equilibrado para 24/7"
+          ],
+          [
+            "512 GB (~468 GB útiles)",
+            "~21,6 días",
+            "~12,4 días",
+            "~8,6 días",
+            "Excelente (menor fatiga flash)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "activar-bucle-y-bitrate",
+      "heading": "Ajustes exactos para habilitar el bucle y evitar archivos corruptos",
+      "paragraphs": [
+        "Primero formatea siempre la microSD desde la propia aplicación del timbre (Tapo, Reolink o Eufy), nunca desde el ordenador, porque el equipo crea la estructura exacta de índices y clústeres que necesita para borrar bloques antiguos sin fragmentación. Acto seguido confirma que el interruptor Sobrescribir grabaciones antiguas / Loop Recording esté encendido.",
+        "En Reolink y equipos IP puedes entrar en la pestaña Flujo / Stream y ajustar la resolución principal: bajar de 6144 kbps a 4096 kbps (4 Mbps) mantiene rostros perfectamente legibles a tres metros mientras te regala casi un 50 % más de días de archivo. Otra opción excelente consiste en combinar grabación continua en el flujo secundario (baja resolución, ideal para ver contexto 24/7) y grabar en máxima resolución 2K+ únicamente cuando salta la detección de personas."
+      ],
+      "callout": {
+        "label": "Regla de oro para tarjetas Endurance",
+        "text": "Cuanto mayor es la capacidad de la tarjeta (por ejemplo 256 GB en lugar de 64 GB), menos veces al mes se sobrescribe cada celda de memoria física. Comprar el doble de capacidad duplica los días de archivo y alarga la vida real del chip."
+      }
+    },
+    {
+      "id": "errores-que-bloquean-el-bucle",
+      "heading": "Por qué se detiene la grabación o aparece «Error de tarjeta»",
+      "paragraphs": [
+        "Las tres causas habituales son: usar una tarjeta falsa o de consumo normal (las microSD económicas no soportan escritura sostenida y entran en modo solo lectura de repente); sufrir microcortes de energía en un transformador infradimensionado de 8V mientras el timbre escribe en la memoria; y marcar clips manualmente como «protegidos o favoritos» dentro de la app, porque los archivos bloqueados no se borran nunca y acaban comiendo el espacio del bucle."
+      ]
+    },
+    {
+      "id": "alternativa-grabacion-por-eventos-con-preroll",
+      "heading": "¿Realmente necesitas 24/7 o te basta pre-roll de 6 segundos?",
+      "paragraphs": [
+        "Si tu puerta da a una calle poco transitada, grabar 24/7 obliga a la tarjeta a tragar 40 GB diarios de asfalto vacío. En modelos cableados que soportan Pre-Roll de 4 a 6 segundos (como Reolink D340P/D340W o Eufy C31 cableado), el equipo guarda los segundos anteriores al movimiento en memoria RAM volátil y únicamente escribe en la microSD cuando detecta una persona o vehículo real. Así una tarjeta de 128 GB retiene meses de historial con una fracción del desgaste térmico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo grabar 24/7 en mi timbre a batería?",
+      "answer": "Mantener el sensor de imagen, el codificador H.264 y la escritura flash encendidos sin descanso agotaría una batería de 6.000 a 10.000 mAh en menos de 24 a 48 horas. Por eso todos los fabricantes bloquean el modo 24/7 salvo cuando el timbre recibe alimentación por cable."
+    },
+    {
+      "question": "¿Qué ocurre si lleno una tarjeta microSD y tengo el bucle desactivado?",
+      "answer": "El timbre dejará de registrar nuevos clips y enviará una alerta de almacenamiento lleno. Es fundamental dejar activa la sobrescritura automática y no bloquear decenas de vídeos antiguos como favoritos."
+    },
+    {
+      "question": "¿Sirve una tarjeta microSD de 512 GB en un Reolink D340P?",
+      "answer": "Reolink especifica oficialmente soporte hasta 256 GB en el D340P/D340W; algunas tarjetas de 512 GB pueden formatear pero no garantizan estabilidad. En cambio, modelos como Tapo D235 y D130 sí admiten oficialmente hasta 512 GB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

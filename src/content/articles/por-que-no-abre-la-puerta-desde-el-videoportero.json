@@ -1,0 +1,165 @@
+{
+  "id": 114,
+  "slug": "por-que-no-abre-la-puerta-desde-el-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Por Qué el Videoportero No Abre la Puerta",
+  "metaDescription": "Guía práctica sobre videoportero no abre la puerta solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "videoportero no abre la puerta solucion",
+  "secondaryKeywords": [
+    "guia videoportero no abre la puerta solucion",
+    "videoportero no abre la puerta solucion paso a paso",
+    "solucion videoportero no abre la puerta solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre videoportero no abre la puerta solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cerradero 12V AC/DC o relé",
+    "connectivitySpec": "2 hilos / 4+N / WiFi IP",
+    "storageSpec": "Diagnóstico eléctrico paso a paso",
+    "installSpec": "Puerta peatonal y cancela"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando ves y escuchas al visitante en el videoportero pero la puerta no se libera, el fallo casi siempre está en cuatro puntos: desajuste mecánico entre el resbalón y el cerradero eléctrico, falta de tensión o caída de voltaje en la bobina de 12V, un relé mal configurado (fail-safe frente a fail-secure o tiempo de pulso insuficiente) o cableado cortado/invertido en los bornes de apertura de la placa exterior.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Repuesto 2 Hilos Confiable",
+      "bestFor": "Sustituir kits antiguos de vivienda unifamiliar con fallos de relé o placa oxidada",
+      "powerSpec": "2 hilos (24V DC) con salida puerta y cancela",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz + Monitor 7\"",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "229–279 € / 249–299 $",
+      "keySpecs": [
+        "Control directo de cerradero peatonal y cancela",
+        "Tiempo de pulso configurable desde la app",
+        "Placa exterior impermeable con 3 tags RFID"
+      ],
+      "pros": [
+        "Elimina relés mecánicos fatigados y moderniza la apertura desde el móvil",
+        "Permite reaprovechar el par de cables antiguo entre casa y verja"
+      ],
+      "cons": [
+        "Válido para casas independientes, no para comunidades multipiso"
+      ],
+      "analysis": "Si confirmas con multímetro que el cerradero eléctrico funciona bien pero tu placa exterior dejó de enviar el pulso de apertura, cambiar a un kit actual como el Ezviz HP7 permite recuperar la apertura fiable tanto desde el monitor interior como en remoto desde el móvil y mediante llavero RFID.",
+      "queryES": "Ezviz HP7 Videoportero 2K",
+      "queryUS": "Ezviz HP7 2K Intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-sonido-zumbido-cerradero",
+      "heading": "Primero escucha la cerradura: ¿suena el zumbido o hay silencio total?",
+      "paragraphs": [
+        "Antes de desmontar el monitor de la pared o pedir un repuesto en Amazon, realiza la prueba más rentable que existe: pídele a alguien que pulse el botón de abrir mientras pegas el oído al marco de la puerta exterior. Ese único síntoma divide inmediatamente las averías mecánicas de las averías eléctricas."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según la respuesta física del cerradero al pulsar apertura",
+        "headers": [
+          "Síntoma en la puerta",
+          "Causa más probable",
+          "Comprobación clave",
+          "Solución habitual"
+        ],
+        "rows": [
+          [
+            "Suena zumbido / clic pero no abre",
+            "Presión del resbalón, puerta hinchada o cerradero vencido",
+            "Empuja la hoja hacia dentro al pulsar abrir",
+            "Ajustar resbalón, lubricar o cambiar cerradero"
+          ],
+          [
+            "Clic muy débil y el monitor se apaga",
+            "Caída de tensión o fuente con pocos amperios",
+            "Medir 12V en el cerradero bajo carga",
+            "Cable de mayor sección o fuente 12V 2A aparte"
+          ],
+          [
+            "Silencio total al pulsar abrir",
+            "Borne flojo, cable roto, bobina quemada o relé muerto",
+            "Medir continuidad en bobina (~8–20 Ω) y pulso en placa",
+            "Rehacer empalme, sustituir bobina o placa"
+          ],
+          [
+            "Abre con llave pero nunca desde app",
+            "Permiso desactivado, retardo o contacto seco sin puente",
+            "Probar apertura desde el monitor interior",
+            "Revisar cableado COM/NO o configuración app"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fallos-mecanicos-marco-y-puerta",
+      "heading": "Averías mecánicas invisibles: presión del burlete y cerraderos desalineados",
+      "paragraphs": [
+        "En viviendas expuestas al sol de verano o a humedad invernal, es muy habitual que la puerta de madera o aluminio dilate un par de milímetros. Ese ligero rozamiento ejerce fuerza lateral sobre el pestillo del cerradero eléctrico: aunque la bobina reciba sus 12V correctamente y vibre con fuerza, la leva metálica no logra destrabarse si alguien no empuja primero la hoja hacia dentro.",
+        "También ocurre con frecuencia que un pintor o instalador de cerraduras sustituyó los burletes por gomas más gruesas. La solución no requiere cambiar el videoportero: basta aflojar los dos tornillos de la placa frontal del cerradero (el cajetín regulable), desplazarlo 1–2 mm hacia fuera o limar ligeramente el borde del hueco, y aplicar una gota de aceite seco tipo PTFE —evitando grasas espesas que atrapan polvo de la calle."
+      ]
+    },
+    {
+      "id": "caida-tension-cable-fino-rele",
+      "heading": "Por qué falla la alimentación de 12V: cableado fino y error COM/NO/NC",
+      "paragraphs": [
+        "Muchos videoporteros modernos de 2 hilos entregan desde la propia placa exterior una salida de pulso limitada (por ejemplo 12V DC y 300–500 mA) suficiente para cerraderos de bajo consumo, pero insuficiente para cerraderos clásicos de bobina AC de 12V que demandan entre 0,8 A y 1,2 A en el instante del arranque. Si además hay 25 metros de hilo telefónico fino (0,5 mm²) entre la vivienda y la verja, la caída de tensión hace que a la puerta lleguen apenas 7 u 8 voltios.",
+        "Cuando se usa un relé de contacto seco (bornes COM, NO y NC) para accionar una cancela o una cerradura alimentada con transformador independiente, un error clásico es conectar un cerradero fail-secure (cerrado sin corriente) en el borne NC (Normalmente Cerrado) en lugar de NO (Normalmente Abierto), o viceversa con un electroimán fail-safe. En ambos casos el mecanismo queda invertido o permanentemente bloqueado."
+      ],
+      "callout": {
+        "label": "Regla para medir la bobina",
+        "text": "Desconecta un cable del cerradero y mide resistencia (Ω) con el multímetro: una bobina sana suele marcar entre 8 y 40 ohmios según sea AC o bajo consumo DC. Si marca infinito (OL), la bobina está quemada y debes cambiar el cerradero."
+      }
+    },
+    {
+      "id": "pasos-comprobacion-comunidad-vs-chalet",
+      "heading": "Secuencia segura para aislar el problema en cinco minutos",
+      "paragraphs": [
+        "Antes de llamar al servicio técnico o comprar componentes, sigue este orden lógico empezando por lo que puedes verificar gratis:"
+      ],
+      "bullets": [
+        "Prueba primero el botón físico del monitor interior: si dentro abre y desde el móvil no, es fallo de red o app.",
+        "En comunidades, consulta a un vecino: si a nadie le abre, la avería está en el transformador o cerradero general.",
+        "Alimenta el cerradero desconectado con 12V (o una pila de 9V en modelos DC) para confirmar si libera solo.",
+        "Revisa el pasacables flexible de la puerta y los bornes exteriores: la humedad y el giro suelen sulfatar o partir el cobre."
+      ]
+    },
+    {
+      "id": "prevencion-diodo-tiempo-pulso",
+      "heading": "Protección de la placa y tiempo de pulso correcto",
+      "paragraphs": [
+        "Con cerraderos inductivos en 12V DC coloca un diodo 1N4007 en paralelo a la bobina (franja plateada hacia el positivo): absorbe el pico inverso al soltar y protege el relé interno del videoportero.",
+        "Ajusta además la duración de apertura en el monitor: 1 a 3 segundos en cerraderos convencionales y pulso corto (0,5–1 s) en cancelas motorizadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el cerradero eléctrico solo hace un zumbido pero la puerta no se abre?",
+      "answer": "En la mayoría de los casos se debe a presión mecánica excesiva del pestillo contra la chapa del cerradero (por puerta dilatada o burlete grueso) o a voltaje insuficiente por caída de tensión en cables demasiado largos o finos."
+    },
+    {
+      "question": "¿Puedo conectar un cerradero de 12V AC antiguo a un videoportero con salida de 12V DC?",
+      "answer": "Suele funcionar para pulsos cortos si la corriente alcanza el mínimo, pero muchos cerraderos AC consumen más amperios de los que soporta la placa. Lo más seguro es usar un relé de contacto seco con transformador independiente o instalar un cerradero DC de bajo consumo."
+    },
+    {
+      "question": "¿Qué hago si solo dejó de abrir la puerta después de cambiar el telefonillo?",
+      "answer": "Revisa la tabla de equivalencias del nuevo terminal: en sistemas 4+N el hilo de apertura suele ir confundido con la masa común o invertido en los bornes 1/3/6, impidiendo cerrar el circuito hacia el abrepuertas comunitario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

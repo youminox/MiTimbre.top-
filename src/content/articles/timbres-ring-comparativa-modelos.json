@@ -1,0 +1,297 @@
+{
+  "id": 232,
+  "slug": "timbres-ring-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Timbres Ring: Comparativa Completa de Modelos Amazon",
+  "metaDescription": "Analizamos toda la gama Ring: Battery 2K, Plus, Pro, Wired, Elite PoE e Intercom. Qué cambia entre generaciones y qué cuota requiere.",
+  "primaryKeyword": "timbres ring modelos comparativa",
+  "secondaryKeywords": [
+    "timbres ring modelos comparativa amazon",
+    "cual elegir ring battery 2k"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Ring Battery 2K",
+    "Ring Plus",
+    "Ring Pro",
+    "Ring Wired",
+    "Ring Intercom"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / 8–24V AC / PoE",
+    "connectivitySpec": "WiFi 2.4/5 GHz + Alexa nativa",
+    "storageSpec": "Nube (Ring Home mensual)",
+    "installSpec": "Piso, chalet y comunidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1411,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la gama Ring de Amazon, el punto dulce sin cables es el Battery Video Doorbell Plus (batería extraíble y vídeo cuadrado 1536p) o el Battery 2K si buscas gastar menos con vista de cuerpo entero. Con cableado y jardín amplio gana el Wired Pro por su radar 3D; para porteros comunitarios de edificio, el equipo adecuado es Ring Intercom.",
+  "comparisonTable": {
+    "caption": "Gama de timbres Ring en Amazon: comparativa técnica",
+    "headers": [
+      "Modelo Ring",
+      "Vídeo",
+      "Alimentación",
+      "Batería extraíble",
+      "Radar 3D",
+      "Vivienda ideal"
+    ],
+    "rows": [
+      [
+        "Battery 2K (2nd Gen)",
+        "2K Cuerpo entero",
+        "Batería / 8–24V",
+        "No",
+        "No",
+        "Entradas sin cables"
+      ],
+      [
+        "Battery Plus",
+        "1536p · 150°×150°",
+        "Batería / 8–24V AC",
+        "Sí",
+        "No",
+        "Uso diario cómodo"
+      ],
+      [
+        "Wired / Battery Pro",
+        "1536p HDR · 150°×150°",
+        "16–24V AC o batería",
+        "Solo Battery Pro",
+        "Sí",
+        "Chalets con jardín"
+      ],
+      [
+        "Ring Wired",
+        "1080p · 155°×90°",
+        "Solo 8–24V AC",
+        "No aplica",
+        "No",
+        "Reemplazo económico"
+      ],
+      [
+        "Ring Intercom",
+        "Solo audio",
+        "Batería extraíble",
+        "Sí",
+        "No aplica",
+        "Pisos con portal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Battery Video Doorbell 2K (2nd Gen)",
+      "badge": "Entrada recomendada",
+      "bestFor": "Presupuestos moderados que buscan encuadre vertical sin cables",
+      "powerSpec": "Batería USB-C interna o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Nube (Ring Home)",
+      "priceRange": "89–109 € / 89–99 $",
+      "keySpecs": [
+        "Vídeo 2K con zoom 6x",
+        "Vista Head-to-Toe",
+        "Carga USB-C",
+        "Compatible con Echo Show"
+      ],
+      "pros": [
+        "Nitidez superior al antiguo 1080p básico",
+        "Cubre paquetes en el suelo sin doble lente",
+        "Buen precio en ofertas Prime"
+      ],
+      "cons": [
+        "Batería fija: exige desmontar el equipo para cargar",
+        "Sin historial sin suscripción"
+      ],
+      "analysis": "La versión 2K corrige las carencias clásicas del Ring básico añadiendo encuadre vertical completo y USB-C. Se instala en minutos y abre rápido en Echo Show. Su límite está en la batería integrada: si tu puerta tiene mucho paso y cargas cada seis semanas, compensa subir al Plus.",
+      "queryES": "Ring Battery Video Doorbell 2K",
+      "queryUS": "Ring Battery Video Doorbell 2K"
+    },
+    {
+      "name": "Ring Battery Video Doorbell Plus",
+      "badge": "Mejor equilibrio",
+      "bestFor": "Tráfico medio o alto que valora batería de cambio rápido",
+      "powerSpec": "Batería extraíble o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Nube (Ring Home)",
+      "priceRange": "119–149 € / 129–159 $",
+      "keySpecs": [
+        "Vídeo cuadrado 1536p (150°×150°)",
+        "Pack de batería extraíble",
+        "Visión nocturna en color",
+        "Apto para panel solar Ring"
+      ],
+      "pros": [
+        "Cambias la batería en segundos sin dejar hueco vacío",
+        "Ángulo simétrico 150° excelente en portales",
+        "Muchos soportes y cuñas en Amazon"
+      ],
+      "cons": [
+        "Sin radar 3D ni banda de 5 GHz",
+        "Requiere Ring Home para historial"
+      ],
+      "analysis": "El Plus es la compra más equilibrada de Ring sin cables. Su óptica cuadrada de 1536p y su pack desmontable marcan la diferencia real: con una batería de repuesto cargada en casa el timbre no se apaga jamás. Admite además cableado 8–24V AC si instalas transformador más adelante.",
+      "queryES": "Ring Battery Video Doorbell Plus",
+      "queryUS": "Ring Battery Video Doorbell Plus"
+    },
+    {
+      "name": "Ring Wired / Battery Video Doorbell Pro",
+      "badge": "Tope de gama con radar",
+      "bestFor": "Chalets con accesos largos y aceras muy concurridas",
+      "powerSpec": "16–24V AC (Wired Pro) o batería extraíble",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz",
+      "storageSpec": "Nube (Ring Home)",
+      "priceRange": "179–249 € / 199–249 $",
+      "keySpecs": [
+        "1536p HDR con Pre-Roll",
+        "Radar 3D de distancia",
+        "Vista aérea Bird's Eye View",
+        "Audio+ con cancelación de eco"
+      ],
+      "pros": [
+        "El radar 3D frena falsas alertas de coches y ramas",
+        "Doble banda 2.4/5 GHz más estable",
+        "Versión Wired muy estrecha y elegante"
+      ],
+      "cons": [
+        "Precio alto al sumar suscripción anual",
+        "Wired Pro pide 16–24V AC (10–40 VA)"
+      ],
+      "analysis": "La serie Pro suma radar 3D para medir distancia real y dibujar la trayectoria en vista aérea (Bird's Eye View). Permite fijar un perímetro en metros desde la puerta, clave en jardines junto a la acera. El Wired Pro aporta cuerpo compacto y Pre-Roll en color; el Battery Pro lleva el radar a batería extraíble.",
+      "queryES": "Ring Video Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    },
+    {
+      "name": "Ring Video Doorbell Wired",
+      "badge": "Más económico cableado",
+      "bestFor": "Sustituir un timbre cableado gastando lo mínimo",
+      "powerSpec": "Solo 8–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Nube (Ring Home)",
+      "priceRange": "49–69 € / 49–64 $",
+      "keySpecs": [
+        "Vídeo 1080p (155° H × 90° V)",
+        "Cuerpo estrecho (45 mm)",
+        "Incluye puente jumper",
+        "Infrarrojos nítidos"
+      ],
+      "pros": [
+        "Precio de entrada imbatible en Ring",
+        "Cero recargas de batería",
+        "Cabe en marcos estrechos"
+      ],
+      "cons": [
+        "Anula el ding-dong clásico de pared",
+        "Menor encuadre vertical para paquetes"
+      ],
+      "analysis": "Si tienes cables de 8–24V AC y solo buscas abrir la imagen en Echo Show con mínima inversión, cumple sobradamente. Ten en cuenta que sus 90° verticales recortan cajas pegadas al suelo y requiere un Ring Chime o altavoces Echo para sonar dentro.",
+      "queryES": "Ring Video Doorbell Wired",
+      "queryUS": "Ring Video Doorbell Wired"
+    },
+    {
+      "name": "Ring Intercom",
+      "badge": "Para edificios",
+      "bestFor": "Pisos con portero comunitario donde no permiten cámaras",
+      "powerSpec": "Batería extraíble",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Sin suscripción para abrir y hablar",
+      "priceRange": "59–99 € / 79–99 $",
+      "keySpecs": [
+        "Conexión interna al telefonillo",
+        "Apertura remota desde el móvil",
+        "Llaves virtuales por horario",
+        "Sin obras en zonas comunes"
+      ],
+      "pros": [
+        "Compatible con normas de comunidad",
+        "Respondes y abres el portal desde fuera",
+        "Sin cuota mensual obligatoria"
+      ],
+      "cons": [
+        "Versión estándar solo audio",
+        "Exige revisar compatibilidad exacta"
+      ],
+      "analysis": "Ring Intercom se cablea dentro de tu casa en paralelo al telefonillo Tegui, Fermax, Comelit o Urmet compatible. Recibes la llamada en el móvil, hablas y abres el portal sin pagar cuotas ni tocar la placa exterior.",
+      "queryES": "Ring Intercom Amazon",
+      "queryUS": "Ring Intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-y-modelo-elite-poe",
+      "heading": "Qué lugar ocupa el Ring Elite PoE y qué cambia entre generaciones",
+      "paragraphs": [
+        "Dentro del catálogo de Amazon suelen aparecer casi solo modelos inalámbricos y cableados WiFi, pero Ring mantiene la edición profesional Ring Video Doorbell Elite, una unidad empotrable en pared con alimentación y datos PoE IEEE 802.3af. Su precio elevado, el marco de obra necesario y su sensor clásico de 1080p hacen que la mayoría de propietarios dispuestos a cablear Ethernet prefieran hoy alternativas locales sin suscripción como Reolink PoE o Ubiquiti G4 Pro.",
+        "En la gama doméstica actual, la mejora clave frente a los modelos antiguos de 720p y 1080p (con puerto micro-USB y batería sellada) reside en los sensores cuadrados 1536p (1:1) y 2K de cuerpo entero. Al evaluar una oferta flash en Amazon, verifica siempre la generación exacta del anuncio: un ahorro de veinte euros no compensa perder la visión de paquetes en el felpudo ni el conector USB-C."
+      ]
+    },
+    {
+      "id": "suscripcion-ring-home-que-incluye",
+      "heading": "Qué funciona gratis y qué exige la suscripción Ring Home",
+      "paragraphs": [
+        "Conviene tener claro el coste real antes de elegir marca. Sin pagar Ring Home, cualquier videotimbre Ring sigue avisando al móvil cuando pulsan el botón o detectan movimiento, permite conversación bidireccional en tiempo real y abre el vídeo en pantallas Echo Show. Sin embargo, no guarda ningún vídeo en el historial ni incluye fotografías de vista previa en la notificación push.",
+        "El plan Basic para un único dispositivo desbloquea hasta 180 días de clips en la nube (según país), alertas de personas y paquetes y descargas de vídeo. Si instalas tres o más equipos Ring en el mismo domicilio (timbre más cámaras de patio o garaje), el plan Standard resulta mucho más rentable porque unifica todo bajo una tarifa por vivienda."
+      ],
+      "callout": {
+        "label": "Excepción importante",
+        "text": "Ring Intercom (el módulo para telefonillos de edificio) no requiere cuota mensual para recibir llamadas, abrir el portal a distancia ni gestionar llaves virtuales para familiares o repartidores."
+      }
+    },
+    {
+      "id": "compatibilidad-alexa-chimes-y-homekit",
+      "heading": "Ecosistema Alexa, Ring Chime y límites con otros sistemas",
+      "paragraphs": [
+        "La integración con Echo Show y Fire TV es el gran argumento de compra de Ring: cuando alguien toca en la puerta, el directo aparece automáticamente en pantalla en un par de segundos sin tocar ningún servidor intermedio, y tus altavoces Echo Dot pueden actuar como campanillas por toda la casa evitando comprar un Ring Chime dedicado.",
+        "En contrapartida, Ring mantiene un ecosistema completamente cerrado: no ofrece soporte nativo para Apple HomeKit Secure Video, no se muestra en pantallas Google Nest Hub y carece de flujos RTSP u ONVIF para grabar en local sobre un NVR o integrarse con baja latencia en Home Assistant."
+      ]
+    },
+    {
+      "id": "como-elegir-entre-bateria-y-cable",
+      "heading": "Mantenimiento práctico: batería fija, extraíble o cableado",
+      "paragraphs": [
+        "Si tu puerta da a una calle con poco tránsito, el Battery 2K ofrece gran relación calidad-precio aunque toque descolgar el timbre entero cada tres o cuatro meses para recargarlo por USB-C. Si prefieres evitar quedarte sin vigilancia mientras carga, el Battery Plus con un segundo pack de repuesto resuelve el trámite en diez segundos. Por último, Wired y Wired Pro eliminan las recargas para siempre siempre que tu transformador existente entregue 8–24V AC (16–24V AC en el Pro) con al menos 10 VA y sin compartir línea con bobinas defectuosas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué timbre Ring comprar según tu puerta y presupuesto",
+    "paragraphs": [
+      "En bloques de pisos con telefonillo comunitario la elección inequívoca es Ring Intercom. Si dispones de cableado 8–24V AC y buscas la inversión inicial más baja, el Ring Video Doorbell Wired cumple bien sabiendo que anula tu campanilla mecánica clásica y recorta ángulo vertical.",
+      "Para la mayoría de viviendas sin cableado previo, el Battery Video Doorbell Plus ofrece el mejor equilibrio entre encuadre 1536p cuadrado y batería extraíble. Reserva los modelos Wired Pro o Battery Pro para chalets con jardines amplios o aceras muy transitadas donde el radar 3D de distancia justifique realmente el sobreprecio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona un timbre Ring sin Alexa?",
+      "answer": "Sí, opera perfectamente desde la app iOS y Android, aunque pierdes los anuncios y vídeo automático en Echo Show."
+    },
+    {
+      "question": "¿Qué cambia entre Ring Battery Plus y Wired Pro?",
+      "answer": "Ambos son 1536p (150°×150°), pero el Wired Pro añade cableado fijo, WiFi 5 GHz, Pre-Roll en color y radar 3D con Bird's Eye View."
+    },
+    {
+      "question": "¿Puedo grabar con microSD o NVR en Ring?",
+      "answer": "No. Ningún Ring admite tarjeta microSD ni RTSP/ONVIF; todo depende de Ring Home en la nube."
+    },
+    {
+      "question": "¿El Ring Wired hace sonar mi ding-dong antiguo?",
+      "answer": "No, lo puentea. Necesitas un Ring Chime o altavoces Amazon Echo para oírlo dentro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

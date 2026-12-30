@@ -1,0 +1,158 @@
+{
+  "id": 257,
+  "slug": "como-configurar-tarjetas-rfid-llaveros-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Dar de Alta o Borrar Llaveros RFID en Porteros",
+  "metaDescription": "Guía práctica sobre configurar llaveros rfid videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "configurar llaveros rfid videoportero",
+  "secondaryKeywords": [
+    "guia configurar llaveros rfid videoportero",
+    "configurar llaveros rfid videoportero paso a paso",
+    "solucion configurar llaveros rfid videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre configurar llaveros rfid videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Alimentado por placa exterior",
+    "connectivitySpec": "RFID 125 kHz / 13,56 MHz NFC",
+    "storageSpec": "Registro UID en placa o app",
+    "installSpec": "Chalets, portales y oficinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dar de alta llaveros RFID en un videoportero existen dos métodos: usar la tarjeta maestra «ADD» en sistemas autónomos (pasar Master Add → nuevo llavero → Master Add para cerrar) o enrolarlos desde la aplicación móvil en modelos modernos como Ezviz HP7/CP7, asignando un nombre a cada identificador UID. Para borrar un único llavero perdido sin resetear toda la familia se usa la tarjeta maestra «DEL» o se desactiva en segundos dentro de la app; si perdiste la maestra toca hacer borrado completo de memoria.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Gestión RFID desde App",
+      "bestFor": "Familias que quieren dar de alta, nombrar y revocar llaveros RFID en segundos desde el móvil",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz + lector RFID exterior",
+      "storageSpec": "microSD hasta 512 GB + registro accesos",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Llaveros RFID incluidos con asignación de nombre",
+        "Historial en app de quién abre la puerta y a qué hora",
+        "Borrado individual instantáneo si se extravía un tag",
+        "Cámara 2K 162° + pantalla táctil 7\" + doble apertura"
+      ],
+      "pros": [
+        "Adiós a memorizar códigos de teclado ni guardar tarjetas maestras en un cajón",
+        "Revocar el tag perdido de un hijo o empleado toma dos toques en la app"
+      ],
+      "cons": [
+        "Solo funciona con tags compatibles con la frecuencia del lector integrado"
+      ],
+      "analysis": "Los videoporteros inteligentes como el Ezviz HP7 han jubilado el engorroso sistema de tarjetas maestras amarillas y negras: cada llavero se identifica con nombre propio en la pantalla o el móvil, registrando entradas y facilitando anulaciones rápidas.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 Video Doorphone 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-frecuencias-rfid",
+      "heading": "Frecuencia y seguridad: 125 kHz (EM4100) frente a 13,56 MHz (MIFARE / DESFire)",
+      "paragraphs": [
+        "El error número uno al comprar llaveros de repuesto en Amazon es ignorar la frecuencia de trabajo de tu videoportero. Un tag de 125 kHz jamás será leído por un lector de 13,56 MHz (y viceversa), aunque externamente tengan la misma forma de gota azul. Antes de pedir diez llaveros extra, revisa el manual técnico de la placa exterior.",
+        "Tampoco ofrecen el mismo nivel de seguridad frente a clonación. Los llaveros clásicos de 125 kHz (EM4100/TK4100) transmiten su número en abierto y se copian en segundos con clonadores económicos; MIFARE Classic 1K (13,56 MHz) tampoco es ya resistente frente a herramientas modernas. Para oficinas o portales exigentes conviene buscar lectores compatibles con cifrado AES como MIFARE DESFire EV2/EV3 o credenciales móviles NFC."
+      ],
+      "table": {
+        "caption": "Comparativa de tecnologías RFID habituales en videoporteros y controles de acceso",
+        "headers": [
+          "Tecnología / Chip",
+          "Frecuencia",
+          "Cifrado",
+          "Riesgo de copia",
+          "Uso habitual"
+        ],
+        "rows": [
+          [
+            "EM4100 / TK4100",
+            "125 kHz (LF)",
+            "Ninguno (UID plano)",
+            "Muy alto",
+            "Kits DIY económicos y casas"
+          ],
+          [
+            "MIFARE Classic 1K",
+            "13,56 MHz (HF)",
+            "Crypto1 (obsoleto)",
+            "Alto",
+            "Comunidades antiguas / Ezviz*"
+          ],
+          [
+            "MIFARE DESFire EV2/EV3",
+            "13,56 MHz (HF)",
+            "AES-128 / 3DES",
+            "Muy bajo",
+            "Oficinas, edificios y empresas"
+          ],
+          [
+            "NFC Wallet / Aliro",
+            "13,56 MHz + BLE/UWB",
+            "Hardware seguro móvil",
+            "Mínimo",
+            "Videoporteros IP modernos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alta-con-tarjetas-maestras",
+      "heading": "Cómo dar de alta y borrar con tarjetas maestras (ADD / DELETE)",
+      "paragraphs": [
+        "En placas autónomas tradicionales (como muchos kits de 2 hilos económicos, controles de acceso de aluminio y teclados exteriores de 12V), la caja trae dos tarjetas diferenciadas por color o texto: «Master ADD» y «Master DEL». Para agregar nuevos llaveros: pasa primero la tarjeta ADD (el LED pasa a verde o parpadea con dos pitidos), acerca uno por uno cada llavero nuevo que quieras autorizar (un pitido corto confirma cada alta), y vuelve a pasar la tarjeta ADD para cerrar el modo programación.",
+        "Para borrar un llavero perdido sin afectar al resto de la familia necesitas el mismo flujo pero con la tarjeta DEL —siempre que hayas conservado el tag de repuesto gemelo o el código de posición de usuario—: pasas DEL, acercas el llavero/número de ranura a eliminar y cierras pasando DEL de nuevo."
+      ]
+    },
+    {
+      "id": "alta-y-baja-desde-app-o-monitor",
+      "heading": "Gestión moderna en videoporteros conectados (Ezviz, Hikvision, Dahua)",
+      "paragraphs": [
+        "En equipos con pantalla interior inteligente o app (Ezviz HP7/CP7/HP5, videoporteros IP Hikvision o Akuvox), el proceso evita por completo memorizar pitidos: abres el menú «Gestión de tarjetas / Llaves» en el monitor o la aplicación, pulsas «Añadir tarjeta», acercas el llavero físico a la placa exterior durante 10 segundos y escribes el nombre del usuario («Ana», «Jardinero»). Si alguien pierde las llaves por la calle, entras en la lista desde el trabajo y pulsas «Eliminar»."
+      ],
+      "callout": {
+        "label": "Regla de oro al perder un llavero en sistemas sin app",
+        "text": "Si pierdes un llavero y no apuntaste su número de usuario (ID) en un papel —y tampoco tienes tarjeta de copia—, no basta con dar de alta nuevos tags: debes hacer un borrado total de la memoria de usuarios (reset de tarjetas) y volver a pasar uno a uno los llaveros que aún conservas."
+      }
+    },
+    {
+      "id": "problemas-frecuentes-lectura",
+      "heading": "Por qué un llavero RFID deja de leerse o abre solo a veces",
+      "paragraphs": [
+        "Si acercas la funda del móvil o un llavero metálico junto al tag RFID, la masa de metal atenúa el campo electromagnético de la antena de la placa calle y bloquea la lectura. Separa los tags en una anilla de plástico o presenta únicamente la cara lisa del llavero a 1–3 cm del icono de tarjeta.",
+        "En puertas exteriores de aluminio o hierro grueso también pueden interferir dos tarjetas sin contacto juntas en la misma cartera (por ejemplo, tarjeta de transporte y abono del gimnasio: colisión NFC/HF). Si instalas una placa RFID nueva, guarda inmediatamente las tarjetas maestras en un sobre rotulado dentro del cuadro eléctrico o una carpeta de documentación: perderlas te obligará a desmontar la placa exterior para pulsar el botón interno de reset."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un llavero RFID genérico de Amazon con mi videoportero?",
+      "answer": "Sí, siempre que coincida la frecuencia exacta (125 kHz o 13,56 MHz) y el protocolo de chip (por ejemplo EM4100 o MIFARE Classic). Algunos videoporteros de marca cerrada solo aceptan tags propietarios grabados con sector de seguridad."
+    },
+    {
+      "question": "¿Sirve mi móvil o smartwatch para abrir un lector RFID normal?",
+      "answer": "No en lectores clásicos de 125 kHz (los móviles solo soportan NFC a 13,56 MHz). Tampoco es fácil emular un tag MIFARE desde iPhone o Android por seguridad del sistema operativo salvo en sistemas preparados con Wallet, Bluetooth o apps específicas del fabricante."
+    },
+    {
+      "question": "¿Al borrar una tarjeta maestra se abren también las puertas por error?",
+      "answer": "No. Las tarjetas maestras de programación nunca activan el relé de apertura del cerradero eléctrico; únicamente habilitan o deshabilitan el modo de edición en la memoria interna del lector."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": 40,
+  "slug": "diferencia-intercomunicador-full-duplex-vs-half-duplex",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Full-Duplex vs Half-Duplex en Intercomunicadores",
+  "metaDescription": "Guía práctica sobre intercomunicador full duplex vs half duplex: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "intercomunicador full duplex vs half duplex",
+  "secondaryKeywords": [
+    "guia intercomunicador full duplex vs half duplex",
+    "intercomunicador full duplex vs half duplex paso a paso",
+    "solucion intercomunicador full duplex vs half duplex"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre intercomunicador full duplex vs half duplex, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe AC / PoE / Batería",
+    "connectivitySpec": "Audio bidireccional DSP",
+    "storageSpec": "Cancelación eco AEC",
+    "installSpec": "Oficina, clínica y hogar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un intercomunicador full-duplex permite hablar y escuchar simultáneamente con la naturalidad de una llamada telefónica gracias a procesado digital de cancelación de eco (AEC). Uno half-duplex funciona por turnos como un walkie-talkie (pulsando un botón PTT o mediante conmutación automática VOX): mientras uno habla, el otro canal queda silenciado para evitar acoples.",
+  "products": [
+    {
+      "name": "Hosmart UltraSpeak Pro HY812",
+      "badge": "Full-Duplex manos libres",
+      "bestFor": "Conversaciones simultáneas fluidas entre despacho, recepción, cocina o dormitorios sin pulsar botones",
+      "powerSpec": "Adaptador de corriente AC enchufable",
+      "connectivitySpec": "Radio digital punto a punto (sin WiFi)",
+      "storageSpec": "No aplica (solo intercomunicación)",
+      "priceRange": "89–119 € / 89–109 $",
+      "keySpecs": [
+        "Audio bidireccional simultáneo full-duplex",
+        "Alcance nominal hasta 365 m en exterior abierto",
+        "Modo de respuesta automática manos libres"
+      ],
+      "pros": [
+        "Se conversa sin cortes ni necesidad de decir 'cambio'",
+        "Instalación inmediata enchufar y usar sin depender de la red WiFi"
+      ],
+      "cons": [
+        "Pensado para interiores; el alcance real baja con varios muros de hormigón"
+      ],
+      "analysis": "En oficinas pequeñas, consultas o casas de dos plantas donde se habla con frecuencia con las manos ocupadas, dar el salto del half-duplex con botón PTT al full-duplex real como el HY812 ahorra malentendidos y repeticiones constantes.",
+      "queryES": "Hosmart UltraSpeak full duplex intercomunicador",
+      "queryUS": "Hosmart UltraSpeak Pro HY812 Full Duplex Intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-duplex-en-audio",
+      "heading": "Por qué hablar a la vez exige electrónica más avanzada",
+      "paragraphs": [
+        "En un teléfono tradicional el micrófono está junto a la boca y el altavoz pegado a la oreja, de modo que apenas se cuela sonido de vuelta. En un intercomunicador de pared, un monitor de oficina o un videotimbre exterior ambos componentes conviven separados por apenas unos centímetros y emiten a mucho mayor volumen para vencer el ruido de la calle.",
+        "Para evitar el clásico pitido estridente de realimentación acústica (efecto Larsen), los equipos económicos optan por la vía sencilla: el modo half-duplex. Solo abren una dirección de audio cada vez. Los modelos full-duplex incorporan un procesador DSP con cancelación acústica de eco (AEC) que resta matemáticamente en tiempo real el sonido que sale del altavoz para dejar pasar limpia la voz del visitante."
+      ]
+    },
+    {
+      "id": "tabla-full-vs-half-duplex",
+      "heading": "Comparativa práctica: full-duplex, half-duplex PTT y half-duplex VOX",
+      "paragraphs": [
+        "No todas las etiquetas de 'audio bidireccional' significan conversación simultánea. Esta tabla resume cómo responde cada arquitectura en la práctica diaria:"
+      ],
+      "table": {
+        "caption": "Diferencias reales entre sistemas de intercomunicación de voz",
+        "headers": [
+          "Modo de transmisión",
+          "Cómo se opera",
+          "¿Se puede interrumpir?",
+          "Riesgo de cortes/eco",
+          "Escenario ideal"
+        ],
+        "rows": [
+          [
+            "Full-Duplex real",
+            "Manos libres simultáneo",
+            "Sí, como un teléfono",
+            "Muy bajo (con buen AEC)",
+            "Recepción, videotimbres gama media/alta"
+          ],
+          [
+            "Half-Duplex PTT",
+            "Pulsar para hablar",
+            "No (turnos estrictos)",
+            "Mínimo (canal único)",
+            "Naves industriales, almacenes ruidosos"
+          ],
+          [
+            "Half-Duplex VOX",
+            "Automático por nivel de voz",
+            "Corta las primeras sílabas",
+            "Alto con viento o tráfico",
+            "Timbres WiFi baratos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "efecto-en-videotimbres-calle",
+      "heading": "El problema oculto en muchos videotimbres económicos con tráfico cerca",
+      "paragraphs": [
+        "Muchos fabricantes anuncian 'audio bidireccional' en la ficha comercial cuando en realidad implementan conmutación half-duplex disimulada (VOX). Si un repartidor habla desde una avenida con tráfico intenso o viento fuerte, el ruido constante mantiene abierto el micrófono de la calle y bloquea la voz del propietario que intenta dar indicaciones desde el móvil.",
+        "Los equipos con buen procesado full-duplex —habituales en marcas como Ring Pro, Google Nest, Axis o videoporteros IP modernos— permiten decir 'déjalo en el porche' sin que la frase se entrecorte a la mitad."
+      ],
+      "bullets": [
+        "Comprueba en las reseñas si se corta la primera sílaba al responder: es el síntoma típico de un conmutador VOX lento.",
+        "En exteriores ruidosos, una latencia WiFi elevada (> 400 ms) arruina incluso un buen algoritmo full-duplex porque las voces se pisan con retraso.",
+        "Si el intercomunicador usa cable Ethernet PoE o telefonía DECT, el retardo cae por debajo de 30–50 ms y la fluidez se asemeja a una llamada móvil."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-half-duplex",
+      "heading": "Cuándo sigue siendo mejor opción un intercomunicador half-duplex",
+      "paragraphs": [
+        "El half-duplex con botón físico (Push-To-Talk) no está obsoleto ni equivale a mala calidad. En talleres mecánicos, cocinas industriales, obras, almacenes logísticos o controles de acceso de camiones con ruido ambiental superior a 80 dB, cualquier sistema full-duplex manos libres sufre activando continuamente el algoritmo de supresión de eco y recortando sílabas o metiendo siseos metálicos.",
+        "Al obligar a pulsar el botón físico para transmitir, el operario controla exactamente cuándo se abre el micrófono y elimina cualquier confusión en el canal. Además, los equipos PTT analógicos o digitales en bandas sub-GHz (433/900 MHz) logran alcances muy superiores atravesando naves metálicas con un consumo de batería mucho menor que un enlace de voz continuo."
+      ],
+      "callout": {
+        "label": "Consejo para oficinas y clínicas",
+        "text": "Si instalas intercomunicadores full-duplex manos libres en dos habitaciones cercanas separadas por un tabique ligero, baja el volumen del altavoz al nivel justo necesario y evita orientar el micrófono directamente hacia el altavoz de una puerta cristalera: así ayudas al cancelador AEC a trabajar sin eco metálico ni realimentación."
+      }
+    },
+    {
+      "id": "que-revisar-antes-de-comprar",
+      "heading": "Qué comprobar en la ficha técnica antes de elegir tu equipo",
+      "paragraphs": [
+        "Más allá de leer 'audio bidireccional' en la portada comercial, busca menciones explícitas a 'Full-Duplex', 'AEC (Acoustic Echo Cancellation)', 'AGC (Automatic Gain Control)' o 'Noise Suppression'. En oficinas que utilizan centralita telefónica, los intercomunicadores IP con protocolo SIP y códec de banda ancha G.722 sobre cable PoE entregan la voz más natural posible del mercado.",
+        "Para usos domésticos sin cableado, las soluciones basadas en tecnología DECT (1.88–1.9 GHz) o radio digital dedicada superan claramente al WiFi en fluidez porque no compiten con descargas de vídeo, routers vecinos ni retransmisiones de paquetes que elevan el retardo por encima del umbral cómodo de conversación humana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi videotimbre suena entrecortado cuando hablo al mismo tiempo que la visita?",
+      "answer": "Porque utiliza modo half-duplex automático (VOX) o un cancelador de eco demasiado agresivo. Al detectar voz o ruido desde el exterior, silencia temporalmente el altavoz de la calle para evitar pitidos."
+    },
+    {
+      "question": "¿Un intercomunicador full-duplex necesita obligatoriamente conexión a internet?",
+      "answer": "No. Existen modelos inalámbricos domésticos y de oficina (como los sistemas DECT o radio digital 1.9 GHz tipo Hosmart) que ofrecen conversación full-duplex directa entre estaciones sin WiFi ni router."
+    },
+    {
+      "question": "¿La conexión WiFi lenta puede estropear un intercomunicador full-duplex?",
+      "answer": "Sí. Aunque el chip de audio sea full-duplex real, si la señal WiFi de la puerta es débil y pierde paquetes, escucharás retardos de uno o dos segundos que obligan a hablar por turnos como si fuera un walkie-talkie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

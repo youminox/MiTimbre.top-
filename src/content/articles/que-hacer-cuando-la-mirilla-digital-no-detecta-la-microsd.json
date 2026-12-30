@@ -1,0 +1,174 @@
+{
+  "id": 292,
+  "slug": "que-hacer-cuando-la-mirilla-digital-no-detecta-la-microsd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mirilla Digital No Detecta la microSD: Arreglo",
+  "metaDescription": "Guía práctica sobre mirilla digital no reconoce microsd: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "mirilla digital no reconoce microsd",
+  "secondaryKeywords": [
+    "guia mirilla digital no reconoce microsd",
+    "mirilla digital no reconoce microsd paso a paso",
+    "solucion mirilla digital no reconoce microsd"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre mirilla digital no reconoce microsd, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "microSDHC / microSDXC U3 V30",
+    "connectivitySpec": "FAT32 vs exFAT (tabla MBR)",
+    "storageSpec": "32 GB hasta 512 GB según modelo",
+    "installSpec": "Monitor interior desmontable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una mirilla digital no reconoce la microSD, el problema suele estar en cuatro causas concretas: formato incompatible (muchas unidades solo leen FAT32 y rechazan exFAT en tarjetas de 64 GB o más), superar la capacidad máxima del firmware, insertar la tarjeta con el monitor encendido o usar una memoria degradada en modo solo lectura. Formatearla en FAT32 desde el ordenador con partición MBR y reiniciar el monitor resuelve la mayoría de los casos.",
+  "products": [
+    {
+      "name": "SanDisk High Endurance microSD (128 GB / 256 GB)",
+      "badge": "Memoria Sin Corrupciones",
+      "bestFor": "Mirillas digitales Ezviz DP2C, CP4 y cámaras de puerta que reescriben clips en bucle todo el año",
+      "powerSpec": "microSDHC/microSDXC UHS-I (U3 / V30 / Class 10)",
+      "connectivitySpec": "Incluye adaptador SD para formateo en PC",
+      "storageSpec": "10.000 h (128 GB) · 20.000 h (256 GB) · hasta 512 GB",
+      "priceRange": "15–22 € (128 GB) · 26–38 € (256 GB)",
+      "keySpecs": [
+        "Lectura hasta 100 MB/s y escritura hasta 40 MB/s",
+        "Clase de vídeo V30 sostenida (30 MB/s mínimos)",
+        "Resistente a agua, golpes y temperaturas extremas",
+        "2 años de garantía limitada del fabricante"
+      ],
+      "pros": [
+        "Pensada para reescritura constante sin bloquearse en solo lectura",
+        "Cubre hasta 512 GB reales para modelos modernos como Ezviz DP2C"
+      ],
+      "cons": [
+        "Menor garantía que la serie Samsung PRO Endurance (5 años)",
+        "Conviene comprar solo a vendedores oficiales por riesgo de copias"
+      ],
+      "analysis": "Ahorrar tres euros metiendo una tarjeta estándar de móvil en una mirilla digital suele acabar con vídeos corruptos y el aviso «sin tarjeta» a los pocos meses. La SanDisk High Endurance soporta miles de ciclos de borrado continuo y mantiene velocidad V30 estable incluso con vídeo 1080p o 2K.",
+      "queryES": "SanDisk High Endurance microSD 128GB",
+      "queryUS": "SanDisk High Endurance 128GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-las-microsd",
+      "heading": "Por qué una tarjeta que funciona en el móvil falla en la puerta",
+      "paragraphs": [
+        "Los teléfonos modernos admiten tarjetas formateadas en exFAT con tabla de particiones GPT sin parpadear. Los procesadores de bajo consumo que gobiernan una mirilla digital —pensados para exprimir una batería de 4.000 a 4.600 mAh durante semanas— llevan controladores de memoria mucho más básicos.",
+        "Por eso ocurre una situación muy desconcertante: compras una microSD de 64 o 128 GB nueva, el ordenador la lee perfectamente, pero al deslizarla en la ranura lateral de la mirilla aparece un icono tachado o el menú salta a «Error de almacenamiento». Antes de devolver la mirilla, conviene pasar por un descarte metódico."
+      ]
+    },
+    {
+      "id": "tabla-sintomas-microsd",
+      "heading": "Mapa de síntomas: identifica el fallo exacto de tu tarjeta",
+      "paragraphs": [
+        "Observa cómo reacciona tanto el monitor interior como la aplicación móvil para atacar directamente la raíz del problema:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de fallos de detección de microSD en mirillas digitales",
+        "headers": [
+          "Mensaje o síntoma",
+          "Causa más habitual",
+          "Cómo confirmarlo",
+          "Solución correcta"
+        ],
+        "rows": [
+          [
+            "«Sin tarjeta» al instante",
+            "Inserción en caliente o mal encajada",
+            "No hace clic mecánico o entró al revés",
+            "Apagar monitor, sacar, limpiar pines y reinsertar"
+          ],
+          [
+            "«Error de formato» (64–256 GB)",
+            "Sistema de archivos exFAT o GPT",
+            "Propiedades de la unidad en Windows/macOS",
+            "Convertir a MBR + FAT32 (clúster 32 KB)"
+          ],
+          [
+            "Se borran ajustes o no guarda cambios",
+            "Tarjeta bloqueada en solo lectura",
+            "Al borrar un archivo en PC vuelve a aparecer",
+            "Desgaste NAND: reemplazar por High Endurance"
+          ],
+          [
+            "Graba pero los clips salen negros",
+            "Velocidad baja o falsificación de capacidad",
+            "Test con H2testw (Windows) o F3 (macOS/Linux)",
+            "Sustituir por tarjeta V10/V30 genuina"
+          ],
+          [
+            "Capacidad máxima no reconocida",
+            "Tope de firmware (32/128/256 GB)",
+            "Manual exacto de la revisión del fabricante",
+            "Usar capacidad soportada o actualizar firmware"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "guia-formateo-fat32",
+      "heading": "Cómo formatear correctamente tarjetas de 64 o 128 GB en FAT32",
+      "paragraphs": [
+        "El formateador integrado de Windows oculta la opción FAT32 en unidades mayores de 32 GB y fuerza exFAT. Si tu mirilla Ezviz, AYR, Yale o genérica Tuya no admite exFAT, sigue este flujo desde el ordenador usando un lector de calidad:"
+      ],
+      "bullets": [
+        "Comprueba primero que la tabla de particiones sea MBR y no GPT desde el Administrador de discos de Windows o Utilidad de Discos en macOS.",
+        "Usa una herramienta fiable como GUIFormat (fat32format) o Rufus en modo «No auto-ejecutable» eligiendo sistema de archivos FAT32 y tamaño de unidad de asignación de 32 KB.",
+        "Desmarca el formateo rápido al menos una vez si la tarjeta ya había dado errores previos, para detectar sectores defectuosos.",
+        "Expulsa la unidad de forma segura, apaga por completo la pantalla interior de la mirilla, inserta la microSD hasta oír el clic y vuelve a encender.",
+        "Una vez detectada, ejecuta un segundo formateo desde el menú interno de la propia mirilla o su app para que cree la estructura exacta de carpetas."
+      ]
+    },
+    {
+      "id": "limpieza-y-estado-fisico",
+      "heading": "Contactos sucios, inserción física y baterías bajas",
+      "paragraphs": [
+        "Algunas mirillas económicas incorporan ranuras de fricción muy ajustadas donde un milímetro de desvío impide el contacto con las ocho láminas doradas. Nunca fuerces el empujón con unas tijeras ni un destornillador metálico porque podrías doblar el muelle interno de expulsión. Si usas una uña o una púa de plástico rígido, notarás con claridad el encaje elástico.",
+        "Con la pantalla apagada, limpia suavemente los contactos de la microSD con un bastoncillo humedecido en alcohol isopropílico y espera un minuto antes de introducirla. Además, revisa el nivel de batería de la mirilla: cuando la carga cae por debajo del 15–20 %, varios modelos desactivan el montaje de la tarjeta SD para evitar corrupciones de escritura ante un apagado brusco."
+      ],
+      "callout": {
+        "label": "Cuidado con las tarjetas falsificadas",
+        "text": "Si una microSD de 256 GB costó menos de 10 euros en un marketplace, pásale H2testw (Windows) o F3 (macOS/Linux) antes de culpar a la mirilla. Muchas tarjetas modifican su controlador para anunciar más capacidad de la real y corrompen el índice en cuanto grabas los primeros gigas."
+      }
+    },
+    {
+      "id": "cuando-toca-cambiar-la-tarjeta",
+      "heading": "Cuándo asumir que la tarjeta ha muerto (y cómo elegir reemplazo)",
+      "paragraphs": [
+        "Todas las memorias flash tienen un límite finito de escrituras. Cuando una tarjeta alcanza ese umbral o sufre un pico de tensión, entra en modo de protección «solo lectura»: todavía podrás copiar las fotos viejas al ordenador, pero ni la mirilla ni el PC lograrán formatearla ni borrar un solo fichero. No existe software capaz de revertir ese bloqueo de hardware.",
+        "Al comprar la sustituta, verifica en la caja del fabricante si admite 128 GB, 256 GB o 512 GB (por ejemplo, la Ezviz DP2C pasó de 256 GB a 512 GB en revisiones recientes, mientras muchas mirillas sin WiFi siguen limitadas a 32 GB). Y elige siempre gama High Endurance o clase V30 de marca oficial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio sacar la tarjeta para formatearla si ya aparece en la app?",
+      "answer": "No. Si la aplicación detecta la microSD y ofrece el botón Formatear o Inicializar, úsalo primero. El formateo en ordenador solo es necesario cuando la mirilla ni siquiera detecta su presencia o falla repetidamente al intentar inicializarla."
+    },
+    {
+      "question": "¿Sirve una microSD de 512 GB en cualquier mirilla digital?",
+      "answer": "No. Cada fabricante fija un límite en el controlador y firmware: modelos antiguos o sin WiFi se detienen en 32 GB, otros en 128 GB o 256 GB. Si insertas una tarjeta mayor que el máximo declarado, el monitor la ignorará o pedirá formateo infinito."
+    },
+    {
+      "question": "¿Puedo quitar la microSD mientras la mirilla está encendida?",
+      "answer": "No es recomendable. Aunque muchos equipos toleran la extracción en caliente, sacarla justo cuando guarda un clip de detección de movimiento puede corromper el sistema de archivos y dejar la tarjeta ilegible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

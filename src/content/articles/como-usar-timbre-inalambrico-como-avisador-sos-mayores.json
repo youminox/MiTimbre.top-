@@ -1,0 +1,153 @@
+{
+  "id": 197,
+  "slug": "como-usar-timbre-inalambrico-como-avisador-sos-mayores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Cómo Configurar un Botón SOS para Mayores",
+  "metaDescription": "Guía práctica sobre timbre inalambrico boton sos mayores: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre inalambrico boton sos mayores",
+  "secondaryKeywords": [
+    "guia timbre inalambrico boton sos mayores",
+    "timbre inalambrico boton sos mayores paso a paso",
+    "solucion timbre inalambrico boton sos mayores"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre inalambrico boton sos mayores, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "RF 433 MHz / Batería + Receptor AC",
+    "connectivitySpec": "Sin WiFi ni suscripción mensual",
+    "storageSpec": "Aviso acústico y LED local",
+    "installSpec": "Dormitorio, baño y cuidados en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un timbre inalámbrico RF funciona como excelente avisador doméstico de ayuda (no sustituto de teleasistencia médica 24 h) si eliges un botón ligero de fácil pulsación o colgante con certificación IP55 para llevar incluso al baño, asignas una melodía larga y distinta a la de la puerta principal, colocas receptores enchufables en el dormitorio y cocina del cuidador y compruebas el alcance y la batería una vez al mes.",
+  "products": [
+    {
+      "name": "CallToU Timbre SOS Inalámbrico para Mayores (Colgante + Receptor)",
+      "badge": "Diseñado para cuidados",
+      "bestFor": "Familias que cuidan a una persona mayor o convaleciente dentro de casa sin pagar cuotas",
+      "powerSpec": "Receptor enchufable AC / Pulsador colgante con pila incluida",
+      "connectivitySpec": "Radiofrecuencia RF 433 MHz (sin internet)",
+      "storageSpec": "No aplica (aviso inmediato local)",
+      "priceRange": "24–38 € / 25–39 $",
+      "keySpecs": [
+        "Pulsador portátil SOS con cordón de cuello IP55",
+        "Alcance aproximado de 150–300 m en abierto",
+        "Más de 50 tonos con volumen alto (hasta 110 dB) y flash LED"
+      ],
+      "pros": [
+        "Botón grande y blando que resulta fácil de pulsar incluso con artritis",
+        "Funciona sin WiFi ni móvil y tiene latencia instantánea"
+      ],
+      "cons": [
+        "Solo avisa dentro del rango de la vivienda (no envía llamadas por red móvil fuera de casa)"
+      ],
+      "analysis": "Aunque un pulsador normal de puerta sirve en una urgencia puntual, un kit específico como el de CallToU incluye cordón de seguridad para colgarlo al cuello o sujetarlo junto a la cama y un botón más ergonómico que se pulsa sin esfuerzo si el usuario tiene poca fuerza en los dedos.",
+      "queryES": "CallToU timbre avisador SOS personas mayores",
+      "queryUS": "CallToU wireless caregiver pager SOS button"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limites-avisador-rf-vs-teleasistencia",
+      "heading": "Para qué sirve realmente un botón SOS casero (y qué no sustituye)",
+      "paragraphs": [
+        "Conviene trazar una frontera honesta desde el primer día: un timbre inalámbrico RF de 433 MHz es un avisador interno extraordinario cuando el cuidador o un familiar duerme en la habitación contigua, cocina en la planta baja o trabaja en el patio. No depende de que haya WiFi ni electricidad exterior en el router y se instala en dos minutos.",
+        "Ahora bien, no sustituye a un servicio de teleasistencia médica conectado a centralita 24 h (cruz roja, municipal o privada) cuando la persona mayor vive completamente sola o cuando el familiar se ausenta a comprar. Para avisos fuera del domicilio hace falta un sistema con tarjeta SIM/4G, detección de caídas o alerta WiFi al teléfono."
+      ]
+    },
+    {
+      "id": "eleccion-y-ubicacion-del-pulsador",
+      "heading": "Cómo elegir y ubicar los botones para máxima accesibilidad real",
+      "paragraphs": [
+        "Los accidentes y llamadas nocturnas ocurren con mucha más frecuencia en el cuarto de baño y al levantarse de la cama que en el sofá. Si vas a aprovechar un timbre inalámbrico estándar o un avisador SOS, sigue una distribución pensada para alcanzarlo incluso desde el suelo en caso de tropiezo:"
+      ],
+      "table": {
+        "caption": "Configuración recomendada de pulsadores y receptores para cuidado doméstico",
+        "headers": [
+          "Zona de la vivienda",
+          "Tipo de botón recomendado",
+          "Altura / fijación",
+          "Grado mínimo"
+        ],
+        "rows": [
+          [
+            "Cabecero de la cama",
+            "Pulsador grande de superficie",
+            "Pegado a 60–75 cm junto a la almohada",
+            "IP44 / IP55"
+          ],
+          [
+            "Ducha o bañera",
+            "Colgante o botón sellado",
+            "Altura media-baja (40–60 cm del suelo)",
+            "IP55 o IP65 mínimo"
+          ],
+          [
+            "Uso diario por la casa",
+            "Transmisor ligero con cordón/pulsera",
+            "Cordón con cierre de seguridad antiasfixia",
+            "IP55 resistente a salpicaduras"
+          ],
+          [
+            "Receptores del cuidador",
+            "1 en dormitorio + 1 portátil/cocina",
+            "Enchufe visible con flash LED activo",
+            "Con memoria tras corte de luz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-paso-a-paso-sin-errores",
+      "heading": "Configuración paso a paso: tonos inconfundibles y volumen nocturno",
+      "paragraphs": [
+        "1. Si el mismo hogar usa también un timbre inalámbrico en la calle, asigna una melodía aguda, larga y claramente distinta al botón de ayuda (muchos modelos incluyen un tono tipo sirena o alarma suave). Así nadie dudará ni un segundo entre un repartidor y un aviso urgente.",
+        "2. Configura al menos dos receptores enlazados al mismo pulsador: uno fijo en la cocina o zona de día y otro en el dormitorio del cuidador a volumen medio-alto (85–105 dB) con destello LED encendido. Si el cuidador se mueve entre plantas o al jardín, valora un receptor portátil a pilas que pueda llevar en el bolsillo del delantal.",
+        "3. Si usas cinta adhesiva de doble cara para fijar un botón cerca de la cama o sobre azulejos del baño, limpia primero con alcohol isopropílico y espera 24 horas antes de confiar plenamente en la adherencia; en zonas con vapor de ducha caliente es mucho más seguro atornillar la base o usar silicona de montaje polimérica."
+      ],
+      "callout": {
+        "label": "Evita los pulsadores kinéticos sin pila para mayores frágiles",
+        "text": "Aunque los timbres cinéticos ahorran pilas, su mecanismo interno exige una presión bastante más dura (similar a un interruptor mecánico antiguo) para generar electricidad. Para personas con artrosis o poca fuerza en los dedos siempre es preferible un transmisor clásico con pila y microinterruptor suave."
+      }
+    },
+    {
+      "id": "rutina-de-prueba-y-mantenimiento",
+      "heading": "Mantenimiento mensual y qué hacer frente a falsas pulsaciones",
+      "paragraphs": [
+        "Una vez al mes conviene hacer un simulacro breve («prueba del primer domingo»): pide al usuario que pulse desde el cabecero y desde el baño con las puertas cerradas para confirmar que la señal RF sigue llegando sin interferencias y que la pila no ha decaído. Anota la fecha del último cambio de batería con un rotulador permanente en la tapa trasera del transmisor.",
+        "Si un botón colgante provoca falsas alarmas al apoyarse accidentalmente durante el sueño, elige transmisores con borde biselado ligeramente hundido o deja el colgante sobre la mesita y utiliza un botón fijo independiente justo al lado de la almohada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede mojar un botón SOS IP55 dentro de la ducha?",
+      "answer": "Resiste salpicaduras y vapor de ducha normal sin estropearse, pero no debe sumergirse en la bañera ni recibir chorros directos fuertes a diario durante meses. Cuélgalo o pégalo en un lateral fuera del chorro principal del rociador."
+    },
+    {
+      "question": "¿Puedo vincular un timbre SOS inalámbrico para que también avise al móvil?",
+      "answer": "Los modelos básicos de 433 MHz no se conectan al teléfono. Si además de sonar dentro de casa necesitas alertas push en el smartphone cuando sales a hacer recados, opta por un botón inteligente Zigbee/WiFi (como Tuya/Tapo/Aqara) combinado con un hub doméstico, asumiendo que entonces dependerás del router y la luz."
+    },
+    {
+      "question": "¿Un botón cinético sin pilas sirve como avisador para ancianos?",
+      "answer": "En general no es lo más recomendable si hay debilidad muscular o problemas articulares en las manos, porque requiere bastante más fuerza de pulsación que un transmisor electrónico con pila de botón o alcalina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

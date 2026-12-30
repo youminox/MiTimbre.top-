@@ -1,0 +1,171 @@
+{
+  "id": 111,
+  "slug": "diferencia-cable-ac-vs-dc-en-videotimbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Corriente AC vs DC en Timbres Inteligentes Cableados",
+  "metaDescription": "Guía práctica sobre diferencia ac vs dc timbre inteligente: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "diferencia ac vs dc timbre inteligente",
+  "secondaryKeywords": [
+    "guia diferencia ac vs dc timbre inteligente",
+    "diferencia ac vs dc timbre inteligente paso a paso",
+    "solucion diferencia ac vs dc timbre inteligente"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre diferencia ac vs dc timbre inteligente, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "8–24V AC vs 12–24V DC",
+    "connectivitySpec": "Transformador DIN / Adaptador",
+    "storageSpec": "Polaridad y compatibilidad",
+    "installSpec": "Cableado residencial 2 hilos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia práctica entre AC (corriente alterna) y DC (corriente continua) en videotimbres está en la polaridad y en las campanillas mecánicas: un timbre tradicional con bobina «ding-dong» necesita 8–24V AC (sin polo positivo ni negativo), mientras que un adaptador de pared DC entrega voltaje constante con polaridad (+ y −), compatible con muchos timbres digitales pero incompatible con campanillas mecánicas y ciertos modelos que exigen AC.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Acepta AC y DC",
+      "bestFor": "Evitar errores de alimentación en reformas o instalaciones con adaptador enchufable",
+      "powerSpec": "12–24V AC (50/60 Hz) o 24V DC",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz + Chime",
+      "storageSpec": "microSD 256 GB + RTSP/ONVIF",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 2K+ 5MP (2560×1920)",
+        "Acepta tanto transformador AC como fuente DC",
+        "Incluye campanilla enchufable y adaptador"
+      ],
+      "pros": [
+        "Versatilidad eléctrica total sin miedo a quemar una campanilla mecánica",
+        "Almacenamiento local y cero suscripciones mensuales"
+      ],
+      "cons": [
+        "No dispara timbres mecánicos de pared existentes"
+      ],
+      "analysis": "Cuando dudas entre aprovechar un transformador AC antiguo o tirar un adaptador DC nuevo desde un enchufe interior, el Reolink D340W simplifica el montaje al admitir ambos tipos de corriente (12–24V AC o 24V DC) e incluir su propio timbre inalámbrico de enchufe.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-ac-y-dc-en-tu-puerta",
+      "heading": "Qué diferencia realmente a la corriente alterna (AC) de la continua (DC)",
+      "paragraphs": [
+        "En corriente alterna (AC), el sentido de los electrones invierte su polaridad 50 veces por segundo en Europa y gran parte de Sudamérica (50 Hz) o 60 veces por segundo en Norteamérica y varios países latinoamericanos (60 Hz). Los transformadores clásicos de carril DIN instalados en el cuadro eléctrico rebajan 230V o 120V a valores seguros de 8V, 12V, 16V o 24V AC. Precisamente porque la señal oscila de forma simétrica, los dos cables que llegan al pulsador no tienen signo positivo ni negativo.",
+        "La corriente continua (DC), en cambio, fluye en una sola dirección estable y siempre distingue un borne positivo (+) de uno negativo (−). Es el formato que entregan los adaptadores enchufables de pared (como los de un router), las fuentes conmutadas de videoporteros modernos y las baterías internas. Los circuitos internos de cualquier videotimbre inteligente funcionan realmente en DC de bajo voltaje; los modelos que aceptan AC incorporan un puente rectificador y condensadores de filtrado para convertirla dentro de la propia carcasa."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-ac-vs-dc",
+      "heading": "Tabla técnica: cómo afecta AC o DC a cada tipo de timbre",
+      "paragraphs": [
+        "Antes de comprar un alimentador en Amazon o conectar dos hilos que asoman en la fachada, conviene contrastar qué espera cada componente del circuito:"
+      ],
+      "table": {
+        "caption": "Diferencias operativas entre alimentación AC y DC en videotimbres",
+        "headers": [
+          "Característica",
+          "Corriente Alterna (AC)",
+          "Corriente Continua (DC)",
+          "Impacto en el montaje"
+        ],
+        "rows": [
+          [
+            "Símbolo en etiqueta",
+            "VAC o ~ (ej. 16V~ 50/60 Hz)",
+            "VDC o línea continua/discontinua (⎓)",
+            "Revísalo antes de cablear"
+          ],
+          [
+            "Polaridad en bornes",
+            "No tiene (+ / − indistintos)",
+            "Sí tiene (+ y − obligatorios en algunos equipos)",
+            "Invertir DC puede impedir encendido"
+          ],
+          [
+            "Campanilla mecánica ding-dong",
+            "Sí funciona (por diseño de bobina)",
+            "No recomendada (zumbido o sobrecalentamiento)",
+            "En DC usa chime electrónico o WiFi"
+          ],
+          [
+            "Requisito de potencia",
+            "Expresado en VA (ej. 10–40 VA)",
+            "Expresado en A o W (ej. 24V 0,5A / 12W)",
+            "No confundas mA con VA"
+          ],
+          [
+            "Uso de resistencia en línea",
+            "A veces necesaria en Ring/Nest sin chime",
+            "No aplica (usa fuente directa al timbre)",
+            "Sigue el esquema del fabricante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-puedes-mezclar-dc-con-ding-dong",
+      "heading": "Por qué un adaptador DC estropea una campanilla mecánica y cuándo sí sirve",
+      "paragraphs": [
+        "Muchas instalaciones antiguas conservan una campanilla electromecánica de dos barras metálicas y un pistón interior. Ese mecanismo está bobinado para recibir pulsos de corriente alterna durante uno o dos segundos; su reactancia inductiva limita la corriente. Si aplicas corriente continua fija sobre esa bobina, solo actúa la resistencia óhmica del cobre (mucho menor), la intensidad se dispara, el pistón queda pegado generando un zumbido continuo y el bobinado acaba quemándose o derritiendo el plástico.",
+        "Ahora bien, cuando prescindes de la campanilla antigua —o cuando el propio videotimbre incluye un chime enchufable por radiofrecuencia como Reolink o Eufy— una fuente enchufable de 24V DC suele ser incluso más limpia y silenciosa que un transformador AC barato. Aun así, respeta escrupulosamente la ficha técnica del fabricante: modelos como Google Nest Doorbell Cableado (2ª gen) o determinados Ring Wired exigen explícitamente corriente alterna (16–24V AC) si quieres accionar el chime existente, mientras que un Ring Wired económico admite adaptadores DC específicos de la marca sin chime mecánico."
+      ]
+    },
+    {
+      "id": "como-identificar-que-sale-de-tus-cables",
+      "heading": "Cómo comprobar en un minuto si tus cables entregan AC o DC",
+      "paragraphs": [
+        "Nunca te fíes únicamente del color del aislante (rojo y negro no garantizan DC en obras antiguas de vivienda). Sigue esta comprobación básica con un multímetro económico:"
+      ],
+      "bullets": [
+        "Revisa la etiqueta del transformador junto al cuadro eléctrico buscando ~ (AC) o ⎓ (DC).",
+        "Con el multímetro en voltios de alterna (V~ escala 200V), mide ambos cables de la puerta: 8V a 26V estables confirman AC.",
+        "Si marca 0V en AC, cambia a continua (V⎓ escala 200V): una lectura fija de 12V o 24V confirma DC; el signo menos indica puntas invertidas.",
+        "Con tiradas de más de 10–15 metros en cable fino (0,5 mm²), ten en cuenta la caída de tensión al encender infrarrojos o WiFi."
+      ],
+      "callout": {
+        "label": "Error típico en Amazon",
+        "text": "Comprar un adaptador de 12V DC para sustituir un transformador AC averiado en un Nest Doorbell o cerradero de alterna. Comprueba siempre AC vs DC antes de conectar."
+      }
+    },
+    {
+      "id": "que-elegir-en-reforma-o-sustitucion",
+      "heading": "Criterio práctico para elegir transformador AC o fuente DC",
+      "paragraphs": [
+        "Si conservas una campanilla mecánica «ding-dong» o montas timbres exigentes (Nest, Ring Wired Pro o Eufy C31 en 24/7), elige un transformador de carril DIN de 16–24V AC y 30 VA reales: ofrece holgura frente a picos de consumo y futuras mejoras.",
+        "Si haces una tirada directa desde un enchufe interior hacia un timbre con chime inalámbrico propio (o un terminal IP de 12V DC), una fuente estabilizada DC bien dimensionada evita abrir el cuadro eléctrico y elimina zumbidos de 50 Hz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se quema un videotimbre AC si le conecto un adaptador de 12V o 24V DC?",
+      "answer": "En la mayoría de casos no se quema porque el puente rectificador interno deja pasar la continua, pero puede no encender por caída de tensión en el diodo, no hacer sonar la campanilla mecánica o quedar fuera de garantía si el fabricante prohíbe DC."
+    },
+    {
+      "question": "¿Puedo usar un transformador de timbre de 24V AC para alimentar un videoportero de 12V DC?",
+      "answer": "No. Conectar corriente alterna o el doble de voltaje a un terminal o cerradura diseñada exclusivamente para 12V DC dañará la placa electrónica en cuestión de segundos."
+    },
+    {
+      "question": "¿Por qué algunos videotimbres piden una resistencia o módulo Power Kit con AC?",
+      "answer": "Porque el timbre inteligente toma energía en serie a través de la bobina de la campanilla mecánica. El Power Kit deriva la pequeña corriente de reposo alrededor de la bobina para evitar que el «ding-dong» vibre o suene solo continuamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

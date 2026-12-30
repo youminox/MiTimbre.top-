@@ -1,0 +1,159 @@
+{
+  "id": 109,
+  "slug": "diferencia-sensor-pir-vs-deteccion-ia-timbres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Sensor PIR vs Detección IA de Personas en Timbres",
+  "metaDescription": "Guía práctica sobre sensor pir vs deteccion ia timbres: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "sensor pir vs deteccion ia timbres",
+  "secondaryKeywords": [
+    "guia sensor pir vs deteccion ia timbres",
+    "sensor pir vs deteccion ia timbres paso a paso",
+    "solucion sensor pir vs deteccion ia timbres"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre sensor pir vs deteccion ia timbres, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería (PIR) vs Cable/PoE (IA)",
+    "connectivitySpec": "Procesamiento local NPU vs nube",
+    "storageSpec": "Alertas personas, paquetes y coches",
+    "installSpec": "Reducción de falsas alarmas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sensor PIR (infrarrojo pasivo) detecta cambios bruscos de radiación térmica en su campo visual para despertar con mínimo consumo de batería a un timbre dormido, pero no distingue entre una persona, un perro o un coche con el motor caliente. La detección por IA analiza los fotogramas de vídeo con una red neuronal (en chip local o en la nube) para confirmar siluetas de personas, vehículos o paquetes. Los mejores timbres combinan ambos: el PIR despierta la cámara y la IA decide si enviarte la alerta.",
+  "products": [
+    {
+      "name": "TP-Link Tapo D235 Videotimbre 2K",
+      "badge": "PIR + IA local gratis",
+      "bestFor": "Hogares con acera cercana que desean evitar falsas alertas de coches y hojas sin pagar suscripción cloud",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB (sin cuota)",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor PIR para despertar rápido en modo batería",
+        "IA integrada local gratis (personas, mascotas, vehículos, paquetes)",
+        "Ángulo vertical y horizontal de 180°"
+      ],
+      "pros": [
+        "No requiere cuota mensual para filtrar personas frente a sombras o ramas",
+        "Gran autonomía gracias a combinar despertar PIR y batería de 10.000 mAh"
+      ],
+      "cons": [
+        "Con batería pura no dispone de grabación continua 24/7 sin cableado"
+      ],
+      "analysis": "El Tapo D235 demuestra la arquitectura híbrida moderna en la gama media: utiliza el PIR para dormir casi sin gasto y aplica algoritmos de visión por computadora directamente en el hardware antes de molestarte con una notificación al móvil.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cada-tecnologia",
+      "heading": "Diferencia técnica entre sensor térmico PIR, análisis de píxeles e IA",
+      "paragraphs": [
+        "En un videotimbre conviven hasta tres mecanismos distintos de detección que a menudo se confunden en las fichas de tienda. Entender qué mide cada uno explica por qué algunos equipos te despiertan cinco veces por culpa de un gato o de la sombra de una nube:"
+      ],
+      "table": {
+        "caption": "Comparativa entre PIR físico, detección de píxeles, radar 3D e IA neuronal",
+        "headers": [
+          "Tecnología",
+          "Qué mide físicamente",
+          "Consumo eléctrico",
+          "Precisión / Falsas alertas"
+        ],
+        "rows": [
+          [
+            "Sensor PIR pasivo",
+            "Variación de calor infrarrojo (lente Fresnel)",
+            "Mínimo (microvatios)",
+            "Baja frente a coches, sol o mascotas"
+          ],
+          [
+            "Diferencia de píxeles (vídeo)",
+            "Cambios de brillo entre cuadros",
+            "Alto (cámara encendida)",
+            "Muy propensa a viento, lluvia o faros"
+          ],
+          [
+            "IA neuronal (personas/paquetes)",
+            "Formas y siluetas sobre fotogramas",
+            "Medio-alto (NPU local o nube)",
+            "Muy alta (filtra plantas y sombras)"
+          ],
+          [
+            "Radar 3D (milimétrico)",
+            "Distancia y trayectoria física real",
+            "Medio (solo cableados)",
+            "Excelente en porches abiertos grandes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-necesitan-pir-los-timbres-bateria",
+      "heading": "Por qué los timbres de batería no pueden vivir solo de la IA",
+      "paragraphs": [
+        "Ejecutar un modelo de inteligencia artificial sobre la imagen exige tener encendido el sensor CMOS, la óptica y el procesador de señal varias veces por segundo, un gasto imposible de sostener durante meses con una celda de litio. Por eso los equipos inalámbricos se apoyan en una cúpula de plástico estriado (lente Fresnel) situada bajo el objetivo que enfoca radiación térmica sobre el pirodetector.",
+        "Cuando alguien cruza lateralmente el haz del PIR, el consumo salta en milisegundos para encender la cámara, grabar 1–2 segundos y correr el clasificador de IA. Si el clasificador reconoce una persona, manda el aviso push; si ve solo al perro del vecino o una ráfaga de aire caliente saliendo del escape de un coche, descarta la notificación y vuelve a dormir."
+      ]
+    },
+    {
+      "id": "ia-local-vs-ia-en-la-nube",
+      "heading": "IA procesada en el timbre (local) frente a IA en la nube de pago",
+      "paragraphs": [
+        "Este detalle separa los timbres verdaderamente rentables de los que arrastran una suscripción obligatoria. Fabricantes como TP-Link Tapo (serie D235/D210), Reolink (D340P/D340W) o Eufy (E340/HomeBase 3) ejecutan la red neuronal ligera dentro del propio dispositivo o su base interior: el filtrado de personas, coches o paquetes funciona gratis de por vida incluso si no hay internet.",
+        "Otras plataformas tradicionales como Ring suelen filtrar las alertas de persona en sus servidores externos: el timbre envía el vídeo cifrado a la nube y solo si tienes activa una cuota mensual te permite activar la regla 'Avisar únicamente por personas' y desactivar avisos de ramas o tráfico."
+      ],
+      "callout": {
+        "label": "Un fallo clásico con el PIR en fachadas de sol",
+        "text": "Los sensores PIR fallan cuando alguien camina directamente de frente hacia la lente o cuando el sol calienta la chapa metálica del buzón a más de 38 °C en verano. Si tu entrada tiene acera muy expuesta, coloca el timbre con cuña lateral de 15° para que las personas crucen el haz transversalmente."
+      }
+    },
+    {
+      "id": "el-truco-de-la-distancia-efectiva",
+      "heading": "Combinar zonas de privacidad, distancia PIR y filtro de personas",
+      "paragraphs": [
+        "Incluso con la mejor IA del mercado, si el PIR se dispara 80 veces diarias por culpa de coches aparcando en la calle o ramas moviéndose frente al portal, tu batería sufrirá igual porque la cámara se despierta en cada ocasión aunque luego descarte el aviso.",
+        "La configuración ideal siempre actúa en dos capas: primero limita físicamente el ángulo o la distancia del PIR (mediante cuña o ajuste de sensibilidad a 3–5 metros) para que solo despierte en tu escalón; después dibuja la zona de actividad en la app y deja activa únicamente la alerta de personas y paquetes."
+      ]
+    },
+    {
+      "id": "que-elegir-segun-tu-entrada",
+      "heading": "Qué combinación de sensores elegir según el tipo de fachada",
+      "paragraphs": [
+        "Para un rellano de edificio o un porche cerrado tranquilo basta cualquier timbre moderno con PIR + IA local gratuita (como Tapo D235 o Eufy E340). En cambio, en un chalet que da directamente a una avenida con tráfico intenso o viento constante, los timbres cableados PoE o 24V AC con IA local continua (Reolink D340P) o radar 3D (Ring Wired Pro) ofrecen resultados mucho más limpios y sin agotar baterías."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi timbre de batería sigue gastándose rápido si tengo activado 'Solo personas'?",
+      "answer": "Porque 'Solo personas' suele filtrar la notificación final por software, pero el sensor PIR físico sigue despertando la cámara y grabando localmente cada vez que pasa un coche caliente o el sol cambia de ángulo."
+    },
+    {
+      "question": "¿Puede un sensor PIR detectar movimiento a través de un cristal o ventana?",
+      "answer": "No. El vidrio común bloquea la radiación infrarroja lejana (8–14 µm) que lee el sensor PIR. Por ese motivo un timbre de batería nunca detectará bien personas si lo colocas detrás de una mirilla de cristal grueso."
+    },
+    {
+      "question": "¿Es mejor la detección IA que el sensor de movimiento tradicional de un videoportero antiguo?",
+      "answer": "Sí, con mucha diferencia: mientras el movimiento clásico salta ante sombras, lluvia, faros de coche o insectos nocturnos atraídos por el LED infrarrojo, la IA ignora casi todos esos falsos positivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

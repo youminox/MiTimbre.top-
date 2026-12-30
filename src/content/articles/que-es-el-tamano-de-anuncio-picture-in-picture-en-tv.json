@@ -1,0 +1,157 @@
+{
+  "id": 280,
+  "slug": "que-es-el-tamano-de-anuncio-picture-in-picture-en-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Ventana Picture-in-Picture del Timbre en tu TV",
+  "metaDescription": "Guía práctica sobre picture in picture timbre tv: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "picture in picture timbre tv",
+  "secondaryKeywords": [
+    "guia picture in picture timbre tv",
+    "picture in picture timbre tv paso a paso",
+    "solucion picture in picture timbre tv"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre picture in picture timbre tv, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Según timbre (batería / AC / PoE)",
+    "connectivitySpec": "WiFi / Ethernet + HDMI TV",
+    "storageSpec": "Solo streaming en vivo (PiP)",
+    "installSpec": "Apple TV, Fire TV, Google TV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1026,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de anuncio Picture-in-Picture (PiP) en tu televisor es la proporción de pantalla que ocupa la ventana flotante del timbre al pulsar el botón, sin pausar ni cerrar la película o serie que estás viendo. En Apple TV y Fire TV el sistema fija ese recuadro en una esquina (alrededor del 15–25 % del área visual), mientras que en Android TV o Google TV con apps como PiPup puedes definir ancho, alto en píxeles, esquina y duración exacta.",
+  "products": [
+    {
+      "name": "Aqara Video Doorbell G4",
+      "badge": "PiP más rápido en Apple TV",
+      "bestFor": "Usuarios de Apple TV que quieren aviso flotante instantáneo en esquina sin retrasos de nube",
+      "powerSpec": "6 pilas AA LR6 o 12–24V AC / 8–24V DC",
+      "connectivitySpec": "WiFi 2.4 GHz vía Chime-Repeater USB-C",
+      "storageSpec": "microSD hasta 512 GB + iCloud+ HSV",
+      "priceRange": "79–119 € / 89–119 $",
+      "keySpecs": [
+        "Formato nativo 16:9 (1080p) perfecto para PiP horizontal",
+        "Ventana flotante automática en tvOS con HomeKit",
+        "Reconocimiento facial en la etiqueta de aviso"
+      ],
+      "pros": [
+        "Se abre en 1–2 segundos gracias al flujo local en la misma red WiFi",
+        "Permite ampliar el PiP a pantalla completa con un solo clic del mando"
+      ],
+      "cons": [
+        "No ofrece selector manual de píxeles en tvOS (lo controla Apple)"
+      ],
+      "analysis": "Gracias a su relación de aspecto panorámica 16:9 y la integración directa con HomeKit, el Aqara G4 aprovecha muy bien el recuadro flotante de Apple TV sin recortar los laterales ni estirar la cara del visitante.",
+      "queryES": "Aqara Video Doorbell G4",
+      "queryUS": "Aqara Video Doorbell G4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-anuncio-pip",
+      "heading": "Qué ocurre realmente bajo el capó cuando salta la ventana PiP",
+      "paragraphs": [
+        "A diferencia del modo antiguo donde un timbre interrumpía toda la emisión del televisor y dejaba la pantalla en negro varios segundos mientras cargaba la cámara, el anuncio Picture-in-Picture superpone una miniatura de vídeo decodificada por hardware sobre una esquina libre —normalmente la superior derecha o inferior derecha— mientras el audio de la película baja ligeramente o continúa igual.",
+        "Cuando se habla del «tamaño de anuncio» en menús de integración o guías de smart home, se hace referencia a tres parámetros: las dimensiones relativas de la miniatura frente al televisor (por ejemplo, una cuarta parte de la anchura en 1080p), el margen seguro respecto al borde físico del panel para evitar que el overscan recorte la imagen y la relación de aspecto del flujo recibido."
+      ]
+    },
+    {
+      "id": "comparativa-por-plataforma-tv",
+      "heading": "Tamaño, latencia y personalización según tu plataforma de TV",
+      "paragraphs": [
+        "No todos los reproductores HDMI dejan modificar la caja flotante con la misma libertad. En sistemas cerrados manda la interfaz del fabricante, mientras que en Android TV existen utilidades avanzadas:"
+      ],
+      "table": {
+        "caption": "Comportamiento del Picture-in-Picture (PiP) del timbre en plataformas de televisión",
+        "headers": [
+          "Plataforma",
+          "Tamaño aprox. en pantalla",
+          "¿Editable manualmente?",
+          "Latencia habitual",
+          "Mejor ecosistema de timbre"
+        ],
+        "rows": [
+          [
+            "Apple TV (tvOS + HomeKit)",
+            "~18–22 % del área (esquina sup. derecha)",
+            "No (fijado por tvOS; ampliable)",
+            "1–2 s (local)",
+            "Aqara G4, Logitech Circle View"
+          ],
+          [
+            "Amazon Fire TV (Alexa Skill)",
+            "~16–20 % en superposición pequeña",
+            "Limitado (cerrar o pantalla completa)",
+            "2–4 s (nube Amazon)",
+            "Ring Battery Plus / Wired Pro"
+          ],
+          [
+            "Google TV / Chromecast",
+            "Solo pantalla completa nativa (no PiP libre)",
+            "Solo vía apps de terceros",
+            "3–5 s",
+            "Google Nest Doorbell"
+          ],
+          [
+            "Android TV + PiPup / Home Assistant",
+            "Definible en px (ej. 480×270 o 640×360)",
+            "Sí (posición, tamaño, opacidad, tiempo)",
+            "0,5–2 s (RTSP local)",
+            "Reolink PoE D340P / WiFi D340W"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "relacion-de-aspecto-y-legibilidad",
+      "heading": "Por qué el formato de la cámara cambia el tamaño útil del PiP",
+      "paragraphs": [
+        "Un recuadro flotante en un televisor 16:9 suele renderizarse con proporciones apaisadas o ligeramente cuadradas. Si tu timbre emite vídeo nativo 16:9 (como el Reolink D340P negro o el Aqara G4), la ventana aprovecha casi toda la superficie útil y permite reconocer un rostro a tres metros del sofá.",
+        "En cambio, cuando el timbre emplea una relación vertical 3:4 (Nest Doorbell) o cuadrada 1:1 (Ring Battery Plus), el reproductor de la TV añade bandas negras laterales dentro del PiP o recorta la zona superior e inferior para rellenar el rectángulo. Si ves mal a las visitas en una televisión de 55 pulgadas a cuatro metros de distancia, priorizar un modelo horizontal o subir el tamaño en apps tipo PiPup a unos 640×360 píxeles (sobre lienzo 1080p) marca una diferencia clara."
+      ],
+      "callout": {
+        "label": "Evita el recorte por overscan",
+        "text": "Si el borde de la ventana PiP aparece ligeramente cortado en el televisor, entra en los ajustes de imagen de tu TV y selecciona «Solo escaneo», «Ajustar a pantalla» o «1:1» en lugar de zoom automático 16:9."
+      }
+    },
+    {
+      "id": "configuracion-y-buenas-practicas",
+      "heading": "Ajustes prácticos para que el PiP no moleste ni se congele",
+      "paragraphs": [
+        "En viviendas con mucho tráfico frente a la calle, activar el anuncio PiP para cualquier detección de movimiento convertirá tu televisor en un desfile continuo de interrupciones. Configura siempre el disparador en «Solo cuando pulsen el timbre» o limita la superposición de movimiento únicamente al horario nocturno.",
+        "Respecto al tiempo en pantalla, entre 12 y 20 segundos resulta el equilibrio adecuado: suficiente para ver quién llama desde el sofá y decidir si pausar la emisión o pulsar el botón de conversación desde el móvil, sin dejar un recuadro fijo sobre un televisor OLED donde un marco estático prolongado no es deseable. En soluciones locales con Home Assistant y RTSP, recuerda apuntar el PiP al sub-stream de menor resolución (por ejemplo 640×360 o 720p H.264) para que la decodificación arranque al instante sin saturar la memoria RAM de un TV Box modesto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me sale el PiP en Fire TV cuando alguien pulsa mi timbre Ring?",
+      "answer": "Debes vincular la skill de Ring en la app Alexa, entrar en el perfil del timbre y activar explícitamente «Anuncios de timbre» eligiendo tu dispositivo Fire TV compatible dentro de la lista. Además, las aplicaciones de vídeo en modo exclusivo HDR/Dolby Vision antiguo en algunos sticks antiguos pueden tardar más en superponer el recuadro."
+    },
+    {
+      "question": "¿El tamaño de la ventana PiP depende de si mi tele es 4K o Full HD?",
+      "answer": "En Apple TV y Fire TV la interfaz escala automáticamente, así que el recuadro ocupa un porcentaje similar de la diagonal sin importar la resolución del panel. Solo en herramientas manuales como PiPup debes ajustar el tamaño en píxeles respecto a la resolución de la capa UI de Android TV (habitualmente 1920×1080 incluso en televisores 4K)."
+    },
+    {
+      "question": "¿Puedo hablar con el visitante directamente usando el mando de la tele?",
+      "answer": "En la mayoría de televisores no es posible mantener audio bidireccional desde el PiP porque el micrófono del mando está pensado solo para comandos de voz. El anuncio visual sirve para identificar quién llama antes de responder en el móvil o en un altavoz inteligente cercano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

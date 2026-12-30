@@ -1,0 +1,179 @@
+{
+  "id": 293,
+  "slug": "cuanto-ancho-de-banda-ocupa-un-videoportero-ip-hd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Ancho de Banda de un Videoportero IP en la Red",
+  "metaDescription": "Guía práctica sobre ancho de banda videoportero ip: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "ancho de banda videoportero ip",
+  "secondaryKeywords": [
+    "guia ancho de banda videoportero ip",
+    "ancho de banda videoportero ip paso a paso",
+    "solucion ancho de banda videoportero ip"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre ancho de banda videoportero ip, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE IEEE 802.3af (<12 W)",
+    "connectivitySpec": "Ethernet 10/100 Mbps · RTSP",
+    "storageSpec": "H.264 / H.265 · Main + Substream",
+    "installSpec": "Cálculo LAN local vs WAN nube"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1112,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un videoportero IP HD (1080p) consume entre 1,5 y 3 Mbps de subida en directo o grabación continua, mientras un modelo 2K (5 MP) oscila entre 3 y 6 Mbps en su flujo principal (H.264). En reposo sin grabación en la nube, el gasto de Internet baja a unos pocos kilobits por segundo; si grabas 24/7 en la red local (NVR), ese tráfico nunca sale de tu router ni consume tu tarifa de fibra o 4G.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Control Total de Bitrate",
+      "bestFor": "Oficinas, chalets y usuarios con NVR que quieren ajustar FPS y tasa de bits sin depender de la nube",
+      "powerSpec": "PoE IEEE 802.3af o 12–24V AC",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps (RTSP / ONVIF)",
+      "storageSpec": "microSD hasta 256 GB + NVR/FTP local",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Sensor 5 MP (2560×1920) hasta 20 fps en H.264",
+        "Mainstream ajustable de 1.024 a 6.144 kbps (4.096 kbps por defecto)",
+        "Substream ajustable de 64 a 512 kbps (256 kbps por defecto)",
+        "Doble micrófono integrado y pre-roll de 6 segundos"
+      ],
+      "pros": [
+        "Configuración granular de bitrate y fotogramas por segundo",
+        "El tráfico hacia el NVR o Home Assistant queda confinado en la LAN"
+      ],
+      "cons": [
+        "No usa códec H.265 en esta versión (emplea H.264)",
+        "Puerto de red limitado a 100 Mbps (sobrado para vídeo)"
+      ],
+      "analysis": "El Reolink D340P demuestra por qué el bitrate importa más que la etiqueta comercial «2K»: permite fijar su flujo principal entre 1 y 6 Mbps según tu red y reservar el substream de 256 kbps para pantallas de vigilancia continua o accesos móviles lentos.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lan-vs-wan-diferencia",
+      "heading": "Primero distingue red local (LAN) de salida a Internet (WAN)",
+      "paragraphs": [
+        "Al calcular el ancho de banda de un videoportero IP conviene separar dos carreteras distintas. Si el equipo graba en un NVR, servidor NAS o Home Assistant dentro del mismo edificio, todo el flujo viaja por el switch o la red WiFi doméstica (LAN) y consume cero megabytes de tu conexión con la operadora.",
+        "Solo ocupas tu velocidad de subida a Internet (WAN) en tres momentos: cuando subes clips a una nube propietaria, cuando respondes a una llamada estando fuera de casa por datos móviles o cuando alguien observa el directo en remoto. Muchas conexiones rurales de satélite o 4G/5G se saturan precisamente por confundir ambos flujos."
+      ]
+    },
+    {
+      "id": "formula-y-tabla-consumo",
+      "heading": "Tabla real de bitrate y consumo mensual de datos",
+      "paragraphs": [
+        "La equivalencia rápida para planificar discos duros y tarifas de datos es sencilla: 1 Mbps sostenido equivale a 0,45 GB por hora, es decir, unos 10,8 GB al día o 324 GB al mes en grabación continua. A partir de ahí, puedes estimar el impacto exacto de cada resolución:"
+      ],
+      "table": {
+        "caption": "Ancho de banda y consumo estimado por perfil de videoportero IP",
+        "headers": [
+          "Perfil / Flujo",
+          "Códec habitual",
+          "Bitrate medio",
+          "24/7 continuo (GB/mes)",
+          "Solo eventos 15 min/día"
+        ],
+        "rows": [
+          [
+            "Substream (vista cuadrícula)",
+            "H.264",
+            "0,25–0,5 Mbps",
+            "81–162 GB",
+            "0,8–1,6 GB"
+          ],
+          [
+            "720p HD básico (15 fps)",
+            "H.264",
+            "1,0–1,5 Mbps",
+            "324–486 GB",
+            "3,4–5,1 GB"
+          ],
+          [
+            "1080p Full HD (15–20 fps)",
+            "H.264",
+            "1,8–3,0 Mbps",
+            "583–972 GB",
+            "6,1–10,1 GB"
+          ],
+          [
+            "2K 5 MP (Reolink D340P default)",
+            "H.264",
+            "4,0 Mbps",
+            "~1.296 GB (1,3 TB)",
+            "~13,5 GB"
+          ],
+          [
+            "2K–4K optimizado (15 fps)",
+            "H.265 / HEVC",
+            "2,0–3,5 Mbps",
+            "648–1.134 GB",
+            "6,8–11,8 GB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-disparan-el-bitrate",
+      "heading": "Por qué un mismo timbre consume el doble de noche o con lluvia",
+      "paragraphs": [
+        "Los fabricantes especifican el bitrate máximo porque casi todos los sensores trabajan con codificación de tasa variable (VBR). Con una calle despejada y luz uniforme al mediodía, el algoritmo apenas envía los píxeles que no cambian y el consumo puede desplomarse a la mitad.",
+        "En cuanto entra la noche con grano de imagen infrarroja, llueve con fuerza, pasa viento entre árboles o hay una carretera transitada al fondo, casi todo el fotograma cambia veinte veces por segundo. El codificador multiplica entonces los paquetes para no pixelar la escena. Además, el audio bidireccional añade entre 32 y 128 kbps extra, poco volumen total pero muy sensible a la latencia."
+      ]
+    },
+    {
+      "id": "impacto-en-switches-y-oficinas",
+      "heading": "Planificación en oficinas con varios accesos y monitores simultáneos",
+      "paragraphs": [
+        "Un solo videoportero nunca ahoga un cable Ethernet de 100 Mbps ni un router doméstico de fibra simétrica. El cuello de botella real aparece en dos escenarios concretos: múltiples usuarios abriendo el flujo principal a la vez (por ejemplo, cuatro monitores de recepción mirando un 2K de 4 Mbps suman 16 Mbps de salida desde un único puerto) o enlazar el equipo por WiFi 2,4 GHz en un entorno saturado donde el rendimiento efectivo rara vez supera 20–30 Mbps compartidos.",
+        "Para evitar microcortes en oficinas o chalets grandes, aplica estas tres reglas de ingeniería de red:"
+      ],
+      "bullets": [
+        "Configura las cuadrículas y monitores secundarios usando el substream (256–512 kbps) y deja el mainstream solo para grabación en disco o vista a pantalla completa.",
+        "Si vas a cablear un switch PoE con 4 o más cámaras de 4–6 Mbps cada una, asegúrate de que el puerto uplink hacia el router o el NVR sea Gigabit (1.000 Mbps) y no Fast Ethernet.",
+        "En routers 4G/5G de segunda residencia, fija el límite a 12–15 fps y activa únicamente grabación por detección de persona para mantener la factura mensual por debajo de 15 GB."
+      ],
+      "callout": {
+        "label": "No confundas Mbps de fibra con ancho útil",
+        "text": "Aunque tengas 600 Mbps simétricos, un teléfono conectado en la calle a un WiFi lejano solo negocia una fracción de esa velocidad. La prueba real de tu red no es el test junto al router, sino la tasa de subida y el jitter medidos junto al marco de la puerta."
+      }
+    },
+    {
+      "id": "h264-vs-h265-compatibilidad",
+      "heading": "H.264 frente a H.265: ahorro de datos frente a compatibilidad",
+      "paragraphs": [
+        "Pasar de H.264 a H.265 (HEVC) reduce habitualmente entre un 30 % y un 45 % el ancho de banda y el espacio ocupado en microSD o NVR manteniendo nitidez parecida. Sin embargo, no todos los navegadores ni pantallas inteligentes descodifican H.265 por hardware sin retrasos.",
+        "Si integras el videoportero con navegadores de oficina antiguos, WebRTC o Home Assistant sin transcodificación dedicada, H.264 sigue siendo la apuesta más segura y de menor latencia. Reserva H.265 para grabadores NVR modernos que necesiten exprimir varios terabytes de historial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos megas de subida necesito para ver mi videoportero IP desde fuera de casa?",
+      "answer": "Para un único flujo 1080p o 2K con fluidez conviene disponer de al menos 6 a 10 Mbps de subida estable en el router doméstico, de forma que la transmisión no compita con otros equipos ni se corte ante picos VBR nocturnos."
+    },
+    {
+      "question": "¿Un videoportero PoE consume mis datos de fibra aunque nadie lo mire?",
+      "answer": "No si graba localmente en microSD, NVR o NAS. Solo enviará paquetes pequeños de mantenimiento (keep-alive) hacia Internet si tienes activadas las notificaciones push en la nube del fabricante."
+    },
+    {
+      "question": "¿Por qué un puerto de 100 Mbps en un videoportero es suficiente?",
+      "answer": "Porque incluso el flujo máximo de 6 Mbps de un sensor 2K de 5 MP apenas ocupa el 6 % de la capacidad total de un enlace Fast Ethernet de 100 Mbps. El salto a Gigabit solo resulta útil en el switch troncal que reúne varias cámaras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

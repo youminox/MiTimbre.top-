@@ -1,0 +1,173 @@
+{
+  "id": 67,
+  "slug": "como-comprobar-compatibilidad-antes-comprar-ring-intercom",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Cómo Verificar Si tu Telefonillo Admite Ring Intercom",
+  "metaDescription": "Guía práctica sobre compatibilidad telefonillo ring intercom: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "compatibilidad telefonillo ring intercom",
+  "secondaryKeywords": [
+    "guia compatibilidad telefonillo ring intercom",
+    "compatibilidad telefonillo ring intercom paso a paso",
+    "solucion compatibilidad telefonillo ring intercom"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre compatibilidad telefonillo ring intercom, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería interna recargable",
+    "connectivitySpec": "WiFi 2.4 GHz + App Ring",
+    "storageSpec": "Sin suscripción obligatoria",
+    "installSpec": "Pisos y departamentos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar un Ring Intercom debes confirmar tres datos abriendo el telefonillo de tu piso: marca y modelo exacto impresos en la placa PCB (por ejemplo Fermax 3390, Tegui T-71U o Golmar T-510R), tecnología del bus del edificio (4+N analógico, 1+N o bus digital de 2 hilos compatible) y ausencia de vídeo integrado propietario incompatible. Ring solo garantiza funcionamiento en referencias listadas en su comprobador oficial con el mazo de cables A, B o C incluido.",
+  "products": [
+    {
+      "name": "Ring Intercom (Amazon)",
+      "badge": "Adaptador Más Compatible",
+      "bestFor": "Inquilinos y propietarios en edificios comunitarios con telefonillo de audio compatible",
+      "powerSpec": "Batería extraíble recargable por micro-USB",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Historial de llamadas y aperturas gratis",
+      "priceRange": "49–99 € / 55–99 $",
+      "keySpecs": [
+        "Compatible con cientos de modelos Fermax, Tegui, Golmar, Urmet y Bticino",
+        "No altera la placa comunitaria ni exige permiso del edificio",
+        "Llaves virtuales y verificación automática de repartidores Amazon"
+      ],
+      "pros": [
+        "Sin cuotas mensuales para responder y abrir el portal desde el móvil",
+        "Instalación reversible mediante cables etiquetados A/B/C"
+      ],
+      "cons": [
+        "No transmite imagen en videoporteros antiguos ni funciona en bus propietario no listado"
+      ],
+      "analysis": "Una vez verificada la compatibilidad exacta de tu placa base, el Ring Intercom moderniza un portero clásico en unos 25 minutos sin tocar el cableado común de la finca. Recibe el aviso al instante, habla por audio bidireccional y abre la puerta desde cualquier lugar.",
+      "queryES": "Ring Intercom Amazon",
+      "queryUS": "Ring Intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-abrir-carcasa-telefonillo",
+      "heading": "Paso 1: identificar la marca y el código de placa real (no solo la carcasa)",
+      "paragraphs": [
+        "El fallo más frecuente ocurre al confiar únicamente en el logotipo exterior de plástico. Marcas como Fermax, Tegui, Golmar o Auta fabricaron carcasas idénticas por fuera durante décadas que esconden electrónicas completamente distintas por dentro (analógicas 4+N, electrónicas 1+N o digitales de bus VDS/Duox).",
+        "Desencaja con cuidado la tapa frontal haciendo ligera palanca con un destornillador plano envuelto en cinta para no marcar la pared. No desconectes ningún hilo. Haz dos fotografías nítidas con flash: una general donde se lean los nombres de cada regleta de bornes (por ejemplo 1, 2, 3, 4, 6 o +, -, BUS, L) y otra cercana a la serigrafía del circuito impreso donde suele figurar la referencia exacta."
+      ]
+    },
+    {
+      "id": "tabla-sistemas-comunitarios-compatibles",
+      "heading": "Matriz rápida de compatibilidad según sistema de edificio",
+      "paragraphs": [
+        "Antes de introducir el código en la web de Amazon o Ring, esta tabla te orienta sobre qué familias de porteros comunitarios suelen encajar directamente y cuáles presentan bloqueos frecuentes:"
+      ],
+      "table": {
+        "caption": "Probabilidad de compatibilidad de Ring Intercom según arquitectura de portero",
+        "headers": [
+          "Sistema del edificio",
+          "Número de cables en piso",
+          "Ejemplos habituales",
+          "¿Admite Ring Intercom?",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "4+N analógico (zumbador o electrónico)",
+            "5 o más hilos",
+            "Fermax Loft/City, Tegui T-71U, Golmar T-510R",
+            "Sí (mayoría)",
+            "Usa mazo A o B según llamada"
+          ],
+          [
+            "1+N (audio simplificado)",
+            "2 hilos",
+            "Golmar Platea, Auta Compact",
+            "Depende del modelo",
+            "Exige listado exacto oficial"
+          ],
+          [
+            "2 hilos digital (Bus)",
+            "2 hilos",
+            "Bticino SCS, Tegui 2 hilos, Urmet 2Voice",
+            "Parcial (mazo C)",
+            "Requiere programación de dirección"
+          ],
+          [
+            "Videoportero antiguo / Coaxial",
+            "6–8 hilos o coax",
+            "Monitores CTR / TFT viejos",
+            "Generalmente no (solo audio en casos puntuales)",
+            "Nunca transmite señal de vídeo"
+          ],
+          [
+            "Bus cerrado / propietario moderno",
+            "2 hilos",
+            "Fermax Duox Plus / VDS no validado",
+            "Revisar año y revisión",
+            "Riesgo de bloqueo de audio en finca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-2-comprobar-tipo-llamada",
+      "heading": "Paso 2: llamada electrónica frente a zumbador AC y bornes puenteados",
+      "paragraphs": [
+        "En equipos antiguos de 5 hilos conviene comprobar si existe un puente metálico entre dos bornes (muy típico en Fermax 4+N y Tegui Horizon para unir masa de audio y común de apertura). No retires nunca ese puente original salvo que el asistente guiado de la app Ring te lo indique expresamente.",
+        "También importa si tu telefonillo lleva un altavoz para llamada electrónica o una bobina mecánica de zumbador de 12 V AC. Ambos pueden aparecer en la misma marca y exigir un mazo de conexión diferente dentro de la caja (por ejemplo, cambiar entre el conector B y el conector A). Si el modelo no coincide exactamente con las fotos del asistente en la app, el abrepuertas podría dispararse en bucle o dejar sorda a toda la escalera."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de comprar",
+        "text": "Introduce el código impreso en el PCB en ring.com/intercom-compatibility-checker. Si no aparece listado o ves comentarios de tu comunidad reportando ecos, contacta al soporte o evalúa alternativas de contacto seco como Nuki Opener."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-comprobar",
+      "heading": "Tres comprobaciones adicionales que ahorran devoluciones",
+      "paragraphs": [
+        "Primero, revisa el nivel de señal WiFi justo en la pared del recibidor donde colgarás la caja blanca de Ring Intercom: trabaja exclusivamente en la banda de 2,4 GHz y en pisos antiguos con paredes gruesas entre el salón y la entrada puede sufrir retardos al abrir la llamada si el router está lejos.",
+        "Segundo, verifica si tu portal requiere descolgar el auricular antes de permitir abrir la calle (modo secreto o apertura con llamada activa). Muchos porteros digitales desactivan el botón de llave cuando nadie llama desde abajo, por lo que no podrás usar la apertura remota para entrar sin llaves salvo que el modelo admita auto-activación en la configuración del edificio.",
+        "Tercero, confirma si en tu vivienda existen dos telefonillos en paralelo conectados en distintas habitaciones. Ring Intercom puede dejar de recibir el timbre si se instala en el aparato secundario o si ambos comparten resistencias de carga alteradas."
+      ]
+    },
+    {
+      "id": "alternativas-si-no-es-compatible",
+      "heading": "Qué hacer si tu telefonillo no aparece como compatible",
+      "paragraphs": [
+        "Si tu comunidad dispone de un monitor de videoportero propietario moderno o una centralita de conserjería sin compatibilidad en Ring, no fuerces cableados no documentados: un cortocircuito en el bus común puede dejar sin servicio a todo el bloque de pisos y acarrear una factura del mantenedor comunitario.",
+        "Las alternativas seguras son añadir un pulsador mecánico inalámbrico sobre el botón de apertura (SwitchBot Bot en modo prueba cuando no requiera descolgar primero), sustituir el monitor interior únicamente por el terminal WiFi oficial del fabricante del edificio (por ejemplo Fermax Veo-XL WiFi o Golmar G+) o consultar con el administrador de fincas antes de intervenir la línea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito permiso de la comunidad de vecinos para instalar Ring Intercom?",
+      "answer": "No suele requerirse permiso para audio-porteros compatibles porque el módulo se instala dentro de tu propia vivienda, funciona a batería y no altera la placa exterior ni la fachada del edificio. Aun así, jamás manipules el bus si tu modelo no figura como compatible."
+    },
+    {
+      "question": "¿Ring Intercom convierte mi videoportero en cámara visible en el móvil?",
+      "answer": "No. Ring Intercom solo gestiona señal de llamada, audio bidireccional y apertura de la puerta del portal. Incluso si lo instalas en un monitor de vídeo compatible en modo solo audio, no verás imagen en la aplicación."
+    },
+    {
+      "question": "¿Qué ocurre si cambio de piso o dejo un departamento de alquiler?",
+      "answer": "Puedes retirar los cables del mazo sin cortar ni soldar hilos originales, dejar el telefonillo exactamente igual que estaba y volver a configurar el dispositivo en tu nueva vivienda si es compatible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

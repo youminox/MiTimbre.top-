@@ -1,0 +1,158 @@
+{
+  "id": 119,
+  "slug": "como-poner-respaldo-ups-12v-para-control-de-acceso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Cómo Poner Batería UPS 12V a tu Control de Acceso",
+  "metaDescription": "Guía práctica sobre ups 12v control acceso videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "ups 12v control acceso videoportero",
+  "secondaryKeywords": [
+    "guia ups 12v control acceso videoportero",
+    "ups 12v control acceso videoportero paso a paso",
+    "solucion ups 12v control acceso videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre ups 12v control acceso videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Fuente UPS 12V DC (3A–5A) + 7 Ah",
+    "connectivitySpec": "Control acceso / Cerradura / Router",
+    "storageSpec": "Autonomía típica 4–12 horas",
+    "installSpec": "Conexión fail-safe y fail-secure"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener funcionando tu control de acceso, cerradura eléctrica y videoportero cuando se corta la luz, la solución profesional es sustituir el adaptador simple por una fuente cargadora UPS de 12V DC (3 A o 5 A en caja metálica) conectada a una batería sellada de plomo-ácido AGM/GEL de 12V y 7 Ah (o usar un mini-SAI DC de litio si solo respaldas terminales PoE/router). Así evitas pérdidas de conversión de 230V/120V a 12V y logras entre 4 y 12 horas de autonomía real.",
+  "products": [
+    {
+      "name": "Fuente Alimentación Control Acceso 12V 5A con caja metálica (tipo SAI)",
+      "badge": "Arquitectura Recomendada",
+      "bestFor": "Oficinas, locales comerciales y comunidades con electroimán o cerradero y lector biométrico",
+      "powerSpec": "Entrada 110–240V AC → Salida 12V DC 5A + cargador 13,8V",
+      "connectivitySpec": "Bornes +12V, GND, PUSH, NC/NO, BAT+/BAT−",
+      "storageSpec": "Espacio interno para batería 12V 7 Ah (suele venderse aparte)",
+      "priceRange": "28–49 € / 29–55 $",
+      "keySpecs": [
+        "Conmutación instantánea sin reinicios (0 ms)",
+        "Temporizador integrado de apertura (0–15 s)",
+        "Protección frente a sobrecarga y descarga profunda"
+      ],
+      "pros": [
+        "Permite alimentar lector, cerradura y batería desde un único armario ordenado",
+        "Mucho más eficiente que un SAI doméstico de enchufe AC"
+      ],
+      "cons": [
+        "Requiere comprar la batería 12V 7 Ah por separado y cablear con polaridad exacta"
+      ],
+      "analysis": "Una caja de alimentación con cargador automático y terminales NC/NO resuelve tres problemas de golpe: alimenta con soltura picos de corriente de cerraduras inductivas, evita que se reinicie el terminal facial al irse la luz y mantiene el circuito protegido dentro de un chasis metálico ventilado con llave.",
+      "queryES": "fuente alimentacion control acceso 12v 5a caja bateria",
+      "queryUS": "12V 5A access control power supply box battery backup"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-sai-pc-convencional",
+      "heading": "Por qué una fuente UPS de 12V DC supera a un SAI de ordenador",
+      "paragraphs": [
+        "Mucha gente conecta el adaptador de pared de su control de acceso a un SAI clásico de oficina pensando que es la vía más sencilla. El problema es la eficiencia energética: el SAI doméstico pasa la energía de su batería de 12V a 230V/120V AC mediante un inversor —perdiendo alrededor del 20–30 % en calor—, y luego el adaptador del lector vuelve a bajar esos voltios a 12V DC.",
+        "Una fuente UPS dedicada de 12V DC trabaja en corriente continua de extremo a extremo. Mantiene la batería de 12V en carga de flotación (~13,6–13,8V DC) mientras hay red eléctrica y, en cuanto cae la luz, la batería sostiene directamente los bornes de salida con transferencia de cero milisegundos: el terminal biométrico ni parpadea ni se reinicia, y el electroimán jamás suelta la puerta por microcorte."
+      ]
+    },
+    {
+      "id": "calculo-real-autonomia-bateria",
+      "heading": "Cómo calcular cuántas horas aguanta tu sistema según la batería",
+      "paragraphs": [
+        "Para dimensionar bien la batería no hace falta ingeniería avanzada; suma el consumo aproximado en amperios (A) de todos los equipos colgados de los 12V y recuerda que conviene no descargar por debajo del 20 % una batería de plomo-ácido (factor útil ~0,8):"
+      ],
+      "table": {
+        "caption": "Autonomía orientativa estimada con una batería AGM sellada de 12V 7 Ah (5,6 Ah útiles)",
+        "headers": [
+          "Equipos conectados",
+          "Consumo continuo aprox.",
+          "Autonomía con 12V 7 Ah",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "1 terminal biométrico (reposo) + cerradero fail-secure",
+            "0,35–0,50 A",
+            "~11–15 horas",
+            "Suficiente 12V 7 Ah"
+          ],
+          [
+            "Terminal + 1 electroimán 280 kg (fail-safe)",
+            "0,85–1,0 A",
+            "~5–6 horas",
+            "Mínimo 12V 7 Ah (mejor 9–12 Ah)"
+          ],
+          [
+            "Terminal + electroimán + router fibra/switch pequeño",
+            "1,5–2,0 A",
+            "~2,5–3,5 horas",
+            "Separar red en mini-SAI o subir a 18 Ah"
+          ],
+          [
+            "2 puertas completas con electroimanes",
+            "1,8–2,2 A",
+            "~2,5 horas",
+            "Fuente 5A + 2 baterías o 12V 18 Ah"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conexion-bornes-esquema-seguro",
+      "heading": "Esquema paso a paso para conectar fuente, batería y cerradura",
+      "paragraphs": [
+        "Corta siempre la alimentación de red (magnetotérmico) antes de manipular la caja metálica. Respeta el código de colores en toda la tirada para evitar inversiones de polaridad que destruyan el cargador o el terminal:"
+      ],
+      "bullets": [
+        "Conecta red AC a los bornes L (fase), N (neutro) y tierra física en la regleta de entrada primaria de la fuente.",
+        "Une el borne BAT+ (rojo) de la fuente al polo positivo de la batería 12V 7 Ah y BAT− (negro) al polo negativo usando terminales faston bien aislados.",
+        "Alimenta el control de acceso (por ejemplo un Hikvision o ZKTeco) desde los bornes fijos +12V y GND —nunca desde la salida temporizada de cerradura.",
+        "Conecta el electroimán fail-safe a NC y GND (corta corriente al abrir) o el cerradero fail-secure a NO y GND (recibe corriente al abrir), respetando si el relé del lector dispara la entrada PUSH o CONTROL.",
+        "Añade un diodo 1N4007 antiparalelo sobre la bobina del cerradero si no está ya integrado en la fuente."
+      ],
+      "callout": {
+        "label": "Seguridad contra incendios en evacuación",
+        "text": "Si respaldas un electroimán fail-safe en una puerta de evacuación de oficina, verifica la normativa local: suele exigirse un pulsador de emergencia tipo «rompa el cristal» en serie que corte físicamente los 12V del electroimán en caso de incendio, independientemente de la batería UPS."
+      }
+    },
+    {
+      "id": "no-olvides-el-router-y-mantenimiento",
+      "heading": "El punto olvidado: mantener el WiFi/red vivo y revisar la batería cada año",
+      "paragraphs": [
+        "Respaldar el lector y la cerradura mantiene el acceso físico funcionando con huellas, tarjetas o reconocimiento facial en local. Sin embargo, si también necesitas recibir llamadas de videoportero en el móvil o abrir a distancia durante un apagón, acuérdate de respaldar el router y el switch PoE mediante un mini-SAI de 12V de litio aparte (de entre 8.800 y 10.400 mAh).",
+        "Finalmente, las baterías selladas AGM dentro de una caja metálica caliente envejecen en silencio. Anota la fecha de instalación con rotulador sobre la propia batería y programa una prueba semestral bajando el magnetotérmico durante cinco minutos: así comprobarás bajo carga real si sigue sosteniendo los voltios por encima de 11,8V antes de necesitarla en una emergencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una batería de plomo 12V 7 Ah viene cargada al comprarla en Amazon?",
+      "answer": "Suele llegar con carga parcial de almacenamiento (alrededor de 12,4–12,6V). La propia fuente UPS la completará automáticamente durante las primeras 12–24 horas conectada a la red eléctrica."
+    },
+    {
+      "question": "¿Puedo conectar directamente una batería de 12V en paralelo a un adaptador normal de pared?",
+      "answer": "No. Un adaptador normal no regula corriente de carga ni protege contra descarga profunda o reflujo eléctrico; puede sobrecalentar la batería o quemarse. Necesitas una fuente con circuito cargador UPS dedicado."
+    },
+    {
+      "question": "¿Cada cuántos años hay que cambiar la batería AGM de un control de acceso?",
+      "answer": "En condiciones interiores templadas (20–25 °C) suelen durar entre 3 y 5 años. Si la caja metálica está en un cuarto caluroso sin ventilación (>35 °C), conviene revisarla o sustituirla cada 2 o 3 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

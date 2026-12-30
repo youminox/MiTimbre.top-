@@ -1,0 +1,296 @@
+{
+  "id": 238,
+  "slug": "timbres-eufy-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Timbres Eufy Sin Cuota: E340, S330, C31 y C30",
+  "metaDescription": "Guía de la gama de videotimbres Eufy en Amazon: doble cámara, HomeBase S380, almacenamiento local sin suscripción y cuál comprar.",
+  "primaryKeyword": "timbres eufy modelos comparativa",
+  "secondaryKeywords": [
+    "timbres eufy modelos comparativa amazon",
+    "cual elegir eufy e340"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Eufy E340",
+    "Eufy S330",
+    "Eufy C31",
+    "Eufy C30",
+    "Eufy S220"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 5000–6500 mAh / 16–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz + HomeBase S380",
+    "storageSpec": "eMMC 8 GB / microSD 128 GB / SSD",
+    "installSpec": "Puerta sin cuotas mensuales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1283,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de Eufy sin cuota, el E340 es la compra más redonda por su doble cámara (rostro 2K + suelo 1080p), 8 GB internos y batería extraíble. Si no requieres doble lente y prefieres gastar menos o grabar 24/7 en microSD, elige el C31. El S330 rinde bien en kits rebajados con HomeBase; el C30 queda para bajo presupuesto sin cables y el S220 para ampliar instalaciones existentes.",
+  "comparisonTable": {
+    "caption": "Gama Eufy Video Doorbell en Amazon",
+    "headers": [
+      "Modelo",
+      "Óptica",
+      "Energía",
+      "Almacenamiento",
+      "HomeBase",
+      "24/7"
+    ],
+    "rows": [
+      [
+        "Eufy E340",
+        "Dual (2K + 1080p)",
+        "Batería ext. / 16–24V",
+        "8 GB eMMC",
+        "Opcional",
+        "No"
+      ],
+      [
+        "Eufy S330",
+        "Dual (2K + 1080p)",
+        "Batería / Wired",
+        "8 GB / HomeBase",
+        "En kits",
+        "No en batería"
+      ],
+      [
+        "Eufy C31",
+        "2K (4:3)",
+        "6500 mAh ext. / 16–24V",
+        "microSD 128 GB",
+        "Opcional",
+        "Sí cableado"
+      ],
+      [
+        "Eufy C30",
+        "2K (16:9)",
+        "Solo 5000 mAh",
+        "microSD 128 GB",
+        "Opcional",
+        "No"
+      ],
+      [
+        "Eufy S220",
+        "2K (4:3)",
+        "Batería / 8–24V",
+        "HomeBase",
+        "Obligatoria",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "Mejor compra global",
+      "bestFor": "Puertas con entregas frecuentes que piden doble lente y batería extraíble",
+      "powerSpec": "Batería extraíble o 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC + HomeBase hasta 16 TB",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "2K frontal + 1080p inferior",
+        "Doble LED nocturno en color",
+        "8 GB internos sin cuota",
+        "Standalone o con HomeBase"
+      ],
+      "pros": [
+        "Elimina puntos ciegos al pie del marco",
+        "Batería desmontable en segundos",
+        "No exige HomeBase para arrancar"
+      ],
+      "cons": [
+        "Sin grabación continua 24/7",
+        "Pide 16–24V AC (30 VA) para cablear"
+      ],
+      "analysis": "El E340 mejora al S330 al prescindir de HomeBase obligatoria y estrenar batería de cambio rápido. Sus dos lentes y LED frontales vigilan rostros y cajas en color, guardando clips cifrados en 8 GB internos o en una HomeBase S380 futura.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "Eufy Video Doorbell S330 (Dual)",
+      "badge": "Alternativa con HomeBase",
+      "bestFor": "Kits rebajados con HomeBase incluida",
+      "powerSpec": "Batería interna (o versión Wired 16–24V AC)",
+      "connectivitySpec": "Enlace HomeBase / WiFi 2.4 GHz",
+      "storageSpec": "HomeBase o 8 GB eMMC",
+      "priceRange": "159–219 € / 159–229 $",
+      "keySpecs": [
+        "Doble cámara 2K HDR + 1080p",
+        "Delivery Guard",
+        "Versiones Battery y Wired",
+        "0 €/mes"
+      ],
+      "pros": [
+        "Doble perspectiva igual de eficaz",
+        "Ofertas de kit ahorran la base interior",
+        "Copia protegida dentro de casa"
+      ],
+      "cons": [
+        "Batería no extraíble en versión inalámbrica",
+        "Superado en ergonomía por el E340"
+      ],
+      "analysis": "El S330 inauguró la doble cámara de Eufy. Aunque su versión inalámbrica obliga a descolgar el cuerpo para cargar, si encuentras un kit con HomeBase más barato que el E340 más hub suelto sigue siendo gran compra.",
+      "queryES": "Eufy Video Doorbell S330 Dual",
+      "queryUS": "Eufy Video Doorbell S330"
+    },
+    {
+      "name": "Eufy Video Doorbell C31",
+      "badge": "Mejor con microSD y 24/7",
+      "bestFor": "Quienes buscan precio medio o grabar 24/7 por cable",
+      "powerSpec": "Batería extraíble 6500 mAh o 16–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase opcional",
+      "storageSpec": "microSD hasta 128 GB + HomeBase",
+      "priceRange": "99–139 € / 99–129 $",
+      "keySpecs": [
+        "Sensor único 2K (4:3)",
+        "24/7 y pre-roll de 5 s cableado",
+        "Batería desmontable 6500 mAh",
+        "Protección IP65"
+      ],
+      "pros": [
+        "Grabación continua 24/7 en microSD al cablear",
+        "Batería extraíble y buen precio",
+        "Sin cuotas mensuales"
+      ],
+      "cons": [
+        "Sin lente inferior para paquetes pegados",
+        "microSD dentro del cuerpo exterior"
+      ],
+      "analysis": "El C31 sacrifica la segunda lente para bajar de precio y sumar ranura microSD de 128 GB con grabación continua 24/7 al alimentarlo a 16–24V AC (10–40 VA). Su óptica 4:3 cubre bien portales estándar.",
+      "queryES": "Eufy Video Doorbell C31",
+      "queryUS": "Eufy Video Doorbell C31"
+    },
+    {
+      "name": "Eufy Video Doorbell C30",
+      "badge": "Más económico standalone",
+      "bestFor": "Pisos tranquilos en alquiler sin cableado",
+      "powerSpec": "Solo batería 5000 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase opcional",
+      "storageSpec": "microSD hasta 128 GB",
+      "priceRange": "69–99 € / 69–89 $",
+      "keySpecs": [
+        "2K panorámico 16:9",
+        "Solo batería (5000 mAh)",
+        "Llamada de vídeo en directo",
+        "microSD 128 GB"
+      ],
+      "pros": [
+        "Precio mínimo de entrada en Eufy",
+        "Montaje inmediato sin hub",
+        "Cero cuotas"
+      ],
+      "cons": [
+        "Sin soporte cableado ni 24/7",
+        "Formato 16:9 más justo para el suelo"
+      ],
+      "analysis": "El C30 recorta cableado, batería y lente vertical para ofrecer vídeo 2K y grabación local microSD en puertas tranquilas con mínima inversión.",
+      "queryES": "Eufy Video Doorbell C30",
+      "queryUS": "Eufy Video Doorbell C30"
+    },
+    {
+      "name": "Eufy Video Doorbell S220 (T8210)",
+      "badge": "Si ya tienes HomeBase",
+      "bestFor": "Ampliar una HomeBase 2 existente con descuento",
+      "powerSpec": "Batería interna o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz + HomeBase",
+      "storageSpec": "HomeBase (AES-256)",
+      "priceRange": "89–129 € / 89–129 $",
+      "keySpecs": [
+        "2K (2560×1920) 4:3",
+        "Hasta 180 días",
+        "IP65 (-20 a 50 °C)",
+        "Cifrado AES-256"
+      ],
+      "pros": [
+        "Fiable como add-on de HomeBase 2",
+        "Admite transformadores desde 8V AC",
+        "Formato 4:3 equilibrado"
+      ],
+      "cons": [
+        "Batería sellada no extraíble",
+        "Sin microSD ni doble cámara"
+      ],
+      "analysis": "El S220 veterano solo merece la pena si ya posees una HomeBase 2 y compras el módulo suelto rebajado; para empezar de cero superan C31 y E340.",
+      "queryES": "Eufy Video Doorbell S220 T8210",
+      "queryUS": "Eufy Video Doorbell S220"
+    }
+  ],
+  "sections": [
+    {
+      "id": "homebase-s380-cuando-compensa",
+      "heading": "¿Hace falta la Eufy HomeBase S380 (3) o basta el timbre suelto?",
+      "paragraphs": [
+        "Una de las dudas más habituales en Amazon es si los timbres Eufy exigen comprar su base blanca interior. En la gama reciente —E340, C31 y C30— la respuesta es no: los tres se conectan directamente a tu router WiFi de 2.4 GHz y guardan clips en los 8 GB de memoria interna eMMC (E340) o en una tarjeta microSD propia (C31 y C30). Solo el veterano S220 y los paquetes sueltos (add-on) del S330 dependen obligatoriamente de una HomeBase.",
+        "Ahora bien, sumar la Eufy HomeBase S380 (HomeBase 3) aporta tres ventajas clave de seguridad real: primero, almacena los vídeos a salvo dentro de casa aunque alguien arranque o destroce el timbre exterior; segundo, desbloquea reconocimiento facial y detección BionicMind compartida entre cámaras; y tercero, permite instalar un disco duro o SSD SATA de 2,5 pulgadas de hasta 16 TB sin cuotas mensuales ni límites cloud."
+      ],
+      "callout": {
+        "label": "Cuándo amortizarla",
+        "text": "Para una única entrada principal bastan los 8 GB cifrados del E340 o una tarjeta High Endurance de 128 GB en el C31. La HomeBase S380 se amortiza rápidamente cuando instalas dos o más cámaras exteriores Eufy."
+      }
+    },
+    {
+      "id": "bateria-extraible-vs-cableado-16-24v",
+      "heading": "Requisitos eléctricos reales: 8–24V frente a 16–24V AC",
+      "paragraphs": [
+        "Antes de reutilizar el cableado antiguo de tu casa conviene mirar el transformador del cuadro eléctrico. El veterano S220 aceptaba voltajes desde 8V AC (>10 VA). En cambio, los modelos recientes C31 y E340 piden entre 16 y 24V AC (10–40 VA en el C31, y hasta 30 VA recomendados en el E340 para mantener la carga constante de ambas ópticas y sus LED nocturnos).",
+        "Si tu vivienda europea conserva un transformador antiguo de 8V o 12V AC muy justo de potencia, notarás que la batería sigue descargándose lentamente aunque esté conectado por cable o que el timbre mecánico zumba de forma continua. Sustituirlo por un transformador DIN de 24V AC (20–40 VA) soluciona ambos síntomas de raíz."
+      ]
+    },
+    {
+      "id": "doble-camara-vs-single-4-3",
+      "heading": "Doble lente (E340/S330) frente a sensor único 4:3 (C31)",
+      "paragraphs": [
+        "La doble cámara de E340 y S330 brilla especialmente en porches estrechos, puertas retranqueadas o escalones elevados donde los repartidores apoyan las cajas literalmente pegadas al zócalo inferior. Ningún objetivo panorámico 16:9 como el del C30 alcanza ese ángulo muerto. En cambio, si tus entregas se depositan a un metro o más de distancia en el suelo o sobre una repisa, la lente 4:3 del C31 suele cubrir el área completa ahorrándote entre 50 y 70 euros —y añadiendo además grabación 24/7 por cable."
+      ]
+    },
+    {
+      "id": "ecosistemas-y-soporte-local",
+      "heading": "Alexa, Google Home, HomeKit y límites para domótica local",
+      "paragraphs": [
+        "Todos los modelos analizados integran avisos y visualización bajo demanda con Amazon Alexa (Echo Show) y Google Assistant (Nest Hub). Sin embargo, el soporte nativo de Apple HomeKit Secure Video sigue ausente en la familia de videotimbres Eufy y tampoco ofrecen un flujo RTSP/ONVIF abierto y estable comparable al de Reolink para integraciones avanzadas en NVR, Frigate o Synology. Si tu prioridad absoluta es el servidor doméstico abierto, valora primero un timbre cableado PoE nativo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo Eufy comprar según tu puerta y presupuesto",
+    "paragraphs": [
+      "Elige el Eufy E340 si recibes paquetes a diario y buscas la experiencia más completa sin suscripción (doble cámara, visión nocturna en color, batería extraíble y cero hubs obligatorios). Si dispones de cableado 16–24V AC y prefieres grabación continua 24/7 en microSD gastando bastante menos, el Eufy C31 es la apuesta más inteligente del catálogo.",
+      "Deja el Eufy C30 para pisos tranquilos de alquiler sin cables donde solo quieras gastar el mínimo imprescindible. Por su parte, el S330 y el S220 siguen siendo válidos únicamente cuando los encuentras fuertemente rebajados en kit o como ampliación de una HomeBase que ya funciona en tu casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Eufy C30 se puede cablear igual que el C31?",
+      "answer": "No. El C30 va solo con batería de 5000 mAh; para cablear a 16–24V AC y grabar 24/7 necesitas el C31."
+    },
+    {
+      "question": "¿Eufy cobra suscripción mensual?",
+      "answer": "No. Tanto los 8 GB eMMC como las microSD y la HomeBase S380 son gratuitos sin cuotas."
+    },
+    {
+      "question": "¿Qué cambia entre E340 y S330?",
+      "answer": "El E340 añade batería extraíble, doble LED en color y funciona sin HomeBase obligatoria."
+    },
+    {
+      "question": "¿Soportan WiFi de 5 GHz?",
+      "answer": "No, trabajan solo en 2.4 GHz para atravesar mejor muros exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

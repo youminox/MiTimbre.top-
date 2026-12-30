@@ -1,0 +1,166 @@
+{
+  "id": 201,
+  "slug": "cuantos-dispositivos-soporta-un-hub-eufy-o-tapo-h200",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Cuántos Timbres y Cámaras Soporta un Hub",
+  "metaDescription": "Guía práctica sobre cuantas camaras soporta tapo h200 homebase: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cuantas camaras soporta tapo h200 homebase",
+  "secondaryKeywords": [
+    "guia cuantas camaras soporta tapo h200 homebase",
+    "cuantas camaras soporta tapo h200 homebase paso a paso",
+    "solucion cuantas camaras soporta tapo h200 homebase"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cuantas camaras soporta tapo h200 homebase, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Adaptador 5V/9V o 12V DC interior",
+    "connectivitySpec": "Sub-1G / 2.4 GHz + Ethernet",
+    "storageSpec": "microSD 512 GB o SSD/HDD 16 TB",
+    "installSpec": "Vivienda, chalet y oficina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hub TP-Link Tapo H200 admite hasta 4 cámaras o videotimbres compatibles más 64 sensores, pulsadores o interruptores Sub-1G. Por su parte, la base Eufy HomeBase 3 (S380) gestiona hasta 16 cámaras o timbres junto a 34 sensores adicionales (50 equipos en total), aunque Eufy aconseja añadir una segunda base si superas las 10 cámaras simultáneas para mantener fluidez de escritura y latencia baja.",
+  "products": [
+    {
+      "name": "Eufy HomeBase 3 (S380)",
+      "badge": "Mayor Capacidad Local",
+      "bestFor": "Chalets y casas grandes con varios videotimbres, cámaras exteriores y sensores sin cuota mensual",
+      "powerSpec": "Alimentador 12V DC / 2A incluido",
+      "connectivitySpec": "Ethernet RJ45 + WiFi propio hacia cámaras",
+      "storageSpec": "16 GB eMMC + bahía SATA 2,5\" hasta 16 TB",
+      "priceRange": "139–179 € / 149–179 $",
+      "keySpecs": [
+        "Hasta 16 cámaras/timbres + 34 sensores",
+        "Procesador BionicMind de reconocimiento facial local",
+        "Sirena interior integrada de 100 dB"
+      ],
+      "pros": [
+        "Expansión real con disco SSD o HDD de 2,5 pulgadas sin suscripciones",
+        "Descarga de tráfico al router doméstico gracias al enlace radio dedicado"
+      ],
+      "cons": [
+        "No todas las cámaras antiguas de batería admiten las mismas funciones de IA"
+      ],
+      "analysis": "Cuando el presupuesto de seguridad crece más allá de un único videotimbre y quieres centralizar grabaciones de cuatro, seis o diez puntos de vigilancia bajo el mismo techo, la HomeBase 3 (S380) supera claramente el techo de 4 cámaras del Tapo H200. Su bahía SATA de fácil acceso permite añadir un SSD de 1 o 2 TB para meses de historial cifrado.",
+      "queryES": "Eufy HomeBase 3 S380",
+      "queryUS": "Eufy HomeBase 3 S380"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limites-oficiales-tapo-eufy",
+      "heading": "Límites oficiales por marca: cuántas cámaras y sensores caben de verdad",
+      "paragraphs": [
+        "Al buscar cuantas camaras soporta tapo h200 homebase conviene separar siempre los dispositivos de vídeo de los accesorios ligeros de domótica. Un sensor magnético de puerta envía unos pocos bytes cuando cambia de estado, mientras que un timbre 2K transmite varios megabits por segundo de vídeo H.265 en cuanto detecta un repartidor.",
+        "Por esa razón los fabricantes imponen topes distintos para vídeo y para sensores Sub-1G o de contacto. Esta tabla compara las bases locales más vendidas en Amazon:"
+      ],
+      "table": {
+        "caption": "Capacidad máxima oficial y almacenamiento en hubs domésticos",
+        "headers": [
+          "Hub / Base local",
+          "Máx. cámaras / timbres",
+          "Máx. sensores / botones",
+          "Almacenamiento máximo",
+          "Conexión al router"
+        ],
+        "rows": [
+          [
+            "TP-Link Tapo H200",
+            "4 cámaras o videotimbres",
+            "64 (Sub-1G)",
+            "microSD hasta 512 GB",
+            "Ethernet RJ45 o WiFi"
+          ],
+          [
+            "TP-Link Tapo H100",
+            "0 (solo sirena/chime)",
+            "64 (Sub-1G)",
+            "Sin ranura de vídeo",
+            "WiFi 2.4 GHz"
+          ],
+          [
+            "Eufy HomeBase 2 (S280)",
+            "16 cámaras/timbres",
+            "16 contacto + 15 PIR + 3 teclados",
+            "16 GB eMMC fijos",
+            "Ethernet RJ45 / WiFi"
+          ],
+          [
+            "Eufy HomeBase 3 (S380)",
+            "16 cámaras/timbres",
+            "34 sensores/accesorios",
+            "16 GB + HDD/SSD 2,5\" hasta 16 TB",
+            "Ethernet RJ45 / WiFi"
+          ],
+          [
+            "Reolink Home Hub",
+            "8 cámaras IP/batería",
+            "Sin ecosistema sensores",
+            "2 × microSD hasta 512 GB c/u",
+            "Ethernet RJ45"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-limite-real-es-menor",
+      "heading": "Tope teórico frente a rendimiento real en una casa de dos plantas",
+      "paragraphs": [
+        "Aunque la ficha técnica de Eufy autorice 16 cámaras en una sola HomeBase 3, el propio soporte técnico aconseja repartir la carga entre dos bases cuando se superan las 10 cámaras. El motivo no es la memoria, sino el ancho de banda inalámbrico compartido en la banda de 2,4 GHz entre el hub y todos los sensores exteriores.",
+        "En un Tapo H200 ocurre algo parecido si conectas tres cámaras de batería en el jardín y un timbre Tapo D230S1 en la verja: las cuatro unidades graban perfectamente en la misma tarjeta microSD, pero si se activan simultáneamente por lluvia intensa o paso de vehículos, las descargas de miniaturas y vistas previas desde el móvil se vuelven más lentas.",
+        "Conectar siempre el hub por cable Ethernet directo al router —en vez de depender del WiFi— elimina el doble salto inalámbrico y reduce notablemente los retardos al abrir la llamada del timbre."
+      ]
+    },
+    {
+      "id": "espacio-almacenamiento-varias-camaras",
+      "heading": "Cálculo de almacenamiento al compartir microSD o disco duro",
+      "paragraphs": [
+        "Un solo timbre que graba 25 clips diarios de 20 segundos en 2K consume apenas entre 150 y 250 MB al día. En cambio, cuatro equipos activos en una entrada con acera transitada pueden superar 1,2 GB diarios, y si una cámara cableada graba de forma continua 24/7, la demanda salta fácilmente a 12–20 GB por jornada.",
+        "En el Tapo H200 conviene usar tarjetas microSD High Endurance de 256 o 512 GB para evitar fallos prematuros por ciclos de reescritura. En la HomeBase 3 de Eufy, si únicamente grabas eventos por movimiento bastará un SSD SATA barato de 512 GB o 1 TB; si sumas cámaras con grabación continua 24/7, opta por discos de videovigilancia o SSD con buena cifra TBW."
+      ],
+      "callout": {
+        "label": "Dato importante sobre Tapo D235 y H200",
+        "text": "Antes de comprar el Tapo H200 como grabador extra, comprueba la lista exacta de firmware compatible en la web de TP-Link: algunos timbres con microSD integrada también enlazan con el hub como campanilla interior, pero no todos vuelcan la grabación continua sobre la tarjeta del H200."
+      }
+    },
+    {
+      "id": "cuando-anadir-un-segundo-hub",
+      "heading": "Cuándo te conviene instalar una segunda base en lugar de saturar la primera",
+      "paragraphs": [
+        "Más que el número exacto de equipos, la señal definitiva para añadir un segundo hub es la cobertura física. Los muros de ladrillo macizo, forjados de hormigón armado y puertas metálicas atenúan rápidamente la señal entre la base interior y una cámara situada en la caseta del garaje o el patio trasero.",
+        "Colocar un segundo Tapo H200 en el ala opuesta de la vivienda —o una segunda HomeBase 3 conectada a un nodo mesh por Ethernet— acorta la distancia radioeléctrica. Eso no solo evita vídeos entrecortados: reduce la potencia de transmisión que necesitan las cámaras a batería y puede alargar entre un 25 % y un 40 % la duración de cada recarga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden conectar dos hubs Tapo H200 en la misma cuenta de la app?",
+      "answer": "Sí. La app Tapo gestiona múltiples hubs dentro de la misma casa, por lo que puedes vincular hasta 4 cámaras en cada H200 y disparar reglas cruzadas como hacer sonar ambas sirenas si se abre un sensor de ventana."
+    },
+    {
+      "question": "¿Los sensores antiguos de Eufy HomeBase 2 funcionan en la HomeBase 3?",
+      "answer": "Sí, los sensores de entrada, movimiento y teclados oficiales suelen ser compatibles tras volver a emparejarlos manualmente; lo que no existe aún es una migración automática con un solo botón entre ambas bases."
+    },
+    {
+      "question": "¿El límite de 64 dispositivos del Tapo H200 incluye bombillas y enchufes WiFi?",
+      "answer": "No. Las bombillas, tiras LED y enchufes WiFi hablan directamente con el router doméstico y no descuentan plazas de los 64 dispositivos Sub-1G del Tapo H200."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

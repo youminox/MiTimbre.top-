@@ -1,0 +1,219 @@
+{
+  "id": 128,
+  "slug": "tp-link-tapo-d130-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "TP-Link Tapo D130: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de TP-Link Tapo D130 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "tp-link tapo d130 analisis",
+  "secondaryKeywords": [
+    "tp-link tapo d130 opiniones",
+    "tp-link tapo d130 precio amazon",
+    "tp-link tapo d130 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (TP-Link Tapo D130) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "TP-Link Tapo D130"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cableado 8–24V AC (mín. 10 VA)",
+    "connectivitySpec": "WiFi 2.4 GHz (WPA3)",
+    "storageSpec": "microSD 512 GB (24/7) o nube",
+    "installSpec": "Par de cables existente + chime"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link Tapo D130 es el videotimbre cableado más equilibrado para quienes ya tienen dos hilos de 8–24V AC junto a la puerta y buscan grabación continua 24/7 sin pagar cuotas mensuales ni recargar baterías jamás. Reúne sensor 2K 5MP con ángulo real de 180°, visión nocturna en color con focos LED, microSD hasta 512 GB y campanilla interior incluida a un precio notablemente inferior al de Ring o Nest.",
+  "comparisonTable": {
+    "caption": "TP-Link Tapo D130 frente a sus tres alternativas cableadas más populares",
+    "headers": [
+      "Modelo",
+      "Resolución y campo",
+      "Alimentación",
+      "Grabación 24/7 local",
+      "Suscripción",
+      "Chime en caja"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo D130",
+        "2K 5MP · 180° D (172° H)",
+        "8–24V AC (mín. 10 VA)",
+        "Sí (microSD 512 GB)",
+        "No obligatoria",
+        "Sí"
+      ],
+      [
+        "Reolink WiFi (D340W)",
+        "2K+ 5MP · 180° D",
+        "12–24V AC / 24V DC",
+        "Sí (microSD 256 GB + NVR)",
+        "No (RTSP/ONVIF)",
+        "Sí"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP · 180° D",
+        "Batería 10.000 mAh / 8–24V",
+        "Sí (microSD 512 GB)",
+        "No obligatoria",
+        "Sí (en kit)"
+      ],
+      [
+        "Ring Video Doorbell Wired",
+        "1080p HD · 155° H",
+        "10–24V AC (mín. 10 VA)",
+        "No (solo clips nube)",
+        "Sí (Ring Home)",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo D130 2K Cableado",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Casas y chalets con cableado 8–24V AC previo que quieren vídeo 2K de pies a cabeza, foco nocturno y 0 €/mes",
+      "powerSpec": "Exclusivo cableado 8–24V AC (10 VA mín.)",
+      "connectivitySpec": "WiFi 2.4 GHz (IEEE 802.11b/g/n, WPA3)",
+      "storageSpec": "microSD hasta 512 GB + Tapo Care opcional",
+      "priceRange": "79–109 € / 79–109 $",
+      "keySpecs": [
+        "Sensor CMOS 1/2,7\" 5MP (2560×1920) F1.8",
+        "Óptica ultra angular 180° D / 172° H / 144° V",
+        "IR 850 nm (10 m) + focos LED en color",
+        "IA local: personas, vehículos, mascotas y paquetes",
+        "Resistencia exterior IP65"
+      ],
+      "pros": [
+        "Grabación continua 24/7 en microSD de hasta 512 GB sin cuotas recurrentes",
+        "Arranca desde transformadores de 8V AC (10 VA), evitando cambios en muchos hogares europeos",
+        "Incluye campanilla enchufable, cuña horizontal y jumper de puenteo para el chime antiguo",
+        "Visión nocturna en color muy útil gracias a los focos frontales integrados"
+      ],
+      "cons": [
+        "Solo funciona en banda WiFi 2.4 GHz (sin 5 GHz ni puerto Ethernet)",
+        "No soporta RTSP/ONVIF nativo con la misma apertura que Reolink para servidores Frigate/NVR",
+        "Carece de compatibilidad con Apple HomeKit"
+      ],
+      "analysis": "TP-Link ha sabido posicionar el Tapo D130 exactamente donde muchos usuarios sufren limitaciones: presupuestos contenidos con cableado previo de 8V o 12V donde otros equipos exigen 16V mínimos. Su sensor de 5 megapíxeles (2560 × 1920) unido a una lente de 1,18 mm con apertura F1.8 entrega un ángulo vertical de 144° que capta sin esfuerzo tanto la cara de una visita cercana como las cajas apoyadas en el suelo. Además, al carecer de batería interna gana un chasis más delgado, menor degradación térmica al sol de verano y capacidad para grabar de forma ininterrumpida en tarjetas microSD High Endurance de hasta 512 GB. El sonido bidireccional incorpora cancelación de ruido efectiva, y la seguridad de enlace sube el listón con WPA3 y cifrado AES de 128 bits sobre SSL/TLS.",
+      "queryES": "TP-Link Tapo D130",
+      "queryUS": "TP-Link Tapo D130"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Alternativa domótica abierta",
+      "bestFor": "Usuarios de Home Assistant, Synology o NVR que exigen RTSP/ONVIF y WiFi de 5 GHz",
+      "powerSpec": "Cableado 12–24V AC / 24V DC",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "microSD 256 GB + FTP/NVR/RTSP",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Soporte nativo RTSP, ONVIF y RTMP",
+        "WiFi 5 GHz y pre-roll de 6 s",
+        "Chime incluido en caja"
+      ],
+      "pros": [
+        "Integración abierta líder en Home Assistant y grabadores IP",
+        "Doble banda WiFi para evitar congestión en 2.4 GHz"
+      ],
+      "cons": [
+        "Exige mínimo 12V AC (no arranca con transformadores de 8V)"
+      ],
+      "analysis": "Si tu instalación eléctrica ofrece al menos 12–24V AC y planeas integrar la cámara en un NVR local o Home Assistant sin depender de ninguna app de marca, el Reolink D340W vale la pequeña diferencia de precio sobre el Tapo D130.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Ring Video Doorbell Wired",
+      "badge": "Alternativa económica Alexa",
+      "bestFor": "Hogares con dispositivos Echo Show que priorizan simplicidad y ya pagan suscripción Ring",
+      "powerSpec": "Cableado 10–24V AC (10 VA mín.)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Solo nube (Ring Home)",
+      "priceRange": "49–69 € / 49–64 $",
+      "keySpecs": [
+        "Vídeo 1080p HD compactísimo",
+        "Integración directa con Echo Show",
+        "Alertas rápidas con vista previa (pago)"
+      ],
+      "pros": [
+        "Precio inicial de compra muy agresivo",
+        "Tamaño muy discreto para marcos estrechos"
+      ],
+      "cons": [
+        "Sin suscripción no guarda ni un solo clip; no incluye chime ni foco LED"
+      ],
+      "analysis": "Aunque de entrada el Ring Wired cuesta unos 25–35 euros menos, la falta de microSD obliga a abonar una cuota mensual si deseas historial de vídeo. Al cabo de doce meses ya resulta más caro que el Tapo D130.",
+      "queryES": "Ring Video Doorbell Wired",
+      "queryUS": "Ring Video Doorbell Wired"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-5mp-y-vision-nocturna",
+      "heading": "Sensor 2K 5MP, ángulo real de 180° y focos LED nocturnos",
+      "paragraphs": [
+        "En pruebas de campo, la óptica gran angular del Tapo D130 (180° diagonal, 172° horizontal y 144° vertical) consigue algo poco común en timbres compactos: encuadrar la cabeza de un visitante alto y el suelo debajo de la cerradura en un único flujo 4:3 de 2560 × 1920 píxeles, con procesado WDR y reducción de ruido 3DNR para suavizar los contraluces del mediodía.",
+        "Por defecto graba a 15 fotogramas por segundo para ahorrar espacio, aunque la aplicación permite subir hasta 20, 25 o 30 fps si priorizas fluidez sobre autonomía de la tarjeta. Por la noche combina infrarrojos de 850 nm (alcance útil de hasta 10 metros) con focos LED blancos integrados que se activan al detectar siluetas, entregando color fiel para identificar ropa o paquetes a oscuras."
+      ]
+    },
+    {
+      "id": "ia-local-y-almacenamiento-24-7",
+      "heading": "Detección IA gratuita y grabación continua 24/7 en microSD",
+      "paragraphs": [
+        "Uno de los aciertos de TP-Link es ejecutar la clasificación de movimiento directamente en el procesador del timbre, sin exigir Tapo Care para filtrar personas, mascotas, vehículos o paquetes. Al configurar zonas de actividad en la app puedes ignorar la acera exterior y centrar los avisos únicamente en los dos metros previos a tu entrada.",
+        "La ranura lateral sellada admite tarjetas microSD de hasta 512 GB. Para aprovechar la grabación continua 24/7 resulta imprescindible montar una tarjeta tipo High Endurance (como Samsung PRO Endurance o SanDisk Max Endurance), capaz de soportar miles de ciclos de sobreescritura sin corromperse tras unos meses."
+      ]
+    },
+    {
+      "id": "requisitos-electricos-y-montaje",
+      "heading": "Cableado 8–24V AC, instalación paso a paso y chime incluido",
+      "paragraphs": [
+        "El Tapo D130 exige alimentación continua en alterna entre 8 V y 24 V AC con un mínimo de 10 VA. Antes de quitar tu timbre viejo, mide en los bornes con un multímetro en modo VAC y comprueba la etiqueta del transformador en el cuadro eléctrico. Si tienes un modelo de 8V AC pero solo 4–5 VA, podrías sufrir reinicios cuando se enciendan los focos LED; en ese caso sustituye el transformador por uno de 16V o 24V AC.",
+        "En la caja encontrarás el jumper de derivación para puentear la campanilla mecánica existente (evitando zumbidos y caídas de tensión) y un receptor chime enchufable con múltiples melodías. Si tu vivienda no dispone de cables previos, recuerda que el D130 no lleva batería: tendrás que pasar un adaptador de enchufe de 24V o irte al Tapo D235."
+      ],
+      "callout": {
+        "label": "Diferencia clave frente a Tapo D235",
+        "text": "Si ya tienes cableado estable y no necesitas respaldo si se va la luz, elige el D130 por ser más económico y compacto. Si dudas de tu cableado o quieres batería de reserva ante cortes eléctricos, sube al Tapo D235."
+      }
+    },
+    {
+      "id": "ecosistemas-y-veredicto",
+      "heading": "Integración con Alexa, Google Home y a quién le compensa",
+      "paragraphs": [
+        "El D130 enlaza sin complicaciones con Amazon Alexa y Google Assistant para anunciar la pulsación en altavoces inteligentes y mostrar el directo en Echo Show o Nest Hub. Su red se limita a 2.4 GHz (aunque con seguridad moderna WPA3), lo que beneficia el alcance a través de puertas blindadas y muros exteriores, pero puede resultar sensible a interferencias en bloques saturados.",
+        "En definitiva, si valoras la libertad de no pagar cuotas mensuales, buscas vídeo 2K ultrapanorámico y ya dispones de dos hilos junto a la puerta, el Tapo D130 entrega más hardware por euro invertido que prácticamente cualquier alternativa de marcas tradicionales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El TP-Link Tapo D130 permite hacer sonar mi timbre ding-dong mecánico actual?",
+      "answer": "No de forma directa con la misma fluidez que otros modelos que traen Power Kit pasivo; el kit del D130 prioriza puentear la campanilla mecánica con el jumper incluido y emitir el aviso sonoro desde el receptor enchufable Tapo que viene en la caja."
+    },
+    {
+      "question": "¿Cuántos días de grabación continua caben en una microSD de 256 GB?",
+      "answer": "A resolución 2K en 15 fps con compresión H.264, una tarjeta de 256 GB suele retener entre 18 y 25 días de vídeo ininterrumpido 24/7. Si grabas solo por eventos detectados por IA, el historial se alarga a varios meses."
+    },
+    {
+      "question": "¿Funciona el Tapo D130 si se cae internet pero hay electricidad?",
+      "answer": "Sí continúa grabando localmente sobre la tarjeta microSD mientras siga alimentado por el transformador, aunque dejarás de recibir notificaciones en el móvil fuera de casa hasta que regrese la conexión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

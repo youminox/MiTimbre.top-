@@ -1,0 +1,225 @@
+{
+  "id": 248,
+  "slug": "timbres-google-nest-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Google Nest Doorbell: Batería vs Cableado Comparativa",
+  "metaDescription": "Todo sobre la línea Google Nest Doorbell en Amazon: diseño, historial gratuito de 3 horas, Nest Aware e integración con Google Home.",
+  "primaryKeyword": "timbres google nest comparativa",
+  "secondaryKeywords": [
+    "timbres google nest comparativa amazon",
+    "cual elegir google nest doorbell batería"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Google Nest Doorbell Batería",
+    "Google Nest Doorbell Cableado"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 6.000 mAh / 16–24V AC",
+    "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+    "storageSpec": "3–6 h nube gratis + Nest Aware",
+    "installSpec": "Hogares con Google Home y Android"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1439,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama actual de Google Nest Doorbell, el modelo a batería es el más fácil de encontrar en Europa y España (batería de 6.000 mAh o cableado 8–24V AC, ratio 3:4 y 3 horas de historial gratis). Si dispones de transformador de 16–24V AC en vivienda unifamiliar, el modelo cableado de 2.ª generación reduce tamaño y permite grabación continua 24/7 con Nest Aware Plus; la nueva 3.ª generación cableada da el salto a vídeo 2K HDR, encuadre cuadrado de 166° y 6 horas de historial gratuito, aunque su disponibilidad varía según país.",
+  "comparisonTable": {
+    "caption": "Comparativa de los modelos Google Nest Doorbell disponibles según generación y alimentación",
+    "headers": [
+      "Modelo",
+      "Resolución y ratio",
+      "Alimentación",
+      "Historial gratis",
+      "Grabación 24/7 (Plus)",
+      "Ancho chasis"
+    ],
+    "rows": [
+      [
+        "Nest Doorbell (Batería)",
+        "960×1280 HDR · 3:4 (145°)",
+        "Li-Ion 6.000 mAh o 8–24V AC",
+        "3 h eventos",
+        "No",
+        "46 mm"
+      ],
+      [
+        "Nest Doorbell Cableado 2.ª Gen",
+        "960×1280 HDR · 3:4 (145°)",
+        "16–24V AC (10–40 VA)",
+        "3 h eventos",
+        "Sí (10 días)",
+        "41 mm"
+      ],
+      [
+        "Nest Doorbell Cableado 3.ª Gen",
+        "2K HDR · 1:1 (166°)",
+        "16–24V AC cableado",
+        "6 h eventos",
+        "Sí (10 días)",
+        "Compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Google Nest Doorbell (Batería)",
+      "badge": "Más Compatible en Europa",
+      "bestFor": "Pisos, alquileres o casas europeas con transformador antiguo de 8–12V AC que quieren Google Home",
+      "powerSpec": "Batería Li-Ion 6.000 mAh (3,65V) o 8–24V AC (10 VA)",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "3 horas nube gratis + Nest Aware opcional",
+      "priceRange": "149–199 € / 149–179 $",
+      "keySpecs": [
+        "Sensor 1,3 MP HDR (960×1280 a 30 fps)",
+        "Ángulo diagonal 145° en formato vertical 3:4",
+        "Certificación IP54 (-20 °C a 40 °C)",
+        "Detección IA local de personas, paquetes y animales",
+        "Buffer interno de respaldo hasta 1 hora sin WiFi"
+      ],
+      "pros": [
+        "3 horas gratuitas de historial por eventos sin contratar suscripción",
+        "HDR excelente cuando da el sol directo en el portal",
+        "Acepta transformadores de 8V y 12V AC además de uso sin cables",
+        "Anuncios instantáneos en Nest Hub, Nest Mini y relojes Wear OS"
+      ],
+      "cons": [
+        "Batería sellada: obliga a retirar la unidad completa para recargar por USB-C",
+        "No admite grabación continua 24/7 ni siquiera estando cableado",
+        "La resolución vertical se queda corta frente a sensores 2K modernos"
+      ],
+      "analysis": "El Nest Doorbell a batería es la opción más versátil en Europa: admite transformadores clásicos de 8V y 12V AC (mientras los modelos cableados exigen 16–24V AC), conserva hasta una hora de eventos si cae el WiFi e incluye tres horas de historial gratuito en la nube.",
+      "queryES": "Google Nest Doorbell Bateria",
+      "queryUS": "Google Nest Doorbell Battery"
+    },
+    {
+      "name": "Google Nest Doorbell Cableado (2.ª Gen)",
+      "badge": "Estilizado + 24/7",
+      "bestFor": "Viviendas en América o reformas europeas con 16–24V AC que buscan grabación continua y chasis estrecho",
+      "powerSpec": "16–24V AC, 50/60 Hz (10–40 VA)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz (802.11a/b/g/n/ac)",
+      "storageSpec": "3 h gratis + Nest Aware / Aware Plus",
+      "priceRange": "159–199 € / 149–179 $",
+      "keySpecs": [
+        "Sensor 1,3 MP HDR vertical 960×1280 (3:4)",
+        "Cuerpo estrecho de 41 mm para marcos reducidos",
+        "Soporte de grabación continua 24/7 (Aware Plus)",
+        "Conector de campanilla Chime incluido"
+      ],
+      "pros": [
+        "Sin recargas nunca y diseño mucho más compacto que la versión a batería",
+        "Graba de forma continua 24/7 durante 10 días con el plan superior",
+        "Conserva un HDR sobresaliente y 3 h gratuitas de eventos"
+      ],
+      "cons": [
+        "No compatible con transformadores de 8V o 12V AC muy habituales en Europa",
+        "Sin ranura microSD ni acceso RTSP/ONVIF para NVR",
+        "Resolución superada por la 3.ª generación cableada 2K"
+      ],
+      "analysis": "La 2.ª generación cableada reduce tamaño y desbloquea grabación continua 24/7 con Nest Aware Plus. Solo conviene frente a la 3.ª generación cuando aparece claramente rebajada o necesitas su chasis estrecho de 41 mm.",
+      "queryES": "Google Nest Doorbell cableado",
+      "queryUS": "Google Nest Doorbell Wired 2nd Gen"
+    },
+    {
+      "name": "Google Nest Doorbell Cableado (3.ª Gen 2K)",
+      "badge": "Máxima Calidad Google",
+      "bestFor": "Usuarios de Google Home en mercados con disponibilidad oficial que quieren 2K HDR y 166°",
+      "powerSpec": "Cableado 16–24V AC (requiere voltaje compatible)",
+      "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+      "storageSpec": "6 h eventos gratis + Nest Aware / Google Home Premium",
+      "priceRange": "179–219 € / 179–199 $",
+      "keySpecs": [
+        "Vídeo 2K HDR con Zoom y recorte digital",
+        "Ángulo de 166° con relación cuadrada 1:1",
+        "6 horas gratuitas de historial por eventos",
+        "Notificaciones descriptivas impulsadas por Gemini"
+      ],
+      "pros": [
+        "Salto real en nitidez y cobertura vertical/horizontal frente a las gen. anteriores",
+        "Duplica el historial gratuito en la nube (de 3 a 6 horas)",
+        "Integración nativa con Pixel Tablet, Nest Hub y Google TV Streamer"
+      ],
+      "cons": [
+        "Disponibilidad regional limitada según país fuera de Norteamérica y Reino Unido",
+        "Sigue dependiendo de suscripción de pago para historiales de 30–60 días y 24/7"
+      ],
+      "analysis": "La 3.ª generación salta a 2K HDR cuadrado (1:1) con 166° de ángulo para cubrir rostro y paquetes sin doble sensor, duplica a 6 horas el historial gratis y añade resúmenes descriptivos con Gemini en Google Home.",
+      "queryES": "Google Nest Doorbell 2K cableado",
+      "queryUS": "Google Nest Doorbell Wired 3rd Gen 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-clave-voltaje-y-bateria",
+      "heading": "Batería frente a cableado: el detalle eléctrico que muchos ignoran",
+      "paragraphs": [
+        "La mayoría de compradores supone que el único criterio entre el Nest Doorbell a batería y el cableado es la presencia o ausencia de cables. En la práctica, el detalle eléctrico es igual de importante: la versión a batería funciona sin cables y también acepta alimentación continua entre 8V y 24V AC, lo que la hace compatible con la inmensa mayoría de transformadores DIN domésticos europeos. Las versiones cableadas de 2.ª y 3.ª generación requieren estrictamente 16–24V AC (10–40 VA).",
+        "Otro matiz relevante es el comportamiento de la grabación: incluso cuando cableas el Nest Doorbell a batería, el hardware mantiene su diseño de bajo consumo y no habilita grabación continua 24/7; simplemente evita tener que desmontar el equipo cada 2 a 4 meses para cargarlo por USB-C."
+      ]
+    },
+    {
+      "id": "encuadre-3-4-vs-1-1-y-hdr",
+      "heading": "Óptica vertical 3:4 frente al nuevo sensor 2K cuadrado 1:1",
+      "paragraphs": [
+        "Donde Nest lleva años sobresaliendo frente a timbres chinos más baratos es en la gestión del contraluz. En porches orientados al oeste durante el atardecer, muchos sensores 2K económicos queman el fondo y dejan la cara de la visita en sombra; el procesado HDR de Google equilibra la exposición de forma muy natural.",
+        "Al pasar de los 145° (3:4) del modelo a batería y 2.ª gen a los 166° (1:1) de la 3.ª gen cableada ganas tanto detalle lateral en porches anchos como nitidez real en rostros y etiquetas de paquetes mediante zoom digital, sin necesidad de montar un segundo sensor óptico en la parte inferior."
+      ]
+    },
+    {
+      "id": "nest-aware-y-coste-hogar",
+      "heading": "Historial gratuito de 3–6 horas y cómo funciona la suscripción por hogar",
+      "paragraphs": [
+        "A diferencia de Ring —que sin suscripción bloquea por completo cualquier vídeo pasado—, todos los Google Nest Doorbell incluyen entre 3 y 6 horas de clips recientes por evento sin pagar nada, junto con detección local de personas, paquetes, vehículos y mascotas. Es un colchón muy práctico si te pierdes una llamada mientras estás en la ducha o conduciendo.",
+        "Si necesitas guardar eventos de semanas atrás o grabación continua 24/7, Google factura su suscripción por vivienda completa (no por cámara individual). Si únicamente tienes un timbre, el coste anual resulta menos competitivo que un Tapo D235 con microSD; si ya cuentas con varias cámaras Nest en jardín y salón, una única cuota cubre todo el ecosistema dentro de Google Home."
+      ],
+      "callout": {
+        "label": "Compatibilidad con HomeKit y Alexa",
+        "text": "Los timbres Nest no son compatibles de forma nativa con Apple HomeKit Secure Video (requieren puentes de terceros como Starling Home Hub). Con Alexa permiten avisos básicos mediante skill, pero la experiencia fluida se reserva a Nest Hub, Chromecast y Google TV."
+      }
+    },
+    {
+      "id": "clima-frio-y-carga",
+      "heading": "Autonomía real, temperaturas extremas y mantenimiento",
+      "paragraphs": [
+        "En pruebas de uso con batería sola, el Nest Doorbell a batería ofrece entre 1,5 y 4 meses según el número diario de detecciones y la temperatura exterior. Bajo cero, la química de iones de litio limita la recarga automática aunque esté cableado, funcionando hasta -20 °C pero reduciendo autonomía.",
+        "Al tener batería interna sellada y no extraíble, durante el proceso de carga USB-C (unas 5 horas) la puerta queda sin cámara ni timbre físico. Si vives en un chalet frío con mucho paso diario, cablearlo desde el primer día a un transformador compatible evita ese inconveniente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Google Nest Doorbell elegir según tu país y cableado",
+    "paragraphs": [
+      "En España y países con transformadores antiguos de 8–12V AC, compra el Google Nest Doorbell a batería: evitarás obras eléctricas en el cuadro y podrás conectarlo al cableado actual sin sustos. Asegúrate de revisar si necesitas también una cuña adicional para esquinas muy cerradas.",
+      "Si vives en vivienda con transformador de 16–24V AC o piensas instalar uno nuevo en carril DIN y puedes adquirir la versión cableada de 3.ª generación 2K, es la compra claramente más longeva por nitidez, ángulo de 166° y 6 horas de historial gratuito. Revisa siempre la garantía de importación si la adquieres fuera del canal oficial de tu región."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Google Nest Doorbell sin pagar Nest Aware?",
+      "answer": "Sí. Incluye 3 horas de historial reciente por eventos en el modelo a batería y 2.ª gen cableada (6 horas en la 3.ª gen cableada), además de notificaciones inteligentes y vídeo en directo gratuito."
+    },
+    {
+      "question": "¿Puedo hacer sonar el timbre mecánico de casa con un Nest Doorbell?",
+      "answer": "Sí. El modelo a batería y las variantes cableadas son compatibles con campanillas electromecánicas convencionales (con el adaptador Chime incluido en las versiones cableadas) y además anuncian la visita en altavoces Nest Mini y pantallas Nest Hub."
+    },
+    {
+      "question": "¿El Nest Doorbell a batería graba 24/7 si le conecto cables?",
+      "answer": "No. Incluso conectado a un transformador de 8–24V AC, el modelo a batería solo graba por eventos de movimiento o llamada; la grabación continua 24/7 de hasta 10 días es exclusiva de los modelos Nest Doorbell cableados con plan Plus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

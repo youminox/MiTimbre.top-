@@ -1,0 +1,169 @@
+{
+  "id": 170,
+  "slug": "que-diferencia-hay-entre-tapo-h100-y-tapo-h200",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "TP-Link Tapo H100 vs H200: Qué Hub Necesitas",
+  "metaDescription": "Guía práctica sobre tapo h100 vs h200 diferencias: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "tapo h100 vs h200 diferencias",
+  "secondaryKeywords": [
+    "guia tapo h100 vs h200 diferencias",
+    "tapo h100 vs h200 diferencias paso a paso",
+    "solucion tapo h100 vs h200 diferencias"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre tapo h100 vs h200 diferencias, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "H100 enchufe AC / H200 9V DC",
+    "connectivitySpec": "Sub-1 GHz + WiFi / Ethernet",
+    "storageSpec": "Sin ranura (H100) vs 512 GB (H200)",
+    "installSpec": "Interior junto al router"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia decisiva entre el Tapo H100 y el Tapo H200 está en el vídeo y el almacenamiento: el H100 solo actúa como centralita y campanilla para hasta 64 sensores o pulsadores Sub-1 GHz sin admitir cámaras ni tarjetas microSD. El H200 añade puerto Ethernet RJ45, ranura microSD de hasta 512 GB y soporte para conectar hasta cuatro cámaras o videotimbres de batería como el Tapo D230S1 o C420.",
+  "products": [
+    {
+      "name": "TP-Link Tapo H200 Smart Hub",
+      "badge": "Recomendado para Timbres",
+      "bestFor": "Centralizar hasta 4 cámaras o videotimbres Tapo con grabación local sin cuotas y 64 sensores",
+      "powerSpec": "Adaptador 9V DC / 0,85 A (AC 100–240V)",
+      "connectivitySpec": "Ethernet RJ45 + WiFi 2.4 GHz + Sub-1 GHz",
+      "storageSpec": "microSD hasta 512 GB (integrada en el hub)",
+      "priceRange": "29–45 € / 29–49 $",
+      "keySpecs": [
+        "Soporta 4 cámaras/timbres + 64 dispositivos IoT",
+        "19 tonos de aviso y sirena de hasta 90 dB",
+        "Banda Sub-1 GHz (868 MHz EU / 922 MHz US)",
+        "Incluye cable Ethernet RJ45 y adaptador"
+      ],
+      "pros": [
+        "Resguarda las grabaciones dentro de casa aunque roben el timbre exterior",
+        "La toma RJ45 reduce cortes y latencia frente a depender solo del WiFi"
+      ],
+      "cons": [
+        "Requiere toma de corriente con alimentador externo en lugar de ir al enchufe directo"
+      ],
+      "analysis": "Para cualquiera que instale un videotimbre Tapo a batería o quiera prescindir de pagar Tapo Care, el H200 resulta indispensable porque traslada la memoria microSD al interior de la vivienda y mejora la autonomía del equipo exterior mediante radio Sub-1 GHz.",
+      "queryES": "TP-Link Tapo H200 Hub Inteligente",
+      "queryUS": "TP-Link Tapo H200 Smart Hub"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-hardware-h100-h200",
+      "heading": "Arquitectura interna: por qué no son intercambiables aunque ambos suenen a 90 dB",
+      "paragraphs": [
+        "A primera vista, las fichas comerciales de ambos hubs se parecen demasiado: ambos emplean la misma sirena integrada de hasta 90 dB con 19 tonos seleccionables, se gestionan desde la app Tapo y enlazan hasta 64 accesorios Sub-1 GHz (contactos de puerta, sensores de movimiento, botones y detectores de agua). Esa similitud provoca muchas compras equivocadas cuando alguien busca ampliar un timbre con cámara.",
+        "La separación real aparece en el procesador de flujos y las interfaces físicas. El Tapo H100 está concebido como pasarela ligera de enchufe directo (72 × 62,5 × 51 mm) conectada exclusivamente por WiFi de 2,4 GHz. Carece de decodificación de vídeo, de puerto de red cableado y de lector microSD. El Tapo H200, más plano (71,45 × 71,45 × 31,25 mm), se alimenta mediante un transformador de 9V DC / 0,85 A, incorpora boca Ethernet RJ45 para engancharlo al router y gestiona grabación cifrada de hasta cuatro cámaras o videotimbres compatibles sobre una microSD de hasta 512 GB."
+      ],
+      "table": {
+        "caption": "Comparativa técnica directa entre TP-Link Tapo H100 y TP-Link Tapo H200",
+        "headers": [
+          "Característica",
+          "TP-Link Tapo H100",
+          "TP-Link Tapo H200"
+        ],
+        "rows": [
+          [
+            "Soporte de cámaras y videotimbres",
+            "No (0 equipos de vídeo)",
+            "Sí (hasta 4 unidades; doble lente cuenta como 2)"
+          ],
+          [
+            "Almacenamiento local microSD",
+            "No dispone de ranura",
+            "Sí, tarjeta microSD hasta 512 GB"
+          ],
+          [
+            "Conexión al router",
+            "Solo WiFi 2,4 GHz",
+            "Ethernet RJ45 + WiFi 2,4 GHz"
+          ],
+          [
+            "Dispositivos IoT Sub-1 GHz",
+            "Hasta 64 sensores, botones o interruptores",
+            "Hasta 64 sensores, botones o interruptores"
+          ],
+          [
+            "Banda de radiofrecuencia",
+            "868 MHz (EU) / 922 MHz (US)",
+            "863,35–868,35 MHz (EU) / 920,9–922,3 MHz (US)"
+          ],
+          [
+            "Sirena y campanilla",
+            "19 melodías, máximo 90 dB",
+            "19 melodías, máximo 90 dB"
+          ],
+          [
+            "Formato de alimentación",
+            "Enchufe directo AC 100–240V",
+            "Adaptador externo 9V DC / 0,85 A"
+          ],
+          [
+            "Precio orientativo",
+            "19–29 € / 19–29 $",
+            "29–45 € / 29–49 $"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-timbres-tapo",
+      "heading": "Qué videotimbres Tapo necesitan el H200 y cuáles funcionan con el H100",
+      "paragraphs": [
+        "Conviene comprobar la matriz oficial antes de sacar la cartera. El Tapo D230S1 se enlaza de forma obligatoria al H200 para transmitir el vídeo, sonar dentro de casa y volcar los clips en la microSD protegida. Cámaras de batería como las Tapo C420 o C400 también exigen H200 (o el modelo superior H500 si buscas disco duro y hasta 16 cámaras).",
+        "En cambio, si ya tienes un timbre autónomo con ranura propia en la carcasa —como el Tapo D235 o el D210— puedes usar un H100 únicamente como campanilla adicional en otra habitación o en el piso superior cuando configuras una automatización en la app o sincronizas el aviso de timbre. Sin embargo, el H100 jamás recibirá ni guardará los vídeos grabados de ese timbre."
+      ],
+      "callout": {
+        "label": "Error frecuente al comprar en Amazon",
+        "text": "Revisa siempre la región de radio Sub-1 GHz. Los accesorios europeos operan en 863–868 MHz mientras que los estadounidenses usan 920–922 MHz; un sensor o timbre comprado en Amazon US no enlazará con un hub EU."
+      }
+    },
+    {
+      "id": "alcance-sub1ghz-y-cableado-ethernet",
+      "heading": "Ventaja práctica del puerto RJ45 y de la red Sub-1 GHz",
+      "paragraphs": [
+        "En casas con paredes gruesas de hormigón o múltiples routers vecinos saturando el espectro de 2,4 GHz, la frecuencia Sub-1 GHz (~868 MHz en Europa) atraviesa obstáculos físicos con menor atenuación y exige una fracción de la energía que demanda un chip WiFi convencional. Según TP-Link, esta capa de bajo consumo multiplica la duración de pilas en sensores y pulsadores frente a dispositivos WiFi equivalentes.",
+        "Al añadir un cable Ethernet RJ45 al Tapo H200 se elimina además el cuello de botella inalámbrico en el salto entre el hub y el router. El resultado se nota al abrir el directo de la entrada desde fuera de casa: la negociación del flujo de vídeo responde antes y la grabación local no se interrumpe si tu WiFi doméstico sufre interferencias momentáneas."
+      ]
+    },
+    {
+      "id": "cuando-compensan-h100-h200-o-varios",
+      "heading": "Cómo elegir entre H100, H200 o una combinación en viviendas grandes",
+      "paragraphs": [
+        "El H100 sigue teniendo mucho sentido en pisos pequeños donde únicamente instalas sensores de ventana, botones de pánico o un repetidor acústico extra en el dormitorio principal. Su formato compacto sin cables colgando resulta más limpio sobre una toma de pared.",
+        "Si el punto de partida es un videotimbre de batería, cámaras exteriores sin enchufe o el deseo de proteger la microSD frente al vandalismo en la fachada, el H200 amortiza su sobreprecio de unos diez o quince euros desde el primer día. En viviendas de dos o tres plantas, una estrategia eficaz consiste en ubicar un H200 cableado junto al router para las cámaras y la grabación, y sumar un H100 barato en la planta alta dedicado a reforzar la alerta sonora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un Tapo H100 para grabar vídeos de mi timbre Tapo D230?",
+      "answer": "No. El Tapo H100 carece de ranura microSD y de soporte para flujos de vídeo; solo enlaza sensores, interruptores y botones Sub-1 GHz. Para el Tapo D230S1 o cámaras C400/C420 necesitas obligatoriamente un Tapo H200 o H500."
+    },
+    {
+      "question": "¿Cuántos timbres o cámaras admite simultáneamente el Tapo H200?",
+      "answer": "Hasta 4 cámaras o videotimbres en total (las cámaras de doble objetivo computan como dos dispositivos), combinados con hasta 64 sensores, pulsadores o detectores Sub-1 GHz."
+    },
+    {
+      "question": "¿El Tapo H200 funciona sin cable Ethernet si lo conecto por WiFi?",
+      "answer": "Sí, admite conexión WiFi de 2,4 GHz, lo que permite colocarlo en una zona intermedia para mejorar la cobertura hacia el timbre exterior. Aun así, TP-Link recomienda cable Ethernet RJ45 siempre que sea viable para garantizar máxima estabilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

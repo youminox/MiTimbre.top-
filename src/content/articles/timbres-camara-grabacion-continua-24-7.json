@@ -1,0 +1,226 @@
+{
+  "id": 212,
+  "slug": "timbres-camara-grabacion-continua-24-7",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Mejores Timbres con Grabación Continua 24/7 y NVR",
+  "metaDescription": "Comparativa de timbres grabacion continua 24 7 nvr en Amazon: analizamos Reolink D340P PoE y Google Nest Cableado con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbres grabacion continua 24 7 nvr",
+  "secondaryKeywords": [
+    "timbres grabacion continua 24 7 nvr amazon",
+    "mejores opciones reolink d340p poe"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Reolink D340P PoE",
+    "Google Nest Cableado",
+    "Ubiquiti G4 Doorbell Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 802.3af o 16–24V AC continuo",
+    "connectivitySpec": "Ethernet RJ45 / WiFi doble banda",
+    "storageSpec": "NVR / microSD 256 GB / Nube 10 días",
+    "installSpec": "Grabación ininterrumpida 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1423,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor equipo entre los timbres con grabación continua 24/7 y NVR es el Reolink D340P PoE: transmite 5 MP de manera ininterrumpida por Ethernet hacia microSD de 256 GB, NVR Reolink, NAS Synology o Frigate sin pagar cuotas. El Ubiquiti G4 Doorbell Pro lidera en ecosistemas profesionales UniFi Protect con doble lente, mientras que el Google Nest Cableado (2.ª gen.) resuelve la grabación 24/7 en la nube mediante Nest Aware Plus para quienes prefieren cero discos locales.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores videotimbres con grabación continua 24/7",
+    "headers": [
+      "Modelo",
+      "Dónde graba 24/7",
+      "Cuota obligatoria",
+      "Alimentación",
+      "Resolución",
+      "Retención orientativa"
+    ],
+    "rows": [
+      [
+        "Reolink D340P PoE",
+        "microSD / NVR / NAS / Frigate",
+        "No (0 €/mes)",
+        "PoE 802.3af (48V)",
+        "2K+ 5 MP (2560×1920)",
+        "4–7 días (256 GB) / semanas NVR"
+      ],
+      [
+        "Google Nest Cableado (2.ª gen.)",
+        "Nube cifrada Google",
+        "Sí (Nest Aware Plus)",
+        "16–24V AC (10 VA)",
+        "960×1280 HDR (3:4)",
+        "Hasta 10 días 24/7"
+      ],
+      [
+        "Ubiquiti G4 Doorbell Pro",
+        "Consola UniFi Protect (HDD)",
+        "No (hardware propio)",
+        "PoE (kit) o 16–24V AC",
+        "2K HDR + cámara paquetes",
+        "Semanas / meses según HDD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Ganador NVR Sin Cuotas",
+      "bestFor": "Hogares, oficinas y locales que buscan grabación continua 24/7 real en local por unos 100 €",
+      "powerSpec": "PoE IEEE 802.3af (cable Cat5e/Cat6)",
+      "connectivitySpec": "Ethernet RJ45 cableado",
+      "storageSpec": "microSD 256 GB + NVR / ONVIF / FTP",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Sensor 5 MP HDR con ángulo diagonal 180°",
+        "Grabación continua 24/7 nativa en microSD o NVR",
+        "Pre-roll de 6 segundos y detección local",
+        "Chime enchufable y cuña 15° incluidos"
+      ],
+      "pros": [
+        "Soporta NVR de Reolink, Synology Surveillance Station, Blue Iris, Frigate y QNAP",
+        "Al usar Ethernet cableado no satura el WiFi doméstico con tráfico de vídeo 24/7",
+        "Cero cuotas mensuales y excelente coste por canal frente a Ubiquiti o Nest",
+        "Protege la evidencia fuera del timbre si vuelcas el flujo a un NVR en interior"
+      ],
+      "cons": [
+        "Exige pasar cable de red Ethernet hasta la puerta exterior",
+        "No activa campanillas mecánicas clásicas de pared"
+      ],
+      "analysis": "Para cualquier proyecto de timbres grabacion continua 24 7 nvr, el Reolink D340P PoE es el punto de referencia indiscutible en Amazon. La mayoría de timbres WiFi se calientan o agotan ancho de banda al intentar subir vídeo continuo; en cambio, el D340P entrega por cable de cobre un flujo H.264 estable de 4 a 6 Mbps directo a tu grabador NVR, a un NAS o al Reolink Home Hub sin depender de internet. Si solo deseas algo autónomo sin comprar grabador, una microSD High Endurance de 256 GB almacena varios días de vídeo continuo antes de sobrescribir los clips más antiguos.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "Google Nest Doorbell (Cableado, 2.ª gen.)",
+      "badge": "Mejor 24/7 en la Nube",
+      "bestFor": "Usuarios de Google Home que no quieren administrar NVR ni discos duros en casa",
+      "powerSpec": "Cableado 16–24V AC (mín. 10 VA)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz",
+      "storageSpec": "Nube (10 días 24/7 con Nest Aware Plus)",
+      "priceRange": "159–199 € / 149–179 $",
+      "keySpecs": [
+        "Vídeo vertical 3:4 HDR (960×1280 @ 30 fps)",
+        "Cobertura por vivienda en Nest Aware Plus",
+        "3 horas gratis de eventos sin suscripción",
+        "Resistencia IP54 (-20 °C a 40 °C)"
+      ],
+      "pros": [
+        "Línea temporal muy fluida en Google Home para revisar 10 días de grabación continua",
+        "Una única cuota Nest Aware Plus cubre el timbre y todas las cámaras Nest del hogar",
+        "Sobresale en contraluz agresivo frente a sensores más planos"
+      ],
+      "cons": [
+        "No admite tarjeta microSD ni grabación en NVR local por RTSP",
+        "Exige un buen ancho de banda de subida en internet para transmitir 24/7",
+        "Resolución inferior al 2K/5 MP de Reolink y Ubiquiti"
+      ],
+      "analysis": "El Google Nest Cableado de segunda generación está pensado para quien valora la simplicidad absoluta de la nube y ya posee varias cámaras Nest en su domicilio. Como la suscripción Nest Aware Plus factura por casa (no por unidad), resulta competitiva cuando reúnes cuatro o cinco puntos de vigilancia. Eso sí, asume dos limitaciones técnicas claras: sin internet la grabación en nube se detiene (solo conserva un buffer local temporal) y dependerás siempre de una cuota anual que a lo largo de tres años supera ampliamente el coste de un NVR doméstico básico.",
+      "queryES": "Google Nest Doorbell cableado 2 generacion",
+      "queryUS": "Google Nest Doorbell Wired 2nd Gen"
+    },
+    {
+      "name": "Ubiquiti UniFi G4 Doorbell Pro",
+      "badge": "Mejor Ecosistema NVR Pro",
+      "bestFor": "Instalaciones UniFi Protect que priorizan grabación continua local en RAID y doble cámara",
+      "powerSpec": "PoE (versión PoE Kit) o 16–24V AC",
+      "connectivitySpec": "Ethernet PoE o WiFi 2.4 / 5 GHz",
+      "storageSpec": "HDD/SSD en consola UniFi Protect (local)",
+      "priceRange": "299–389 € / 299–379 $",
+      "keySpecs": [
+        "Sensor principal 2K HDR + lente paquetes inferior",
+        "Pantalla OLED configurable para mensajes",
+        "Grabación local 24/7 en NVR UniFi sin cuotas",
+        "Detección inteligente local integrada en consola"
+      ],
+      "pros": [
+        "Almacenamiento profesional en disco de 3,5\" con retención de semanas o meses",
+        "Línea temporal de UniFi Protect rapidísima y comparable a Google Nest sin pagar nube",
+        "Doble flujo continuo (rostro y suelo) en el mismo punto de acceso"
+      ],
+      "cons": [
+        "Requiere obligatoriamente hardware UniFi Protect (UDM Pro, CloudKey+ o UNVR)",
+        "Precio global elevado frente al sistema Reolink D340P + RLN8-410"
+      ],
+      "analysis": "Si quieres la experiencia de usuario y velocidad de búsqueda en la línea temporal de una gran nube como Nest, pero con el control físico y privacidad de un disco duro dentro de tu armario de red, UniFi Protect con el G4 Doorbell Pro no tiene rival directo. La versión PoE elimina cualquier cuello de botella WiFi, graba ambos sensores de forma ininterrumpida 24/7 y conserva cero costes recurrentes de suscripción. Solo desaconsejamos dar el salto si no piensas adquirir un router o grabador Ubiquiti para acompañar el resto de tu red.",
+      "queryES": "Ubiquiti G4 Doorbell Pro PoE",
+      "queryUS": "Ubiquiti UniFi G4 Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-24-7-gana-a-pir",
+      "heading": "Por qué la grabación continua 24/7 resuelve lo que fallan las alertas por movimiento",
+      "paragraphs": [
+        "Los timbres que únicamente graban clips tras dispararse un sensor PIR pierden con frecuencia los tres primeros segundos de un incidente, ignoran a una persona que pasa rápido por el borde del ángulo o se quedan ciegos durante los 30 segundos de enfriamiento entre dos grabaciones. En incidentes reales —un golpe a un coche aparcado frente a la casa o un paquete retirado sin llamar— ese hueco temporal resulta crítico.",
+        "La grabación continua 24/7 elimina ese punto ciego: todo queda registrado sin interrupciones, y los marcadores inteligentes de persona o vehículo actúan únicamente como índices rápidos sobre la línea temporal para encontrar el momento exacto en segundos."
+      ]
+    },
+    {
+      "id": "calculo-espacio-microsd-vs-nvr",
+      "heading": "Cuánto espacio ocupa un timbre grabando las 24 horas (microSD vs NVR)",
+      "paragraphs": [
+        "Un flujo 2K de 4 a 6 Mbps en H.264/H.265 genera entre 40 y 65 GB diarios por cada timbre. Con esa cifra es fácil calcular cuánto tiempo conserva cada soporte:"
+      ],
+      "bullets": [
+        "Tarjeta microSD High Endurance de 128 GB: entre 2 y 3 días de vídeo continuo antes de sobrescribir.",
+        "Tarjeta microSD High Endurance de 256 GB: entre 4 y 6 días continuos (imprescindible usar tarjetas diseñadas para videovigilancia, nunca tarjetas fotográficas estándar que mueren en pocos meses).",
+        "Disco duro de videovigilancia de 2 TB en un NVR (como Reolink RLN8-410 o UniFi UNVR): de 30 a 45 días continuos de un timbre o alrededor de 10–14 días con cuatro cámaras 2K simultáneas."
+      ],
+      "callout": {
+        "label": "Seguridad física de la grabación",
+        "text": "Si dependes exclusivamente de la microSD alojada dentro del timbre exterior y alguien arranca el dispositivo de la pared, pierdes las pruebas. Grabar en un NVR interior, NAS o nube evita ese riesgo por completo."
+      }
+    },
+    {
+      "id": "impacto-en-red-domestica",
+      "heading": "Ethernet vs WiFi y consumo de subida en internet",
+      "paragraphs": [
+        "Transmitir 24/7 por WiFi hacia un NVR ocupa de continuo el canal de 2,4 GHz, y subir vídeo 24/7 a la nube consume entre 400 y 600 GB mensuales de fibra. Con un timbre PoE cableado por Cat6 el tráfico queda confinado en la LAN sin gastar subida hasta que entras en directo desde el móvil."
+      ]
+    },
+    {
+      "id": "mitos-bateria-24-7",
+      "heading": "Por qué los modelos a batería NO graban 24/7 ni cableados",
+      "paragraphs": [
+        "Conectar un timbre de batería (Ring, Eufy o Reolink Battery) a dos hilos de 16–24V AC solo activa carga lenta: sigue durmiendo entre eventos PIR. Para grabación continua real elige siempre hardware cableado sin batería como los tres de esta comparativa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor sistema 24/7 para tu vivienda o negocio",
+    "paragraphs": [
+      "Si puedes tirar cable Ethernet hasta la entrada, el Reolink D340P PoE junto a un NVR económico o NAS existente ofrece semanas de historial sin cuotas. Sin tubo de red y sin ganas de mantener discos, elige el Google Nest Doorbell Cableado (2.ª gen.) con Nest Aware Plus.",
+      "Reserva el Ubiquiti G4 Doorbell Pro para viviendas o despachos que ya operen dentro del ecosistema UniFi Protect."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura una tarjeta microSD normal en grabación continua 24/7?",
+      "answer": "Una tarjeta microSD convencional (pensada para fotos o consolas) suele fallar entre 2 y 6 meses por desgaste de escritura continua. Usa siempre tarjetas etiquetadas como High Endurance o Max Endurance específicas para cámaras y dashcams."
+    },
+    {
+      "question": "¿El Reolink D340P sigue grabando en la microSD si se cae internet?",
+      "answer": "Sí. Tanto la grabación continua en la tarjeta interna como el envío local al NVR o NAS dentro de la misma red doméstica continúan funcionando al 100 % sin conexión a internet."
+    },
+    {
+      "question": "¿Puedo conectar el Reolink D340P a un NAS Synology o QNAP en vez de comprar un NVR?",
+      "answer": "Sí. Al soportar protocolos estándar ONVIF y RTSP, se integra directamente en Synology Surveillance Station, QNAP QVR Pro, Frigate y Blue Iris para guardar la grabación 24/7 en los discos de tu servidor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 2,
+  "slug": "ezviz-hp7-videoportero-2k-wifi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Ezviz HP7 Videoportero 2K WiFi: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Ezviz HP7 Videoportero 2K WiFi en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "ezviz hp7 videoportero 2k analisis",
+  "secondaryKeywords": [
+    "ezviz hp7 videoportero 2k wifi opiniones",
+    "ezviz hp7 videoportero 2k wifi precio amazon",
+    "ezviz hp7 videoportero 2k wifi especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ezviz HP7 Videoportero 2K WiFi) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ezviz HP7 Videoportero 2K WiFi"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos (24V DC en monitor)",
+    "connectivitySpec": "WiFi 2.4 / 5 GHz en monitor",
+    "storageSpec": "microSD hasta 512 GB + nube",
+    "installSpec": "Casa, chalet o acceso peatonal + cancela"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": true,
+  "image": "/images/articles/ezviz-hp7-videoportero-2k-wifi-analisis-opiniones.webp",
+  "imageAlt": "Estación exterior de 2 hilos y monitor táctil interior de 7 pulgadas del videoportero Ezviz HP7 2K",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Ezviz HP7 2K WiFi es la opción más completa para modernizar un portero antiguo de 2 hilos en viviendas unifamiliares y chalets. Suma placa exterior con cámara 2K y lector RFID, monitor interior táctil de 7 pulgadas con WiFi de doble banda, apertura independiente para puerta peatonal y cancela motorizada, y grabación local en microSD de hasta 512 GB sin suscripción obligatoria.",
+  "comparisonTable": {
+    "caption": "Comparativa del Ezviz HP7 2K frente a sus alternativas directas de 2 hilos con WiFi",
+    "headers": [
+      "Modelo",
+      "Cámara exterior",
+      "Monitor interior",
+      "Apertura doble",
+      "Almacenamiento",
+      "RFID"
+    ],
+    "rows": [
+      [
+        "Ezviz HP7 2K",
+        "2K (3MP) · 162°",
+        "Táctil 7\" WiFi 2.4/5 GHz",
+        "Sí (puerta + cancela)",
+        "microSD 512 GB",
+        "Sí (3 llaves)"
+      ],
+      [
+        "Ezviz HP5",
+        "1080p (2MP)",
+        "Táctil 7\" WiFi 2.4/5 GHz",
+        "Sí (puerta + cancela)",
+        "microSD 512 GB",
+        "Sí (2 llaves)"
+      ],
+      [
+        "Fermax Way-Fi Plus 1571",
+        "Gran angular HD",
+        "Táctil 7\" WiFi 2.4 GHz",
+        "Sí (puerta + aux.)",
+        "Interna + microSD",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Chalets que quieren reutilizar 2 hilos y abrir cancela desde el móvil",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Cámara 2K (3MP) con 162° y detección humana",
+        "Monitor táctil a color de 7 pulgadas",
+        "Control dual: cerradero 12V y portón",
+        "Desbloqueo RFID con llaveros incluidos",
+        "Audio bidireccional con cambiador de voz"
+      ],
+      "pros": [
+        "Reutiliza solo 2 hilos hasta 100–120 m según sección",
+        "Abre puerta peatonal y cancela automática desde móvil o pantalla",
+        "Llaveros RFID cómodos para niños y visitas diarias",
+        "Grabación local resguardada en el monitor interior"
+      ],
+      "cons": [
+        "Alimentador de enchufe mural en lugar de carril DIN",
+        "Cerradero eléctrico limitado a 12V / 1,1A",
+        "No sirve para comunidades multipulsador de edificios"
+      ],
+      "analysis": "Instalar un timbre WiFi normal en la verja de un chalet suele chocar con dos problemas: señal débil en el pilar y ausencia de relé para abrir el portón. El Ezviz HP7 resuelve ambos trasladando la antena WiFi de doble banda al monitor de 7 pulgadas y usando dos hilos de cobre hacia la calle. Su sensor 2K de 162° entrega excelente detalle, las llaves RFID agilizan la entrada diaria y la tarjeta microSD permanece segura dentro de casa.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 video intercom"
+    },
+    {
+      "name": "Ezviz HP5 Videoportero 2 hilos",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos contenidos sin necesidad de vídeo 2K",
+      "powerSpec": "2 hilos (24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "159–199 € / 179–219 $",
+      "keySpecs": [
+        "Cámara exterior 1080p",
+        "Monitor táctil ultrafino 7\"",
+        "Apertura dual + 2 llaves RFID"
+      ],
+      "pros": [
+        "Misma plataforma 2 hilos y apertura de cancela por menos dinero",
+        "Soporta tarjetas microSD hasta 512 GB"
+      ],
+      "cons": [
+        "Menor nitidez en contraluz y ángulo más cerrado que el HP7"
+      ],
+      "analysis": "El Ezviz HP5 conserva la misma estructura eléctrica y software del HP7, recortando el sensor a 1080p e incluyendo dos llaveros RFID. Si tu puerta queda cerca del porche resulta una forma inteligente de ahorrar.",
+      "queryES": "Ezviz HP5 videoportero",
+      "queryUS": "Ezviz HP5 video intercom"
+    },
+    {
+      "name": "Fermax Way-Fi Plus 1571",
+      "badge": "Alternativa profesional europea",
+      "bestFor": "Quienes priorizan soporte local clásico y fuente carril DIN",
+      "powerSpec": "2 hilos no polarizados (32V DC DIN)",
+      "connectivitySpec": "WiFi 2.4 GHz en monitor",
+      "storageSpec": "Memoria interna + microSD",
+      "priceRange": "349–449 € / 390–490 $",
+      "keySpecs": [
+        "Fuente DIN incluida (8 módulos)",
+        "Bus no polarizado 2 hilos",
+        "Placa metálica con visera"
+      ],
+      "pros": [
+        "Repuestos fáciles en distribuidores españoles",
+        "Admite ampliación modular en reformas clásicas"
+      ],
+      "cons": [
+        "Mucho más caro y sin RFID nativo en el kit base"
+      ],
+      "analysis": "El Fermax Way-Fi Plus 1571 aporta confianza de marca tradicional y fuente limpia en formato DIN para cuadros eléctricos nuevos. Cumple bien en desvío de llamada, aunque queda detrás de Ezviz en nitidez y precio.",
+      "queryES": "Fermax Way-Fi Plus 1571",
+      "queryUS": "Fermax Way-Fi video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cableado-2-hilos-y-distancias",
+      "heading": "Bus de 2 hilos y distancias máximas según sección de cable",
+      "paragraphs": [
+        "Muchos propietarios retrasan el cambio de su antiguo telefonillo por miedo a abrir rozas en el muro o levantar el pavimento del jardín. El Ezviz HP7 evita obras porque energía, vídeo 2K, audio bidireccional y la señal de apertura viajan sobre un único par de conductores entre la placa exterior y el monitor interior de 7 pulgadas. Si tu instalación previa utilizaba cuatro hilos, simplemente seleccionas los dos en mejor estado y dejas aislados los dos sobrantes.",
+        "La sección de cobre determina la distancia fiable sin caídas de tensión ni interferencias cuando enciende la visión nocturna. Según las especificaciones oficiales de Ezviz, con cable paralelo de 0,75 mm² cubres hasta 50 metros; subiendo a 1,5 mm² alcanzas 100 metros; y con par trenzado de calidad puedes llegar hasta 120 metros. Cuando el tendido supera los 40 metros conviene siempre usar cable multifilar en tubo corrugado y proteger los empalmes de la humedad."
+      ]
+    },
+    {
+      "id": "apertura-puerta-peatonal-y-cancela",
+      "heading": "Conexión de cerradero eléctrico y portón motorizado",
+      "paragraphs": [
+        "En la parte trasera de la placa de calle encontrarás dos bornes independientes que diferencian a este equipo de cualquier videotimbre doméstico. El primer borne alimenta directamente un cerradero eléctrico de puerta peatonal de hasta 12V / 1,1A (preferiblemente con memoria mecánica para liberar el pestillo tras un pulso breve). Si tu cerradura exige más intensidad o trabaja en corriente alterna, basta interponer una fuente auxiliar y un relé.",
+        "El segundo borne funciona como contacto seco libre de potencial (capacidad máxima 12V / 2A), pensado precisamente para conectarse a la entrada de pulsador exterior de cualquier centralita de cancela corredera, batiente o puerta de garaje. Desde ese momento aparecen dos botones bien separados en el monitor del pasillo y en la aplicación del móvil."
+      ],
+      "callout": {
+        "label": "Precaución de polaridad",
+        "text": "Respeta estrictamente positivo (+24V DC) y masa (GND) en la entrada de alimentación del monitor interior antes de enchufar el adaptador; invertir ambos cables puede dañar la placa base de forma permanente."
+      }
+    },
+    {
+      "id": "monitor-7-pulgadas-y-rfid",
+      "heading": "Monitor de 7 pulgadas, app Ezviz y acceso RFID",
+      "paragraphs": [
+        "La pantalla interior táctil a color ofrece un manejo muy claro incluso para personas mayores que no quieren sacar el teléfono cada vez que suena el timbre. Permite elegir melodías, regular volumen y silenciar llamadas por horarios. Además, la ranura microSD (hasta 512 GB) va alojada lateralmente en este monitor interior, de modo que aunque alguien vandalice la placa de la acera las grabaciones permanecen seguras dentro de tu casa.",
+        "Al admitir redes WiFi de 2,4 y 5 GHz, las llamadas desviadas a iOS y Android cargan con soltura usando datos móviles 4G o 5G. El kit incorpora etiquetas RFID físicas para desbloquear acercando el llavero al icono frontal, soporta códigos QR temporales para invitados o jardineros y permite ampliar la vivienda con el monitor inalámbrico recargable Ezviz SD7 en la planta superior o el dormitorio principal."
+      ]
+    },
+    {
+      "id": "imagen-2k-y-proteccion-exterior",
+      "heading": "Calidad de cámara 2K y resistencia a la intemperie",
+      "paragraphs": [
+        "Su sensor de 3 megapíxeles (2048×1296) y ángulo amplio de 162° representan un salto muy notable frente a los videoporteros analógicos y kits antiguos de 720p. Permite distinguir caras con facilidad aunque el visitante se aparte hacia el lateral del pilar y dejar configuradas hasta cuatro zonas de privacidad desde la app para evitar registrar fachadas colindantes o la acera pública. El botón retroiluminado guía por la noche y los infrarrojos cubren hasta cinco metros en oscuridad total.",
+        "La unidad exterior cuenta con sellado frente a lluvia y polvo para intemperie. En fachadas muy expuestas al sol frontal durante el verano o a tormentas directas, instalar una pequeña visera superior ayuda a mejorar el contraste a contraluz y prolonga el buen estado de la junta y del objetivo."
+      ]
+    },
+    {
+      "id": "pros-contras-y-veredicto-hp7",
+      "heading": "Opiniones y veredicto: ¿vale la pena el Ezviz HP7?",
+      "paragraphs": [
+        "Las valoraciones de compradores en Amazon destacan repetidamente dos ventajas: la facilidad de reemplazar un portero veterano aprovechando el mismo par de hilos y la enorme comodidad de abrir la cancela al repartidor desde la oficina. Entre las pegas mencionadas figuran la estética del adaptador de enchufe de 24V (que obliga a planificar cómo ocultar el cable junto al recibidor) y pequeños retardos ocasionales cuando la cobertura móvil del receptor es débil.",
+        "Para viviendas unifamiliares con acceso propio —y especialmente cuando conviven puerta peatonal y cancela motorizada—, el Ezviz HP7 2K ofrece hoy la mejor relación entre resolución, llaves RFID, estabilidad por cable y coste cerrado sin cuotas mensuales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Ezviz HP7",
+    "paragraphs": [
+      "Asegúrate primero de que tu instalación es unifamiliar (una o dos puertas); este sistema no sirve para sustituir el telefonillo comunitario de un edificio con decenas de vecinos.",
+      "Revisa la ubicación del enchufe cercano al recibidor, confirma el consumo y tipo de memoria de tu cerradero eléctrico y mide la longitud real hasta el pilar exterior para validar la sección de cobre."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ezviz HP7 funciona si se corta internet?",
+      "answer": "Sí. La comunicación por 2 hilos entre la placa exterior y el monitor, la apertura física de ambas puertas, las llaves RFID y la grabación en tarjeta microSD siguen trabajando localmente sin depender del router; únicamente pierdes el desvío de llamadas al smartphone cuando estás fuera de casa."
+    },
+    {
+      "question": "¿Puedo añadir un segundo monitor en otra planta?",
+      "answer": "Sí. Puedes adquirir el kit doble pantalla de Ezviz o añadir el monitor táctil portátil recargable Ezviz SD7 vinculado por WiFi para ver, hablar y abrir desde la buhardilla o el dormitorio sin pasar nuevos cables."
+    },
+    {
+      "question": "¿Hay que pagar cuota mensual en Ezviz?",
+      "answer": "No. Las llamadas entrantes en la app, la apertura remota de cerradero y portón y la grabación en microSD de hasta 512 GB son completamente gratuitas. El plan CloudPlay solo es opcional si deseas copia adicional en la nube."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

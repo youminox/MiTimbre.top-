@@ -1,0 +1,236 @@
+{
+  "id": 110,
+  "slug": "eufy-video-doorbell-c31-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Eufy Video Doorbell C31: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Eufy Video Doorbell C31 en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "eufy video doorbell c31 analisis",
+  "secondaryKeywords": [
+    "eufy video doorbell c31 opiniones",
+    "eufy video doorbell c31 precio amazon",
+    "eufy video doorbell c31 especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Eufy Video Doorbell C31) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Eufy Video Doorbell C31"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 6.500 mAh / 16–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz + HomeBase S380",
+    "storageSpec": "microSD hasta 128 GB (0 €/mes)",
+    "installSpec": "Sin cables o cableado 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1385,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Eufy Video Doorbell C31 es el videotimbre híbrido de entrada de Anker-Eufy que permite empezar con batería extraíble de 6.500 mAh y pasar después a cableado 16–24V AC para desbloquear grabación continua 24/7 y pre-roll de 5 segundos. Ofrece vídeo 2K en formato 4:3, videollamada entrante en el móvil, ranura microSD de hasta 128 GB y compatibilidad con HomeBase S380 sin pagar cuotas mensuales.",
+  "comparisonTable": {
+    "caption": "Eufy Video Doorbell C31 frente a sus tres alternativas más cercanas en Amazon",
+    "headers": [
+      "Modelo",
+      "Resolución y encuadre",
+      "Alimentación",
+      "Almacenamiento",
+      "Grabación 24/7",
+      "Suscripción"
+    ],
+    "rows": [
+      [
+        "Eufy Video Doorbell C31",
+        "2K (2048×1536) · 4:3",
+        "Batería 6.500 mAh o 16–24V AC",
+        "microSD 128 GB / HomeBase 3",
+        "Sí (cableado)",
+        "No (0 €/mes)"
+      ],
+      [
+        "Eufy Video Doorbell C30",
+        "2K · 16:9",
+        "Solo batería interna 5.000 mAh",
+        "microSD 128 GB / HomeBase 3",
+        "No",
+        "No (0 €/mes)"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "Doble cámara 2K + 1080p",
+        "Batería extraíble o 16–24V AC",
+        "8 GB eMMC + HomeBase 3",
+        "No (solo eventos)",
+        "No (0 €/mes)"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP (2560×1920) · 180°",
+        "Batería 10.000 mAh o 8–24V AC",
+        "microSD hasta 512 GB",
+        "Sí (cableado)",
+        "Opcional (0 €/mes)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell C31",
+      "badge": "Modelo Analizado",
+      "bestFor": "Quienes quieren un videotimbre 2K sin cuota con opción de batería hoy y cableado 24/7 mañana",
+      "powerSpec": "Batería extraíble 6.500 mAh / 16–24V AC (10–40 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz (compatible Minibase Chime T8023 y HomeBase S380)",
+      "storageSpec": "microSD hasta 128 GB (no incluida) o HomeBase S380",
+      "priceRange": "89–119 € / 89–119 $",
+      "keySpecs": [
+        "Resolución 2K FHD (2048×1536) con relación 4:3",
+        "Videollamada pop-up en tiempo real al pulsar el botón",
+        "Pre-roll de 5 segundos y grabación 24/7 al cablearlo",
+        "Certificación IP65 (-20 °C a 50 °C)",
+        "Detección de humanos y movimiento sin cuota"
+      ],
+      "pros": [
+        "Permite grabación continua 24/7 en microSD al conectarlo a 16–24V AC",
+        "Batería extraíble de 6.500 mAh que facilita recargar sin desmontar la base",
+        "Cero pagos mensuales obligatorios y compatibilidad con HomeBase S380",
+        "Llamada emergente tipo teléfono en el móvil con vista previa inmediata"
+      ],
+      "cons": [
+        "Tarjeta microSD limitada a 128 GB y no incluida en la caja",
+        "Solo funciona en WiFi 2.4 GHz (sin banda de 5 GHz)",
+        "No incluye segunda cámara inferior para paquetes pegados a la pared"
+      ],
+      "analysis": "El C31 ocupa el punto intermedio más versátil de Eufy: frente al C30 (batería fija de 5.000 mAh) y al E340 (más caro por su doble lente), aporta batería extraíble de 6.500 mAh y bornes traseros de 16–24V AC (10–40 VA). Puedes instalarlo sin cables hoy y, si mañana dispones de transformador, conservar la batería como respaldo, puentear la campanilla y activar grabación 24/7 con pre-roll de 5 segundos sin cuotas.",
+      "queryES": "Eufy Video Doorbell C31",
+      "queryUS": "Eufy Video Doorbell C31"
+    },
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "Alternativa Doble Lente",
+      "bestFor": "Viviendas que reciben paquetes justo debajo de la puerta",
+      "powerSpec": "Batería extraíble / 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC + HomeBase opcional",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Cámara frontal 2K + inferior 1080p",
+        "Doble LED nocturno en color",
+        "8 GB de memoria integrada",
+        "Compatible con chime existente"
+      ],
+      "pros": [
+        "Elimina el punto ciego del suelo para paquetes",
+        "Incluye 8 GB internos sin comprar microSD"
+      ],
+      "cons": [
+        "Más caro y exige 30 VA al cablear",
+        "Orientado a eventos, no a grabación 24/7"
+      ],
+      "analysis": "El E340 destaca si vigilar entregas en el felpudo es prioritario. Para grabar 24/7 con transformador sin superar los cien euros, el C31 encaja mejor.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "Rival con 512 GB microSD",
+      "bestFor": "Entradas que piden mayor capacidad microSD y ángulo de 180°",
+      "powerSpec": "Batería fija 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 5 MP 2K (2560×1920)",
+        "Ángulo diagonal 180°",
+        "Grabación 24/7 cableado",
+        "Protección IP66"
+      ],
+      "pros": [
+        "Admite microSD de 512 GB y arranca desde 8V AC",
+        "Batería interna más grande"
+      ],
+      "cons": [
+        "Batería no extraíble para cargar",
+        "Sin ecosistema equivalente a HomeBase S380"
+      ],
+      "analysis": "El Tapo D235 compite directamente con el C31: vence en capacidad de tarjeta y compatibilidad con transformadores de 8–12V AC, mientras Eufy gana con su batería extraíble y respaldo en HomeBase S380.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-clave-c31-vs-c30",
+      "heading": "En qué mejora el Eufy C31 respecto al C30 antes de comprar",
+      "paragraphs": [
+        "En Amazon el C30 y el C31 aparecen juntos con estética casi idéntica. La diferencia real no reside en el sensor 2K, sino en la energía y el modo continuo.",
+        "El C30 integra batería sellada de 5.000 mAh sin bornes traseros. El C31 sube a módulo extraíble de 6.500 mAh, suma tornillos para 16–24V AC (10–40 VA) y habilita grabación 24/7 más 5 segundos de pre-roll al cablearse. Si tienes cables o planeas pasarlos, compensa la diferencia."
+      ]
+    },
+    {
+      "id": "optica-2k-llamada-entrante",
+      "heading": "Calidad de vídeo 2K (2048×1536), ratio 4:3 y llamada pop-up",
+      "paragraphs": [
+        "El sensor 2K en formato 4:3 capta mejor torso y parte baja del marco que las cámaras panorámicas 16:9, logrando rostros y logotipos nítidos a 1–3 metros tanto de día como en infrarrojos nocturnos.",
+        "Al pulsar el botón activa videollamada emergente en el móvil con vista previa y respuestas rápidas. Ojo con un matiz de firmware: esta función nació limitada al modo autónomo (Solo), así que conviene comprobar la versión de HomeBase S380 si los vinculas."
+      ]
+    },
+    {
+      "id": "almacenamiento-microsd-homebase",
+      "heading": "Almacenamiento local: microSD de 128 GB frente a HomeBase S380",
+      "paragraphs": [
+        "A diferencia de otros Eufy con memoria eMMC interna, el C31 incorpora una ranura microSD trasera accesible al liberar la unidad del soporte. Admite tarjetas Clase 10 de hasta 128 GB (no incluida). Si activas grabación continua 24/7 por cable resulta imprescindible utilizar una tarjeta de tipo High Endurance, ya que una microSD convencional de móvil se degrada rápidamente bajo escritura cíclica constante.",
+        "En 128 GB caben entre 5 y 8 días continuos de vídeo 2K antes del borrado automático en bucle, o varios meses completos si grabas únicamente clips de detección humana. Si te preocupa que alguien arranque el timbre y se lleve las grabaciones junto con la tarjeta, enlazarlo a un HomeBase S380 situado en el interior junto al router ofrece copia resguardada, cifrado local y ampliación mediante disco duro o SSD de 2,5 pulgadas."
+      ],
+      "callout": {
+        "label": "Detalle eléctrico del modo 24/7",
+        "text": "Requiere cableado de 16–24V AC (10–40 VA), puentear el chime mecánico existente (usando en su lugar un Minibase Chime T8023 o HomeBase) y dejar instalada la batería extraíble de 6.500 mAh en su alojamiento como respaldo."
+      }
+    },
+    {
+      "id": "instalacion-exterior-chime-asistentes",
+      "heading": "Montaje IP65, autonomía en batería, campanilla y Alexa / Google Home",
+      "paragraphs": [
+        "Certifica IP65 con rango térmico de -20 °C a 50 °C y trabaja únicamente en WiFi de 2.4 GHz; antes de perforar ladrillo o piedra, comprueba la intensidad de señal en el exterior con la puerta cerrada frente a muros gruesos o portones metálicos. Para equilibrar visión de rostros y paquetes, colócalo alrededor de 1,20 metros del suelo y emplea una cuña angular si la jamba queda lateral.",
+        "En modo batería, los 6.500 mAh rinden entre dos y cinco meses según el tráfico diario de la calle y la temperatura invernal (las celdas de litio pierden autonomía por debajo de 5 °C). Para avisos dentro de casa puedes usar el kit con Minibase Chime (T8023), un HomeBase S380 o vincularlo con altavoces Alexa y Google Assistant. Carece de Apple HomeKit nativo y de flujo RTSP para grabadores NVR genéricos."
+      ],
+      "bullets": [
+        "En batería: montaje rápido en unos 10 minutos con soporte y tornillos, ideal para pisos de alquiler.",
+        "En cableado: mide antes con multímetro para descartar transformadores europeos antiguos de 8V o 12V insuficientes.",
+        "La detección humana funciona de manera local en el propio timbre sin pagar cuotas mensuales."
+      ]
+    },
+    {
+      "id": "veredicto-eufy-c31",
+      "heading": "Veredicto práctico: cuándo elegir el C31 y cuándo mirar otro modelo",
+      "paragraphs": [
+        "El Eufy Video Doorbell C31 es una apuesta muy equilibrada para olvidarse de suscripciones y mantener la libertad de pasar de batería extraíble a grabación 24/7 cableada en la franja de los 90–120 euros. Combina buena nitidez 2K, formato 4:3 práctico y una base de expansión sólida con HomeBase S380.",
+        "Solo conviene elegir otro equipo en tres escenarios concretos: si tu transformador entrega 8–12V AC o buscas tarjetas de hasta 512 GB (Tapo D235), si priorizas doble lente dedicada a paquetes en el suelo (Eufy E340) o si dispones de cable Ethernet en la entrada para un Reolink PoE D340P."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Eufy Video Doorbell C31 necesita HomeBase 3 para funcionar?",
+      "answer": "No. Puede trabajar de forma autónoma conectado directamente al WiFi de 2.4 GHz guardando los vídeos en una tarjeta microSD de hasta 128 GB. El HomeBase S380 es opcional si buscas respaldo interior antirrobo o almacenamiento de mayor capacidad."
+    },
+    {
+      "question": "¿Funciona la grabación continua 24/7 del C31 usando solo batería?",
+      "answer": "No. En modo batería únicamente graba clips activados por movimiento o pulsación para preservar la autonomía de la celda de 6.500 mAh. La grabación continua 24/7 y el pre-roll de 5 segundos solo se activan cuando se cablea a un transformador de 16–24V AC (10–40 VA)."
+    },
+    {
+      "question": "¿Qué ocurre si mi casa tiene un transformador antiguo de 8V o 12V AC?",
+      "answer": "Con menos de 16V AC el C31 no garantiza alimentación estable ni carga adecuada del modo cableado. Tendrás que sustituir el transformador por uno de 16–24V AC de al menos 10–30 VA o utilizarlo en modo batería extraíble."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

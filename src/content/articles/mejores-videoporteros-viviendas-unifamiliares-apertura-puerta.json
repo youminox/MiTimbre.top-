@@ -1,0 +1,292 @@
+{
+  "id": 15,
+  "slug": "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Mejores Videoporteros para Viviendas y Apertura Remota",
+  "metaDescription": "Descubre los kits de videoportero unifamiliares con apertura de puerta peatonal y cancela motorizada más fiables disponibles en Amazon.",
+  "primaryKeyword": "mejores videoporteros viviendas unifamiliares apertura puerta",
+  "secondaryKeywords": [
+    "mejores videoporteros viviendas unifamiliares apertura puerta amazon",
+    "comparativa ezviz cp7 2k",
+    "que videoporteros viviendas unifamiliares apertura puerta comprar"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial comparando los mejores equipos reales de Amazon para mejores videoporteros viviendas unifamiliares apertura puerta.",
+  "amazonBrandsModels": [
+    "Ezviz CP7 2K",
+    "Ezviz HP5",
+    "Hikvision DS-KIS603-P",
+    "Golmar Soul 7 WiFi",
+    "SCS Sentinel VisioFirst 7"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos (24V DC) o PoE según kit",
+    "connectivitySpec": "WiFi en monitor 7\" o Ethernet PoE",
+    "storageSpec": "microSD hasta 512 GB o interna",
+    "installSpec": "Puerta peatonal + cancela motorizada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-videoporteros-viviendas-unifamiliares-apertura-puerta.webp",
+  "imageAlt": "Placa de videoportero exterior de aluminio montada sobre un pilar de piedra junto a una cancela negra",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si buscas un videoportero unifamiliar capaz de abrir tanto la puerta peatonal como la cancela motorizada desde el móvil o pantalla interior, el Ezviz CP7 2K encabeza el ranking por nitidez 2K, 162° y doble control por 2 hilos. Para instalaciones con cableado Ethernet PoE destaca el Hikvision DS-KIS603-P; para ahorrar manteniendo 7 pulgadas gana el Ezviz HP5; y como alternativas clásicas sobresalen Golmar Soul 7 WiFi y SCS Sentinel VisioFirst 7.",
+  "comparisonTable": {
+    "caption": "Comparativa de kits de videoportero para viviendas unifamiliares con apertura dual",
+    "headers": [
+      "Modelo",
+      "Cableado",
+      "Cámara exterior",
+      "Monitor",
+      "Apertura cancela + puerta",
+      "Acceso extra"
+    ],
+    "rows": [
+      [
+        "Ezviz CP7 2K",
+        "2 hilos",
+        "2K · 162°",
+        "7\" táctil WiFi",
+        "Sí (relé + contacto seco)",
+        "RFID (3 llaves) + QR"
+      ],
+      [
+        "Ezviz HP5",
+        "2 hilos",
+        "1080p",
+        "7\" táctil WiFi",
+        "Sí (cerradero + portón)",
+        "RFID (2 llaves)"
+      ],
+      [
+        "Hikvision DS-KIS603-P",
+        "Ethernet PoE",
+        "1080p gran angular",
+        "7\" táctil WiFi/IP",
+        "Sí (2 relés en placa)",
+        "Tarjetas Mifare"
+      ],
+      [
+        "Golmar Soul 7 WiFi",
+        "2 hilos no polar.",
+        "Full HD 120°",
+        "7\" manos libres WiFi",
+        "Sí (puerta + aux.)",
+        "Tarjetas / proximidad"
+      ],
+      [
+        "SCS Sentinel VisioFirst 7",
+        "2 hilos",
+        "HD/Full HD",
+        "7\" color",
+        "Sí (cerradero + motor)",
+        "Sin app / simple"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz CP7 2K",
+      "badge": "Ganador Apertura Dual 2K",
+      "bestFor": "Chalets que desean resolución 2K, control de dos puertas y app ágil sin suscripción",
+      "powerSpec": "Sistema 2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz en monitor",
+      "storageSpec": "microSD hasta 512 GB en monitor",
+      "priceRange": "209–269 € / 229–289 $",
+      "keySpecs": [
+        "Óptica 2K gran angular de 162°",
+        "Pantalla táctil de 7\" con 20 melodías",
+        "Doble borne para cerradero y cancela automática",
+        "Desbloqueo por llaveros RFID y app"
+      ],
+      "pros": [
+        "Excelente cobertura de pies a cabeza en accesos exteriores estrechos",
+        "Grabación local segura en el monitor interior sin cuota obligatoria",
+        "Zonas de privacidad configurables para no grabar la calle vecina"
+      ],
+      "cons": [
+        "Algunas unidades requieren cuidado con la polaridad del alimentador de 24V",
+        "En ocasiones el stock varía entre versiones CP7 y HP7 en Amazon"
+      ],
+      "analysis": "El Ezviz CP7 comparte plataforma de alto nivel con el HP7, combinando cámara 2K con una pantalla de 7 pulgadas de diseño fino. La posibilidad de disparar de forma independiente un cerradero de 12V y el contacto seco del motor de la cancela lo convierte en el centro de control perfecto para viviendas con jardín delantero. Además admite tarjetas microSD de gran capacidad sin exigir pago mensual.",
+      "queryES": "Ezviz CP7 2K videoportero",
+      "queryUS": "Ezviz CP7 2K video intercom"
+    },
+    {
+      "name": "Hikvision DS-KIS603-P",
+      "badge": "Mejor Kit IP / PoE",
+      "bestFor": "Viviendas nuevas o reformas donde se puede pasar cable de red Ethernet hasta la verja",
+      "powerSpec": "PoE IEEE 802.3af (switch PoE incluido en kit)",
+      "connectivitySpec": "Ethernet IP + WiFi en monitor interior",
+      "storageSpec": "microSD en monitor interior",
+      "priceRange": "229–299 € / 249–319 $",
+      "keySpecs": [
+        "Placa metálica exterior robusta IP65 con lector Mifare",
+        "Monitor interior táctil de 7 pulgadas",
+        "Dos relés integrados en la unidad exterior",
+        "Integración con app Hik-Connect y cámaras Hikvision"
+      ],
+      "pros": [
+        "Estabilidad profesional al transmitir vídeo e intercomunicación por cable IP",
+        "Incluye switch PoE y fuente en el pack estándar",
+        "Se puede visualizar desde varias cámaras CCTV en el mismo monitor"
+      ],
+      "cons": [
+        "No sirve para aprovechar dos hilos antiguos (exige Cat5e/Cat6)",
+        "Interfaz inicial de configuración menos amigable que Ezviz"
+      ],
+      "analysis": "Cuando tu chalet cuenta con canalización nueva para cable de red, el kit IP Hikvision DS-KIS603-P ofrece una solidez sobresaliente. Combina una placa de calle industrial resistente a lluvia y golpes con un monitor táctil que además actúa como visor de tus cámaras exteriores de vigilancia Hikvision. Los dos relés permiten gobernar portón peatonal y cancela de coches sin accesorios extra.",
+      "queryES": "Hikvision DS-KIS603-P kit videoportero IP",
+      "queryUS": "Hikvision DS-KIS603-P IP video intercom kit"
+    },
+    {
+      "name": "Ezviz HP5",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Casas unifamiliares que quieren 2 hilos, WiFi doble banda y apertura dual gastando menos",
+      "powerSpec": "2 hilos (24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "159–199 € / 179–219 $",
+      "keySpecs": [
+        "Cámara 1080p (2MP) exterior",
+        "Monitor táctil ultrafino de 7 pulgadas",
+        "2 llaves RFID incluidas",
+        "Control independiente de puerta y cancela"
+      ],
+      "pros": [
+        "Ahorro considerable frente a modelos 2K manteniendo la misma arquitectura dual",
+        "Audio bidireccional con cambiador de voz",
+        "Diseño discreto muy fácil de encajar en recibidores pequeños"
+      ],
+      "cons": [
+        "Menor nitidez de lejos frente a los kits CP7/HP7 2K",
+        "El cerradero eléctrico debe respetar 12V / 1,1A"
+      ],
+      "analysis": "El Ezviz HP5 demuestra que no hace falta desembolsar trescientos euros para modernizar el acceso de una vivienda unifamiliar. Mantiene el bus de 2 hilos, el doble control para verja peatonal y motor de garaje, el desvío al smartphone y la memoria local en microSD hasta 512 GB. Para puertas a distancia corta ofrece nitidez más que sobrada.",
+      "queryES": "Ezviz HP5 videoportero",
+      "queryUS": "Ezviz HP5 video intercom"
+    },
+    {
+      "name": "Golmar Soul 7 WiFi",
+      "badge": "Mejor Marca Tradicional",
+      "bestFor": "Propietarios en España que valoran recambios nacionales y servicio técnico clásico",
+      "powerSpec": "2 hilos no polarizados (bus G2+)",
+      "connectivitySpec": "WiFi en monitor 7\" (app G2Call+)",
+      "storageSpec": "Memoria interna + microSD",
+      "priceRange": "299–389 € / 320–420 $",
+      "keySpecs": [
+        "Placa metálica compacta resistente IP44 / IK07",
+        "Monitor manos libres 7\" táctil",
+        "Desvío gratuito de llamadas al móvil",
+        "Control de dos accesos independientes"
+      ],
+      "pros": [
+        "Calidad contrastada entre electricistas e instaladores profesionales",
+        "Instalación simplificada sin polaridad en el par de hilos",
+        "Estética limpia y robusta muy integrada en fachadas mediterráneas"
+      ],
+      "cons": [
+        "Precio más elevado que Ezviz e Hikvision",
+        "La app G2Call+ resulta algo más básica en alertas de movimiento"
+      ],
+      "analysis": "Golmar goza de enorme prestigio en el sector profesional español. Su kit Soul 7 WiFi permite modernizar cualquier chalet sustituyendo solo dos cables sin preocuparse por la polaridad, añadiendo monitor elegante de 7 pulgadas y apertura desde el teléfono sin cuotas mensuales.",
+      "queryES": "Golmar Soul 7 WiFi videoportero",
+      "queryUS": "Golmar Soul 7 WiFi video door entry"
+    },
+    {
+      "name": "SCS Sentinel VisioFirst 7",
+      "badge": "Mejor Simple Sin App",
+      "bestFor": "Segundas residencias o mayores que no necesitan Internet ni desvío al móvil",
+      "powerSpec": "2 hilos",
+      "connectivitySpec": "Cableado directo (sin WiFi)",
+      "storageSpec": "No aplica (o captura básica según revisión)",
+      "priceRange": "129–169 € / 140–185 $",
+      "keySpecs": [
+        "Pantalla a color de 7 pulgadas",
+        "Control de cerradero y cancela motorizada",
+        "Visera protectora en placa exterior",
+        "Instalación plug-and-play sin cuenta"
+      ],
+      "pros": [
+        "Cero configuración de red, routers ni contraseñas",
+        "Muy económico para gestionar puerta y garaje",
+        "Ideal para personas mayores que solo miran el monitor"
+      ],
+      "cons": [
+        "No permite ver ni abrir desde fuera de casa con el móvil",
+        "Calidad de imagen más sencilla por la noche"
+      ],
+      "analysis": "No todas las casas necesitan nube ni aplicaciones. El SCS Sentinel VisioFirst 7 cumple con lo esencial de forma honesta: pantalla clara de 7 pulgadas, instalación sobre dos cables y botones físicos grandes para abrir el pestillo peatonal o la puerta corredera del garaje.",
+      "queryES": "SCS Sentinel VisioFirst 7 videoportero",
+      "queryUS": "SCS Sentinel 7 inch video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cerradero-vs-contacto-seco",
+      "heading": "Diferencia eléctrica entre abrir una puerta peatonal y una cancela motorizada",
+      "paragraphs": [
+        "La puerta peatonal lleva un cerradero eléctrico que espera un pulso de corriente (habitualmente 12V AC o DC). Es importante verificar el límite de amperaje del videoportero (por ejemplo 12V / 1,1A en Ezviz) y emplear preferiblemente cerraderos con memoria mecánica para que el pestillo quede liberado tras el toque breve.",
+        "La cancela motorizada de coches no recibe corriente desde el portero: su centralita espera un simple puente momentáneo (contacto seco libre de potencial) en los bornes de pulsador externo. Los kits de este ranking integran ambas salidas por separado para que aparezcan dos iconos claros en el monitor y en tu móvil."
+      ]
+    },
+    {
+      "id": "seguridad-apertura-remota",
+      "heading": "Precauciones al abrir tu portón cuando no estás en casa",
+      "paragraphs": [
+        "Poder dejar entrar a un mensajero o jardinero desde el trabajo resulta comodísimo, pero conviene activar la confirmación visual en vídeo antes de pulsar el botón de apertura. En la app de Ezviz o Hikvision puedes además configurar notificaciones separadas para las llaves RFID, sabiendo al instante a qué hora regresaron los niños del colegio."
+      ],
+      "callout": {
+        "label": "No confundas videoportero con videotimbre",
+        "text": "Modelos populares como Ring, Blink o Reolink PoE no incorporan relés de apertura de puertas. Si quieres abrir la verja desde la misma pantalla y app, necesitas un kit videoportero dedicado como los cinco analizados aquí."
+      }
+    },
+    {
+      "id": "2-hilos-vs-poe-reforma",
+      "heading": "Qué elegir en obra nueva frente a sustitución en vivienda habitada",
+      "paragraphs": [
+        "Si vas a meter corrugados nuevos en el jardín, tiende un cable Cat6 exterior protegido y apuesta por el kit IP Hikvision DS-KIS603-P: te brindará máxima estabilidad y cero caídas. Si ya hay dos cables enterrados bajo el pavimento, los sistemas de 2 hilos (Ezviz CP7/HP5 o Golmar Soul 7) evitan abrir zanjas."
+      ]
+    },
+    {
+      "id": "proteccion-solar-pilar",
+      "heading": "Altura ideal y orientación de la placa en el muro de calle",
+      "paragraphs": [
+        "Instala la placa exterior a unos 1,50 m del suelo (ligeramente más bajo si hay usuarios en silla de ruedas) y evita orientarla directamente hacia el sol poniente sin visera. En pilares metálicos recuerda sellar el perímetro superior con silicona neutra para impedir que el agua se cuele hacia las bornas traseras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu videoportero unifamiliar",
+    "paragraphs": [
+      "Mide la distancia entre tu salón y el pilar exterior, y confirma el grosor del cable existente antes de elegir entre 2 hilos y PoE. Con distancias superiores a 50 metros conviene al menos 1,5 mm² de sección en 2 hilos.",
+      "Comprueba también si necesitas llaveros RFID para la familia o si quieres que los familiares puedan gestionar todo de forma local sin móvil (como ocurre en el SCS Sentinel VisioFirst 7 o mediante las pantallas de 7\" de Ezviz y Golmar)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo abrir una puerta automática corredera usando solo la app del videoportero?",
+      "answer": "Sí, conectando los dos hilos del borne de contacto seco (Gate) de la placa exterior del Ezviz CP7/HP5, Hikvision o Golmar directamente a la entrada de pulsador o arranque de la centralita de tu motor."
+    },
+    {
+      "question": "¿Qué ocurre si salta el WiFi cuando quiero abrir la puerta desde casa?",
+      "answer": "Los monitores interiores de 7 pulgadas siguen comunicándose directamente por cable con la calle, por lo que ves la imagen, hablas y abres puerta o cancela sin ningún problema aunque no haya internet."
+    },
+    {
+      "question": "¿Sirven estos kits para un chalet con dos accesos independientes?",
+      "answer": "Tanto Ezviz (kits 2-Entry) como Hikvision y Golmar permiten ampliar con una segunda placa de calle para gestionar la puerta delantera y la entrada lateral desde el mismo monitor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables"
+  ]
+}

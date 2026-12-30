@@ -1,0 +1,173 @@
+{
+  "id": 247,
+  "slug": "que-cables-llevar-a-una-puerta-magnetica-en-oficina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Cableado Básico para Puerta con Electroimán",
+  "metaDescription": "Guía práctica sobre cableado electroiman control acceso: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cableado electroiman control acceso",
+  "secondaryKeywords": [
+    "guia cableado electroiman control acceso",
+    "cableado electroiman control acceso paso a paso",
+    "solucion cableado electroiman control acceso"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cableado electroiman control acceso, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "12V DC estabilizado + batería SAI",
+    "connectivitySpec": "Relé NC/COM + Wiegand/OSDP/IP",
+    "storageSpec": "Depende de controladora",
+    "installSpec": "Oficinas, almacenes y despachos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una puerta de oficina con electroimán (Fail-Safe) necesita al menos cuatro tiradas de cable independientes desde el punto central de alimentación 12V DC: alimentación de 2×0,75–1,5 mm² hasta el electroimán (cortada en serie por el relé NC del controlador y por un pulsador de emergencia verde), cable de 2–4 hilos al pulsador interior de salida, manguera apantallada de 4–6 hilos o Cat6 para el lector RFID/teclado exterior, y un par fino opcional para el sensor de puerta cerrada.",
+  "products": [
+    {
+      "name": "Electroimán 12V DC 280 kg (tipo YM-280N)",
+      "badge": "Estándar de Oficina",
+      "bestFor": "Puertas interiores de madera, aluminio o cristal con marco fijo en oficinas y despachos",
+      "powerSpec": "12V DC (~450–500 mA) o 24V DC",
+      "connectivitySpec": "Bornero directo + sensor estado opcional",
+      "storageSpec": "No aplica (actuador electromagnético)",
+      "priceRange": "29–49 € / 29–49 $",
+      "keySpecs": [
+        "Fuerza de retención aproximada de 280 kg (600 lbs)",
+        "Funcionamiento Fail-Safe (libera al cortar tensión)",
+        "Cuerpo de aluminio anodizado con soportes ZL opcionales",
+        "Supresor MOV/protección básica contra picos en placa"
+      ],
+      "pros": [
+        "Muy fiable al carecer de pestillos mecánicos que se atasquen",
+        "Cumple criterios básicos de evacuación al abrirse sin corriente"
+      ],
+      "cons": [
+        "Exige fuente de 12V DC con batería de respaldo para evitar que la puerta quede abierta en un apagón"
+      ],
+      "analysis": "Un electroimán de 280 kg en 12V DC es el estándar en accesos de oficina de tráfico medio. Recuerda comprobar si la puerta abre hacia dentro o hacia fuera para añadir el kit de escuadras en L o Z antes de taladrar el marco.",
+      "queryES": "electroiman 280 kg 12v control acceso",
+      "queryUS": "600 lb electromagnetic lock 12v dc access control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-electrica-fail-safe",
+      "heading": "Por qué un electroimán se cablea al revés que un cerradero clásico",
+      "paragraphs": [
+        "Un cerradero eléctrico convencional (Fail-Secure) solo consume corriente durante los dos o tres segundos en que se pulsa abrir. En cambio, un electroimán de oficina (Fail-Safe) recibe 12V DC de forma continua las veinticuatro horas para mantener la puerta bloqueada, consumiendo normalmente entre 350 y 550 mA según sea de 180 kg o 280 kg. Para soltar la hoja basta con interrumpir brevemente la alimentación.",
+        "Por esa razón, la conexión correcta nunca utiliza el terminal NO (normalmente abierto) del relé de tu videoportero o lector, sino los bornes COM y NC (normalmente cerrado). Cuando alguien valida su tarjeta o pulsa el botón de salida, el relé abre el circuito durante el tiempo programado (habitualmente 3 a 5 segundos) y la placa se desmagnetiza."
+      ]
+    },
+    {
+      "id": "tabla-cables-y-secciones",
+      "heading": "Tabla completa de cables necesarios antes de cerrar el falso techo",
+      "paragraphs": [
+        "Durante una reforma de oficina, quedarse corto en un solo par obliga a levantar techos registrables o colocar canaleta vista. Esta tabla detalla el mazo estándar para una puerta magnética profesional:"
+      ],
+      "table": {
+        "caption": "Esquema orientativo de cableado para control de acceso con electroimán a 12V DC",
+        "headers": [
+          "Tramo / Elemento",
+          "Tipo de cable / Sección",
+          "Hilos mínimos",
+          "Distancia máx. aprox.",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Fuente 12V → Electroimán",
+            "Cobre paralelo 0,75–1,5 mm² (AWG 18–16)",
+            "2 (+ / -)",
+            "15 m (0,75) / 30 m (1,5)",
+            "Mantener caída < 0,8V"
+          ],
+          [
+            "Electroimán → Pulsador emergencia verde",
+            "Mismo calibre 0,75–1,0 mm²",
+            "2 (en serie)",
+            "10–20 m",
+            "Contacto NC directo en el positivo"
+          ],
+          [
+            "Lector RFID / Teclado → Controladora",
+            "Apantallado 6×0,22 mm² o Cat6",
+            "6–8 hilos",
+            "80–100 m (Wiegand/OSDP)",
+            "No juntar con cables de 230V AC"
+          ],
+          [
+            "Pulsador salida (REX / No-Touch) → Fuente",
+            "4×0,22 mm² o Cat5e",
+            "3–4 (+/-/NO/COM)",
+            "30–50 m",
+            "No-Touch requiere 12V constantes"
+          ],
+          [
+            "Contacto magnético puerta → Controladora",
+            "2×0,22 mm² alarma",
+            "2 (NC)",
+            "50 m",
+            "Detecta puerta mal cerrada / forzada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "la-regla-de-oro-del-pulsador-verde",
+      "heading": "El pulsador de rotura de cristal verde: seguridad obligatoria en serie",
+      "paragraphs": [
+        "Uno de los fallos más peligrosos en oficinas pequeñas consiste en cablear el pulsador verde de emergencia únicamente hacia la entrada digital «PUSH/REX» del teclado o de la controladora. Si ese lector se cuelga por firmware o sufre un cortocircuito en su placa, el botón de evacuación deja de responder y la gente queda atrapada.",
+        "La norma correcta en instalaciones profesionales coloca los bornes NC del pulsador de emergencia verde cortando físicamente el cable positivo de 12V DC que va directamente al electroimán, aguas abajo del relé de la controladora. Así, pase lo que pase con el software o el videoportero IP, romper o pulsar el dispositivo corta la corriente de forma mecánica e inmediata."
+      ],
+      "callout": {
+        "label": "Protección obligatoria contra picos inductivos",
+        "text": "Instala siempre un diodo flyback (como 1N4007) en antiparalelo —cátodo con banda al positivo (+) y ánodo al negativo (–)— directamente en los bornes del electroimán si no lo integra de fábrica. Evitarás que la chispa inductiva al soltar la bobina destruya o suelde el relé interno del lector."
+      }
+    },
+    {
+      "id": "fuente-sai-y-caida-tension",
+      "heading": "Fuente de alimentación con batería de respaldo y cálculo de sección",
+      "paragraphs": [
+        "Usa una fuente específica de control de acceso de 12V DC (mínimo 2 A a 3 A por puerta si alimenta también lector, botón táctil y controladora) equipada con cargador para batería de plomo-ácido AGM de 7 Ah o LiFePO4 equivalente. Si la oficina sufre un corte eléctrico nocturno, esa batería mantiene cerrado el electroimán durante varias horas evitando intrusiones gratuitas.",
+        "Para calcular la sección no mires solo si funciona con el polímetro en vacío: mide el voltaje en los bornes del electroimán mientras está energizado. Si la fuente saca 12,4V y arriba en el marco llegan 10,8V por usar cable fino de telefonillo, la fuerza magnética caerá drásticamente y se abrirá con un empujón firme."
+      ]
+    },
+    {
+      "id": "consejos-mantenimiento-oficina",
+      "heading": "Etiquetado, pasacables y separación de red eléctrica",
+      "paragraphs": [
+        "Deja siempre un bucle de reserva de 30 cm dentro del registro superior del techo y etiqueta cada mazo con numeración termorretráctil en ambos extremos (alimentación, lector, REX, sensor puerta y emergencia). Cuando dos años después cambies el teclado por un videoportero IP PoE, tener pasado de origen un cable Cat6 adicional junto al lector te ahorrará una obra nueva completa.",
+        "Finalmente, separa las canalizaciones de baja tensión de las líneas de fuerza de 230V/120V AC o fluorescentes industriales. Aunque la corriente continua del imán sea inmune a pequeños zumbidos, el bus de datos Wiegand u OSDP hacia el lector sí puede sufrir lecturas erráticas o bloqueos si viaja pegado a motores de aire acondicionado o ascensores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un solo cable UTP Cat6 para toda la puerta magnética?",
+      "answer": "Sirve para el lector, el botón de salida y el sensor magnético, pero nunca conviene alimentar un electroimán de 500 mA por un solo par fino AWG 24 en tiradas largas; lleva siempre un cable de cobre paralelo independiente de 0,75 a 1,5 mm² para la bobina."
+    },
+    {
+      "question": "¿Qué ocurre con un electroimán si se va la luz en la oficina?",
+      "answer": "Al ser de tipo Fail-Safe, se libera de inmediato para permitir la evacuación. Por seguridad frente a robos durante cortes de suministro, las fuentes de control de acceso incluyen batería de respaldo de 12V 7 Ah."
+    },
+    {
+      "question": "¿El pulsador No-Touch necesita cable de dos o de cuatro hilos?",
+      "answer": "Normalmente necesita al menos cuatro hilos (dos para alimentarlo a 12V DC constantes y dos para el contacto NO/COM hacia el relé o entrada REX), o tres hilos compartiendo el negativo común."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 254,
+  "slug": "que-pasa-si-roban-un-timbre-inteligente-garantia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Qué Pasa si Roban tu Timbre Inteligente y Garantía",
+  "metaDescription": "Guía práctica sobre que pasa si roban timbre inteligente: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "que pasa si roban timbre inteligente",
+  "secondaryKeywords": [
+    "guia que pasa si roban timbre inteligente",
+    "que pasa si roban timbre inteligente paso a paso",
+    "solucion que pasa si roban timbre inteligente"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre que pasa si roban timbre inteligente, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Aplica a batería y cableado",
+    "connectivitySpec": "Vinculación de serie + Nube / Hub",
+    "storageSpec": "Respaldo exterior vs interior",
+    "installSpec": "Políticas Ring, Nest, Arlo y más"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si roban un timbre inteligente, el ladrón normalmente no puede reutilizarlo porque queda bloqueado al número de serie de tu cuenta en la nube. Además, marcas como Ring (de por vida, 1 sustitución gratis presentando denuncia en 15 días), Google Nest (dentro de la garantía del fabricante, avisando en 30 días sin borrarlo de la app) y Arlo (con suscripción activa elegible) ofrecen programas de sustitución gratuita por robo; en Eufy, Tapo, Reolink o Blink no existe reemplazo gratuito oficial y conviene proteger el vídeo con una base interior o el seguro del hogar.",
+  "products": [
+    {
+      "name": "Ring Battery Video Doorbell Plus",
+      "badge": "Protección Antirrobo",
+      "bestFor": "Usuarios preocupados por el robo físico en calle que buscan reemplazo gratuito de cortesía con denuncia policial",
+      "powerSpec": "Batería extraíble / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz según revisión",
+      "storageSpec": "Nube Ring Home (protege vídeo aunque roben equipo)",
+      "priceRange": "119–149 € / 129–179 $",
+      "keySpecs": [
+        "Vídeo cuadrado 1536p (150°×150°)",
+        "Cobertura antirrobo Ring (1 sustitución con denuncia)",
+        "Bloqueo por número de serie en servidores Amazon",
+        "Compatible con soportes antirrobo sin taladrar"
+      ],
+      "pros": [
+        "Política de sustitución gratuita sin límite de años (si cumples requisitos)",
+        "Al guardar el vídeo en la nube, el robo físico no destruye la prueba"
+      ],
+      "cons": [
+        "Exige presentar denuncia y factura en 15 días y comprar en vendedor autorizado",
+        "El historial de vídeo requiere suscripción mensual Ring Home"
+      ],
+      "analysis": "Si tu entrada da directamente a la acera y temes sufrir vandalismo, Ring sigue manteniendo la política de reemplazo por robo más clara del mercado: sustituye una unidad gratis al comprador original tras verificar la denuncia policial.",
+      "queryES": "Ring Battery Video Doorbell Plus",
+      "queryUS": "Ring Battery Video Doorbell Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sirve-de-algo-robar-un-videotimbre",
+      "heading": "Qué ocurre con tus datos y si el ladrón puede reutilizar el timbre",
+      "paragraphs": [
+        "En marcas de ecosistema conectado (Ring, Google Nest, Arlo, Eufy, Tapo), el hardware exterior no funciona como un aparato autónomo sin vincular: queda asociado por número de serie o MAC a tu correo electrónico en los servidores del fabricante. Si un desconocido intenta darle de alta en otra cuenta tras arrancarlo de tu puerta, la aplicación bloqueará la activación.",
+        "El riesgo real está en las grabaciones previas. Si utilizas un timbre que guarda el vídeo únicamente en una tarjeta microSD insertada dentro de la propia unidad exterior (como ocurre en algunos modelos económicos sin base), quien se lleva el timbre se lleva también la prueba del robo. En cambio, en sistemas con nube cifrada o con hub/chime dentro de la vivienda (Eufy HomeBase, Tapo H200, Blink Sync Module 2, Aqara Chime-Repeater o NVR PoE), el vídeo permanece intacto dentro de tu casa."
+      ]
+    },
+    {
+      "id": "politicas-reemplazo-marcas",
+      "heading": "Tabla comparativa: qué marcas reponen gratis un timbre robado",
+      "paragraphs": [
+        "Ninguna garantía legal de dos años cubre robos ni vandalismo, pero varios fabricantes ofrecen programas de cortesía con plazos muy estrictos:"
+      ],
+      "table": {
+        "caption": "Condiciones oficiales orientativas de sustitución por robo según fabricante",
+        "headers": [
+          "Fabricante",
+          "Reemplazo gratis",
+          "Plazo máximo aviso",
+          "Requisitos imprescindibles",
+          "¿Exige suscripción?"
+        ],
+        "rows": [
+          [
+            "Ring",
+            "Sí (1 vez por equipo)",
+            "15 días desde el robo",
+            "Denuncia policial + factura vendedor autorizado",
+            "No obligatoria para sustitución"
+          ],
+          [
+            "Google Nest",
+            "Sí (servicio cortesía)",
+            "30 días desde el robo",
+            "Dentro del periodo de garantía + denuncia PDF + no borrarlo de la app",
+            "No obligatoria"
+          ],
+          [
+            "Arlo (ATR)",
+            "Sí (Europa / EE. UU.)",
+            "30 días tras denuncia",
+            "Registrado antes del robo + vendedor autorizado + denuncia",
+            "Sí (plan elegible ej. Secure Pro)"
+          ],
+          [
+            "Eufy / Reolink / Tapo / Blink",
+            "No (salvo seguro hogar)",
+            "No aplica",
+            "Reclamar al seguro de hogar o comercio si incluye robo exterior",
+            "No aplica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-inmediatos-tras-robo",
+      "heading": "Pasos exactos si descubres que han arrancado tu timbre",
+      "paragraphs": [
+        "Lo primero —antes incluso de escribir a soporte técnico— es no eliminar el dispositivo de la aplicación móvil. Tanto Google Nest como Ring necesitan comprobar en sus servidores que el timbre estuvo activo y vinculado a tu cuenta en el momento de la sustracción; borrarlo por frustración invalida habitualmente la reclamación.",
+        "Segundo, descarga inmediatamente el clip del momento previo al robo (si lo grabó tu nube o hub interior) y guarda copias fuera de línea. Tercero, acude a comisaría para presentar una denuncia formal indicando la marca, modelo, número de serie (está en la caja o dentro de los ajustes de la app) y dirección exacta. Solicita una copia legible en PDF del atestado, ya que deberás adjuntarla junto al recibo original de compra antes de que venza el plazo de 15 o 30 días."
+      ],
+      "callout": {
+        "label": "Cuidado con compras de segunda mano o vendedores externos",
+        "text": "Tanto Ring como Arlo excluyen de sus políticas antirrobo los productos adquiridos en reventa, mercados de segunda mano o vendedores externos no autorizados. Conserva siempre la factura original emitida por Amazon o distribuidor oficial."
+      }
+    },
+    {
+      "id": "medidas-fisicas-antirrobo",
+      "heading": "Cómo prevenir el robo antes de que ocurra",
+      "paragraphs": [
+        "El primer error de montaje es dejar instalado el tornillo estrella normal o no apretar el tornillo de seguridad Torx (T6 o T15 con pin central) que viene en la caja. Aunque no es invencible frente a una palanca, impide el robo oportunista con un destornillador doméstico o un clip.",
+        "Si tu puerta de piso o entrada abre hacia afuera y no puedes taladrar el marco, utiliza una carcasa metálica antirrobo sujeta al propio canto de la hoja: el timbre queda encapsulado y solo es accesible abriendo la puerta desde dentro. Además, activar la alarma sonora antisabotaje (presente en Eufy, Tapo y Ezviz) disuade inmediatamente a cualquiera que intente hacer palanca."
+      ]
+    },
+    {
+      "id": "seguro-del-hogar-opciones",
+      "heading": "Qué esperar del seguro del hogar en España y Latinoamérica",
+      "paragraphs": [
+        "Si tu timbre es de una marca sin política gratuita (Tapo, Eufy, Reolink) o compraste un videoportero de 2 hilos caro como Ezviz HP7 o Fermax, el daño o robo en fachada suele quedar cubierto dentro de la garantía de robo o actos vandálicos del seguro de vivienda siempre que esté anclado de forma fija a la estructura y presentes la denuncia. Revisa antes el importe de la franquicia: si tu póliza tiene franquicia de 150 €, reclamar un timbre de 70 € no saldrá a cuenta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo borrar el timbre robado de la aplicación de Ring o Google Home?",
+      "answer": "No. Mantenlo vinculado hasta que el soporte oficial confirme la validación del reemplazo; de lo contrario no podrán verificar la titularidad ni el historial de conexión del número de serie."
+    },
+    {
+      "question": "¿Si alguien roba un timbre con tarjeta microSD podrá ver mis vídeos?",
+      "answer": "En equipos básicos sin cifrado por hardware sí podrían extraer la tarjeta y leer los clips en un ordenador. Por eso en exteriores accesibles es preferible el almacenamiento cifrado en la nube o en un hub interior."
+    },
+    {
+      "question": "¿El reemplazo por robo de Ring tiene fecha de caducidad?",
+      "answer": "Según las condiciones oficiales de Ring, la sustitución gratuita es un servicio de cortesía sin límite temporal mientras seas el comprador original, limitada a una sola reposición por dispositivo comprado y sujeta a presentar denuncia y factura en 15 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

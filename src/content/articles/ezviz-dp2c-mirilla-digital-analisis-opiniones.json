@@ -1,0 +1,231 @@
+{
+  "id": 46,
+  "slug": "ezviz-dp2c-mirilla-digital-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Ezviz DP2C Mirilla Digital: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Ezviz DP2C Mirilla Digital en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "ezviz dp2c mirilla digital analisis",
+  "secondaryKeywords": [
+    "ezviz dp2c mirilla digital opiniones",
+    "ezviz dp2c mirilla digital precio amazon",
+    "ezviz dp2c mirilla digital especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ezviz DP2C Mirilla Digital) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ezviz DP2C Mirilla Digital"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería Li-ion 4.600 mAh",
+    "connectivitySpec": "WiFi 2.4 GHz (sin cables)",
+    "storageSpec": "microSD 256/512 GB + Nube",
+    "installSpec": "Puertas 35–105 mm (sin obra)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Ezviz DP2C es la mirilla digital WiFi más equilibrada en relación calidad-precio para pisos y viviendas de alquiler donde no se puede taladrar la fachada ni instalar un timbre exterior. Aprovecha el agujero de la mirilla tradicional para ofrecer vídeo 1080p a 155°, pantalla interior a color de 4,3 pulgadas, sensor de movimiento PIR, batería de 4.600 mAh, timbre integrado y grabación local en microSD sin suscripción obligatoria.",
+  "comparisonTable": {
+    "caption": "Ezviz DP2C frente a sus tres competidores habituales para puertas de apartamento",
+    "headers": [
+      "Modelo",
+      "Resolución y ángulo",
+      "Pantalla interior",
+      "Conectividad",
+      "Batería",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ezviz DP2C",
+        "1080p · 155° diag.",
+        "4,3\" color (botones)",
+        "WiFi 2.4 GHz + App",
+        "4.600 mAh (Micro-USB)",
+        "99–125 € / 109–139 $"
+      ],
+      [
+        "Ezviz DP2 2K",
+        "2K (3 MP) · 166° diag.",
+        "4,3\" color táctil",
+        "WiFi 2.4 GHz + App",
+        "4.600 mAh (recargable)",
+        "149–179 € / 159–189 $"
+      ],
+      [
+        "AYR 759-HD",
+        "1080p Full HD",
+        "4,5\" LCD TFT",
+        "Sin WiFi (solo puerta)",
+        "Recargable integrada",
+        "99–129 € / Solo EU"
+      ],
+      [
+        "Ring Battery Doorbell",
+        "1440×1440p (1:1)",
+        "No (requiere móvil)",
+        "WiFi 2.4 GHz + Alexa",
+        "Integrada USB-C",
+        "89–99 € / 99 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz DP2C Mirilla Digital",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Pisos en alquiler, apartamentos con comunidad estricta y personas mayores que quieren pantalla fija en la puerta",
+      "powerSpec": "Batería de litio recargable de 4.600 mAh (5V DC)",
+      "connectivitySpec": "WiFi 2.4 GHz (802.11b/g/n)",
+      "storageSpec": "microSD hasta 256 GB (512 GB en rev. recientes) + CloudPlay",
+      "priceRange": "99–125 € / 109–139 $",
+      "keySpecs": [
+        "Cámara exterior 1080p (155° diagonal)",
+        "Pantalla LCD interior de 4,3 pulgadas",
+        "Sensor PIR 110° hasta 6 m + IR 5 m",
+        "Puertas de 35–105 mm / mirillas 16,5–50 mm",
+        "Campanilla integrada con varios tonos"
+      ],
+      "pros": [
+        "Instalación reversible en 10 minutos aprovechando el orificio de la mirilla existente",
+        "Mantiene la tarjeta microSD dentro de casa: imposible robar el vídeo desde el rellano",
+        "Permite ver y hablar desde la app móvil aunque estés de viaje o en el trabajo",
+        "Precio muy competitivo frente a la serie DP2 2K con pantalla táctil"
+      ],
+      "cons": [
+        "La pantalla interior de 4,3\" no es táctil y se controla con botón físico inferior",
+        "Puerto de carga Micro-USB (no USB-C) y cable incluido excesivamente corto",
+        "El cabezal exterior abulta más que una mirilla clásica y requiere buena fijación adhesiva"
+      ],
+      "analysis": "Para quienes viven en un bloque de pisos donde la comunidad prohíbe pegar un videotimbre en el marco del rellano, la Ezviz DP2C resuelve la papeleta con enorme sentido práctico. Su gran baza es doble: combina un monitor físico de 4,3 pulgadas muy cómodo para niños o mayores con notificaciones al teléfono móvil mediante WiFi 2.4 GHz. No alcanza la nitidez ni el tacto premium de la DP2 2K, y obliga a desmontar la pantalla interior para recargarla por Micro-USB, pero sigue siendo el punto óptimo en coste y facilidad de montaje alrededor de cien euros.",
+      "queryES": "Ezviz DP2C mirilla digital",
+      "queryUS": "EZVIZ DP2C Peephole Doorbell"
+    },
+    {
+      "name": "Ezviz DP2 2K",
+      "badge": "Alternativa superior",
+      "bestFor": "Quienes prefieren cuerpo metálico más sólido en el exterior, resolución 2K y pantalla táctil interior",
+      "powerSpec": "Batería recargable 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "149–179 € / 159–189 $",
+      "keySpecs": [
+        "Cámara 2K 3 MP con ángulo 166°",
+        "Pantalla táctil de 4,3\"",
+        "Cabezal exterior en aleación de zinc"
+      ],
+      "pros": [
+        "Mayor detalle óptico 2K y campo visual más abierto en rellanos estrechos",
+        "Diseño exterior más robusto con cambio de voz por privacidad"
+      ],
+      "cons": [
+        "Cuesta alrededor de 50 € más manteniendo la misma capacidad de batería de 4.600 mAh"
+      ],
+      "analysis": "Si tu presupuesto llega a 150–170 euros y valoras el salto a pantalla táctil junto a la carcasa de aleación de zinc, la DP2 2K mejora claramente el acabado de la DP2C sin complicar el montaje.",
+      "queryES": "Ezviz DP2 2K mirilla digital",
+      "queryUS": "EZVIZ DP2 2K Peephole Doorbell"
+    },
+    {
+      "name": "AYR 759-HD",
+      "badge": "Alternativa sin WiFi",
+      "bestFor": "Viviendas que solo buscan privacidad local en la puerta sin depender de router, apps ni nube",
+      "powerSpec": "Batería recargable interna",
+      "connectivitySpec": "Sin WiFi ni aplicación móvil",
+      "storageSpec": "Memoria / grabación local de llamadas",
+      "priceRange": "99–129 € / Solo mercado EU",
+      "keySpecs": [
+        "Pantalla LCD TFT de 4,5 pulgadas",
+        "Cámara Full HD 1080p",
+        "Estética clásica tipo mirilla en latón o níquel"
+      ],
+      "pros": [
+        "Cero riesgos de hackeo WiFi, cero alertas en el móvil y estética discreta de ferretería",
+        "Pantalla ligeramente mayor (4,5\") ideal para personas mayores sin smartphone"
+      ],
+      "cons": [
+        "No permite contestar fuera de casa ni recibir avisos de presencia en el teléfono"
+      ],
+      "analysis": "La AYR 759-HD juega a favor de la máxima simplicidad: si jamás vas a abrir una app en el móvil y solo deseas ver mejor quién pica desde dentro del piso, prescindir de WiFi te ahorra recargas frecuentes y mantenimiento.",
+      "queryES": "AYR 759 HD mirilla digital",
+      "queryUS": "digital peephole door viewer 1080p LCD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-puerta-y-montaje-dp2c",
+      "heading": "Compatibilidad con puertas blindadas e instalación sin obras en 10 minutos",
+      "paragraphs": [
+        "Antes de comprar mide el grosor de tu puerta (35 a 105 mm) y el diámetro de la mirilla (16,5 a 50 mm). La caja incluye tres pares de tornillos y la placa metálica trasera para montar sin taladrar.",
+        "El cabezal exterior se fija con adhesivo circular y los tornillos pasantes hacia dentro; luego se encaja la pantalla de 4,3 pulgadas. Al dejar un piso de alquiler puedes retirar el kit y reinstalar la mirilla óptica original sin dejar huella."
+      ],
+      "callout": {
+        "label": "Aspecto legal en comunidades de vecinos",
+        "text": "En España y Europa desactiva la grabación continua por movimiento en rellanos compartidos para respetar el RGPD; limítala a la pulsación del timbre o a tu propio felpudo."
+      }
+    },
+    {
+      "id": "calidad-de-imagen-1080p-pir",
+      "heading": "Calidad de vídeo 1080p, visión nocturna infrarroja y detección PIR",
+      "paragraphs": [
+        "Su sensor CMOS de 1/3\" (2 MP) graba en 1080p a 15 fps con compresión H.265 y 155° diagonales. En un rellano de 1–3 metros identifica rostros y paquetes sin efecto ojo de pez extremo.",
+        "A oscuras cubre hasta 5 m por infrarrojos en blanco y negro. El sensor PIR alcanza 110° y 6 m con sensibilidad regulable: bájala si el ascensor abre justo delante para evitar falsos avisos."
+      ]
+    },
+    {
+      "id": "pantalla-4-3-audio-y-privacidad",
+      "heading": "Uso diario de la pantalla de 4,3 pulgadas y llamadas al móvil",
+      "paragraphs": [
+        "El monitor interior (302 g) incorpora pantalla a color de 4,3 pulgadas activada por botón físico inferior o al sonar el timbre exterior. No es táctil, algo incluso positivo para mayores o niños que solo necesitan pulsar un botón.",
+        "Integra campanilla con varias melodías y audio bidireccional desde casa o desde la app móvil Ezviz mediante WiFi sin cuotas fijas."
+      ]
+    },
+    {
+      "id": "bateria-4600-mah-y-carga-microusb",
+      "heading": "Autonomía real de la batería de 4.600 mAh y su mayor molestia práctica",
+      "paragraphs": [
+        "Al ir dentro del piso, la batería de 4.600 mAh evita el frío exterior: en rellanos tranquilos rinde entre 6 y 10 semanas (frente a los 90 días teóricos de laboratorio), bajando a 3–4 semanas con mucho tránsito.",
+        "Su punto más débil es la recarga por Micro-USB (no USB-C) con un cable incluido demasiado corto para llegar a un enchufe, obligando a desmontar el monitor durante unas horas."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-veredicto-dp2c",
+      "heading": "Almacenamiento local seguro y veredicto: ¿vale la pena la Ezviz DP2C?",
+      "paragraphs": [
+        "La ranura microSD trasera (256 GB en ficha clásica y hasta 512 GB en revisiones recientes) queda protegida dentro de la vivienda: incluso si dañan la mirilla exterior, las grabaciones siguen a salvo sin pagar CloudPlay.",
+        "Por unos 100–120 €, es la compra más sensata para pisos de alquiler que quieran pantalla física y avisos al móvil. Sube a la DP2 2K solo si buscas pantalla táctil, 2K y cuerpo metálico; elige la AYR 759-HD si prescindes totalmente del WiFi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe la Ezviz DP2C en una puerta acorazada de más de 7 centímetros?",
+      "answer": "Sí. Admite grosores de puerta entre 35 y 105 mm (10,5 cm) gracias a los tres juegos de tornillos de distintas longitudes incluidos en la caja. Comprueba únicamente que el diámetro del hueco sea de entre 16,5 y 50 mm."
+    },
+    {
+      "question": "¿El cabezal exterior se puede arrancar fácilmente desde el rellano?",
+      "answer": "Va fijado mediante dos tornillos roscados por dentro de la puerta hacia una placa metálica interior, además del anillo adhesivo perimetral, por lo que no se saca tirando con la mano. Aun así, al sobresalir ligeramente más que una mirilla óptica plana resulta menos discreta frente a golpes intencionados."
+    },
+    {
+      "question": "¿Funciona en redes WiFi de 5 GHz?",
+      "answer": "No. La DP2C se conecta exclusivamente a la banda WiFi de 2,4 GHz (802.11b/g/n), ideal para atravesar la hoja blindada metálica de entrada hasta el router del piso."
+    },
+    {
+      "question": "¿Puedo ver quién llama si no tengo tarjeta microSD ni suscripción CloudPlay?",
+      "answer": "Sí. Podrás ver la imagen en la pantalla de 4,3 pulgadas, recibir la llamada en el móvil y hablar bidireccionalmente sin ningún coste. La tarjeta microSD o la nube solo son necesarias para guardar el historial grabado de visitas y detecciones pasadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": 158,
+  "slug": "como-configurar-zonas-privacidad-timbre-inteligente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Cómo Configurar Zonas de Privacidad en tu Timbre",
+  "metaDescription": "Guía práctica sobre zonas privacidad timbre inteligente: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "zonas privacidad timbre inteligente",
+  "secondaryKeywords": [
+    "guia zonas privacidad timbre inteligente",
+    "zonas privacidad timbre inteligente paso a paso",
+    "solucion zonas privacidad timbre inteligente"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre zonas privacidad timbre inteligente, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería, cableado o PoE",
+    "connectivitySpec": "Ajuste en firmware / app móvil",
+    "storageSpec": "Enmascaramiento negro en vídeo",
+    "installSpec": "Cumplimiento privacidad y vecinos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 961,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar zonas de privacidad consiste en dibujar rectángulos o polígonos negros permanentes dentro de la app del timbre (Privacy Zones) que ocultan fachadas vecinas, puertas ajenas o la vía pública tanto en directo como en las grabaciones. A diferencia de las zonas de movimiento —que solo silencian notificaciones pero siguen grabando—, las máscaras de privacidad censuran el píxel de raíz para respetar la normativa de protección de datos.",
+  "products": [
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Fácil Enmascaramiento Local",
+      "bestFor": "Viviendas que necesitan dibujar múltiples máscaras de privacidad negras permanentes sin pagar nube",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2,4 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Zonas de privacidad configurables en app Tapo",
+        "Zonas de actividad independientes para alertas IA",
+        "Almacenamiento cifrado local sin cuota"
+      ],
+      "pros": [
+        "Permite separar claramente qué zonas se ocultan del vídeo y cuáles solo ignoran movimiento",
+        "Incluye cuña de 15° para limitar físicamente el encuadre hacia vecinos"
+      ],
+      "cons": [
+        "Si la comunidad exige no apuntar nunca al rellano ajeno, el software no sustituye a un ángulo físico adecuado"
+      ],
+      "analysis": "Tapo separa en dos menús distintos las zonas de privacidad (bloques negros opacos que no se graban en la microSD) y las zonas de actividad. Esa distinción transparente resulta fundamental en calles transitadas o entradas adosadas donde buscas proteger tu umbral sin comprometer la intimidad ajena.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "privacidad-vs-movimiento",
+      "heading": "Diferencia clave: zonas de privacidad frente a zonas de actividad",
+      "paragraphs": [
+        "Uno de los malentendidos más caros al instalar un videotimbre consiste en dibujar únicamente una zona de movimiento sobre el felpudo y creer que ya se cumple la ley. Una zona de actividad o exclusión de movimiento le indica al algoritmo que no dispare alertas cuando pasa un coche o un peatón por fuera de la línea, pero el sensor sigue captando y guardando esos píxeles en cada clip o grabación 24/7.",
+        "Las zonas de privacidad (Privacy Zones o Privacy Masking) trabajan a un nivel mucho más estricto: aplican una capa negra sólida sobre áreas concretas antes de codificar el vídeo en la tarjeta microSD, el grabador NVR o la nube. Ni siquiera tú mismo, al entrar en la vista en directo o exportar un archivo, podrás ver lo que ocurre detrás de ese bloque."
+      ]
+    },
+    {
+      "id": "como-configuran-principales-marcas",
+      "heading": "Cómo activan el enmascaramiento de privacidad las marcas más vendidas",
+      "paragraphs": [
+        "Cada fabricante bautiza el menú de forma distinta y limita el número de rectángulos permitidos. Conocer dónde se encuentra antes de fijar el equipo te ahorra sorpresas con vecinos o juntas de propietarios:"
+      ],
+      "table": {
+        "caption": "Soporte de zonas de privacidad opacas y zonas de movimiento según fabricante",
+        "headers": [
+          "Ecosistema",
+          "Máscara negra opaca",
+          "Límite aproximado",
+          "Ruta habitual en app",
+          "¿Oculta en grabación?"
+        ],
+        "rows": [
+          [
+            "Ring",
+            "Sí (Privacy Zones)",
+            "Hasta 2 zonas",
+            "Ajustes → Privacidad → Zonas",
+            "Sí (y en directo)"
+          ],
+          [
+            "TP-Link Tapo",
+            "Sí (Zonas de privacidad)",
+            "Hasta 4 rectángulos",
+            "Ajustes → Detección / Privacidad",
+            "Sí (microSD y nube)"
+          ],
+          [
+            "Reolink (PoE/WiFi)",
+            "Sí (Privacy Mask)",
+            "Hasta 4 áreas",
+            "Cámara → Pantalla → Máscara",
+            "Sí (directo, SD y RTSP)"
+          ],
+          [
+            "Eufy Security",
+            "Según modelo / Activity",
+            "2–3 zonas de exclusión",
+            "Configuración → Privacidad",
+            "Sí en firmware compatible"
+          ],
+          [
+            "Blink",
+            "Sí (Privacy Zones)",
+            "Hasta 2 zonas",
+            "Ajustes cámara → Privacidad",
+            "Sí (clips locales y nube)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-configuracion-correcta",
+      "heading": "Paso a paso técnico para delimitar tu entrada correctamente",
+      "paragraphs": [
+        "Coloca primero el ángulo físico usando una cuña de 15° a 45° hacia el interior de tu parcela o puerta. Orientar el hardware para no apuntar a la ventana del vecino reduce disputas mucho mejor que llenar media pantalla de recuadros negros.",
+        "Después abre la configuración de la cámara con la vista en directo activa y sitúa las máscaras siguiendo estos criterios: tapa íntegramente las puertas y ventanas de viviendas colindantes, cubre cualquier acera de paso público que supere la franja mínima indispensable de seguridad de tu fachada y verifica el resultado caminando por la zona enmascarada con otro móvil para confirmar que la grabación resultante no deja ver ni la silueta. Activa también la opción de audio desactivado si tu legislación local restringe captar conversaciones de la vía pública."
+      ],
+      "callout": {
+        "label": "Atención a la normativa AEPD y comunidades",
+        "text": "En España, la Agencia Española de Protección de Datos prohíbe grabar permanentemente la vía pública o rellanos comunes sin acuerdo previo de la comunidad y cartel informativo visible. Una zona negra opaca combinada con una cuña que apunte al suelo propio reduce el riesgo legal al mínimo."
+      }
+    },
+    {
+      "id": "errores-frecuentes-mascaras",
+      "heading": "Errores habituales que dejan zonas sin ocultar",
+      "paragraphs": [
+        "El primer despiste aparece al cambiar el encuadre del soporte o reajustar la cuña semanas después de la instalación: los polígonos guardados se quedan desplazados en coordenadas antiguas y dejan al descubierto la puerta de enfrente. Siempre que muevas físicamente el timbre, vuelve a abrir el editor de privacidad.",
+        "El segundo fallo es olvidarse del flujo secundario o de las capturas previas en sistemas con grabador externo NVR. Conviene comprobar tanto la vista principal como los clips exportados mediante RTSP u ONVIF para certificar que la máscara la aplica el propio firmware de la cámara (como hace Reolink) y no solamente un filtro visual temporal dentro de la app del teléfono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo una zona de privacidad negra se sigue gastando batería por movimiento en esa zona?",
+      "answer": "En la mayoría de cámaras con sensor PIR independiente (Ring, Blink, Tapo), el infrarrojo sigue detectando calor corporal en toda la escena salvo que también dibujes una zona de exclusión de movimiento encima del área enmascarada. Conviene configurar ambas."
+    },
+    {
+      "question": "¿En qué se diferencia desactivar la grabación de audio de poner una máscara de privacidad?",
+      "answer": "La máscara censura únicamente píxeles de vídeo; el micrófono sigue captando sonido de la calle salvo que desactives la grabación de audio en los ajustes de privacidad de la app (manteniendo solo el audio bidireccional al contestar una llamada)."
+    },
+    {
+      "question": "¿Pueden exigirme quitar un timbre con cámara aunque tenga zonas negras configuradas?",
+      "answer": "En edificios comunitarios sí, si apunta a un pasillo compartido sin permiso de la junta de vecinos o genera desconfianza en otros residentes. En esos casos una mirilla digital que solo captura cuando pulsan el timbre propio suele evitar cualquier conflicto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 103,
+  "slug": "fanvil-i16sv-intercomunicador-sip-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Fanvil i16SV SIP: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Fanvil i16SV SIP en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "fanvil i16sv intercomunicador sip analisis",
+  "secondaryKeywords": [
+    "fanvil i16sv sip opiniones",
+    "fanvil i16sv sip precio amazon",
+    "fanvil i16sv sip especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Fanvil i16SV SIP) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Fanvil i16SV SIP"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE IEEE 802.3af / 12V DC",
+    "connectivitySpec": "SIP · ONVIF · RTSP · RJ45",
+    "storageSpec": "Ranura TF (microSD) + NVR",
+    "installSpec": "IP65 / IK10 aluminio exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1319,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Fanvil i16SV es un intercomunicador SIP de vídeo en chasis de aluminio fundido IP65 e IK10 diseñado para naves, garajes, campus, portones industriales y oficinas con centralita IP (Asterisk, FreePBX, 3CX o Yeastar). Destaca por combinar cámara de 2 MP 1080p con infrarrojos, altavoz HD de 3W, doble línea SIP, doble salida de control, entrada de sensores, soporte ONVIF/RTSP y ranura TF a un precio mucho más contenido que alternativas europeas de grado antivandálico.",
+  "comparisonTable": {
+    "caption": "Fanvil i16SV SIP frente a sus rivales directos de control de accesos IP",
+    "headers": [
+      "Modelo",
+      "Cámara y ángulo",
+      "Protección",
+      "Audio / Altavoz",
+      "Relés y extra",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Fanvil i16SV",
+        "2 MP (1080p) · 126° diag.",
+        "IP65 / IK10 aluminio",
+        "3W HD + AEC + Line-out",
+        "2 salidas / 2 entradas + TF",
+        "199–259 € / 215–269 $"
+      ],
+      [
+        "Grandstream GDS3710",
+        "1080p · 180°×150°",
+        "IP66 / IK09 metal",
+        "Full-duplex + RFID",
+        "2 relés NO/NC + RFID 125 kHz",
+        "289–369 € / 299–389 $"
+      ],
+      [
+        "Fanvil i10V",
+        "1 MP / 2 MP mini",
+        "IP54 interior/porche",
+        "1W compacto",
+        "1 salida cortocircuito",
+        "115–145 € / 125–155 $"
+      ],
+      [
+        "2N IP Solo",
+        "HD gran angular",
+        "IP54 / IK08 (modular)",
+        "Audio Pro + ecosistema 2N",
+        "Licencias opcionales",
+        "580–750 € / 620–790 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fanvil i16SV SIP Video Intercom",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Muelles de carga, aparcamientos, accesos exteriores industriales y oficinas con PBX VoIP sin cuotas de nube",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet 10/100 + 2 líneas SIP + ONVIF/RTSP",
+      "storageSpec": "Ranura TF interna + NVR externo",
+      "priceRange": "199–259 € / 215–269 $",
+      "keySpecs": [
+        "Carcasa antivandálica de aluminio fundido IP65 / IK10",
+        "Sensor CMOS 1/2.8\" de 2 MP (720p/1080p H.264) con IR",
+        "Altavoz integrado de 3W con cancelación de eco acústico",
+        "2 puertos de entrada, 2 salidas de control y alarma antisabotaje"
+      ],
+      "pros": [
+        "Resistencia mecánica IK10 y rango térmico de −30 °C a +60 °C",
+        "Compatible con 3CX, FreePBX, Asterisk, Yeastar, Avaya y llamadas IP directas sin PBX",
+        "Salida de línea de audio para megafonía externa y ranura TF integrada"
+      ],
+      "cons": [
+        "No incluye lector RFID ni teclado numérico (gama Fanvil i30/i60 para eso)",
+        "La configuración web SIP requiere nociones básicas de VoIP, códecs y DTMF",
+        "En exteriores muy expuestos a sol frontal conviene comprobar el ángulo de 98° H"
+      ],
+      "analysis": "Pocos intercomunicadores industriales logran reunir chasis de aluminio certificado IK10, PoE, doble salida de control, cámara Full HD con ONVIF y un altavoz de 3W realmente audible en calles ruidosas por debajo de los 260 €. El Fanvil i16SV no pretende competir con timbres domésticos elegantes de cristal: es una herramienta de ingeniería pensada para aguantar golpes, heladas, polvo de nave logística y años de servicio continuo contra una centralita IP o teléfonos de sobremesa con pantalla.",
+      "queryES": "Fanvil i16SV SIP",
+      "queryUS": "Fanvil i16SV SIP intercom"
+    },
+    {
+      "name": "Grandstream GDS3710",
+      "badge": "Alternativa con lector RFID",
+      "bestFor": "Edificios corporativos y clínicas que además de vídeo SIP necesitan apertura con tarjetas de proximidad",
+      "powerSpec": "PoE IEEE 802.3af / 12V DC",
+      "connectivitySpec": "Ethernet + hasta 4 cuentas SIP",
+      "storageSpec": "ONVIF / RTSP",
+      "priceRange": "289–369 € / 299–389 $",
+      "keySpecs": [
+        "Lector RFID 125 kHz integrado",
+        "Óptica hemisférica 180°×150°",
+        "Grado IP66 e IK09"
+      ],
+      "pros": [
+        "Cubre acceso de empleados con tarjeta y visitas en un solo equipo"
+      ],
+      "cons": [
+        "Cuesta bastante más y tiene menor protección mecánica frente a impactos (IK09 vs IK10)"
+      ],
+      "analysis": "Si tu recepción necesita que la plantilla entre pasando llavero RFID por el mismo portero, el GDS3710 evita instalar un lector aparte. Si únicamente quieres un botón robusto de llamada con audio potente e integración CCTV, el Fanvil i16SV sale mejor de precio.",
+      "queryES": "Grandstream GDS3710",
+      "queryUS": "Grandstream GDS3710"
+    },
+    {
+      "name": "Fanvil i10V Mini Intercom SIP",
+      "badge": "Opción económica interior",
+      "bestFor": "Vestíbulos cerrados, consultas médicas o pasillos protegidos con presupuesto ajustado",
+      "powerSpec": "PoE / 12V DC",
+      "connectivitySpec": "SIP + PoE RJ45",
+      "storageSpec": "Solo emisión / integración PBX",
+      "priceRange": "115–145 € / 125–155 $",
+      "keySpecs": [
+        "Diseño ultracompacto de montaje mural",
+        "Protección IP54 para zonas cubiertas",
+        "Botón único configurable a extensión o grupo"
+      ],
+      "pros": [
+        "Ideal para multiplicar puntos de llamada en despachos sin disparar costes"
+      ],
+      "cons": [
+        "Sin resistencia IK10 ni altavoz de 3W para ruido de tráfico"
+      ],
+      "analysis": "Dentro del propio catálogo Fanvil, el i10V resuelve entradas interiores de bajo riesgo donde no hay vandalismo ni lluvia intensa, reservando el i16SV para fachadas, verjas y entornos exigentes.",
+      "queryES": "Fanvil i10V SIP",
+      "queryUS": "Fanvil i10V intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-ik10-ip65-y-entorno-industrial",
+      "heading": "Construcción antivandálica IK10, sellado IP65 y temperaturas extremas",
+      "paragraphs": [
+        "Lo primero que distingue al Fanvil i16SV de un videotimbre residencial es la densidad de su cuerpo de aleación de aluminio fundido (195 × 120 × 40 mm). Con certificación IP65 frente a lluvia y polvo e índice IK10 frente a impactos mecánicos severos, está preparado para muelles de camiones, garajes comunitarios, puertas de colegios o accesos de zonas industriales.",
+        "Su margen térmico oficial cubre desde −30 °C hasta +60 °C con humedad relativa de hasta el 95 %. Incorpora además un interruptor antisabotaje (tamper): si alguien intenta retirar la cubierta frontal fuera de horario, puede disparar una alerta de evento o llamada automática al puesto de seguridad."
+      ]
+    },
+    {
+      "id": "optica-2mp-y-audio-3w",
+      "heading": "Cámara CMOS de 2 MP con ONVIF/RTSP y altavoz HD de 3W",
+      "paragraphs": [
+        "En la variante con vídeo i16SV (la i16S carece de cámara), Fanvil monta un sensor CMOS de 1/2.8\" y 2 megapíxeles capaz de emitir en 720p o 1080p bajo códec H.264, con sensibilidad mínima de 0,1 lux e iluminación infrarroja nocturna. El campo visual cubre 126° en diagonal (98° horizontal × 65° vertical), adecuado para identificar rostros y vehículos detenidos frente a una barrera.",
+        "El apartado acústico resulta especialmente útil en exteriores con ruido de motor o tráfico: su altavoz de 3W ofrece voz HD con cancelación de eco acústico (AEC) y supresión de ruido de fondo. Si se instala en una zona industrial muy ruidosa, dispone de salida de línea (audio line-out) para conectar una bocina externa amplificada o integrarlo en avisos multicast de megafonía IP."
+      ]
+    },
+    {
+      "id": "integracion-sip-pbx-y-llamadas-directas",
+      "heading": "Registro en centralita PBX (3CX, FreePBX, Asterisk) y modo sin servidor",
+      "paragraphs": [
+        "Al admitir hasta 2 cuentas SIP independientes sobre protocolo estándar RFC 3261, puedes vincular el i16SV a cualquier centralita IP moderna —Asterisk, FreePBX, 3CX, Yeastar, Grandstream UCM o Avaya— y asignar el pulsador único a una extensión, una cola de atención o un grupo de teléfonos de recepción. Incluso admite llamadas IP directas punto a punto (Peer-to-Peer) sin PBX intermedia cuando únicamente enlazas una puerta con un monitor interior Fanvil o Grandstream.",
+        "En paralelo, los protocolos RTSP y ONVIF permiten añadir la cámara del propio intercomunicador al NVR de videovigilancia o a Home Assistant para grabar 24/7 sin ocupar recursos de llamada de la centralita telefónica."
+      ],
+      "callout": {
+        "label": "Nota de ciberseguridad para instaladores",
+        "text": "Mantén siempre la placa en una VLAN de voz/seguridad, desactiva SIP ALG en el router y restringe el código DTMF de apertura con una secuencia de al menos 4 dígitos (no dejes # solo) para evitar aperturas accidentales o por fuerza bruta."
+      }
+    },
+    {
+      "id": "reles-entradas-y-ranura-tf",
+      "heading": "Control de acceso físico: 2 entradas, 2 salidas y ranura microSD/TF",
+      "paragraphs": [
+        "En la parte posterior incorpora 2 puertos de entrada de contacto seco (short-in) para conectar sensores de puerta abierta o pulsadores interiores de salida, junto a 2 puertos de salida (short-out) capaces de accionar un cerradero eléctrico, una barrera de parking o un foco exterior mediante relé auxiliar cuando la carga supera la corriente soportada.",
+        "El i16SV añade también una ranura interna para tarjeta TF que sirve tanto para almacenamiento local de datos/registros como para reproducir locuciones pregrabadas offline (por ejemplo un aviso de horario cerrado o instrucciones de descarga para transportistas)."
+      ]
+    },
+    {
+      "id": "veredicto-fanvil-i16sv",
+      "heading": "Veredicto práctico: ¿cuándo elegir el Fanvil i16SV frente a un timbre WiFi?",
+      "paragraphs": [
+        "El Fanvil i16SV no está pensado para quien solo quiere una app Plug & Play en casa con Alexa y notificaciones push rápidas sin tocar un navegador de configuración. Tampoco ofrece lector RFID ni teclado numérico para código PIN.",
+        "En cambio, para responsables de TI, empresas de seguridad y oficinas que ya gestionan telefonía VoIP y buscan un punto de llamada blindado, interoperable y libre de suscripciones eternas por debajo de 260 €, su relación robustez-funciones es difícil de batir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Fanvil i16S y el Fanvil i16SV?",
+      "answer": "El modelo i16S es exclusivamente de audio HD; el i16SV incorpora la letra V de vídeo al sumar cámara de 2 MP (1080p/720p H.264), visión nocturna por infrarrojos y soporte RTSP/ONVIF."
+    },
+    {
+      "question": "¿Funciona con PoE o necesito fuente de 12V DC aparte?",
+      "answer": "Es compatible directamente con switches o inyectores PoE estándar IEEE 802.3af, por lo que basta un único cable Ethernet. También admite alimentación local de 12V DC si no dispones de PoE."
+    },
+    {
+      "question": "¿Puedo abrir la puerta desde un teléfono IP de escritorio normal?",
+      "answer": "Sí. Durante la llamada basta marcar el código DTMF configurado en la interfaz web del Fanvil i16SV (por ejemplo 1234#) para activar la salida de control correspondiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

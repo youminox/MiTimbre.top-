@@ -1,0 +1,158 @@
+{
+  "id": 123,
+  "slug": "como-elegir-la-cuna-angular-de-15-30-o-45-grados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Cuña Angular de 15°, 30° o 45°: Cuál Usar",
+  "metaDescription": "Guía práctica sobre cuna angular 15 30 45 grados timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cuna angular 15 30 45 grados timbre",
+  "secondaryKeywords": [
+    "guia cuna angular 15 30 45 grados timbre",
+    "cuna angular 15 30 45 grados timbre paso a paso",
+    "solucion cuna angular 15 30 45 grados timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cuna angular 15 30 45 grados timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Accesorio pasivo sin cables extra",
+    "connectivitySpec": "Compatible Ring, Eufy, Tapo, Reolink",
+    "storageSpec": "Corrección de encuadre y PIR",
+    "installSpec": "Ángulos 15°, 30°–35° o 45°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1093,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Usa una cuña de 15° para compensar un ligero giro lateral o eliminar el borde del marco de la puerta; elige 30°–35° cuando el timbre va instalado en una pared perpendicular al acceso (90° respecto a la hoja de la puerta); y reserva la cuña de 45° únicamente para esquinas ciegas o pasillos muy largos donde la cámara grabaría principalmente pared de ladrillo o sufriría reflejos de infrarrojos por la noche.",
+  "products": [
+    {
+      "name": "Kit Soporte Angular Regulable 30°–55° para Videotimbre",
+      "badge": "Ajuste Preciso Sin Errores",
+      "bestFor": "Puertas en esquina o rellanos estrechos donde no sabes con exactitud si necesitas 20°, 30° o 45°",
+      "powerSpec": "Accesorio mecánico (pasacables trasero integrado)",
+      "connectivitySpec": "Versiones compatibles con Ring, Eufy, Blink y Tapo",
+      "storageSpec": "Elimina el deslumbramiento IR en paredes",
+      "priceRange": "12–22 € / 12–24 $",
+      "keySpecs": [
+        "Giro horizontal ajustable en rango amplio",
+        "Plástico ABS resistente a UV y lluvia",
+        "Incluye tornillería y tacos para fachada"
+      ],
+      "pros": [
+        "Evita comprar tres cuñas fijas distintas hasta acertar el encuadre",
+        "Corrige el ángulo sobre el propio vídeo en directo antes de apretar"
+      ],
+      "cons": [
+        "Sobresale más milímetros de la pared que una cuña fina fija de 15°"
+      ],
+      "analysis": "Si vas a montar un videotimbre en una pared lateral perpendicular a la puerta y dudas entre 30° o 45°, un soporte de ángulo regulable te ahorra taladrar dos veces: aflojas el tornillo central, miras la imagen en el móvil y bloqueas el giro exacto donde desaparece la pared lateral y se ven claramente rostro y paquetes.",
+      "queryES": "soporte cuna angular 30 45 grados timbre ring eufy",
+      "queryUS": "adjustable angle mount wedge doorbell 30 45 degree"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-eleccion-15-30-45-grados",
+      "heading": "Qué grado de cuña elegir según la geometría de tu entrada",
+      "paragraphs": [
+        "Un videotimbre montado plano sobre el ladrillo raramente apunta al sitio perfecto cuando la caja eléctrica quedó a un lado del marco o en un pasillo perpendicular. Esta tabla traduce las cuatro disposiciones de puerta más habituales en España y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Recomendación de ángulo de cuña según posición de montaje y encuadre deseado",
+        "headers": [
+          "Situación en la entrada",
+          "Ángulo ideal",
+          "Problema que corrige",
+          "¿Viene en la caja?"
+        ],
+        "rows": [
+          [
+            "Pared frontal, marco ligero o visita descentrada",
+            "15° (horizontal)",
+            "Saca la pared inmediata y centra la acera",
+            "Sí (en la mayoría de Ring, Eufy, Reolink)"
+          ],
+          [
+            "Pared perpendicular a la puerta (montaje 90°)",
+            "30° – 35°",
+            "Evita ver el pasillo de lado y enfoca el rostro",
+            "Rara vez (suele comprarse aparte)"
+          ],
+          [
+            "Rincón ciego muy hundido o verja estrecha",
+            "45° (o regulable)",
+            "Elimina 50 % de muro ladrillo y rebote IR",
+            "No (accesorio específico)"
+          ],
+          [
+            "Timbre instalado alto (>1,45 m) y sin ver suelo",
+            "5° – 15° (vertical)",
+            "Inclina la vista hacia paquetes en el felpudo",
+            "A veces (ej. algunos Kits Ring/Nest)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problema-oculto-rebote-infrarrojo",
+      "heading": "El fallo nocturno que pocos prevén: el reflejo del infrarrojo en la pared",
+      "paragraphs": [
+        "Si en una entrada estrecha dejas el videotimbre totalmente plano junto a un tabique blanco o de piedra clara, de día apenas te molestará ver un cuarto de la pantalla ocupada por la pared. El desastre llega de noche: al encenderse los LED infrarrojos del timbre, la pared blanca pegada a la lente actúa como un espejo, ciega el ajuste automático de exposición de la cámara y deja la cara del visitante completamente negra e irreconocible.",
+        "Girar el equipo apenas 15° o 30° hacia el lado abierto elimina al instante ese muro del primer plano, recuperando todo el alcance real de la visión nocturna. Además, en modelos con batería, sacar la pared del encuadre impide también que el sensor PIR confunda el calor reflejado en el muro con movimiento falso."
+      ]
+    },
+    {
+      "id": "diferencia-horizontal-vs-vertical-y-cuidado-apilar",
+      "heading": "Cuña horizontal frente a inclinación vertical (y por qué no apilar tres cuñas)",
+      "paragraphs": [
+        "La mayoría de usuarios confunde el «corner kit» (cuña horizontal para girar a izquierda o derecha) con el «wedge kit» (cuña vertical para inclinar hacia abajo o arriba). Si tu timbre tiene cámara panorámica 16:9 instalada a 1,50 metros de altura y no ves las cajas en el suelo, una cuña de 30° lateral no solucionará nada: necesitas una cuña vertical de 5° a 15° que pique ligeramente hacia el felpudo (o mejor aún, bajar el timbre a 1,20 m).",
+        "Algunas personas intentan apilar dos o tres cuñas de 15° para lograr 45°. Aunque mecánicamente a veces coincide la tornillería, no suele ser buena idea en exteriores: cada unión suma una rendija extra donde puede colarse agua de lluvia hacia los bornes eléctricos, los tornillos cortos pierden agarre y el conjunto sobresale demasiado del marco, resultando más fácil de arrancar o golpear."
+      ],
+      "callout": {
+        "label": "Prueba antes de taladrar",
+        "text": "Enciende el vídeo en directo del timbre en el móvil y sujétalo provisionalmente con cinta de carrocero o con la mano en su posición exacta —primero plano, luego inclinado a ~30° con ayuda de una tapa de cartón doblada— para comprobar en 30 segundos qué ángulo limpia la pared y centra mejor la cara."
+      }
+    },
+    {
+      "id": "privacidad-vecinos-y-calle",
+      "heading": "Usar una cuña de 15° o 30° para cumplir con la privacidad de vecinos",
+      "paragraphs": [
+        "En comunidades de vecinos y urbanizaciones de España y Europa, orientar una cámara de timbre directamente hacia la puerta del vecino de enfrente o la vía pública puede ocasionar quejas formales. Una cuña horizontal de 15° o 30° apuntando hacia tu propia entrada —combinada con las zonas de privacidad o enmascaramiento negro que ofrecen Eufy, Reolink y Tapo en su app— reduce el campo no deseado sin recortar la seguridad de tu acceso."
+      ]
+    },
+    {
+      "id": "compatibilidad-tornillos-cableado",
+      "heading": "Detalle final: longitud de tornillos y holgura del cable tras la cuña",
+      "paragraphs": [
+        "Antes de comprar una cuña impresa en 3D o genérica en Amazon, confirma el modelo exacto (por ejemplo, los agujeros de montaje de Ring Battery Plus no coinciden con Ring Wired ni con Tapo D235). Revisa también si el accesorio dispone de un canal trasero amplio para pasar el conector de dos hilos o el cable Ethernet rígido sin doblarlo en ángulo agudo, y utiliza tacos y tornillos de acero inoxidable suficientemente largos como para compensar el espesor de la parte gruesa de la cuña."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la cuña más usada si mi timbre está en la pared perpendicular a la puerta?",
+      "answer": "En una pared a 90° respecto al acceso, la cuña horizontal de 30°–35° suele ser el mejor punto de partida para ver al visitante de frente y eliminar la pared lateral del encuadre. Si la entrada es muy estrecha, sube a 45° o usa un soporte regulable."
+    },
+    {
+      "question": "¿Afecta una cuña de 30° o 45° al botón de seguridad antirrobo o a la carga solar?",
+      "answer": "En la mayoría de soportes compatibles el botón y los tornillos antirrobo originales siguen funcionando igual, pero las cuñas muy pronunciadas pueden interferir si intentas encajar además una carcasa antirrobo de puerta de alquiler. Verifica que no compitan en el mismo espacio."
+    },
+    {
+      "question": "¿Qué hago si el timbre se ve demasiado alto y no capta los paquetes del suelo?",
+      "answer": "Necesitas una cuña vertical (tilt/wedge) de 5° a 15° inclinada hacia abajo, no una horizontal. En la práctica, combinar 15° hacia abajo con una altura de montaje de 1,15–1,25 m suele ofrecer la mejor visibilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

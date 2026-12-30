@@ -1,0 +1,171 @@
+{
+  "id": 32,
+  "slug": "como-saber-si-tengo-cableado-compatible-timbre-cableado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Cómo Saber si tu Casa Admite un Timbre Cableado",
+  "metaDescription": "Guía práctica sobre cableado compatible timbre inteligente: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "cableado compatible timbre inteligente",
+  "secondaryKeywords": [
+    "guia cableado compatible timbre inteligente",
+    "cableado compatible timbre inteligente paso a paso",
+    "solucion cableado compatible timbre inteligente"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre cableado compatible timbre inteligente, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "8–24V AC / 12–24V DC",
+    "connectivitySpec": "Par de cobre / PoE",
+    "storageSpec": "Revisión con multímetro",
+    "installSpec": "Vivienda y chalet"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu vivienda admite un videotimbre cableado estándar si detrás del pulsador actual llegan dos hilos de baja tensión alimentados por un transformador de 8 a 24V AC (idealmente 16–24V AC) y al menos 10 a 30 VA de potencia. Si el pulsador recibe 230V o 120V directos de la red eléctrica, o pertenece a un portero comunitario de edificio, no puedes conectar un videotimbre WiFi directamente sin añadir un transformador o usar otro sistema.",
+  "products": [
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Muy tolerante al cableado",
+      "bestFor": "Sustituir timbres cableados existentes de 12–24V AC o 24V DC con grabación local",
+      "powerSpec": "12–24V AC / 24V DC (o adaptador incluido)",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 256 GB + NVR/RTSP",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 2K+ 5MP con ángulo 180°",
+        "Admite corriente alterna y continua",
+        "Incluye campanilla enchufable interior"
+      ],
+      "pros": [
+        "Funciona tanto con transformador AC antiguo como con fuente DC moderna",
+        "No requiere que la campanilla mecánica sea compatible porque trae chime propio"
+      ],
+      "cons": [
+        "Exige mínimo 12V: los transformadores europeos antiguos de 8V suelen quedarse cortos"
+      ],
+      "analysis": "Cuando tu medición arroja entre 12 y 24V con suficiente intensidad, el D340W simplifica el cambio porque no depende del solenoide mecánico antiguo y ofrece RTSP/ONVIF sin cuotas mensuales.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "baja-tension-vs-corriente-red",
+      "heading": "Primero la seguridad: ¿baja tensión o corriente de red en el pulsador?",
+      "paragraphs": [
+        "Antes de comprar un videotimbre conviene abrir el pulsador exterior y localizar el transformador. En España predominan timbres antiguos de 230V AC directos sin transformador; en Norteamérica y Latinoamérica son más frecuentes los circuitos de 16V AC, aunque también existen pulsadores a 120V.",
+        "Sospecha de corriente de red si los hilos son rígidos de 1,5 mm² con cubierta azul/marrón o negro/blanco y no existe ningún transformador en el cuadro. Nunca conectes un videotimbre a 120V o 230V: quemarías la placa al instante."
+      ]
+    },
+    {
+      "id": "medir-transformador-con-multimetro",
+      "heading": "Cómo comprobar el voltaje real con un multímetro en tres minutos",
+      "paragraphs": [
+        "No te fíes de la etiqueta borrosa del timbre: retira el pulsador exterior, pon tu multímetro en corriente alterna (V~) y apoya las puntas en ambos hilos. Si marca 0 V, repite en continua (V⎓). En vacío es normal leer 18–20V AC en un transformador de 16V.",
+        "Ten presente que una lectura sin carga no garantiza que el transformador sostenga esa tensión cuando la cámara enciende sus infrarrojos de noche o envía vídeo por WiFi. Conviene localizar físicamente el módulo en el cuadro eléctrico para anotar también su potencia en VA y asegurarte de que no comparte bobinado con relés de calefacción o alarmas antiguas."
+      ],
+      "table": {
+        "caption": "Requisitos eléctricos habituales de los videotimbres cableados en Amazon",
+        "headers": [
+          "Modelo o ecosistema",
+          "Tensión admitida",
+          "Potencia mínima",
+          "¿Mueve chime mecánico?"
+        ],
+        "rows": [
+          [
+            "Ring Wired Doorbell Pro",
+            "16–24V AC (50/60 Hz)",
+            "10–40 VA (20–30 ideal)",
+            "Sí (con Pro Power Kit)"
+          ],
+          [
+            "Reolink D340W (WiFi)",
+            "12–24V AC o 24V DC",
+            "12 VA / 0,5 A",
+            "No (trae chime RF)"
+          ],
+          [
+            "Google Nest Doorbell (cableado)",
+            "16–24V AC",
+            "10–40 VA",
+            "Sí (con conector Nest)"
+          ],
+          [
+            "Eufy E340 / S330 (cableado)",
+            "16–24V AC",
+            "30 VA recomendado",
+            "Sí (con puente)"
+          ],
+          [
+            "TP-Link Tapo D235 (cableado)",
+            "8–24V AC",
+            "10 VA mínimo",
+            "No (hub o chime Tapo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "potencia-va-seccion-cable",
+      "heading": "El filtro que casi nadie revisa: voltamperios (VA), calibre y distancia",
+      "paragraphs": [
+        "Dos casas pueden medir 16V AC y comportarse distinto al pulsar el botón por falta de potencia (VA) o caída de tensión en un cable largo y fino. Un timbre inteligente mantiene activos WiFi, procesador e infrarrojos de forma continua."
+      ],
+      "bullets": [
+        "Un transformador de 8V AC y 4–8 VA suele resultar insuficiente para casi cualquier videotimbre cableado.",
+        "Hasta 15 metros desde el cuadro sirve par trenzado de 0,75 mm² (aprox. AWG 18).",
+        "Entre 15 y 30 metros hacia la verja exterior conviene pasar 1,0 a 1,5 mm² para evitar caídas superiores a 2 V.",
+        "Evita cable fino de alarma (0,22 mm²) si compartes alimentación con un cerradero eléctrico de 12V."
+      ]
+    },
+    {
+      "id": "portero-comunitario-vs-timbre-unifamiliar",
+      "heading": "Diferencia entre el pulsador del portal y el timbre de tu puerta de piso",
+      "paragraphs": [
+        "En edificios conviven dos circuitos distintos: el pulsador de tu puerta privada y el telefonillo comunitario del portal (4+N, 1+N o bus digital). Colocar un videotimbre de 24V AC sobre los hilos del telefonillo puede bloquear la comunicación de toda la escalera; para pisos se usan adaptadores como Ring Intercom o mirillas digitales."
+      ],
+      "callout": {
+        "label": "Advertencia eléctrica antes de cablear",
+        "text": "Desconecta siempre el magnetotérmico en el cuadro antes de soltar bornes. Si ves cuatro o más hilos finos de colores, estás ante un portero electrónico, no un timbre de dos hilos."
+      }
+    },
+    {
+      "id": "alternativas-si-no-es-compatible",
+      "heading": "Qué solución elegir si tu cableado actual no supera la prueba",
+      "paragraphs": [
+        "Si hay un transformador antiguo de 8V AC en el cuadro sobre carril DIN, cambiarlo por uno de 12–24V AC y 30–40 VA deja la vivienda lista para cualquier modelo cableado. Sin cable útil, opta por un videotimbre a batería de gran capacidad (Tapo D235 o Eufy E340) o por un adaptador enchufable de 18V/24V pasado discretamente desde un enchufe interior.",
+        "Si además quieres reutilizar la antigua campanilla mecánica ding-dong de la pared, confirma antes de instalar que no esté quemada y coloca siempre el módulo de puente (Power Kit) incluido en la caja de Ring o Nest para desviar corriente constante sin hacer vibrar la bobina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un timbre de 16–24V AC a un transformador de 8V AC?",
+      "answer": "En la mayoría de modelos no funcionará correctamente: equipos como Ring Pro o Nest Wired sufren apagones al activar la visión nocturna o pulsar el botón. Solo algunos timbres híbridos con batería interna admiten 8V como carga de mantenimiento lenta."
+    },
+    {
+      "question": "¿Qué significan los dos tornillos con cables de distinto color junto al pulsador?",
+      "answer": "En un timbre de corriente alterna (AC) no existe polaridad fija: el pulsador simplemente cierra el circuito entre el transformador y la campanilla. Al retirar el pulsador y medir entre esos dos hilos con el multímetro en V~, debes leer el voltaje nominal del transformador."
+    },
+    {
+      "question": "¿Si ya tengo dos hilos hasta la verja puedo instalar un timbre PoE?",
+      "answer": "No con un par eléctrico normal. El protocolo PoE (IEEE 802.3af) requiere cable de red Ethernet trenzado de al menos categoría Cat5e (8 hilos / 4 pares). Con dos hilos existentes la opción adecuada es un videotimbre WiFi alimentado a 12–24V o un kit videoportero digital de 2 hilos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

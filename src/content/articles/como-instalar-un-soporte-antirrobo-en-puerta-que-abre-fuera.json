@@ -1,0 +1,174 @@
+{
+  "id": 140,
+  "slug": "como-instalar-un-soporte-antirrobo-en-puerta-que-abre-fuera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Soporte Antirrobo según Apertura de tu Puerta",
+  "metaDescription": "Guía práctica sobre soporte antirrobo puerta abre hacia fuera: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "soporte antirrobo puerta abre hacia fuera",
+  "secondaryKeywords": [
+    "guia soporte antirrobo puerta abre hacia fuera",
+    "soporte antirrobo puerta abre hacia fuera paso a paso",
+    "solucion soporte antirrobo puerta abre hacia fuera"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre soporte antirrobo puerta abre hacia fuera, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Accesorio mecánico sin cable",
+    "connectivitySpec": "Sin bloqueo de antena WiFi",
+    "storageSpec": "No aplica (fijación física)",
+    "installSpec": "Hoja de 15–58 mm sin taladro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los soportes antirrobo de pinza sin taladro funcionan únicamente en puertas que abren hacia dentro, porque el brazo metálico se aprieta entre la hoja y el marco interior ocultando el tornillo. Si tu puerta abre hacia fuera (común en locales, verjas exteriores o viviendas en zonas de huracán), necesitas un soporte antirrobo atornillado al marco lateral fijo, una cuña con tornillería de seguridad Torx inviolable o una caja metálica anclada directamente a mampostería.",
+  "products": [
+    {
+      "name": "Soporte Antirrobo de Pinza Sin Taladro (Acero)",
+      "badge": "Solo apertura interior",
+      "bestFor": "Pisos en alquiler y puertas de entrada estándar que abaten hacia el interior",
+      "powerSpec": "No requiere alimentación",
+      "connectivitySpec": "Ventana abierta para señal WiFi/PIR",
+      "storageSpec": "No aplica",
+      "priceRange": "18–29 € / 16–28 $",
+      "keySpecs": [
+        "Grosor de puerta compatible: 15–58 mm",
+        "Holgura mínima requerida en marco: 1,5 mm",
+        "Acolchado interior de espuma antideslizante",
+        "Ajuste con mariposa oculta tras cerrar"
+      ],
+      "pros": [
+        "Protege el timbre frente a tirones sin dejar un solo agujero en la hoja",
+        "Reversible al 100 % al finalizar un contrato de alquiler"
+      ],
+      "cons": [
+        "Inviable en puertas que abren hacia el exterior o con burlete grueso",
+        "Un exceso de metal alrededor del sensor PIR puede recortar el ángulo lateral"
+      ],
+      "analysis": "Antes de pulsar comprar en Amazon comprueba el sentido de giro de las bisagras. Si las hojas se abren hacia el salón, esta mordaza de acero resuelve el robo oportunista en tres minutos; en caso contrario, ni siquiera cerrará el pestillo ni quedará bloqueada por el batiente.",
+      "queryES": "soporte antirrobo timbre sin taladrar puerta",
+      "queryUS": "anti theft doorbell mount no drill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-sentido-apertura",
+      "heading": "Por qué una pinza sin taladro falla si la puerta abre hacia fuera",
+      "paragraphs": [
+        "La mecánica de una funda antirrobo de mordaza se apoya en el batiente del marco. Al girar la hoja hacia el interior de la vivienda, la chapa doblada en forma de U abraza el canto de la puerta y los tornillos de apriete quedan escondidos dentro de casa, fuera del alcance de quien está en el rellano o el porche.",
+        "Cuando la puerta abate hacia el exterior ocurre justo lo opuesto: la cara exterior queda a ras del marco por el lado contrario o lleva un galce metálico con goma perimetral donde la pinza choca e impide cerrar la cerradura. Además, en puertas exteriores batientes hacia fuera, las bisagras suelen ser de seguridad antipalanca con pestaña fija y apenas dejan 1 mm de luz, bloqueando la entrada de una pletina de acero de 1,5 a 2 mm."
+      ]
+    },
+    {
+      "id": "comparativa-soportes-segun-puerta",
+      "heading": "Qué sistema antirrobo encaja según el tipo de puerta y sentido de giro",
+      "paragraphs": [
+        "Elegir mal el herraje no solo te obliga a devolver el paquete: en algunos casos provoca holguras en el resbalón de la cerradura o impide extraer el timbre cuando toca cargar la batería. Esta tabla resume la compatibilidad real para cada escenario habitual en edificios y chalets:"
+      ],
+      "table": {
+        "caption": "Matriz de compatibilidad entre sentido de apertura, puerta y soporte antirrobo",
+        "headers": [
+          "Tipo de apertura y hoja",
+          "¿Sirve pinza sin taladro?",
+          "Soluciones viables",
+          "Holgura mínima",
+          "Protección ante robo"
+        ],
+        "rows": [
+          [
+            "Puerta interior (abre hacia dentro)",
+            "Sí",
+            "Pinza en U de acero + acolchado",
+            "1,5 mm",
+            "Alta (tornillo oculto dentro)"
+          ],
+          [
+            "Puerta que abre hacia fuera",
+            "No",
+            "Soporte de marco fijo + tornillos Torx con pin",
+            "No aplica",
+            "Alta (si ancla a pared)"
+          ],
+          [
+            "Puerta acorazada con doble burlete",
+            "Rara vez",
+            "Adhesivo VHB 3M reforzado o mirilla digital",
+            "> 3 mm libre",
+            "Media-alta según modelo"
+          ],
+          [
+            "Reja o cancela peatonal exterior",
+            "No",
+            "Placa angular soldada/remachada o jaula",
+            "No aplica",
+            "Muy alta (antivandálica)"
+          ],
+          [
+            "Puerta corredera o cristalera",
+            "No",
+            "Soporte en mocheta de ladrillo o poste",
+            "No aplica",
+            "Alta en obra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-puerta-abre-fuera",
+      "heading": "Cómo fijar un timbre antirrobo en una puerta que abre hacia fuera",
+      "paragraphs": [
+        "Si tu puerta abre hacia la calle o el pasillo, la regla de oro es sacar el soporte fuera de la hoja móvil y llevarlo al marco fijo o a la pared lateral. Así evitas que los portazos aflojen los anclajes, proteges el cableado si alimentas a 8–24V AC y te aseguras de que el ángulo de la cámara siga apuntando a la entrada cuando la hoja está abierta.",
+        "Para montar una carcasa o cuña de seguridad sobre el marco fijo o la mocheta sigue esta secuencia de taller:"
+      ],
+      "bullets": [
+        "Abre la hoja al máximo (90° o 120°) y confirma que pomo y manilla no golpeen la carcasa.",
+        "Cambia los tornillos de estrella por acero inoxidable con cabeza Torx inviolable (con pin central T20/T25) o unidireccional.",
+        "En marcos de aluminio o acero hueco usa tuercas remachables M4/M5 en vez de autorroscantes cortos.",
+        "En ladrillo o mortero emplea tacos de 6 × 40 mm y sella el perímetro superior con silicona neutra.",
+        "Añade cuña de 15°–30° si el marco queda perpendicular a la entrada."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-senales",
+      "heading": "Tres fallos frecuentes con cajas metálicas y cinta adhesiva",
+      "paragraphs": [
+        "Las jaulas cerradas de acero atenúan entre 6 y 12 dB el WiFi de 2,4 GHz, disparando el consumo de batería y el retraso de llamada. Elige siempre diseños ventilados con ventana libre hacia la antena.",
+        "Tampoco confíes en cintas de doble cara genéricas sobre metal al sol: a 55 °C ceden en pocos meses. Usa 3M VHB 5952 sobre superficie desengrasada con alcohol isopropílico o cambia directamente a una mirilla digital interior.",
+        "Por último, comprueba que el recorte frontal no tape el borde inferior del sensor PIR ni el acceso a la llave de desmontaje."
+      ],
+      "callout": {
+        "label": "Alternativa cuando la puerta abre hacia fuera y es de alquiler",
+        "text": "Si tu casero prohíbe taladrar la fachada y la puerta abre hacia fuera, una mirilla digital WiFi instalada en el orificio existente elimina tanto el riesgo de robo como la necesidad de soportes exteriores."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un soporte antirrobo de pinza en una puerta que abre hacia fuera si le doy la vuelta?",
+      "answer": "No. Al invertir la pinza los tornillos de apriete y la palometa quedarían por la cara exterior de la puerta, justo al alcance de cualquier persona en el pasillo, anulando por completo la función antirrobo."
+    },
+    {
+      "question": "¿Qué distancia de holgura entre puerta y marco necesita un soporte de mordaza?",
+      "answer": "La mayoría de soportes de acero inoxidable requieren entre 1,5 y 2 mm de separación limpia sin burlete de caucho comprimiendo la chapa. Puedes comprobarlo pasando una moneda fina o una tarjeta de crédito doblada por el canto del cierre."
+    },
+    {
+      "question": "¿Qué tipo de tornillo dificulta más que arranquen un soporte fijado a la pared?",
+      "answer": "Los tornillos con cabeza Torx de seguridad (con pin central inviolable) o cabeza hexagonal de seguridad en acero inoxidable A2, combinados con tacos profundos de 40 mm en hormigón o ladrillo macizo, frenan casi todos los intentos rápidos de hurto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

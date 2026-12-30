@@ -1,0 +1,208 @@
+{
+  "id": 253,
+  "slug": "fermax-vs-tegui-bticino-videoportero",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Fermax vs Tegui / BTicino: Qué Marca Elegir",
+  "metaDescription": "Comparativa directa Fermax Way-Fi Plus vs BTicino Classe 100X16E: especificaciones, vídeo, alimentación, cuotas mensuales y veredicto según tu tipo de vivienda.",
+  "primaryKeyword": "fermax vs tegui bticino videoportero",
+  "secondaryKeywords": [
+    "diferencias fermax vs tegui bticino videoportero",
+    "fermax way-fi plus o bticino classe 100x16e"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre Fermax Way-Fi Plus y BTicino Classe 100X16E.",
+  "amazonBrandsModels": [
+    "Fermax Way-Fi Plus",
+    "BTicino Classe 100X16E"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "DIN6 29V DC vs BUS SCS 18–27V DC",
+    "connectivitySpec": "2 hilos no polarizados + WiFi 2.4 GHz",
+    "storageSpec": "5.000 capturas vs historial en app",
+    "installSpec": "Chalets y comunidades de vecinos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1329,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La elección entre Fermax (Way-Fi Plus) y Tegui / BTicino (Classe 100X16E) depende primero de tu tipo de vivienda: si vives en un piso con portero comunitario BUS SCS de Tegui o BTicino, el Classe 100X16E (295–385 €) es compatible directo con la finca y añade botones físicos muy cómodos y bucle inductivo para audífonos. Para un chalet independiente desde cero, el Fermax Way-Fi Plus (399–499 €) destaca por pantalla táctil de 7 pulgadas, fuente DIN6 de 29V DC y códigos QR temporales para visitantes.",
+  "comparisonTable": {
+    "caption": "Fermax Way-Fi Plus (1571) frente a BTicino / Tegui Classe 100X16E WiFi (344682)",
+    "headers": [
+      "Parámetro",
+      "Fermax Way-Fi Plus (1571)",
+      "BTicino / Tegui Classe 100X16E"
+    ],
+    "rows": [
+      [
+        "Formato de compra",
+        "Kit completo unifamiliar (placa + monitor + fuente)",
+        "Monitor WiFi (compatible con kit Linea 3000 o comunidad)"
+      ],
+      [
+        "Compatibilidad comunitaria",
+        "No (solo unifamiliar / independiente)",
+        "Sí (redes BUS SCS de Tegui / BTicino)"
+      ],
+      [
+        "Pantalla interior",
+        "Táctil capacitiva de 7 pulgadas",
+        "LCD color de 5 pulgadas + teclas físicas"
+      ],
+      [
+        "Alimentación",
+        "DIN6 29V DC / 2 A (Ref. 15701)",
+        "BUS SCS 18–27V DC"
+      ],
+      [
+        "Conectividad",
+        "WiFi 2,4 GHz + app Way-Fi Plus",
+        "WiFi 2,4 GHz + BT inicial + app Home+Security"
+      ],
+      [
+        "Almacenamiento de eventos",
+        "Memoria / microSD hasta 5.000 capturas",
+        "Registro de llamadas y fotos en app (sin microSD)"
+      ],
+      [
+        "Extras diferenciadores",
+        "Códigos QR temporales, Alexa y Google Home",
+        "Bucle inductivo audífonos y modo Estudio Profesional"
+      ],
+      [
+        "Precio orientativo",
+        "399–499 € (kit completo)",
+        "295–385 € (solo monitor WiFi)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fermax Way-Fi Plus 1571",
+      "badge": "Mejor Kit Unifamiliar",
+      "bestFor": "Casas y chalets que renuevan placa exterior y monitor de golpe con pantalla grande de 7\"",
+      "powerSpec": "Alimentador DIN6 29V DC / 2 A (Ref. 15701)",
+      "connectivitySpec": "Bus 2 hilos no polarizados + WiFi 2.4 GHz",
+      "storageSpec": "Memoria/microSD hasta 5.000 fotos y vídeos",
+      "priceRange": "399–499 € / 430–540 $",
+      "keySpecs": [
+        "Monitor Ref. 1572 táctil 7\" extrafino (222×154×11,5 mm)",
+        "Placa exterior Ref. 1573 con visera antilluvia",
+        "Salida 12V DC 250 mA + relé libre potencial garaje",
+        "Códigos QR temporales + Alexa y Google Home"
+      ],
+      "pros": [
+        "Trae todo en la caja: placa calle, monitor 7\" y alimentador carril DIN6",
+        "Pantalla capacitiva moderna sin botones salientes y gran visibilidad",
+        "Invitaciones mediante código QR sin suscripción mensual",
+        "Excelente red de soporte técnico e instaladores en toda España"
+      ],
+      "cons": [
+        "No sirve para reemplazar monitores en comunidades con bus Duox Plus",
+        "Sin bucle inductivo específico para audífonos integrado en el monitor"
+      ],
+      "analysis": "Dentro del catálogo español de Fermax, el Way-Fi Plus 1571 brilla como solución integral para chalets y viviendas independientes. Al incluir la fuente de carril DIN6 de 29V DC, la placa metálica exterior y el monitor táctil de 7 pulgadas en una única referencia, simplifica la instalación y el presupuesto. Sus códigos QR temporales desde la aplicación lo hacen especialmente útil en segundas residencias o alojamientos turísticos donde no compensa gestionar mandos ni copias de llaves.",
+      "queryES": "Fermax Way-Fi Plus 1571",
+      "queryUS": "Fermax Way-Fi Plus video intercom"
+    },
+    {
+      "name": "BTicino / Tegui Classe 100X16E WiFi (344682)",
+      "badge": "Mejor Compatibilidad SCS",
+      "bestFor": "Pisos en comunidades Tegui/BTicino de 2 hilos o usuarios que prefieren botones físicos y accesibilidad",
+      "powerSpec": "Alimentación desde BUS SCS 18–27V DC",
+      "connectivitySpec": "WiFi 2.4 GHz + Bluetooth inicial",
+      "storageSpec": "Registro de llamadas/fotos en app (sin microSD)",
+      "priceRange": "295–385 €",
+      "keySpecs": [
+        "Pantalla LCD a color de 5 pulgadas manos libres",
+        "2 teclas físicas (colgar/descolgar) + 3 táctiles + 4 programables",
+        "Joystick lateral para brillo, contraste, color y volumen",
+        "Bucle inductivo integrado y modo Estudio Profesional"
+      ],
+      "pros": [
+        "Compatible directo con fincas y comunidades BUS SCS de Tegui y BTicino",
+        "Botones físicos diferenciados que evitan errores en personas mayores",
+        "Incluye bucle inductivo para usuarios con audífonos (posición T)",
+        "Modo Estudio Profesional para abrir automáticamente despachos/consultas"
+      ],
+      "cons": [
+        "Precio elevado para ser solo el monitor interior (sin placa calle incluida)",
+        "Sin ranura microSD para grabar clips largos locales",
+        "Pantalla más pequeña (5\") que la del Way-Fi Plus (7\")"
+      ],
+      "analysis": "Tegui y BTicino pertenecen al Grupo Legrand y comparten exactamente la misma arquitectura digital de 2 hilos (BUS SCS). Eso convierte al Classe 100X16E WiFi en una auténtica salvación para quienes viven en un edificio comunitario moderno de estas marcas: basta con respetar los configuradores de dirección de tu antiguo telefonillo para tener desvío al móvil y pantalla a color en menos de media hora. Además, su combinación de dos botones físicos grandes, joystick lateral y bucle inductivo lo hace muy superior en ergonomía para mayores y consultas médicas.",
+      "queryES": "BTicino Classe 100X16E WiFi 344682",
+      "queryUS": "BTicino Classe 100X16E WiFi intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ecosistema-tegui-bticino-fermax",
+      "heading": "Por qué Tegui y BTicino son la misma familia (y qué significa para Fermax)",
+      "paragraphs": [
+        "Una duda muy repetida en España es si un monitor BTicino sirve en una finca rotulada como Tegui. La respuesta en sistemas digitales de 2 hilos es sí en la mayoría de casos: ambas marcas forman parte de Legrand y utilizan el bus no polarizado SCS (18–27V DC). Por eso, la referencia BTicino 344682 se vende indistintamente como recambio conectado para miles de pisos equipados originalmente con telefonillos Tegui Serie 7 o monitores Serie 8/Classe 100.",
+        "En Fermax conviene no caer en el error opuesto: aunque la marca domina los portales de España con su bus Duox y Duox Plus, el kit Way-Fi Plus 1571 usa una plataforma electrónica autónoma exclusiva de viviendas unifamiliares. Si tu edificio tiene Fermax comunitario de 2 hilos y quieres desvío al móvil en tu piso, necesitarás un monitor oficial compatible con Duox Plus (como la serie Veo/Veo-XS WiFi), nunca el Way-Fi Plus."
+      ]
+    },
+    {
+      "id": "ergonomia-pantalla-tactil-vs-botones",
+      "heading": "Pantalla táctil de 7\" frente a 5\" con teclas físicas y bucle inductivo",
+      "paragraphs": [
+        "Al comparar el uso diario, Fermax apuesta por la estética minimalista de una tablet de pared: 7 pulgadas capacitivas, apenas 11,5 mm de espesor y menús táctiles muy visuales. En un recibidor moderno aporta una presencia espectacular.",
+        "BTicino/Tegui defiende una ergonomía pensada para contestar casi sin mirar. Sus dos teclas físicas mecánicas de descolgar y colgar se localizan al tacto en la oscuridad, las cuatro teclas programables pueden encender luces del rellano o activar la apertura de un segundo portón, y el bucle inductivo integrado transmite el audio limpio directamente a los audífonos con bobina T."
+      ],
+      "callout": {
+        "label": "Función clave para oficinas y clínicas",
+        "text": "El modo Estudio Profesional del Classe 100X16E permite configurar la autoapertura automática del portal cada vez que alguien pulsa tu despacho en horario laboral, algo muy valorado en consultas médicas, gestorías y estudios de arquitectura."
+      }
+    },
+    {
+      "id": "grabacion-app-y-cuotas",
+      "heading": "Aplicaciones móviles, almacenamiento de llamadas y cuotas",
+      "paragraphs": [
+        "Tanto Way-Fi Plus como Home+Security (la app de BTicino/Tegui) permiten responder videollamadas en el móvil desde cualquier lugar y abrir la puerta sin cobrar suscripción mensual obligatoria. Sin embargo, difieren en el registro histórico: Fermax guarda hasta 5.000 fotos y vídeos directamente en memoria/microSD en el monitor, mientras que el Classe 100X16E prioriza ligereza almacenando capturas y registro de llamadas dentro de la app sin ranura de tarjeta física."
+      ]
+    },
+    {
+      "id": "coste-real-instalacion",
+      "heading": "Comparando presupuestos reales: kit completo frente a monitor suelto",
+      "paragraphs": [
+        "A primera vista parece que BTicino es más barato (295–385 € frente a 399–499 €), pero conviene comparar manzanas con manzanas: ese precio del Classe 100X16E corresponde solo al monitor interior WiFi. Si vas a equipar un chalet desde cero y sumas la placa exterior Linea 3000 y la fuente de alimentación SCS, el kit BTicino acaba costando entre 650 y 850 €, sensiblemente más caro que el kit Way-Fi Plus de Fermax."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué marca elegir según tu vivienda y necesidades",
+    "paragraphs": [
+      "Elige BTicino / Tegui Classe 100X16E si ya vives en un piso con instalación comunitaria BUS SCS de 2 hilos, si en casa hay personas mayores o usuarias de audífonos que agradecen botones físicos y bucle inductivo, o si equipas un despacho profesional que necesita autoapertura.",
+      "Elige Fermax Way-Fi Plus (1571) si vas a instalar un kit completo en tu casa unifamiliar o chalet, prefieres una pantalla táctil amplia de 7 pulgadas, quieres registro amplio de capturas en local y te resultan útiles los códigos QR temporales y el control mediante Alexa o Google Home."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir un telefonillo Tegui de 2 hilos por un BTicino Classe 100X16E?",
+      "answer": "Sí, si la finca trabaja en tecnología BUS SCS de 2 hilos y respetas el número de vivienda mediante los configuradores físicos o el menú de programación. Verifica antes el modelo exacto de tu telefonillo actual."
+    },
+    {
+      "question": "¿Sirve el Fermax Way-Fi Plus para un piso en comunidad con placa Fermax?",
+      "answer": "No. El Way-Fi Plus es un kit independiente para vivienda unifamiliar; para edificios comunitarios Fermax existen monitores WiFi específicos compatibles con su bus Duox o Duox Plus."
+    },
+    {
+      "question": "¿Cuál de las dos marcas requiere pagar cuota mensual para abrir desde el móvil?",
+      "answer": "Ninguna. Tanto la app Way-Fi Plus de Fermax como Home+Security de BTicino/Tegui ofrecen desvío de llamadas al smartphone y apertura remota sin cuotas fijas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

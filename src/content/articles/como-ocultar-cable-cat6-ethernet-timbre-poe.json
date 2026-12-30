@@ -1,0 +1,158 @@
+{
+  "id": 159,
+  "slug": "como-ocultar-cable-cat6-ethernet-timbre-poe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Cómo Pasar Cable Cat6 para un Videotimbre PoE",
+  "metaDescription": "Guía práctica sobre como pasar cable ethernet timbre poe: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "como pasar cable ethernet timbre poe",
+  "secondaryKeywords": [
+    "guia como pasar cable ethernet timbre poe",
+    "como pasar cable ethernet timbre poe paso a paso",
+    "solucion como pasar cable ethernet timbre poe"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre como pasar cable ethernet timbre poe, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE IEEE 802.3af (48V DC)",
+    "connectivitySpec": "Cat6 100% cobre 23 AWG exterior",
+    "storageSpec": "Estable para NVR y RTSP 24/7",
+    "installSpec": "Corrugado, bucles goteo y sellado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pasar y ocultar un cable Cat6 hasta un videotimbre PoE usa manguera 100% cobre rígido (23 AWG) con cubierta PE resistente a rayos UV, aprovecha el tubo corrugado del timbre antiguo con guía pasacables o canaleta pintable en el marco, perfora con ligera inclinación hacia el exterior e incluye siempre un bucle de goteo y silicona neutra antes de crimpar el conector RJ45.",
+  "products": [
+    {
+      "name": "TP-Link TL-POE150S Inyector PoE Gigabit 802.3af",
+      "badge": "Complemento Esencial PoE",
+      "bestFor": "Alimentar un videotimbre PoE por un solo cable Cat6 si tu router o switch actual no tiene puertos PoE",
+      "powerSpec": "Entrada 100–240V AC · Salida 48V DC (15,4W)",
+      "connectivitySpec": "Gigabit Ethernet 10/100/1000 Mbps",
+      "storageSpec": "No aplica (transporte de red y energía)",
+      "priceRange": "18–26 € / 19–28 $",
+      "keySpecs": [
+        "Estándar IEEE 802.3af con negociación automática",
+        "Alcance efectivo hasta 100 metros por Cat5e/Cat6",
+        "Sin configuración (plug and play)"
+      ],
+      "pros": [
+        "Evita comprar un switch PoE completo para una sola puerta",
+        "Protege dispositivos no PoE gracias al handshake previo"
+      ],
+      "cons": [
+        "Requiere un enchufe junto al router para el adaptador"
+      ],
+      "analysis": "Antes de tirar cable Cat6 por fachada, asegúrate de tener alimentación PoE en el extremo interior. El inyector TL-POE150S se intercala entre el router y la tirada hacia la puerta, enviando datos y 48V seguros por el mismo cable hasta 100 metros.",
+      "queryES": "TP-Link TL-POE150S inyector PoE",
+      "queryUS": "TP-Link TL-POE150S PoE Injector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cable-adecuado-cobre-vs-cca",
+      "heading": "Qué tipo de Cat6 elegir: nunca uses CCA para PoE en fachada",
+      "paragraphs": [
+        "La tentación más frecuente al comprar una bobina en Amazon es elegir la más barata sin leer la letra pequeña. Muchas mangueras económicas son CCA (aluminio bañado en cobre): tienen mayor resistencia eléctrica, se calientan con corrientes PoE de 48V, provocan caídas de tensión en tiradas superiores a 20 metros y se fracturan al doblarlas dentro de una caja estrecha.",
+        "Exige siempre cable Cat6 (o Cat5e de calidad) 100% cobre puro sólido 23 AWG o 24 AWG con cubierta exterior de polietileno negro (PE) resistente a rayos UV si cualquier tramo quedará expuesto a la intemperie. Para tiradas enterradas en jardín, el cable debe ser directamente enterrable (relleno de gel antihumedad) dentro de tubo corrugado reforzado."
+      ],
+      "table": {
+        "caption": "Rutas recomendadas para ocultar cable Cat6 desde el router hasta la puerta",
+        "headers": [
+          "Escenario de entrada",
+          "Ruta de ocultación",
+          "Diámetro broca / tubo",
+          "Dificultad",
+          "Riesgo principal"
+        ],
+        "rows": [
+          [
+            "Existe tubo del timbre viejo",
+            "Reutilizar corrugado con guía nylon",
+            "Tubo Ø 16–20 mm",
+            "Baja – Media",
+            "Curvas cerradas o masilla vieja"
+          ],
+          [
+            "Pared directa al recibidor",
+            "Pasamuros recto inclinado 5°",
+            "Broca Ø 14–16 mm",
+            "Baja",
+            "Entrar agua sin bucle ni sellado"
+          ],
+          [
+            "Fachada de ladrillo / piedra",
+            "Canaleta PVC UV o junta de mortero",
+            "Canaleta 16×16 mm",
+            "Media",
+            "Cable suelto expuesto a UV o corte"
+          ],
+          [
+            "Portón de jardín (20–60 m)",
+            "Zanja con tubo corrugado rojo Ø 40",
+            "Profundidad 30–40 cm",
+            "Alta",
+            "Condensación o rotura con pala"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasar-cable-por-corrugado-o-muro",
+      "heading": "Cómo trazar el paso sin dañar la pared ni el aislamiento",
+      "paragraphs": [
+        "Si tu casa ya tiene un timbre cableado clásico, retira primero el pulsador antiguo y comprueba si el par de hilos se desliza dentro de un tubo corrugado. Nunca tires a ciegas usando el cable viejo como guía sin antes comprobar que no esté empotrado directamente en yeso: átale una cuerda fiador fina (o guía pasacables de fibra de vidrio) con cinta aislante estrecha en forma de cono y lubrica ligeramente con gel pasacables.",
+        "Cuando toca taladrar un pasamuros hacia el interior, mide dos veces para no atravesar tubos de agua ni líneas de 230V. Realiza el agujero con una broca de 14–16 mm inclinando el taladro ligeramente hacia abajo en dirección a la calle (unos 5°–10°). Así, si en algún momento se filtra humedad, la gravedad la empuja hacia fuera en lugar de escurrirla sobre el rodapié interior."
+      ]
+    },
+    {
+      "id": "ocultar-sin-obras-ni-riesgos",
+      "heading": "Trucos de acabado limpio para canaletas, juntas y marcos",
+      "paragraphs": [
+        "En viviendas de ladrillo caravista o piedra natural donde no se puede rozar la pared, las canaletas estrechas pintables de 16 × 16 mm fijadas en el ángulo entre la jamba de la puerta y el muro resultan prácticamente invisibles a metro y medio de distancia. Otra opción muy discreta es esconder el Cat6 justo en la ranura entre el premarco de madera y el tapajuntas interior hasta llegar a la caja de registro más cercana.",
+        "Respeta siempre el radio mínimo de curvatura del Cat6 (cuatro veces su diámetro exterior, alrededor de 25–30 mm). Doblar el cable en ángulo de 90° detrás de un timbre plano como el Reolink D340P estrangula los pares trenzados y degrada el enlace Gigabit o corta intermitentemente la alimentación PoE."
+      ],
+      "callout": {
+        "label": "Bucle de goteo obligatorio",
+        "text": "Deja unos centímetros extra dentro de la pared formando una U invertida (drip loop) antes de subir al conector RJ45. Cualquier gota que viaje por el exterior del cable caerá desde la curva inferior en vez de colarse dentro del prensaestopas estanco."
+      }
+    },
+    {
+      "id": "crimpado-rj45-y-prueba-red",
+      "heading": "Crimpado del RJ45, cápsula estanca y comprobación previa",
+      "paragraphs": [
+        "Pasa el cable pelado y aún sin crimpar por el pasamuros: un agujero de 10 mm basta si colocas el conector al final, evitando abrir cráteres innecesarios. Engarza ambos extremos bajo la norma T568B (el orden universal actual), utilizando conectores RJ45 pass-through si no tienes experiencia con crimpadoras clásicas, y pasa un tester básico de 8 hilos antes de atornillar el timbre a la fachada.",
+        "En el lado exterior coloca sin falta la capucha o prensaestopas estanco que incluyen marcas como Reolink o Ubiquiti; aplica grasa dieléctrica si vives junto al mar y sella el perímetro del agujero con silicona neutra exterior. Evita silicona ácida (con olor a vinagre) porque corroe el cobre expuesto en los contactos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pasar el cable Cat6 por el mismo tubo que los cables eléctricos de 230V?",
+      "answer": "No es recomendable ni cumple el reglamento electrotécnico habitual en baja tensión salvo que el aislamiento del cable de datos esté certificado al mismo nivel de tensión. Además, la corriente alterna induce ruido electromagnético en tiradas paralelas largas; busca siempre el tubo de telecomunicaciones o una vía independiente."
+    },
+    {
+      "question": "¿Qué longitud máxima admite un videotimbre PoE por Cat6 sin repetidor?",
+      "answer": "Hasta 100 metros totales entre el switch o inyector PoE y el timbre utilizando cable 100% cobre sólido 23 AWG. Si usas cable plano fino o CCA la alimentación suele fallar mucho antes de los 30 metros."
+    },
+    {
+      "question": "¿Me sirve Cat5e si ya está metido en la pared de mi casa?",
+      "answer": "Sí perfectamente. La inmensa mayoría de videotimbres PoE (incluidos Reolink D340P y kits Ubiquiti) negocian a 10/100 Mbps y apenas consumen 5–10 W, algo que un Cat5e de cobre puro transporta sin ningún cuello de botella."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

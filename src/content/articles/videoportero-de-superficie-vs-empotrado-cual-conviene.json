@@ -1,0 +1,181 @@
+{
+  "id": 284,
+  "slug": "videoportero-de-superficie-vs-empotrado-cual-conviene",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Videoportero de Superficie vs Empotrado: Diferencias",
+  "metaDescription": "Guía práctica sobre videoportero superficie vs empotrado: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "videoportero superficie vs empotrado",
+  "secondaryKeywords": [
+    "guia videoportero superficie vs empotrado",
+    "videoportero superficie vs empotrado paso a paso",
+    "solucion videoportero superficie vs empotrado"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre videoportero superficie vs empotrado, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "2 hilos 24V / PoE IEEE 802.3af",
+    "connectivitySpec": "WiFi / Ethernet según serie",
+    "storageSpec": "microSD / NVR en monitor",
+    "installSpec": "Fachada terminada vs obra nueva"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El videoportero de superficie se instala atornillado sobre la pared acabada sin hacer rozas ni albañilería, ideal para reformas rápidas, fachadas con aislamiento SATE y sustitución sencilla en el futuro. El empotrado queda enrasado dentro de una caja de obra para ofrecer máxima integración estética y resistencia al vandalismo (IK08–IK10), por lo que conviene principalmente en obra nueva o muros de hormigón y ladrillo macizo.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Superficie con Visera",
+      "bestFor": "Chalets y casas que desean renovar su viejo portero de 2 hilos sin picar la fachada",
+      "powerSpec": "2 hilos (fuente 24V DC en monitor)",
+      "connectivitySpec": "WiFi 2.4 / 5 GHz (monitor)",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "219–279 € / 249–299 $",
+      "keySpecs": [
+        "Placa de superficie estrecha con visera impermeable",
+        "Cámara 2K (3 MP) con ángulo de 162°",
+        "Monitor táctil interior de 7 pulgadas y llaveros RFID"
+      ],
+      "pros": [
+        "Montaje limpio en menos de media jornada aprovechando 2 hilos existentes",
+        "Incluye visera y junta trasera para muros exteriores"
+      ],
+      "cons": [
+        "Sobresale más de la pilastra que una caja empotrada profesional"
+      ],
+      "analysis": "El Ezviz HP7 demuestra por qué la mayoría de propietarios de unifamiliares opta hoy por montaje en superficie: permite pasar de un portero antiguo de audio a cámara 2K con apertura de puerta y portón sin contratar albañil ni dañar el revestimiento.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "Ezviz HP7 video intercom"
+    },
+    {
+      "name": "Fanvil i16SV SIP Video Intercom",
+      "badge": "Perfil Antivandálico",
+      "bestFor": "Accesos comerciales o puertas expuestas que requieren aluminio fundido IK10",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet 10/100 + SIP + ONVIF/RTSP",
+      "storageSpec": "Ranura TF interna + NVR externo",
+      "priceRange": "199–259 € / 215–269 $",
+      "keySpecs": [
+        "Carcasa antivandálica IP65 / IK10 en aluminio",
+        "2 salidas de relé y alarma antisabotaje",
+        "Apto para superficie o marco de empotrar opcional"
+      ],
+      "pros": [
+        "Máxima durabilidad mecánica frente a golpes e intemperie",
+        "Soporte flexible para integración IP profesional"
+      ],
+      "cons": [
+        "Exige cable de red Ethernet y configuración SIP más técnica"
+      ],
+      "analysis": "Cuando un negocio o comunidad necesita robustez de nivel empotrado pero prefiere evitar grandes cortes en la fachada, un equipo de aluminio fundido IK10 como el Fanvil i16SV ofrece lo mejor de ambos mundos.",
+      "queryES": "Fanvil i16SV SIP",
+      "queryUS": "Fanvil i16SV SIP intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-montaje",
+      "heading": "Comparativa directa: obra, protección mecánica y mantenimiento a 10 años",
+      "paragraphs": [
+        "Más allá de la apariencia en el catálogo, la forma de fijar la placa exterior condiciona el coste real de instalación, la estanqueidad frente al agua y lo fácil que será reemplazar el equipo cuando se averíe dentro de una década:"
+      ],
+      "table": {
+        "caption": "Diferencias técnicas y constructivas entre videoportero de superficie y empotrado",
+        "headers": [
+          "Criterio",
+          "Montaje de superficie",
+          "Montaje empotrado"
+        ],
+        "rows": [
+          [
+            "Albañilería necesaria",
+            "Ninguna (solo taladros y tacos)",
+            "Cajear muro para caja de 50–100 mm"
+          ],
+          [
+            "Proyección desde fachada",
+            "25–55 mm (con visera)",
+            "0–12 mm (casi a ras de pared)"
+          ],
+          [
+            "Riesgo en fachadas SATE",
+            "Bajo (con anclaje térmico largo)",
+            "Alto (rompe barrera aislante / puente térmico)"
+          ],
+          [
+            "Resistencia al apalancamiento",
+            "Media (salvo aluminio IK10)",
+            "Alta (sin bordes expuestos para palanca)"
+          ],
+          [
+            "Facilidad de sustitución futura",
+            "Muy alta (placa cubre marcas viejas)",
+            "Media-baja (exige respetar hueco o poner marco)"
+          ],
+          [
+            "Coste de mano de obra típico",
+            "Bajo (1–3 horas)",
+            "Medio-alto (albañil + sellado + pintura)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-gana-superficie",
+      "heading": "Ventajas ocultas del montaje en superficie en reformas y pilastras estrechas",
+      "paragraphs": [
+        "El videoportero de superficie es la opción mayoritaria en viviendas ya construidas por tres razones muy prácticas. La primera es la velocidad: se atornilla sobre mármol, piedra natural, acero de verja o ladrillo caravista sin polvo ni remates de mortero. La segunda es la disipación y facilidad de acceso al cableado cuando hay que sustituir un conector Ethernet o reapretar un borne tras una tormenta.",
+        "La tercera ventaja suele olvidarse el primer día: si la columna metálica de entrada al garaje es hueca y mide apenas 80×80 mm, meter una caja de empotrar resulta inviable sin debilitar el perfil. En esos casos, una placa esbelta de superficie con junta EPDM y tornillería de seguridad resuelve el montaje con total limpieza y hasta admite una cuña de ángulo si el visitante queda ladeado."
+      ]
+    },
+    {
+      "id": "cuando-compensa-empotrar",
+      "heading": "Dónde sí compensa empotrar la placa exterior",
+      "paragraphs": [
+        "En una vivienda de obra nueva con muro de ladrillo o bloque de hormigón todavía sin enfoscar, dejar prevista una caja de empotrar con tubo corrugado de 25 mm cuesta muy poco y deja un acabado arquitectónico espectacular. Al quedar el chasis al ras de la piedra o del monocapa, el agua de lluvia apenas tiene repisas superiores donde acumularse y desaparece el borde lateral por el que un vándalo podría meter una palanca o destornillador.",
+        "También es la opción preferente en aceras urbanas estrechas o accesos de vehículos donde un equipo que sobresale cinco centímetros podría recibir golpes de espejos retrovisores, mochilas o carritos de compra."
+      ],
+      "callout": {
+        "label": "Cuidado al reemplazar un empotrado antiguo",
+        "text": "Si ya tienes un hueco de empotrar grande heredado de un portero de los años 90, no tapes el agujero con espuma y silicona: mide con exactitud ancho, alto y fondo antes de comprar y pide la placa embellecedora metálica («marco de sustitución») que cubre los bordes viejos."
+      }
+    },
+    {
+      "id": "sate-impermeabilizacion-y-angulo",
+      "heading": "Aislamiento térmico (SATE), agua y ángulo de visión: tres detalles decisivos",
+      "paragraphs": [
+        "Las casas rehabilitadas con fachada SATE (poliestireno o lana mineral revestida con mortero fino) requieren especial mimo. Cortar un hueco profundo para empotrar una placa rompe la estanqueidad del aislamiento, provoca humedades ocultas y complica fijar el peso del equipo. En SATE resulta mucho más sensato utilizar superficie con tacos helicoidales aislantes específicos y sellar la parte superior y laterales con silicona neutra.",
+        "Por último, recuerda el campo visual horizontal: una placa empotrada plana mira obligatoriamente en perpendicular a la pared (salvo que la propia óptica tenga gran angular de 150–180° o módulo orientable). En cambio, un videoportero de superficie puede combinarse fácilmente con cuñas inclinadas de 15° a 30° si la puerta peatonal está colocada en ángulo respecto a la entrada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un videoportero empotrado queda automáticamente protegido contra el agua de lluvia?",
+      "answer": "No por sí solo. El propio hueco de obra puede actuar como bandeja donde se filtra el agua si la junta frontal no apoya de forma uniforme. Conviene asegurar drenaje en la parte inferior de la caja y sellar el encuentro superior y lateral entre el marco metálico y el muro."
+    },
+    {
+      "question": "¿Qué hago si mi nueva placa de superficie no tapa el hueco del portero empotrado anterior?",
+      "answer": "La solución más limpia consiste en colocar una chapa de acero inoxidable o aluminio lacado a medida (marco de adaptación) atornillada a la pared para cerrar el hueco sobrante y montar el nuevo videoportero de superficie encima."
+    },
+    {
+      "question": "¿Puedo poner un videoportero de superficie dentro de un mueble o pilar metálico con lluvia fuerte?",
+      "answer": "Sí, siempre que respetes su índice IP (idealmente IP65 para exterior directo) y añadas una visera superior si no cuenta con alero protector sobre la fachada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 236,
+  "slug": "videoporteros-exterior-lluvia-sol-intenso",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Mejores Videoporteros de Exterior para Lluvia y Sol",
+  "metaDescription": "Comparativa de videoportero exterior impermeable ip65 en Amazon: analizamos Fermax Marine y Grandstream GDS3710 con tabla técnica y guía de compra.",
+  "primaryKeyword": "videoportero exterior impermeable ip65",
+  "secondaryKeywords": [
+    "videoportero exterior impermeable ip65 amazon",
+    "mejores opciones fermax marine"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Fermax Marine",
+    "Grandstream GDS3710",
+    "Ezviz HP7"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE 802.3af / 2 hilos 24V / Duox",
+    "connectivitySpec": "Ethernet IP / SIP / WiFi 2.4-5 GHz",
+    "storageSpec": "NVR / ONVIF / microSD 512 GB",
+    "installSpec": "Costa, sol directo e intemperie"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1436,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En fachadas castigadas por salitre, lluvia lateral o sol directo por encima de 45 °C, los timbres de plástico doméstico amarillean y fallan en dos veranos. Para máxima durabilidad exterior destaca el Fermax Marine (acero inoxidable AISI 316L de 2,5 mm, IP65 e IK09), seguido del Grandstream GDS3710 (cuerpo metálico IP66 e IK09 con lente WDR 120 dB y PoE). Si buscas una opción residencial más asequible bajo visera protectora, el Ezviz HP7 cumple bien con IP65.",
+  "comparisonTable": {
+    "caption": "Comparativa de videoporteros preparados para intemperie, lluvia y radiación UV",
+    "headers": [
+      "Modelo",
+      "Grado IP / IK",
+      "Material frontal",
+      "Óptica y contraluz",
+      "Temperatura / Entorno",
+      "Tipo de instalación"
+    ],
+    "rows": [
+      [
+        "Fermax Marine",
+        "IP65 / IK09",
+        "Acero inox AISI 316L (2,5 mm)",
+        "Cámara color CMOS gran angular",
+        "Costa, salitre y antivandálico",
+        "2 hilos Duox Plus o IP SIP"
+      ],
+      [
+        "Grandstream GDS3710",
+        "IP66 / IK09",
+        "Carcasa metálica sellada",
+        "1080p fisheye 180° · WDR 120 dB",
+        "Lluvia intensa y sol frontal",
+        "Ethernet PoE IEEE 802.3af"
+      ],
+      [
+        "Ezviz HP7 2K",
+        "IP65 (placa)",
+        "Aluminio y frontal policarbonato",
+        "2K 3MP · 162° diagonal",
+        "Vivienda unifamiliar (con visera)",
+        "2 hilos + monitor WiFi 7\""
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fermax Marine (Duox Plus / SIP)",
+      "badge": "Inmune a salitre y golpes",
+      "bestFor": "Casas en primera línea de playa, climas húmedos o comunidades con riesgo vandálico",
+      "powerSpec": "Sistema 2 hilos Duox Plus o PoE (versión SIP)",
+      "connectivitySpec": "Bus 2 hilos / Ethernet SIP",
+      "storageSpec": "Depende de monitor o grabador SIP",
+      "priceRange": "480–850 € / 520–890 $ (placa sola o kit)",
+      "keySpecs": [
+        "Acero inoxidable AISI 316L marino de 2,5 mm de espesor",
+        "Certificación IP65 frente a polvo y chorros de agua",
+        "Resistencia mecánica IK09 antivandálica",
+        "Pulsadores metálicos con sistema antibloqueo"
+      ],
+      "pros": [
+        "El acero 316L no se pica ni oxida en zonas costeras con niebla salina",
+        "Sin plásticos baratos que se cristalicen con radiación UV continua",
+        "Estética atemporal y repuestos oficiales garantizados durante años"
+      ],
+      "cons": [
+        "Precio notablemente superior a un kit doméstico todo en uno",
+        "Caja de empotrar o superficie con capota se pide habitualmente aparte",
+        "Configuración más enfocada a electricistas o instaladores profesionales"
+      ],
+      "analysis": "Si tu placa anterior murió devorada por el óxido tras vivir a menos de dos kilómetros del mar o tras soportar impactos en un portal público, Fermax Marine juega en una liga aparte. Su chapa frontal de 2,5 mm de acero inoxidable AISI 316L —el mismo grado empleado en embarcaciones y mobiliario portuario— resiste corrosión salina, agua a presión y golpes directos sin deformarse. Además, tanto los pulsadores antibloqueo como el portatarjetas sellado evitan que la lluvia frontal entre en la electrónica interna. Solo recuerda encargar la caja de montaje correspondiente (superficie con capota o empotrada) y sellar correctamente el encuentro con la fachada.",
+      "queryES": "Fermax Marine videoportero exterior",
+      "queryUS": "Fermax Marine SIP panel"
+    },
+    {
+      "name": "Grandstream GDS3710 IP",
+      "badge": "Mejor IP66 para sol y lluvia",
+      "bestFor": "Negocios, cancelas exteriores expuestas y hogares que desean PoE y WDR real",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet RJ45 + SIP / ONVIF Profile S",
+      "storageSpec": "NVR / GDS Manager / FTP (0 €/mes)",
+      "priceRange": "329–399 € / 319–379 $",
+      "keySpecs": [
+        "Protección IP66 contra agua fuerte e impacto IK09",
+        "Cámara 1080p ojo de pez (180° × 150°) con WDR de 120 dB",
+        "Lector RFID, teclado numérico y 2 relés integrados",
+        "LED blancos inteligentes para escenas nocturnas"
+      ],
+      "pros": [
+        "WDR de 120 dB excelente cuando el sol da de frente en la puerta",
+        "Sellado IP66 superior a la mayoría de placas residenciales IP65",
+        "Funciona sin nube con teléfonos SIP, Home Assistant o grabadores ONVIF",
+        "Doble relé y doble entrada de alarma para pulsador de salida o sensores"
+      ],
+      "cons": [
+        "Exige pasar cable Ethernet Cat6 y cierta familiaridad con redes IP/SIP",
+        "La lente ojo de pez genera distorsión en los bordes si no configuras corrección",
+        "No incluye pantalla interior en la caja (se compra monitor IP o se usa app)"
+      ],
+      "analysis": "El Grandstream GDS3710 destaca en dos frentes críticos de exterior: aguante ambiental IP66/IK09 y gestión de luz extrema. Su sensor de 2 MP incorpora rango dinámico real (WDR) de 120 dB, capaz de compensar una fachada bañada por el sol del mediodía mientras el visitante permanece bajo la sombra de un porche. Incorpora teclado y lector RFID dentro de un chasis metálico sellado preparado para aguantar lluvia lateral sin necesidad de aleros profundos, y trabaja con PoE estándar sobre protocolos abiertos sin exigir cuotas mensuales ni servidores del fabricante.",
+      "queryES": "Grandstream GDS3710 IP66",
+      "queryUS": "Grandstream GDS3710 IP66"
+    },
+    {
+      "name": "Ezviz HP7 2K",
+      "badge": "Opción doméstica equilibrada",
+      "bestFor": "Chalets y casas unifamiliares que quieren kit completo con monitor de 7 pulgadas",
+      "powerSpec": "2 hilos 24V DC",
+      "connectivitySpec": "WiFi 2.4/5 GHz en monitor interior",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "249–299 € / 249–299 $",
+      "keySpecs": [
+        "Placa de calle IP65 con visera superior metálica incluida",
+        "Resolución 2K 3MP con visión angular de 162°",
+        "Monitor táctil de 7 pulgadas + app móvil",
+        "Tarjetas RFID y control de dos puertas"
+      ],
+      "pros": [
+        "Kit cerrado todo en uno: placa, visera, monitor, adaptador y tarjetas",
+        "Precio mucho más accesible que soluciones de acero inoxidable marino",
+        "Reutiliza cableado de 2 hilos de instalaciones antiguas"
+      ],
+      "cons": [
+        "No alcanza grado antivandálico IK09 ni resistencia salina AISI 316L",
+        "El sol directo prolongado en verano exige protegerla con sombra extra"
+      ],
+      "analysis": "Cuando el presupuesto no permite invertir en placas industriales de acero marino pero tampoco quieres un timbre de plástico frágil con batería de litio (que se degrada rápidamente por encima de 45 °C), el Ezviz HP7 2K es el término medio más sensato. Su placa exterior tiene protección IP65, llega con visera para lluvia en la caja y funciona completamente cableada desde el interior sin baterías expuestas al calor extremo. Para alargar su vida útil en fachadas sur u oeste conviene acompañarla de un buen sellado superior con polímero MS neutro y sombra natural.",
+      "queryES": "Ezviz HP7 2K videoportero exterior",
+      "queryUS": "EZVIZ HP7 2K video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-real-ip65-ip66-ik09",
+      "heading": "Qué garantizan IP65, IP66 e IK09 (y qué ocurre con las baterías al sol)",
+      "paragraphs": [
+        "El primer dígito de la norma IP indica protección frente a sólidos (6 significa estanqueidad total al polvo fino y arena); el segundo mide resistencia al agua. IP54 tolera salpicaduras suaves pero no chorros directos; IP65 resiste lluvia fuerte desde cualquier ángulo y lavado suave; IP66 soporta chorros potentes de manguera o temporales costeros sin filtraciones. Por su parte, la clasificación IK09 acredita que la placa aguanta impactos mecánicos de 10 julios.",
+        "Un detalle decisivo en climas cálidos de España o Latinoamérica es evitar timbres con batería de litio recargable en muros orientados al sol de tarde. Aunque la carcasa indique IP65 y 50 °C de operación, una caja negra expuesta a radiación directa supera fácilmente los 60 °C en su interior: a esa temperatura el cargador bloquea la carga por seguridad, la batería se hincha y la pantalla o lente acaban condensando humedad."
+      ],
+      "callout": {
+        "label": "Por qué cablear en climas extremos",
+        "text": "Tanto si vives en una zona muy cálida (>40 °C) como en montaña bajo cero (-10 °C), los videoporteros alimentados por cable (2 hilos o PoE) mantienen estabilidad todo el año porque no dependen de celdas químicas de litio en la calle."
+      }
+    },
+    {
+      "id": "sol-de-frente-wdr-y-hdr",
+      "heading": "Contraluz, deslumbramiento y desgaste de cúpulas plásticas",
+      "paragraphs": [
+        "Cuando el sol de la mañana o del atardecer apunta de frente a la cámara, una óptica sin rango dinámico real (WDR) muestra un fondo completamente blanco y una silueta negra donde no se distingue la cara del visitante. Por eso equipos como el Grandstream GDS3710 especifican WDR de 120 dB: combinan exposiciones rápidas y largas dentro de cada fotograma para conservar rostro y fondo legibles a la vez.",
+        "Además, el policarbonato transparente de baja calidad se vuelve opaco o amarillento tras dos años de exposición ultravioleta. Las placas con cristal templado mineral o viseras profundas evitan ese efecto velo y reducen las gotas de lluvia pegadas justo delante del objetivo."
+      ]
+    },
+    {
+      "id": "ambiente-costero-y-corrosion-salina",
+      "heading": "Zonas de costa y corrosión salina",
+      "paragraphs": [
+        "Junto al mar, los cloruros crean burbujas en aluminio pintado en pocos años. Prioriza acero AISI 316L, tornillería A4 y grasa dieléctrica sobre las regletas internas."
+      ]
+    },
+    {
+      "id": "visera-y-montaje-correcto",
+      "heading": "Protección extra para duplicar la vida útil",
+      "paragraphs": [
+        "Una visera de aluminio de 5–7 cm reduce lluvia directa y calor sobre lente y botón. Emplea prensaestopas, deja libre el drenaje inferior y evita limpiadores agresivos sobre la óptica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué videoportero impermeable elegir según tu clima",
+    "paragraphs": [
+      "En costa salina o zonas vandálicas apuesta por Fermax Marine (AISI 316L). Para sol frontal, lluvia lateral y cable de red, Grandstream GDS3710 combina IP66, IK09 y WDR de 120 dB. En chalets de clima moderado bajo porche, Ezviz HP7 2K ahorra obra y presupuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un videoportero IP65 puede mojarse bajo lluvia directa sin tejadillo?",
+      "answer": "Sí soporta lluvia directa, aunque en fachadas muy expuestas al viento y al sol intenso siempre se recomienda añadir una visera protectora para evitar gotas en la lente, reflejos nocturnos y envejecimiento térmico prematuro."
+    },
+    {
+      "question": "¿Qué diferencia hay entre acero inoxidable 304 y 316L en placas exteriores?",
+      "answer": "El acero 304 resiste bien en interior o zonas urbanas secas, pero el AISI 316L (como el de Fermax Marine) incorpora molibdeno que frena la corrosión por salitre en zonas costeras y ambientes industriales húmedos."
+    },
+    {
+      "question": "¿Por qué se empaña por dentro el cristal de mi videoportero exterior?",
+      "answer": "Ocurre por cambios bruscos de temperatura cuando entra aire húmedo desde el tubo eléctrico del interior o cuando se sella con silicona el borde inferior, impidiendo ventilar la condensación. Sella el paso del cable por dentro y deja libre el drenaje inferior."
+    },
+    {
+      "question": "¿Es mejor IP65 o IP66 para limpiar la fachada con manguera?",
+      "answer": "IP66 soporta chorros de agua más potentes que IP65, pero nunca conviene dirigir una hidrolimpiadora a presión (Kärcher) a corta distancia contra ningún videoportero ni cámara de seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

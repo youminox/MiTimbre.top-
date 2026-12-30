@@ -1,0 +1,169 @@
+{
+  "id": 118,
+  "slug": "que-pilas-usan-los-timbres-inalambricos-cr2032-vs-12v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Qué Pila Lleva tu Pulsador: CR2032, A23 o AA",
+  "metaDescription": "Guía práctica sobre que pila lleva pulsador timbre inalambrico: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "que pila lleva pulsador timbre inalambrico",
+  "secondaryKeywords": [
+    "guia que pila lleva pulsador timbre inalambrico",
+    "que pila lleva pulsador timbre inalambrico paso a paso",
+    "solucion que pila lleva pulsador timbre inalambrico"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre que pila lleva pulsador timbre inalambrico, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "CR2032 (3V) vs A23/27A (12V) vs AA",
+    "connectivitySpec": "RF 433 MHz / 868 MHz",
+    "storageSpec": "Autonomía y frío exterior",
+    "installSpec": "Sustitución sin romper pestañas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de pulsadores de timbre inalámbrico modernos utilizan una pila de botón de litio CR2032 (3V), mientras que muchos modelos económicos o antiguos emplean una pila cilíndrica miniaturizada A23 o 27A de 12V. Los receptores portátiles sin enchufe suelen llevar 2 o 3 pilas AA o AAA de 1,5V. Nunca sustituyas una pila de 3V por una de 12V (ni uses formatos similares más delgados como CR2016) sin mirar el grabado interior del portapilas.",
+  "products": [
+    {
+      "name": "Duracell CR2032 Litio 3V (Pack ahorro)",
+      "badge": "Repuesto Universal Pulsadores",
+      "bestFor": "Sustituir pilas de pulsadores Avantek, Byron, Honeywell y sensores RF con larga vida útil",
+      "powerSpec": "3V Litio Dióxido de Manganeso (~220–240 mAh)",
+      "connectivitySpec": "Compatible con pulsadores 433 / 868 MHz",
+      "storageSpec": "Caducidad larga en almacenamiento (hasta 10 años)",
+      "priceRange": "5–10 € / 6–12 $",
+      "keySpecs": [
+        "Formato 20 mm diámetro × 3,2 mm grosor",
+        "Buen rendimiento térmico hasta -20 °C",
+        "Revestimiento amargo infantil en packs recientes"
+      ],
+      "pros": [
+        "Evita falsas caídas de señal típicas de pilas genéricas baratas",
+        "Baja autodescarga ideal para pulsadores con bajo uso diario"
+      ],
+      "cons": [
+        "Atención: el recubrimiento amargo de algunas marcas puede afectar el contacto en ciertos portapilas antiguos si no se limpia bien"
+      ],
+      "analysis": "Cambiar la pila de botón cada tres meses suele ser culpa de usar celdas económicas sin marca que llevan años almacenadas o se hunden de voltaje con el frío. Un blíster de CR2032 de litio de fabricante reconocido mantiene el alcance inalámbrico original del timbre durante 18 a 36 meses sin sorpresas.",
+      "queryES": "Duracell CR2032 litio 3V",
+      "queryUS": "Duracell CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-pilas-pulsador-receptor",
+      "heading": "Tabla rápida de equivalencias: CR2032, A23, 27A y AA en timbres RF",
+      "paragraphs": [
+        "El tamaño del pulsador suele delatar qué batería esconde en su interior antes siquiera de hacer palanca con el destornillador. Esta referencia reúne los formatos que encontrarás en el 95 % de los timbres inalámbricos vendidos en Amazon:"
+      ],
+      "table": {
+        "caption": "Comparativa de pilas habituales en emisores y receptores de timbre inalámbrico",
+        "headers": [
+          "Tipo de pila",
+          "Voltaje y química",
+          "Medidas aprox.",
+          "Dónde se usa",
+          "Duración habitual"
+        ],
+        "rows": [
+          [
+            "CR2032",
+            "3V Litio (botón)",
+            "20 × 3,2 mm",
+            "Pulsadores Byron, Avantek, Honeywell",
+            "18–36 meses"
+          ],
+          [
+            "CR2025 / CR2016",
+            "3V Litio (botón fina)",
+            "20 × 2,5 / 1,6 mm",
+            "Mandos planos (menos capacidad)",
+            "10–20 meses"
+          ],
+          [
+            "A23 (23A / MN21)",
+            "12V Alcalina cilíndrica",
+            "10,3 × 28,5 mm",
+            "Pulsadores 433 MHz clásicos / garaje",
+            "12–24 meses"
+          ],
+          [
+            "27A (A27 / MN27)",
+            "12V Alcalina fina",
+            "8,0 × 28,2 mm",
+            "Pulsadores compactos de 12V",
+            "10–18 meses"
+          ],
+          [
+            "AA / AAA (LR6 / LR03)",
+            "1,5V Alcalina (o 1,2V NiMH)",
+            "Estándar",
+            "Receptores portátiles y algún timbre WiFi",
+            "6–12 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-existen-3v-y-12v",
+      "heading": "Por qué unos pulsadores usan CR2032 (3V) y otros A23 (12V)",
+      "paragraphs": [
+        "En los diseños más antiguos de 433 MHz, los fabricantes buscaban emitir una ráfaga de radio fuerte sin electrónica elevadora cara: por eso apilaban ocho pequeñas celdas de botón en un cilindro de 12V conocido como A23 (o 27A si era más estrecho). Su problema es que al ser alcalina y no de litio, sufre bastante cuando cae la temperatura exterior en invierno y puede llegar a sulfatarse dentro de un pulsador húmedo.",
+        "Los pulsadores actuales de marcas como Avantek, Byron o Honeywell emplean circuitos RF más eficientes que transmiten perfectamente a 3V con una única CR2032 de litio. Además de ocupar mucho menos espesor, el litio resiste mejor las heladas, no gotea líquido corrosivo al agotarse y ofrece mayor capacidad energética real frente a los picos de consumo de la pulsación."
+      ]
+    },
+    {
+      "id": "como-abrir-pulsador-sin-romper-junta",
+      "heading": "Cómo abrir el pulsador exterior sin dañar la junta impermeable",
+      "paragraphs": [
+        "Casi todos los pulsadores con clasificación IP44 o IP55 llevan una pequeña muesca en el canto inferior. Introduce un destornillador plano fino o una púa plástica y gira suavemente sin hacer palanca brutal sobre el borde de la junta de goma (si la pellizcas, entrará agua de lluvia y oxidará la placa en la siguiente tormenta)."
+      ],
+      "bullets": [
+        "Identifica el signo + grabado en la pinza metálica: en una CR2032 la cara plana con letras y número va casi siempre hacia arriba (+).",
+        "En pilas cilíndricas A23 o 27A, el extremo con tetón estrecho es el positivo (+) y va hacia la marca roja o muelle corto, mientras el negativo apoya en el muelle largo.",
+        "Antes de cerrar la carcasa, limpia el polvo o humedad con un bastoncillo seco y comprueba que el anillo de silicona perimetral quede bien encajado en su canal.",
+        "Un aviso práctico: si compras pilas CR2032 con recubrimiento infantil amargo (como ciertos modelos recientes), en pulsadores con contactos de presión muy suaves puede haber falso contacto; basta frotar suavemente el borde inferior con un paño seco si notas que no responde al primer toque."
+      ],
+      "callout": {
+        "label": "Síntoma de pila gastada que engaña",
+        "text": "Muchos pulsadores siguen encendiendo su LED azul al presionar aunque la pila esté agotada. La luz consume muy poco, pero el transmisor de 433 MHz cae por debajo de su voltaje mínimo y no alcanza el receptor interior."
+      }
+    },
+    {
+      "id": "pilas-recargables-y-timbres-sin-pilas",
+      "heading": "Alternativa definitiva: ¿merece la pena olvidarse de las pilas?",
+      "paragraphs": [
+        "En el receptor interior portátil puedes usar pilas recargables AA de tipo NiMH de baja autodescarga (1,2V por celda), aunque en algún receptor muy sensible al voltaje conviene comprobar que no salte el pitido de batería baja antes de tiempo. En el pulsador exterior, en cambio, no existen recargables estándar recomendables para CR2032 o A23 porque ofrecen una fracción de la capacidad y se descargan solas en meses.",
+        "Si tienes una verja alejada en una zona de frío extremo donde debes cambiar pilas dos veces al año (o simplemente no quieres recordar comprar CR2032 nunca más), los timbres cinéticos autoalimentados convierten la propia fuerza mecánica de pulsar el botón en un micropulso eléctrico suficiente para lanzar la señal RF sin batería alguna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila CR2025 o CR2016 en un pulsador que lleva CR2032?",
+      "answer": "Comparten el mismo diámetro (20 mm) y voltaje (3V), pero son más delgadas (2,5 mm y 1,6 mm frente a 3,2 mm). Puede quedar suelta perdiendo contacto al pulsar y además tiene bastante menos duración."
+    },
+    {
+      "question": "¿Son intercambiables la pila A23 (23A) y la 27A?",
+      "answer": "Ambas entregan 12V y miden casi igual de largo (~28 mm), pero la A23 es más gruesa (10,3 mm frente a 8 mm de la 27A). Una A23 no entrará en un portapilas 27A, y una 27A bailará dentro de un hueco A23."
+    },
+    {
+      "question": "¿Por qué mi timbre deja de sonar solo cuando hace mucho frío por la noche?",
+      "answer": "Las bajas temperaturas frenan la reacción química interna, sobre todo en pilas alcalinas A23 o en CR2032 casi agotadas. Al bajar de 0 °C el voltaje cae durante el pulso de transmisión y el receptor no recibe la señal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

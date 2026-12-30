@@ -1,0 +1,222 @@
+{
+  "id": 196,
+  "slug": "timbres-inalambricos-dos-pulsadores-puerta-reja",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Mejores Timbres Inalámbricos con 2 Pulsadores",
+  "metaDescription": "Comparativa de timbre inalambrico 2 pulsadores en Amazon: analizamos AVANTEK Kit 2 Pulsadores y PHYSEN Dual Button con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbre inalambrico 2 pulsadores",
+  "secondaryKeywords": [
+    "timbre inalambrico 2 pulsadores amazon",
+    "mejores opciones avantek kit 2 pulsadores"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "AVANTEK Kit 2 Pulsadores",
+    "PHYSEN Dual Button",
+    "SECRUI Dual"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Receptor AC + pilas CR2032 / 12V 23A",
+    "connectivitySpec": "Radiofrecuencia RF 433 MHz",
+    "storageSpec": "No aplica (sin cámara ni WiFi)",
+    "installSpec": "Puerta principal + reja o trasera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1534,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor timbre inalámbrico con 2 pulsadores para distinguir inmediatamente si llaman en la puerta principal o en la reja exterior es el AVANTEK CW-21/CB-21 Mini (o kit D-3B ampliado), que asigna melodías independientes a cada botón, ofrece IP55 y mantiene la memoria tras cortes de luz. PHYSEN Dual Button destaca cuando necesitas varios receptores enchufables baratos en el mismo paquete, y SECRUI Dual sobresale por su indicador LED multicolor ideal para ruido o pérdida auditiva.",
+  "comparisonTable": {
+    "caption": "Comparativa de timbres inalámbricos con 2 pulsadores más vendidos en Amazon",
+    "headers": [
+      "Modelo / Kit",
+      "Alcance teórico",
+      "Tono distinto por botón",
+      "Pila del pulsador",
+      "Volumen / melodías",
+      "IP y flash LED"
+    ],
+    "rows": [
+      [
+        "AVANTEK CW-21 / CB-21 (2+1)",
+        "Hasta 300–400 m (abierto)",
+        "Sí (52 melodías)",
+        "CR2032 (hasta 3 años)",
+        "5 niveles hasta 115 dB",
+        "IP55 + LED azul"
+      ],
+      [
+        "PHYSEN Dual Button",
+        "Hasta 300 m (abierto)",
+        "Sí (52 melodías)",
+        "12V 23A alcalina",
+        "4 niveles (20–110 dB)",
+        "IP55 + LED"
+      ],
+      [
+        "SECRUI Dual (M520+F55)",
+        "Hasta 300 m (abierto)",
+        "Sí (58 melodías)",
+        "CR2032 (hasta 3 años)",
+        "5 niveles (0–110/120 dB)",
+        "IP55 + LED 7 colores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AVANTEK CW-21 / CB-21 Mini (Kit 2 Pulsadores)",
+      "badge": "Ganador calidad-precio",
+      "bestFor": "Casas con puerta principal y verja exterior o entrada secundaria que buscan fiabilidad y pila CR2032",
+      "powerSpec": "Receptor enchufable 230V / 2 pilas CR2032 en botones",
+      "connectivitySpec": "Radiofrecuencia digital 433 MHz codificada",
+      "storageSpec": "No aplica (memoria EEPROM de ajustes)",
+      "priceRange": "18–29 € / 19–29 $",
+      "keySpecs": [
+        "2 pulsadores exteriores IP55 (-20 °C a 60 °C)",
+        "52 melodías polifónicas con tono independiente por botón",
+        "5 niveles de volumen incluido modo silencio hasta 115 dB",
+        "Consumo en reposo inferior a 0,25 W",
+        "CW-21 en blanco / CB-21 en negro mate"
+      ],
+      "pros": [
+        "Permite saber al instante de qué puerta llega la visita gracias a dos melodías distintas",
+        "Conserva melodías y volumen tras cortes eléctricos",
+        "Pilas de botón CR2032 fáciles de conseguir en cualquier supermercado",
+        "Alcance real muy sólido incluso atravesando jardín y muros de ladrillo"
+      ],
+      "cons": [
+        "En su versión Mini incluye solo 1 receptor (si necesitas 2 receptores busca el kit 2+2 o añade extra)",
+        "Los transmisores montados directamente sobre reja de acero pierden alcance"
+      ],
+      "analysis": "AVANTEK mantiene una fórmula sencilla pero muy bien afinada en sus kits CW-21 (blanco) y CB-21 (negro). Frente a timbres genéricos sin marca que se desvinculan con un corte de luz o suenan todos con la misma campana, este equipo almacena tanto el código de cada pulsador como su melodía asignada en memoria no volátil. El resultado práctico en un chalet con puerta peatonal y cancela trasera es inmediato: asignas un ding-dong suave a la entrada principal y una campana distinta al acceso del patio. Además, el tamaño compacto del receptor evita bloquear el enchufe contiguo en regletas o marcos de cocina.",
+      "queryES": "AVANTEK timbre inalambrico 2 pulsadores CW-21 CB-21",
+      "queryUS": "AVANTEK wireless doorbell 2 push buttons"
+    },
+    {
+      "name": "PHYSEN Dual Button (Kit 2 Pulsadores + 2/3 Receptores)",
+      "badge": "Mejor para casas grandes",
+      "bestFor": "Viviendas de varias plantas que quieren cubrir varias estancias y dos accesos en una sola caja",
+      "powerSpec": "Receptores AC 110–220V / Pilas 12V 23A",
+      "connectivitySpec": "Radiofrecuencia RF 433 MHz",
+      "storageSpec": "No aplica (sin WiFi ni cuotas)",
+      "priceRange": "24–39 € / 25–39 $",
+      "keySpecs": [
+        "2 pulsadores impermeables IP55 + 2 o 3 receptores enchufables",
+        "52 melodías seleccionables con tono por transmisor",
+        "4 niveles de volumen (20 a 110 dB según versión)",
+        "Incluye adhesivo de doble cara y tornillos"
+      ],
+      "pros": [
+        "Excelente precio por unidad cuando necesitas varios receptores en distintas plantas",
+        "Carcasa en ABS rígido resistente a golpes diarios",
+        "Ampliable fácilmente con pulsadores o enchufes adicionales PHYSEN"
+      ],
+      "cons": [
+        "Utiliza pilas alcalinas 12V 23A algo menos habituales que las CR2032",
+        "Su rango real baja frente al teórico en paredes gruesas de piedra"
+      ],
+      "analysis": "PHYSEN es habitual líder de ventas en Amazon cuando la prioridad es equipar toda la casa en un solo pedido (por ejemplo dos pulsadores para puerta principal y sótano más tres receptores distribuidos en salón, cocina y planta alta). El sistema permite personalizar la melodía de cada botón individualmente mediante un proceso de emparejamiento corto que dura menos de treinta segundos. Su única desventaja menor respecto a AVANTEK y SECRUI es emplear la pila cilíndrica 12V 23A: conviene tener un par de repuesto en un cajón antes de que se agote a los 18–24 meses.",
+      "queryES": "PHYSEN timbre inalambrico 2 pulsadores",
+      "queryUS": "PHYSEN wireless doorbell 2 buttons"
+    },
+    {
+      "name": "SECRUI Dual (M520 + F55 · 2 Pulsadores)",
+      "badge": "Mejor aviso visual LED",
+      "bestFor": "Talleres, cocinas ruidosas, oficinas o hogares con personas con audición reducida",
+      "powerSpec": "Receptores AC / Pilas CR2032 en transmisores",
+      "connectivitySpec": "Radiofrecuencia FM 433 MHz (alta estabilidad)",
+      "storageSpec": "No aplica (memoria tras apagón)",
+      "priceRange": "22–34 € / 22–36 $",
+      "keySpecs": [
+        "Indicador LED de 7 colores visible a larga distancia",
+        "58 melodías y 5 niveles desde 0 dB (silencio total) hasta 110–120 dB",
+        "Protección IP55 (-20 °C a 60 °C)",
+        "Admite hasta 20 receptores o transmisores combinados"
+      ],
+      "pros": [
+        "Modo 0 dB con destello LED muy llamativo para no molestar en teletrabajo o siesta",
+        "Batería CR2032 con autonomía anunciada de hasta 3 años",
+        "Gran capacidad de ampliación para negocios o pequeños hoteles"
+      ],
+      "cons": [
+        "Estética más vistosa y voluminosa que el diseño minimalista de AVANTEK Mini"
+      ],
+      "analysis": "El kit doble de SECRUI se desmarca gracias a su combinación de alto volumen y anillo LED RGB de siete colores. Si instalas un pulsador en el mostrador o portón trasero y otro en la entrada de clientes, puedes asignar no solo una melodía distinta sino un color de aviso visual que resulta inconfundible desde el fondo de una nave o mientras usas auriculares. Además, permite silenciar completamente el altavoz sin perder la señal luminosa.",
+      "queryES": "SECRUI timbre inalambrico 2 pulsadores M520 F55",
+      "queryUS": "SECRUI wireless doorbell 2 push buttons"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-emparejar-dos-tonos",
+      "heading": "Cómo asignar un tono diferente a la puerta principal y a la reja",
+      "paragraphs": [
+        "La utilidad real de un kit con dos pulsadores no está solo en tener un botón extra, sino en reconocer de oído qué acceso reclama tu atención sin asomarte por dos ventanas distintas. En estos tres fabricantes el truco funciona igual: primero eliges la melodía deseada en el receptor, mantienes pulsado el botón de volumen o emparejamiento hasta oír un pitido y pulsas únicamente el botón número 1 (puerta).",
+        "A continuación repites la operación cambiando la melodía del receptor antes de pulsar el botón número 2 (reja o garaje). Así el receptor guarda en su memoria la pareja «código de transmisor → número de melodía», evitando confusiones incluso si añades una segunda unidad en el piso de arriba."
+      ]
+    },
+    {
+      "id": "montaje-en-reja-metalica",
+      "heading": "El problema clásico de pegar el pulsador directamente sobre una reja de hierro",
+      "paragraphs": [
+        "Un aviso técnico crucial si compras un kit de dos pulsadores para puerta y cancela metálica: pegar un transmisor de 433 MHz directamente sobre una chapa de acero o un poste de hierro galvanizado puede reducir su alcance real a la mitad o bloquear por completo la señal hacia la vivienda.",
+        "La solución cuesta céntimos y evita devoluciones innecesarias: intercala un pequeño taco o suplemento aislante de plástico, PVC o madera barnizada de entre 1 y 2 centímetros de grosor entre la reja metálica y la trasera del pulsador, o bien fíjalo en el pilar de obra/ladrillo adyacente antes de dar por bueno el alcance definitivo."
+      ],
+      "callout": {
+        "label": "Prueba el alcance antes de pegar el adhesivo",
+        "text": "Antes de retirar el protector de la cinta de doble cara o taladrar la verja, cierra todas las puertas exteriores e interiores y pide a alguien que pulse desde el punto más lejano mientras observas si el receptor suena al primer toque en su enchufe definitivo."
+      }
+    },
+    {
+      "id": "alcance-real-y-lluvia",
+      "heading": "De los «300 metros teóricos» a la realidad en chalets y pisos",
+      "paragraphs": [
+        "Los 300 o 400 metros impresos en las cajas se miden en campo abierto con línea de vista directa. En una vivienda real con muro exterior de bloque, doble acristalamiento con filtro metálico y forjado de hormigón, el alcance útil fiable suele rondar entre 40 y 80 metros horizontales o unas dos plantas verticales.",
+        "Respecto a la lluvia, los pulsadores IP55 resisten salpicaduras y chubascos moderados, pero si el botón de la reja queda completamente expuesto al sol de mediodía y tormentas frontales sin visera, conviene añadir un pequeño tejadillo protector de metacrilato para impedir que entre agua por la goma del pulsador al cabo de uno o dos inviernos."
+      ]
+    },
+    {
+      "id": "usos-alternativos-hogar",
+      "heading": "Otros usos prácticos de un segundo pulsador RF sin WiFi",
+      "paragraphs": [
+        "Aparte de cubrir puerta principal y cancela trasera, muchas familias aprovechan el segundo transmisor como avisador interior junto a la cama de una persona mayor, como botón de aviso en una oficina doméstica para no abrir la puerta con auriculares o en la entrada de reparto de un pequeño negocio. Al funcionar sin router ni aplicaciones, su latencia es inferior a medio segundo y sigue operando aunque falle internet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit con 2 pulsadores elegir según tu entrada",
+    "paragraphs": [
+      "Elige AVANTEK CW-21/CB-21 Mini si buscas la máxima fiabilidad en electrónica, tamaño discreto de receptor y pilas CR2032 universales. Si tienes un chalet grande y te compensa recibir directamente dos o tres receptores enchufables en el mismo envío, PHYSEN ofrece la mejor proporción precio por pieza.",
+      "Ve a por SECRUI Dual cuando el ruido ambiental de un taller, la música en casa o una pérdida auditiva ligera hacen imprescindible un destello LED potente y modo silencio visual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede interferir el timbre inalámbrico de mi vecino con mis dos pulsadores?",
+      "answer": "En modelos modernos con codificación digital (como AVANTEK, PHYSEN y SECRUI) es muy raro, ya que cada transmisor envía un identificador único de múltiples bits. Si alguna vez coincidiera por casualidad, basta borrar la memoria del receptor y volver a emparejar tus dos botones."
+    },
+    {
+      "question": "¿Cuánta duración real tiene la pila de un pulsador exterior?",
+      "answer": "Con un uso medio de 5 a 10 pulsaciones diarias, una pila de litio CR2032 suele durar entre 2 y 3 años. Ten en cuenta que en exteriores con heladas frecuentes por debajo de 0 °C el voltaje químico baja ligeramente y puede reducir la autonomía un 25–30 %."
+    },
+    {
+      "question": "¿Necesito WiFi o pagar alguna aplicación para usar estos timbres dobles?",
+      "answer": "No. Todos operan por radiofrecuencia directa de 433 MHz entre el botón y el receptor enchufable, sin depender del router, sin aplicaciones móviles y sin ningún tipo de suscripción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

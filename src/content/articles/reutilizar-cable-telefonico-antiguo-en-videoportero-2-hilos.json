@@ -1,0 +1,167 @@
+{
+  "id": 241,
+  "slug": "reutilizar-cable-telefonico-antiguo-en-videoportero-2-hilos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "¿Sirve el Cable Viejo para un Videoportero 2 Hilos?",
+  "metaDescription": "Guía práctica sobre reutilizar cable viejo videoportero 2 hilos: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "reutilizar cable viejo videoportero 2 hilos",
+  "secondaryKeywords": [
+    "guia reutilizar cable viejo videoportero 2 hilos",
+    "reutilizar cable viejo videoportero 2 hilos paso a paso",
+    "solucion reutilizar cable viejo videoportero 2 hilos"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre reutilizar cable viejo videoportero 2 hilos, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus DC 24–28V + datos modulados",
+    "connectivitySpec": "2 hilos no polarizados / pares doblados",
+    "storageSpec": "No aplica (diagnóstico cable)",
+    "installSpec": "Sustitución portero antiguo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, casi siempre puedes reutilizar el cable telefónico antiguo o la manguera de 4 a 6 hilos de un portero viejo para montar un videoportero moderno de 2 hilos —siempre que el cobre esté sano y no supere la caída de tensión admitida—. El truco profesional en cables finos (0,4–0,5 mm) consiste en agrupar pares paralelos (dos hilos juntos para cada polo) para duplicar la sección efectiva y evitar parpadeos o reinicios al abrir la cerradura.",
+  "products": [
+    {
+      "name": "Ezviz HP7 2K (Kit 2 hilos)",
+      "badge": "Pensado para cable existente",
+      "bestFor": "Sustituir telefonillos viejos aprovechando dos hilos no polarizados hasta 80–100 m",
+      "powerSpec": "24V DC por bus 2 hilos",
+      "connectivitySpec": "2 hilos (sin polaridad) + WiFi monitor",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "249–299 € / 249–299 $",
+      "keySpecs": [
+        "Admite cableado antiguo de 2 o 4 hilos",
+        "Monitor táctil 7\" con WiFi doble banda",
+        "Apertura de puerta y cancela + tarjetas RFID",
+        "Visión nocturna infrarroja 2K"
+      ],
+      "pros": [
+        "No requiere polaridad fija: ahorra errores al conectar los dos hilos",
+        "Funciona sin obras sobre secciones de 0,5 a 1,5 mm² bien conservadas",
+        "Permite emparejar pares sobrantes si tu antigua manguera era de 4 hilos"
+      ],
+      "cons": [
+        "Si hay empalmes oxidados en arquetas húmedas puede cortar la imagen nocturna",
+        "Distancias mayores de 80 m exigen cable de 0,75–1 mm²"
+      ],
+      "analysis": "El Ezviz HP7 está diseñado específicamente para el escenario de reforma ligera: desconectas el portero de toda la vida, eliges los dos hilos más sanos de la antigua manguera (o unes pares de dos en dos si tienes cuatro hilos finos) y logras vídeo 2K, app móvil y apertura RFID en el mismo día sin picar paredes.",
+      "queryES": "Ezviz HP7 2K videoportero 2 hilos",
+      "queryUS": "EZVIZ HP7 2K 2-wire intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcance-segun-seccion-cable",
+      "heading": "Tabla de distancias máximas según el tipo de cable que tienes en la pared",
+      "paragraphs": [
+        "Un videoportero digital de 2 hilos transporta alimentación continua (normalmente 24 a 28V DC) junto a señal de vídeo, audio y órdenes de apertura moduladas sobre el mismo par. Si el conductor es demasiado fino para la distancia hasta la verja, la resistencia eléctrica provoca caídas de tensión justo cuando se encienden los LED infrarrojos o salta el cerradero.",
+        "Usa esta referencia práctica antes de decidir si aprovechas la instalación antigua o pasas cable nuevo:"
+      ],
+      "table": {
+        "caption": "Compatibilidad y alcance estimado para sistemas digitales de 2 hilos",
+        "headers": [
+          "Cable existente",
+          "Sección aprox. por hilo",
+          "Tiraje seguro (1 par)",
+          "Tiraje doblando pares",
+          "Aptitud"
+        ],
+        "rows": [
+          [
+            "Telefónico fino (0,4 mm ø)",
+            "~0,13 mm²",
+            "Hasta 15–20 m",
+            "30–40 m (2+2 hilos)",
+            "Solo con pares doblados y sanos"
+          ],
+          [
+            "Manguera alarma / portero (0,5 mm²)",
+            "0,50 mm²",
+            "Hasta 40–50 m",
+            "70–90 m (2+2 hilos)",
+            "Buena opción habitual"
+          ],
+          [
+            "Cable trenzado portero (0,75–1 mm²)",
+            "0,75–1,0 mm²",
+            "Hasta 80–120 m",
+            "150+ m",
+            "Óptimo (sin problemas)"
+          ],
+          [
+            "UTP Cat5e / Cat6 existente",
+            "~0,20–0,25 mm²",
+            "Hasta 25–30 m",
+            "60–80 m (3+3 hilos)",
+            "Excelente usando pares trenzados"
+          ],
+          [
+            "Cable paralelo eléctrico (1,5 mm²)",
+            "1,50 mm²",
+            "Hasta 100 m",
+            "No aplica",
+            "Solo en tirajes cortos sin ruido AC"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-doblar-hilos-y-trenzado",
+      "heading": "El truco de doblar pares y cuándo provoca interferencias",
+      "paragraphs": [
+        "Si sustituyes un portero analógico clásico de 4+N hilos (con cinco o seis conductores finos) por un videoportero digital de 2 hilos, no dejes los cables restantes colgando: agrupa dos hilos juntos para el borne A y otros dos para el borne B. Si el cable es UTP Cat5e/Cat6, utiliza siempre pares del mismo color trenzado —por ejemplo naranja + blanco-naranja juntos o azul + blanco-azul— o trenza un par entero como un polo y otro par como el opuesto según indique el fabricante para cancelar ruido electromagnético.",
+        "Evita mezclar hilos que no estén trenzados cuando el conducto discurre en paralelo a cables de corriente alterna de 230V (alumbrado exterior o motor de la cancela), ya que inducen zumbidos en el audio o rayas horizontales en la pantalla."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 2 minutos con multímetro",
+        "text": "Antes de comprar el videoportero, desconecta todo, une los dos extremos de la calle entre sí y mide continuidad/resistencia desde el interior. Si un par telefónico marca más de 10–12 ohmios o cambia al mover el cable, hay un empalme sulfatado enterrado que dará problemas."
+      }
+    },
+    {
+      "id": "empalmes-sulfatados-y-guia-pasacables",
+      "heading": "Qué delata un cable viejo inservible (aunque dé continuidad)",
+      "paragraphs": [
+        "Un polímetro puede pitar continuidad y aun así el cable estar condenado. En instalaciones exteriores de más de veinte años son frecuentes las arquetas inundadas con cinta aislante deshecha: el cobre verde sulfatado aumenta la resistencia y genera cortocircuitos intermitentes cuando llueve. Inspecciona siempre la última caja de paso antes de conectar un monitor nuevo.",
+        "Si el tubo corrugado está intacto y no tiene codos aplastados, puedes usar el propio cable telefónico antiguo como guía pasacables —atándolo bien con cinta aislante en forma de bala y lubricando con gel de electricista— para tirar un cable trenzado nuevo de 2×1 mm² o directamente un Cat6 de exterior para pasarte a PoE."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-acero-cobreado-cca",
+      "heading": "Cuidado con el cable de aluminio cobreado (CCA) y el cerradero",
+      "paragraphs": [
+        "En algunas reformas económicas recientes se usó cable UTP de aluminio recubierto de cobre (CCA) en lugar de cobre puro (OFC). El CCA tiene casi el doble de resistencia eléctrica y se rompe con facilidad al apretarlo en las bornas. Si vas a alimentar además un cerradero eléctrico desde la placa exterior, comprueba que no haya caída de tensión bajo carga real midiendo en la calle con un voltímetro justo mientras alguien pulsa el botón de apertura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar un cable de teléfono rígido de 2 hilos de hace 30 años?",
+      "answer": "En distancias cortas (menos de 15–20 metros) y si el aislante no está cuarteado ni húmedo, suele funcionar en equipos de 2 hilos no polarizados. Si tienes una manguera de 4 hilos, une dos para cada borne para mejorar mucho la estabilidad."
+    },
+    {
+      "question": "¿Sirve el mismo cable viejo de 2 hilos para pasar señal Ethernet PoE?",
+      "answer": "No directamente en una toma RJ45 normal (necesita 4 u 8 hilos). Solo existen conversores PoE-sobre-2-hilos industriales bastante caros (100–180 € la pareja), por lo que en ese caso compensa más un videoportero nativo de 2 hilos como Ezviz HP7 o Bticino/Tegui."
+    },
+    {
+      "question": "¿Qué síntoma aparece cuando el cable reutilizado es demasiado fino?",
+      "answer": "El monitor se enciende en reposo, pero la pantalla se queda en negro, parpadea o el videoportero se reinicia justo en el momento en que cae la noche (se encienden los LED infrarrojos) o cuando pulsas el botón de abrir la cerradura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

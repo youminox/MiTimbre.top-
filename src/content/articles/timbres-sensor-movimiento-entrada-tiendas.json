@@ -1,0 +1,226 @@
+{
+  "id": 207,
+  "slug": "timbres-sensor-movimiento-entrada-tiendas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Mejores Timbres con Sensor Magnético para Tiendas",
+  "metaDescription": "Comparativa de timbre sensor puerta entrada tiendas en Amazon: analizamos SECRUI Sensor Puerta y FOSMON WaveLink con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbre sensor puerta entrada tiendas",
+  "secondaryKeywords": [
+    "timbre sensor puerta entrada tiendas amazon",
+    "mejores opciones secrui sensor puerta"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "SECRUI Sensor Puerta",
+    "FOSMON WaveLink",
+    "TeckNet Alarma Entrada"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Sensores a pilas + receptores AC",
+    "connectivitySpec": "Radiofrecuencia 433 MHz (sin WiFi)",
+    "storageSpec": "No aplica (aviso acústico/LED)",
+    "installSpec": "Comercios, farmacias y trastiendas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si regentas un comercio pequeño y necesitas enterarte al instante cuando entra un cliente mientras estás en la trastienda, el SECRUI Sensor Puerta (M508+D7) destaca por admitir hasta 20 sensores magnéticos con tonos distintos y 110 dB. Para locales profundos o almacenes con paredes gruesas funciona muy bien el FOSMON WaveLink (150 m en abierto y 58 melodías), y para presupuestos ajustados con sensores de apertura o movimiento resulta muy práctico el kit TeckNet Alarma Entrada.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores timbres con sensor magnético y de movimiento para tiendas",
+    "headers": [
+      "Modelo",
+      "Tipo de detección",
+      "Alcance máx. (abierto)",
+      "Melodías / Volumen",
+      "Ampliación sensores",
+      "Alimentación sensor"
+    ],
+    "rows": [
+      [
+        "SECRUI Sensor Puerta",
+        "Magnético (apertura hoja)",
+        "120–150 m (400–500 ft)",
+        "52–58 · 0–110 dB",
+        "Hasta 20 sensores",
+        "1 pila AAA"
+      ],
+      [
+        "FOSMON WaveLink",
+        "Magnético o PIR (según kit)",
+        "150 m (500 ft)",
+        "58 · 0–110 dB",
+        "Hasta 10 emisores",
+        "Pila 23A 12V / AA"
+      ],
+      [
+        "TeckNet Alarma Entrada",
+        "Magnético o PIR (TK-WD009)",
+        "Hasta 300 m (1000 ft)",
+        "60–61 · 0–120 dB",
+        "Múltiples zonas",
+        "Pilas estándar / AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SECRUI Sensor Puerta Inalámbrico (Kit M508)",
+      "badge": "Ganador Comercios",
+      "bestFor": "Tiendas de barrio, peluquerías, librerías y recepciones con varias puertas o ventanas",
+      "powerSpec": "Receptor enchufe AC + 1 pila AAA en sensor",
+      "connectivitySpec": "Radiofrecuencia 433 MHz sin WiFi",
+      "storageSpec": "Memoria de tono tras corte eléctrico",
+      "priceRange": "18–32 € / 19–35 $",
+      "keySpecs": [
+        "Alcance hasta 120–150 m en campo abierto",
+        "52–58 tonos seleccionables con memoria",
+        "5 niveles de volumen de 0 a 110 dB + LED RGB",
+        "Admite hasta 20 sensores con tono distinto"
+      ],
+      "pros": [
+        "Permite asignar melodías distintas a la puerta principal, la caja y el almacén trasero",
+        "El sensor magnético compacto se fija con cinta adhesiva sin taladrar marcos de aluminio",
+        "Pila AAA económica fácil de encontrar en cualquier tienda",
+        "Modo silencio con aviso luminoso LED para consultas o salas tranquilas"
+      ],
+      "cons": [
+        "No es apto para puertas correderas automáticas muy abiertas sin usar un sensor PIR",
+        "Algunas versiones de enchufe en importación vienen con clavija tipo A (comprobar región)"
+      ],
+      "analysis": "En el día a día de un timbre sensor puerta entrada tiendas, el SECRUI ha ganado popularidad porque resuelve un problema clásico: saber no solo que alguien entró, sino por qué acceso. Al poder vincular hasta 20 sensores magnéticos a un único receptor de enchufe y elegir un timbre diferente para cada uno, escuchas un «ding-dong» cálido cuando se abre el escaparate y un aviso agudo si alguien manipula la puerta trasera del almacén. Su LED multicolor ayuda mucho en talleres ruidosos o peluquerías con secadores encendidos, y conserva la configuración incluso si salta la luz al cerrar el local.",
+      "queryES": "SECRUI timbre sensor puerta tienda",
+      "queryUS": "SECRUI wireless door open chime sensor"
+    },
+    {
+      "name": "FOSMON WaveLink (Sensor Puerta / Movimiento)",
+      "badge": "Más Versátil (Magnético/PIR)",
+      "bestFor": "Locales con puerta abierta todo el día, garajes de taller o pasillos largos",
+      "powerSpec": "Receptor AC + pila 23A 12V o AA según kit",
+      "connectivitySpec": "Radiofrecuencia 433 MHz ± 2 MHz",
+      "storageSpec": "No requiere app ni configuración",
+      "priceRange": "22–38 € / 22–39 $",
+      "keySpecs": [
+        "Alcance nominal 150 m (500 pies) en abierto",
+        "58 melodías y 5 niveles hasta 110 dB",
+        "Disponible en versión contacto magnético o sensor PIR",
+        "Emparejamiento de hasta 10 sensores por receptor"
+      ],
+      "pros": [
+        "Cubre bien trastiendas separadas por tabiques de ladrillo o pladur",
+        "La variante PIR (51076HOMUS) detecta paso hasta ~5 m aunque la hoja esté abierta",
+        "Soporte técnico consolidado y garantía limitada de por vida en su web"
+      ],
+      "cons": [
+        "La variante magnética usa pila 23A 12V menos común que una AAA",
+        "El receptor estándar de EE. UU. trabaja a 110–120V AC (verificar voltaje en Europa)"
+      ],
+      "analysis": "FOSMON WaveLink brilla cuando un negocio alterna épocas del año con la puerta cerrada y meses de calor en los que deja la entrada completamente abierta. Comprando su sensor de movimiento infrarrojo (o combinándolo con el magnético en la puerta trasera), puedes seguir controlando el flujo de clientes en la zona de acceso sin depender de bisagras ni imanes alineados. El receptor mantiene un volumen contundente de hasta 110 dB acompañado de indicador LED intermitente, suficiente para escuchar las entradas incluso desde el fondo de una ferretería o un sótano de paquetería.",
+      "queryES": "Fosmon WaveLink sensor puerta inalambrico",
+      "queryUS": "Fosmon WaveLink wireless door chime"
+    },
+    {
+      "name": "TeckNet Alarma Entrada (Sensor / TK-WD009)",
+      "badge": "Mayor Alcance y Precio",
+      "bestFor": "Naves pequeñas, boutiques con trastienda lejana o control dual aviso + alarma nocturna",
+      "powerSpec": "Receptor AC enchufable + pilas en emisor",
+      "connectivitySpec": "Radiofrecuencia de largo alcance (sin WiFi)",
+      "storageSpec": "Sin app ni suscripciones",
+      "priceRange": "17–29 € / 18–32 $",
+      "keySpecs": [
+        "Alcance nominal hasta 300 m (1000 pies) en abierto",
+        "60 melodías + 1 tono de alarma de emergencia",
+        "5 niveles regulables de 0 a 120 dB",
+        "Iluminación RGB visible a distancia"
+      ],
+      "pros": [
+        "Excelente potencia de radio para atravesar estanterías metálicas y tabiques",
+        "Doble función: melodía agradable en horario comercial o sirena alta al cerrar",
+        "Uno de los precios más bajos por kit completo con múltiples sensores"
+      ],
+      "cons": [
+        "Los 120 dB en el nivel máximo resultan estridentes en tiendas muy pequeñas",
+        "Estética plástica más sencilla enfocada a funcionalidad"
+      ],
+      "analysis": "Cuando un establecimiento tiene varios departamentos o una trastienda muy alejada de la calle, los equipos básicos de 30–50 metros fallan cada dos días. La serie de sensores de entrada de TeckNet sube el alcance teórico hasta los 300 metros en espacio libre y añade hasta 61 tonos seleccionables incluyendo un sonido de alarma dedicada. En la práctica dentro de un comercio con espejos, cajas metálicas y neveras, esa reserva de potencia radioeléctrica garantiza que ninguna apertura se pierda entre la puerta y el mostrador de cobro.",
+      "queryES": "TeckNet alarma sensor puerta entrada tienda",
+      "queryUS": "TeckNet wireless door sensor chime store"
+    }
+  ],
+  "sections": [
+    {
+      "id": "magnetico-vs-pir-tiendas",
+      "heading": "Sensor magnético de contacto frente a sensor PIR de movimiento en comercios",
+      "paragraphs": [
+        "La elección entre un contacto magnético (reed switch) y un infrarrojo pasivo (PIR) depende por completo de cómo opere la puerta de tu negocio durante la jornada. El sensor magnético consta de dos piezas alineadas en el marco y la hoja: en cuanto se separan más de 1,5–2 cm, dispara la melodía en el receptor. Es cero propenso a falsas alarmas provocadas por ráfagas de aire caliente o peatones que pasan frente al escaparate.",
+        "En cambio, si tu tienda mantiene la puerta abierta en verano, usa cortina de aire o dispone de puerta automática corredera de cristal, el imán nunca se separa o queda en bucle abierto. En esos casos conviene un sensor PIR orientado de arriba hacia abajo dentro del dintel, nunca mirando directamente hacia la acera exterior."
+      ]
+    },
+    {
+      "id": "evitar-falsas-alertas-puertas-cristal",
+      "heading": "Trucos de montaje en marcos de aluminio y puertas de cristal",
+      "paragraphs": [
+        "En tiendas con carpintería metálica moderna, dos detalles arruinan la instalación durante la primera semana si se pasan por alto:"
+      ],
+      "bullets": [
+        "Desplazamiento magnético en acero: el hierro y ciertos aluminios gruesos desvían el campo del imán o atenúan la señal de 433 MHz. Intercala un suplemento plástico de 5 mm si notas cortes de alcance.",
+        "Orientación correcta de las flechas: todo sensor magnético lleva muescas laterales que deben enfrentarse exactamente a menos de 1 cm al cerrar la puerta.",
+        "Colocación del receptor lejos de microondas, cajas TPV y routers WiFi: mantener al menos 1 metro de separación evita interferencias y disparos fantasma.",
+        "Limpieza con alcohol isopropílico antes de pegar el adhesivo: la grasa de manos y el polvo de calle despegan la cinta de doble cara en días húmedos."
+      ],
+      "callout": {
+        "label": "Melodía recomendada para clientes",
+        "text": "Evita sirenas agudas o canciones navideñas largas de 30 segundos en horario comercial: un tono corto de 2 segundos tipo «ding-dong» suave (70–85 dB) avisa sin sobresaltar al cliente que acaba de cruzar el umbral."
+      }
+    },
+    {
+      "id": "varios-accesos-tonos-distintos",
+      "heading": "Cómo controlar varios accesos con un solo receptor",
+      "paragraphs": [
+        "Tanto SECRUI como FOSMON permiten vincular sensores en la entrada principal, vitrina y almacén trasero sobre el mismo receptor de la trastienda, asignando un tono distinto a cada puerta para saber qué zona se abrió sin mirar ninguna pantalla."
+      ]
+    },
+    {
+      "id": "diferencia-con-timbres-wifi",
+      "heading": "Por qué un sensor 433 MHz supera a una cámara en tiendas pequeñas",
+      "paragraphs": [
+        "Una cámara WiFi barata añade retardos de 3 a 6 segundos, depende del router y puede implicar obligaciones de privacidad. Un contacto magnético en 433 MHz responde al instante, no graba imágenes de clientes y funciona incluso si cae internet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor avisador de entrada según tu local",
+    "paragraphs": [
+      "Si la puerta suele permanecer cerrada con muelle, el sensor magnético SECRUI (M508) ofrece tonos diferenciados, bajo precio y pilas AAA fáciles de cambiar. Si está abierta todo el día o es corredera de cristal, compra la variante PIR de FOSMON WaveLink o TeckNet TK-WD009 mirando hacia el felpudo interior.",
+      "Antes de confirmar el pedido, revisa el enchufe y voltaje del receptor (230V AC clavija EU en España o 110–120V AC en Norteamérica)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos metros reales atraviesa un sensor de puerta para tienda dentro de un local?",
+      "answer": "Aunque la caja anuncie entre 120 y 300 metros en campo abierto, dentro de locales con tabiques de ladrillo, estanterías metálicas y vitrinas el alcance fiable real suele situarse entre 25 y 60 metros, más que suficiente para casi cualquier tienda."
+    },
+    {
+      "question": "¿Se puede añadir más de un receptor si el local tiene dos plantas?",
+      "answer": "Sí. Tanto SECRUI como FOSMON WaveLink permiten vincular el mismo sensor magnético a varios receptores simultáneamente para que suene a la vez en el mostrador, el sótano y la oficina de arriba."
+    },
+    {
+      "question": "¿Cuánto dura la pila del sensor magnético en una tienda muy concurrida?",
+      "answer": "Con unas 80–120 aperturas diarias, una pila AAA alcalina de buena marca suele durar entre 8 y 14 meses; el receptor o el LED del propio sensor avisan cuando el voltaje decae y toca sustituirla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

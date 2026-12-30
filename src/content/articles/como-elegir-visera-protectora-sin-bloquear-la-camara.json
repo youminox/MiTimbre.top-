@@ -1,0 +1,156 @@
+{
+  "id": 287,
+  "slug": "como-elegir-visera-protectora-sin-bloquear-la-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alimentacion-transformadores-accesorios",
+  "title": "Elegir Visera de Lluvia sin Quitar Ángulo",
+  "metaDescription": "Guía práctica sobre visera lluvia timbre no bloquee camara: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "visera lluvia timbre no bloquee camara",
+  "secondaryKeywords": [
+    "guia visera lluvia timbre no bloquee camara",
+    "visera lluvia timbre no bloquee camara paso a paso",
+    "solucion visera lluvia timbre no bloquee camara"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre visera lluvia timbre no bloquee camara, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Accesorio pasivo (sin consumo)",
+    "connectivitySpec": "Sin metal frontal sobre antena WiFi",
+    "storageSpec": "No aplica (protección física)",
+    "installSpec": "Fachadas abiertas y lluvia oblicua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 952,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir una visera protectora sin bloquear la cámara de tu videotimbre, prioriza un modelo con techo superior biselado o corto (profundidad ajustada al grosor del timbre más 2–3 cm), laterales abiertos o acampanados a más de 160° si tu lente es gran angular, interior mate oscuro para impedir destellos infrarrojos de noche y espacio suficiente si utilizas cuña de inclinación o doble cámara inferior.",
+  "products": [
+    {
+      "name": "Visera Impermeable IP65 Universal Metálica para Timbres",
+      "badge": "Protección Exterior Robusta",
+      "bestFor": "Resguardar timbres como Aqara G4, Ring, Reolink o Tapo en fachadas expuestas al sol y lluvia",
+      "powerSpec": "Pasivo (no consume energía)",
+      "connectivitySpec": "Verificar margen libre para antena WiFi",
+      "storageSpec": "No aplica (accesorio mecánico)",
+      "priceRange": "14–26 € / 15–28 $",
+      "keySpecs": [
+        "Estructura en chapa metálica pintada en acabado mate",
+        "Diseño superior saliente con laterales recortados",
+        "Compatible con múltiples anchos de videotimbre y placas"
+      ],
+      "pros": [
+        "Evita agua directa en la lente y reduce el sobrecalentamiento solar",
+        "Mucho más resistente a rayos UV que el plástico transparente barato"
+      ],
+      "cons": [
+        "En ópticas de 180° puede asomar en el borde superior si se monta muy baja"
+      ],
+      "analysis": "Al optar por una visera metálica mate de perfil ancho y laterales progresivos, proteges tanto los sellos de goma frente al sol directo como el botón ante tormentas frontales sin encerrar el campo de visión ni ahogar la señal WiFi.",
+      "queryES": "visera impermeable lluvia timbre exterior IP65 metal",
+      "queryUS": "outdoor doorbell rain cover weather shield IP65"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-visera-y-efecto-optico",
+      "heading": "No todas las viseras sirven para ópticas de 150° a 180°",
+      "paragraphs": [
+        "Las clásicas cajas profundas diseñadas hace diez años para teclados numéricos o porteros de audio arruinan la imagen de un videotimbre moderno. Con ángulos horizontales de 160°–180° y lentes verticales de cabeza a pies, cualquier pared lateral recta que sobresalga más de cuatro centímetros genera un efecto túnel negro en las esquinas."
+      ],
+      "table": {
+        "caption": "Compatibilidad de cada diseño de visera con videotimbres de gran angular",
+        "headers": [
+          "Tipo de visera protectora",
+          "Riesgo de viñeteo diurno",
+          "Reflejo nocturno IR",
+          "Protección lluvia frontal",
+          "Timbre recomendado"
+        ],
+        "rows": [
+          [
+            "Alero superior ancho sin paredes laterales",
+            "Nulo o mínimo",
+            "Muy bajo (si es mate)",
+            "Media-alta",
+            "Reolink 180°, Tapo D235, Eufy E340"
+          ],
+          [
+            "Visera acampanada en trapecio (mate)",
+            "Bajo",
+            "Bajo",
+            "Alta",
+            "Aqara G4, Ring Plus, Nest Doorbell"
+          ],
+          [
+            "Caja profunda rectangular de acero inox",
+            "Alto (tapa esquinas)",
+            "Muy alto (rebote IR brillante)",
+            "Muy alta",
+            "Solo teclados RFID o lentes estrechas"
+          ],
+          [
+            "Cubierta de metacrilato transparente",
+            "Bajo inicialmente",
+            "Extremo (espejo de noche)",
+            "Alta",
+            "Evitar en cámaras con visión nocturna"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-peligro-de-la-vision-nocturna",
+      "heading": "Por qué una visera brillante ciega la cámara al anochecer",
+      "paragraphs": [
+        "Incluso cuando el techo de la visera no aparece en la imagen de día, puede arruinar el vídeo nocturno. Los LED infrarrojos emiten luz en un cono mucho más abierto que el campo útil de la lente; si esa radiación choca contra una chapa interior de acero inoxidable pulido o plástico blanco brillante, rebota directamente hacia el objetivo y deja una niebla lechosa que impide distinguir rostros.",
+        "La solución pasa por elegir siempre acabados interiores en negro o gris antracita mate. Si ya compraste una visera cromada o blanca que deslumbra de noche, forrar la cara inferior del alero con una tira de vinilo negro mate antirreflectante o pintura en aerosol mate elimina el deslumbramiento en cinco minutos."
+      ]
+    },
+    {
+      "id": "cunas-angulares-doble-camara-y-wifi",
+      "heading": "Tres medidas clave antes de taladrar: cuña, doble lente y antena",
+      "paragraphs": [
+        "Primero, si vas a instalar una cuña de inclinación horizontal de 15° a 30° para orientar el timbre hacia la acera, comprueba el ancho interior de la visera: una carcasa estrecha bloqueará por completo el lateral hacia donde gira la cámara. Montar una visera más ancha y sin pestañas bajas evita tener que devolverla.",
+        "Segundo, presta atención al borde inferior en modelos de doble lente como el Eufy E340 o sensores verticales como Ring Plus y Tapo D235. Si el timbre queda asentado sobre una bandeja o marco inferior rígido, perderás justo la vista del felpudo donde dejan los paquetes. Tercero, recuerda que una caja metálica completamente cerrada alrededor del cuerpo del timbre actúa como escudo parcial frente a la banda de 2,4 GHz, llegando a perder entre 5 y 10 dB de señal WiFi en casas con muros gruesos."
+      ],
+      "callout": {
+        "label": "Prueba en seco con la app abierta",
+        "text": "Antes de apretar los tornillos finales, sujeta la visera con la mano sobre el timbre mientras miras la pantalla del móvil de día y tapando el sensor de luz para forzar el modo nocturno. Si notas sombra superior o halo blanco, desplaza la visera 1 o 2 cm hacia arriba."
+      }
+    },
+    {
+      "id": "posicion-altura-y-sellado",
+      "heading": "Altura ideal, separación respecto al timbre y drenaje del alero",
+      "paragraphs": [
+        "Una visera no debe quedar pegada a la goma superior del videotimbre impidiendo acceder a la pestaña de desmontaje o a la tapa de batería. Deja siempre entre 1,5 y 3 cm de holgura vertical para poder retirar la placa con comodidad al recargar pilas o insertar una tarjeta microSD, y sella el borde trasero que apoya contra la pared con silicona neutra en U invertida para que el agua que baja por la fachada no caiga justo sobre la ranura de carga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una visera protege también el timbre contra el sobrecalentamiento del sol?",
+      "answer": "Sí, y es uno de sus beneficios menos conocidos. En fachadas orientadas al sur o al oeste en verano, los timbres de plástico negro pueden superar los 55 °C internos y reducir la vida útil de la batería de litio; la sombra del alero baja varios grados la temperatura de trabajo."
+    },
+    {
+      "question": "¿Conviene usar una funda de silicona ajustada o una visera rígida?",
+      "answer": "Las fundas de silicona ajustadas protegen contra arañazos y rayos UV, pero no evitan que las gotas de lluvia queden pegadas directamente sobre el cristal de la lente. Una visera superior rígida mantiene el objetivo seco y la imagen nítida durante la tormenta."
+    },
+    {
+      "question": "¿Puedo instalar un timbre IPX3 como el Aqara G4 al aire libre si le pongo visera?",
+      "answer": "Una visera amplia ayuda notablemente frente a la lluvia vertical y moderada, aunque no convierte un chasis IPX3 en IP65 ante viento lateral fuerte o humedad extrema. En porches totalmente descubiertos sigue siendo preferible sellar la base y ubicarlo bajo el mayor resguardo posible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-transformadores-8-24v-fuentes-timbres-inteligentes",
+    "mejores-soportes-antirrobo-sin-taladrar-paneles-solares-timbres",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 233,
+  "slug": "como-enlazar-dos-chimes-simultaneos-en-casa-de-dos-pisos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Cómo Conectar Varios Chimes a un Mismo Timbre",
+  "metaDescription": "Guía práctica sobre dos chimes simultaneos un timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "dos chimes simultaneos un timbre",
+  "secondaryKeywords": [
+    "guia dos chimes simultaneos un timbre",
+    "dos chimes simultaneos un timbre paso a paso",
+    "solucion dos chimes simultaneos un timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre dos chimes simultaneos un timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe AC 100–240V (sin pilas)",
+    "connectivitySpec": "RF 433 MHz / Sub-GHz / WiFi",
+    "storageSpec": "No aplica (receptores de audio)",
+    "installSpec": "Viviendas de 2 plantas y anexo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer sonar dos o más chimes a la vez con un mismo timbre en una casa de dos pisos, debes verificar primero el tipo de enlace: en timbres de radiofrecuencia (433 MHz) se empareja cada receptor adicional directamente con el pulsador exterior; en videotimbres WiFi (Ring, Reolink o Tapo) se vincula cada campanilla extra desde la aplicación o se aprovechan altavoces Alexa y Google Home como receptores secundarios sincronizados.",
+  "products": [
+    {
+      "name": "Reolink Chime (accesorio adicional)",
+      "badge": "Fácil emparejamiento",
+      "bestFor": "Ampliar el sonido de un Reolink D340P o D340W a la planta superior o garaje",
+      "powerSpec": "Enchufe AC 100–240V directo",
+      "connectivitySpec": "Radiofrecuencia propietaria directa",
+      "storageSpec": "No aplica",
+      "priceRange": "25–35 € / 25–35 $",
+      "keySpecs": [
+        "10 melodías y volumen regulable hasta más de 95 dB",
+        "Enlace independiente del WiFi doméstico",
+        "Configuración directa desde la app Reolink",
+        "Modo silencio programable por horario"
+      ],
+      "pros": [
+        "Puedes asociar varios Chime simultáneos a un mismo timbre sin sobrecargar el router",
+        "Sigue sonando en ambos pisos incluso si falla internet",
+        "Permite asignar tonos o volúmenes distintos en cada planta"
+      ],
+      "cons": [
+        "Solo funciona con los videotimbres Reolink compatibles (verificar revisión de hardware)",
+        "No actúa como repetidor de señal WiFi"
+      ],
+      "analysis": "Añadir un segundo Reolink Chime enchufado en el distribuidor de la planta alta evita perder paquetes cuando trabajas con cascos o la televisión encendida. Al comunicarse mediante enlace directo con el timbre y gestionarse desde la propia app, permite silenciar el receptor del dormitorio por la noche mientras el de la cocina sigue activo.",
+      "queryES": "Reolink Chime campanilla adicional",
+      "queryUS": "Reolink Chime extra"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-segun-tecnologia",
+      "heading": "Tres formas de enlazar varios receptores según el tipo de timbre",
+      "paragraphs": [
+        "El procedimiento para que suenen dos campanillas en paralelo depende de cómo viaja la orden desde el pulsador de la calle hasta el interior. No todas las marcas permiten mezclar modelos ni usan la misma frecuencia, por lo que conviene identificar tu sistema antes de comprar un segundo receptor.",
+        "En viviendas de dos plantas con forjado de hormigón armado, la distancia diagonal entre la verja exterior y el dormitorio del piso superior atenúa drásticamente las señales inalámbricas. En esos casos, el mejor truco no es subir el volumen al máximo, sino elegir una arquitectura que use tu red WiFi doméstica o un cable existente entre plantas."
+      ],
+      "table": {
+        "caption": "Capacidad y método para añadir chimes simultáneos por ecosistema",
+        "headers": [
+          "Ecosistema / Tecnología",
+          "¿Admite varios chimes?",
+          "Cómo se enlaza el 2.º receptor",
+          "¿Funciona sin internet?",
+          "Límite práctico"
+        ],
+        "rows": [
+          [
+            "Timbre RF 433 MHz (Avantek / Honeywell)",
+            "Sí (modo aprendizaje)",
+            "Botón físico Pair en cada receptor",
+            "Sí (directo por radio)",
+            "Depende del alcance al piso alto"
+          ],
+          [
+            "Ring Video Doorbell + Ring Chime",
+            "Sí (ilimitados vía WiFi)",
+            "App Ring → Vincular dispositivos",
+            "No (requiere router/nube)",
+            "Hasta donde llegue WiFi o Mesh"
+          ],
+          [
+            "TP-Link Tapo (D210/D235/D130)",
+            "Sí (Chime o Hub H200)",
+            "App Tapo → Timbres vinculados",
+            "Parcial en Sub-GHz local",
+            "Múltiples chimes por cuenta"
+          ],
+          [
+            "Reolink Video Doorbell (D340P/D340W)",
+            "Sí (varios Chime RF)",
+            "App Reolink → Emparejar Chime",
+            "Sí (enlace local directo)",
+            "Revisar cobertura física 10–15 m"
+          ],
+          [
+            "Campanilla mecánica 8–24V AC",
+            "Sí (en paralelo)",
+            "Cable paralelo (doble consumo VA)",
+            "Sí (totalmente cableado)",
+            "Requiere transformador 20–40 VA"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-emparejamiento",
+      "heading": "Cómo emparejar un segundo chime paso a paso sin desconfigurar el primero",
+      "paragraphs": [
+        "Si tu kit es de radiofrecuencia clásica (por ejemplo Avantek, Byron o Honeywell), nunca mantengas pulsado el botón de borrado general (reset), ya que desvincularías el receptor del salón. Enchufa el segundo receptor a media altura en la escalera o pasillo superior, mantén pulsado su botón de melodía o emparejamiento durante tres a cinco segundos hasta que parpadee el LED azul y, justo entonces, presiona el botón de la calle una sola vez.",
+        "En timbres inteligentes WiFi (Ring Chime, Tapo Chime o eufy Chime 2) primero da de alta la segunda campanilla en tu misma red WiFi de 2.4 GHz. Después entra en los ajustes del videotimbre principal —apartado Campanillas vinculadas o Dispositivos enlazados— y marca la casilla de las dos unidades. Haz una prueba real cronometrando si hay desfase: es habitual un retardo de 0,3 a 1 segundo entre plantas en chimes que dependen de la nube."
+      ]
+    },
+    {
+      "id": "usar-alexa-google-como-chime-extra",
+      "heading": "Alternativa económica: convertir altavoces Alexa o Google Home en chimes extra",
+      "paragraphs": [
+        "Antes de gastar en otra campanilla dedicada, revisa si ya tienes un Echo Dot o un Nest Mini en el despacho o en la planta alta. Casi todos los timbres WiFi actuales (Ring, Blink, Tapo, Eufy y Reolink) permiten activar el aviso de llamada por voz y un tono de timbre directamente en tus altavoces inteligentes.",
+        "En Alexa basta habilitar la skill de la marca, entrar en Dispositivos → Cámaras → Timbre y activar Anuncios de pulsación del timbre seleccionando todos los Echo donde quieras oírlo. Es la opción más fiable en casas de tres plantas con paredes gruesas porque la señal viaja por cable Ethernet o nodos WiFi Mesh en vez de depender de la débil radiofrecuencia del pulsador exterior."
+      ],
+      "callout": {
+        "label": "Evita acoples de sonido",
+        "text": "Si dos chimes suenan casi a la vez en el hueco de una escalera abierta, configura la misma melodía corta y reduce 1 o 2 niveles el volumen en el piso superior para evitar el efecto eco molesto."
+      }
+    },
+    {
+      "id": "errores-en-casas-dos-pisos",
+      "heading": "Errores comunes con transformadores y cobertura entre plantas",
+      "paragraphs": [
+        "Al añadir una segunda campanilla mecánica cableada en paralelo sobre un transformador antiguo de 8V / 1 A, la tensión puede desplomarse justo al pulsar y hacer que ambos martillos vibren débilmente sin sonar o que el videotimbre inteligente se reinicie. Para gobernar dos campanillas electromecánicas a la vez conviene subir a un transformador DIN de 16–24V AC y entre 20 y 40 VA.",
+        "En soluciones inalámbricas evita enchufar el receptor del segundo piso detrás de una lavadora, un frigorífico, el cuadro eléctrico metálico o una regleta cargada con transformadores USB baratos: esas fuentes conmutadas generan ruido electromagnético que recorta a la mitad el alcance útil entre plantas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un chime de otra marca con mi videotimbre WiFi?",
+      "answer": "En la mayoría de casos no de forma directa, porque los protocolos RF entre pulsador y campanilla son propietarios. La única forma universal de mezclar marcas es usar altavoces Alexa, Google Home o una automatización en Home Assistant como intermediario."
+    },
+    {
+      "question": "¿Por qué el segundo chime del piso de arriba suena con retraso o a veces no suena?",
+      "answer": "Si va por RF directa suele deberse a que la señal atraviesa un forjado con malla metálica y está al límite de alcance; prueba a ubicarlo junto al hueco de la escalera. Si va por WiFi, revisa que el nodo Mesh o router cercano entregue buena señal."
+    },
+    {
+      "question": "¿Se puede poner un tono diferente o modo noche solo en el chime del dormitorio?",
+      "answer": "Sí en ecosistemas como Reolink, Ring y Tapo, donde cada receptor enchufable permite programar volumen independiente o horarios de No Molestar sin silenciar la campanilla principal de la planta baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

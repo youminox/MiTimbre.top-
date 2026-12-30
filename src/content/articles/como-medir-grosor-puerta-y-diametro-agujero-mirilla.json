@@ -1,0 +1,162 @@
+{
+  "id": 30,
+  "slug": "como-medir-grosor-puerta-y-diametro-agujero-mirilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Cómo Medir tu Puerta para una Mirilla Digital",
+  "metaDescription": "Guía práctica sobre medir puerta grosor diametro mirilla: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "medir puerta grosor diametro mirilla",
+  "secondaryKeywords": [
+    "guia medir puerta grosor diametro mirilla",
+    "medir puerta grosor diametro mirilla paso a paso",
+    "solucion medir puerta grosor diametro mirilla"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre medir puerta grosor diametro mirilla, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería recargable o pilas AA",
+    "connectivitySpec": "Mirilla WiFi / pantalla interior",
+    "storageSpec": "Medición con pie de rey / regla",
+    "installSpec": "Puertas 35–105 mm · Ø 14–50 mm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 983,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar una mirilla digital toma dos medidas exactas en milímetros tras desenroscar la mirilla óptica actual: el grosor total de la hoja en el canto (habitualmente 35–105 mm en puertas blindadas o acorazadas) y el diámetro interior del agujero pasante (normalmente 14–22 mm, y hasta 50 mm en modelos con cámara amplia). Comprueba también el despeje de molduras.",
+  "products": [
+    {
+      "name": "EZVIZ DP2C Mirilla Digital WiFi 1080p",
+      "badge": "Amplio Rango de Medidas",
+      "bestFor": "Puertas de departamento estándar, blindadas o gruesas que buscan pantalla de 4,3″ y aviso en el móvil",
+      "powerSpec": "Batería interna recargable (5V DC)",
+      "connectivitySpec": "WiFi 2.4 GHz + botón timbre exterior",
+      "storageSpec": "microSD local o nube opcional",
+      "priceRange": "119–159 € / 129–169 $",
+      "keySpecs": [
+        "Compatible con puertas de 35 a 105 mm de grosor",
+        "Válida para agujeros de 16,5 a 50 mm de diámetro",
+        "Pantalla interior de 4,3 pulgadas y ángulo 155°"
+      ],
+      "pros": [
+        "Su amplio rango de tornillos encaja en la mayoría de puertas blindadas europeas",
+        "Incluye detección PIR y timbre integrado sin alterar la fachada del rellano"
+      ],
+      "cons": [
+        "Si tu mirilla clásica mide exactamente 14 mm deberás ensanchar el taladro 2,5 mm"
+      ],
+      "analysis": "La EZVIZ DP2C es el ejemplo perfecto de por qué medir antes ahorra devoluciones: cubre puertas muy gruesas hasta 105 mm, pero exige un taladro mínimo de 16,5 mm.",
+      "queryES": "EZVIZ DP2C mirilla digital wifi",
+      "queryUS": "EZVIZ DP2C peephole camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-medidas-estandar-puertas",
+      "heading": "Tabla rápida de compatibilidad según tipo de puerta y taladro",
+      "paragraphs": [
+        "No basta con leer «apta para cualquier puerta» en la ficha de Amazon. Muchas mirillas digitales económicas traen tornillos demasiado cortos para hojas acorazadas y tubos ópticos más anchos que un agujero clásico de 14 mm. Contrasta siempre tus medidas con esta referencia:"
+      ],
+      "table": {
+        "caption": "Grosores habituales de puerta y diámetros de mirilla por tipo de vivienda",
+        "headers": [
+          "Tipo de puerta",
+          "Grosor habitual (mm)",
+          "Ø agujero mirilla estándar",
+          "Compatibilidad habitual",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Interior / madera sencilla",
+            "35–45 mm",
+            "12–16 mm",
+            "Tornillo corto (casi todas)",
+            "Cuidado con el peso de la pantalla"
+          ],
+          [
+            "Blindada estándar de piso",
+            "45–65 mm",
+            "14–16 mm",
+            "Compatible (revisar Ø mínimo 16,5 mm)",
+            "Desenroscar con cuidado sin arañar la chapa"
+          ],
+          [
+            "Acorazada moderna",
+            "70–105 mm",
+            "14–22 mm",
+            "Exige kit tornillos largos (ej. DP2C)",
+            "Evita taladrar chapa acerada sin broca adecuada"
+          ],
+          [
+            "Hueco de mirilla gran angular",
+            "40–100 mm",
+            "25–50 mm",
+            "Modelos con arandela ancha",
+            "Comprobar que la cámara tape todo el aro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-como-medir",
+      "heading": "Cómo desmontar y medir la mirilla óptica sin arañar la puerta",
+      "paragraphs": [
+        "Para obtener una cifra real en milímetros, abre la puerta y sujeta la lente exterior firmemente con la mano o un paño de microfibra para que no gire. Desde dentro, inserta una moneda gruesa o un destornillador plano en la ranura lateral del cilindro y gira en sentido antihorario hasta separar las dos mitades.",
+        "Con el agujero despejado, mide tres datos en una hoja: primero el grosor total de la hoja en el canto (incluyendo molduras decorativas o chapas exteriores metálicas si las hay); segundo el diámetro interior del orificio usando un pie de rey (calibre) o, en su defecto, probando brocas de 12, 14, 16 mm para saber cuál entra justa; y tercero el espacio plano libre alrededor del agujero tanto por dentro como por fuera."
+      ],
+      "bullets": [
+        "No midas el tamaño de la lente exterior: el reborde siempre es mayor que el agujero real.",
+        "Anota también si existe un panel interior con relieve que impida apoyar recta la pantalla de 4,3 pulgadas.",
+        "Vuelve a enroscar la mirilla antigua mientras esperas el pedido para no perder privacidad."
+      ]
+    },
+    {
+      "id": "error-14mm-vs-16mm",
+      "heading": "El problema clásico de los 14 mm frente a los 16,5 mm",
+      "paragraphs": [
+        "Miles de puertas blindadas de España y Latinoamérica montan mirillas clásicas de latón cuyo eje mide exactamente 14 mm de diámetro. Por desgracia, las mirillas WiFi con cable plano flexible y cámara 1080p suelen requerir entre 16 mm y 16,5 mm de diámetro mínimo (como sucede en la EZVIZ DP2C o modelos similares de doble cable).",
+        "En una puerta de madera puedes ensanchar 2,5 mm con una broca de corona o escofina en dos minutos. En una puerta blindada con doble chapa de acero —y sobre todo si vives de alquiler—, agrandar el agujero puede estar prohibido por contrato o dañar el recubrimiento lacado. En ese caso busca específicamente mirillas compatibles desde 12 o 14 mm o pregunta antes de perforar."
+      ]
+    },
+    {
+      "id": "altura-y-despeje-interior",
+      "heading": "Molduras, tapajuntas y el cable plano de la cámara",
+      "paragraphs": [
+        "Antes de confirmar la compra, comprueba cuánto sobresale la pantalla interior y dónde va colocado el soporte metálico. Si tu puerta tiene una moldura en relieve cruzando a menos de 4 o 5 cm del agujero de la mirilla, la base quedará inclinada y el cable flex no asentará plano, provocando falsos contactos o riesgo de pellizco al apretar los tornillos.",
+        "A la hora de apretar el soporte trasero metálico sobre la hoja, gira los tornillos alternando poco a poco hasta que la unidad quede firme pero sin aplastar el cable cinta dorado contra la arista metálica del taladro."
+      ],
+      "callout": {
+        "label": "Seguridad al elegir longitud de tornillo",
+        "text": "Si usas un tornillo ligeramente demasiado largo en una puerta de 45 mm, hará tope dentro de la cámara exterior y romperá la rosca de aluminio. Mide antes con la punta fuera para comprobar que deja al menos 3–4 mm de holgura."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo mido el agujero de la mirilla si no tengo calibre ni pie de rey?",
+      "answer": "Desmonta la mirilla y apoya una regla metálica o cinta métrica exactamente sobre el diámetro central del agujero (no sobre el aro exterior). Como truco muy fiable, introduce la parte lisa trasera de una broca conocida (14 mm, 16 mm) para confirmar la medida exacta."
+    },
+    {
+      "question": "¿Qué hago si mi puerta es muy fina (menor de 35 mm)?",
+      "answer": "En puertas interiores o metálicas muy finas (de 25 a 35 mm) incluso los tornillos cortos suelen quedar largos. Puedes intercalar una arandela plástica o junta espaciadora de goma en la cara interior, o elegir una mirilla específica apta desde 30 mm."
+    },
+    {
+      "question": "¿Se puede poner una mirilla digital si mi puerta no tiene agujero previo?",
+      "answer": "Sí, pero requiere taladrar un orificio recto a unos 145–155 cm del suelo (la altura habitual de los ojos) atravesando la hoja perpendicularmente. Si la puerta es acorazada con barras internas de acero, consulta antes con el fabricante o un cerrajero para no perforar un refuerzo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

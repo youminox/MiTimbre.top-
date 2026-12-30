@@ -1,0 +1,190 @@
+{
+  "id": 43,
+  "slug": "equivalencia-bornes-telefonillos-4-n-fermax-tegui-golmar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Tabla de Equivalencia de Bornes 4+N por Marca",
+  "metaDescription": "Guía práctica sobre equivalencia bornes telefonillos 4+n: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "equivalencia bornes telefonillos 4+n",
+  "secondaryKeywords": [
+    "guia equivalencia bornes telefonillos 4+n",
+    "equivalencia bornes telefonillos 4+n paso a paso",
+    "solucion equivalencia bornes telefonillos 4+n"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre equivalencia bornes telefonillos 4+n, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Alimentación portal 12V",
+    "connectivitySpec": "Analógico 4+N (5 hilos)",
+    "storageSpec": "Sustitución por bornes",
+    "installSpec": "Fermax, Tegui y Golmar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 947,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En los telefonillos analógicos 4+N no existe una numeración ni un código de colores universal entre fabricantes, pero las cinco funciones eléctricas son siempre idénticas: abrepuertas, micrófono, masa común, llamada y altavoz. Para cambiar tu equipo debes anotar el borne original (por ejemplo 1, 2, 3, 4 y 6 en Fermax) y trasladar cada cable a la misma función en el nuevo modelo según la tabla oficial.",
+  "products": [
+    {
+      "name": "Fermax VEO 4+N Universal (Ref. 3431)",
+      "badge": "Recambio más compatible",
+      "bestFor": "Sustituir telefonillos antiguos rotos o amarillentos de Fermax, Tegui, Golmar, Auta o Comelit en sistemas 4+N",
+      "powerSpec": "Alimentación directa desde el sistema 4+N comunitario",
+      "connectivitySpec": "5 hilos analógicos (switch E/Z integrado)",
+      "storageSpec": "No aplica (audio)",
+      "priceRange": "18–29 € / En EE. UU. no habitual",
+      "keySpecs": [
+        "Compatible con llamada electrónica y zumbador",
+        "Potenciómetros de volumen para micro y altavoz",
+        "Imán en base para colgar el auricular con firmeza"
+      ],
+      "pros": [
+        "Incluye tabla impresa de equivalencia para decenas de marcas españolas e italianas",
+        "Permite invertir fácilmente polaridad de llamada con selector E/Z"
+      ],
+      "cons": [
+        "No sirve en absoluto para instalaciones digitales DUOX, VDS o 2 hilos"
+      ],
+      "analysis": "Si tu edificio sigue funcionando sobre cableado clásico 4+N, el Fermax VEO Universal Ref. 3431 resuelve el recambio en diez minutos con estética actual y ajuste fino de ganancia si en tu piso se oye flojo.",
+      "queryES": "Fermax 3431 VEO 4+N universal",
+      "queryUS": "universal 4+N analog intercom handset"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-colores-enganan",
+      "heading": "Por qué jamás debes guiarte por el color del cable al cambiar el telefonillo",
+      "paragraphs": [
+        "Una pregunta repetida en casi todas las reformas de pisos en España y Latinoamérica es: 'tengo el cable rojo, verde, amarillo, blanco y azul, ¿en qué número va cada uno?'. La respuesta técnica es tajante: no existe ninguna norma obligatoria que asigne un color fijo a cada función de un portero electrónico 4+N.",
+        "Cada electricista utiliza la manguera disponible el día de la obra y decide libremente qué color conecta al abrepuertas o al altavoz. La única referencia fiable es el número o letra grabado junto al borne dentro de tu telefonillo antiguo antes de soltar un solo tornillo."
+      ]
+    },
+    {
+      "id": "tabla-equivalencia-oficial-4n",
+      "heading": "Tabla rápida de equivalencia 4+N entre las marcas más habituales",
+      "paragraphs": [
+        "Contrasta siempre la referencia exacta de tu equipo con el manual del recambio, porque algunos modelos muy antiguos separan masa de audio y masa de abrepuertas (5+N). Estas son las correspondencias estándar de los modelos universales más instalados:"
+      ],
+      "table": {
+        "caption": "Correspondencia de bornes 4+N por función eléctrica según fabricante",
+        "headers": [
+          "Marca / Modelo base",
+          "Abrepuertas",
+          "Micrófono",
+          "Masa común",
+          "Altavoz",
+          "Llamada (Elec / Zumb)"
+        ],
+        "rows": [
+          [
+            "Fermax VEO / Loft / Citymax",
+            "1",
+            "2",
+            "3",
+            "6",
+            "4 (selector E / Z)"
+          ],
+          [
+            "Tegui Serie 7 / T-71U (374240)",
+            "3",
+            "4",
+            "2",
+            "5",
+            "1E (elec) / 1Z (zumb)"
+          ],
+          [
+            "Golmar T-510R (Serie 500)",
+            "P1",
+            "5",
+            "3",
+            "10",
+            "0 (tono) / 7 (zumb)"
+          ],
+          [
+            "Auta TF-89 / TF-92",
+            "10",
+            "3",
+            "4",
+            "7",
+            "12"
+          ],
+          [
+            "Comelit (clásico 4+N)",
+            "P1",
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          [
+            "Acet (701 / 901 típico)",
+            "5",
+            "10",
+            "2",
+            "7",
+            "9"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-sustitucion-seguro",
+      "heading": "Pasos para sustituir tu telefonillo sin bloquear el portero de la comunidad",
+      "paragraphs": [
+        "Aunque el sistema trabaja en baja tensión (12V AC/DC), un cortocircuito accidental entre los bornes mientras trabajas puede dejar sin timbre o con un pitido permanente a todos los vecinos de la escalera. Sigue este orden:"
+      ],
+      "bullets": [
+        "Abre la tapa y haz dos fotografías nítidas en macro donde se lean a la vez el color del hilo y el número serigrafiado de cada borne.",
+        "Identifica si tu telefonillo antiguo lleva chicharra metálica (zumbador, posición Z) o pitido electrónico agudo emitido por el propio altavoz (posición E).",
+        "Etiqueta cada conductor con cinta de carrocero anotando la función ('ABRE', 'MIC', 'MASA', 'ALT', 'LLAM') antes de aflojar los tornillos.",
+        "Conecta primero masa, altavoz y micrófono; después el abrepuertas y por último el hilo de llamada en la posición E o Z correspondiente."
+      ]
+    },
+    {
+      "id": "diagnostico-de-fallos-tras-conectar",
+      "heading": "Cómo detectar en segundos un cable intercambiado",
+      "paragraphs": [
+        "Si tras montar el nuevo telefonillo Fermax, Tegui o Golmar algo no encaja, el síntoma exacto te delata qué par de hilos está bailado. Cuando suena estando descolgado pero enmudece al colgar, has invertido la llamada (por ejemplo 4 y 6 en Fermax). Si tú oyes perfecto pero abajo no te escuchan, comprueba el potenciómetro de ganancia de micrófono o el selector de masas/tipo de amplificador (SW1 en los modelos universales Fermax).",
+        "Si todo el audio funciona pero el botón azul no abre el portal, revisa que el hilo de abrepuertas no haya quedado sin apretar sobre el aislante plástico o que tu comunidad no requiera realizar un puente entre masas."
+      ],
+      "callout": {
+        "label": "Aviso importante antes de abrir el equipo",
+        "text": "Si al quitar la carcasa descubres únicamente 2 o 3 cables conectados, detente: no tienes un sistema 4+N sino un 1+N o bus digital (DUOX, VDS, G2+ o 2 Hilos). Ningún telefonillo de la tabla anterior funcionará en esa vivienda."
+      }
+    },
+    {
+      "id": "ajuste-volumen-y-puentes",
+      "heading": "Ajustes finos de micrófono, altavoz y zumbador tras el montaje",
+      "paragraphs": [
+        "Conviene pedir ayuda a otra persona en la puerta de la calle para regular el volumen con los pequeños potenciómetros internos. Un volumen de altavoz demasiado alto combinado con demasiada ganancia de micrófono provocará un pitido agudo de acople cada vez que alguien descuelgue en tu piso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona el timbre del telefonillo si dejo un segundo cable conectado en la borna 4?",
+      "answer": "Algunas viviendas antiguas llevan dos hilos juntos en la misma borna de llamada porque tienen un timbre adicional en el pasillo o derivación a otra habitación. Debes mantenerlos unidos exactamente igual en el borne de llamada del equipo nuevo."
+    },
+    {
+      "question": "¿Sirve esta tabla de equivalencias para añadir un Ring Intercom en paralelo?",
+      "answer": "Sí ayuda muchísimo a identificar cada función eléctrica en sistemas 4+N, aunque para el montaje final debes seguir estrictamente el esquema paso a paso que muestra la app Ring para el código de tu telefonillo exacto."
+    },
+    {
+      "question": "Mi viejo telefonillo tiene una bobina o zumbador metálico interno: ¿debo marcar E o Z?",
+      "answer": "Debes seleccionar la posición Z (zumbador o llamada en corriente alterna de 12V AC). Si por error lo dejas en E (electrónica), no sonará al pulsar abajo o emitirá un zumbido sumamente débil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

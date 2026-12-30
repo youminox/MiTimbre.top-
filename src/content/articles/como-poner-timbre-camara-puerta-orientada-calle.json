@@ -1,0 +1,165 @@
+{
+  "id": 93,
+  "slug": "como-poner-timbre-camara-puerta-orientada-calle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "¿Es Legal Poner un Timbre Cámara Hacia la Calle?",
+  "metaDescription": "Guía práctica sobre timbre camara orientado a la calle legal: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "timbre camara orientado a la calle legal",
+  "secondaryKeywords": [
+    "guia timbre camara orientado a la calle legal",
+    "timbre camara orientado a la calle legal paso a paso",
+    "solucion timbre camara orientado a la calle legal"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre timbre camara orientado a la calle legal, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería o cableado",
+    "connectivitySpec": "Zonas privacidad / enmascarado",
+    "storageSpec": "RGPD / LOPDGDD / LatAm",
+    "installSpec": "Puertas directas a acera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1037,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes instalar un timbre con cámara aunque tu puerta dé a la calle, pero bajo el RGPD y la LOPDGDD en España (y principios equivalentes en buena parte de Latinoamérica) NO puede grabar de forma permanente la acera pública, la calzada ni fachadas vecinas. Para ser legal debe enfocarse exclusivamente hacia tu propiedad o umbral mínimo usando cuñas angulares, enmascaramiento de privacidad, desactivando audio continuo y, cuando proceda por captar mínimo exterior, cartel informativo.",
+  "products": [
+    {
+      "name": "TP-Link Tapo D235 + Cuña Angular 15°–30°",
+      "badge": "Cumplimiento sencillo",
+      "bestFor": "Puertas orientadas a acera que necesitan zonas de privacidad por software sin cuota mensual",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD local hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Zonas de privacidad configurables (máscaras negras reales)",
+        "Detección local sin subir peatones a nubes externas",
+        "Compatible con soportes en ángulo para girar hacia la puerta"
+      ],
+      "pros": [
+        "Permite enmascarar acera y ventanas de enfrente desde la app",
+        "Almacenamiento local que evita compartir clips fuera de la vivienda"
+      ],
+      "cons": [
+        "Su lente de 180° exige activar sí o sí máscaras si das directo a calle estrecha"
+      ],
+      "analysis": "Un error habitual al orientar un timbre de gran angular en una puerta pegada a la calle es usar solo 'zonas de movimiento': aunque no dispare alertas, el vídeo en directo y el pre-roll siguen captando la vía pública. El Tapo D235 permite dibujar máscaras negras de privacidad reales y almacenar todo localmente.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dice-aepd-rgpd",
+      "heading": "Qué permite exactamente la normativa (AEPD / RGPD en España y referencia general)",
+      "paragraphs": [
+        "El artículo 2.2.c del RGPD excluye las grabaciones puramente domésticas únicamente cuando permanecen dentro de tu esfera privada. Cuando el objetivo de un videotimbre se orienta hacia la acera pública o el rellano compartido, deja de considerarse uso doméstico puro y entran en juego los principios de minimización de datos (art. 5 RGPD) y el artículo 22 de la LOPDGDD española.",
+        "La Agencia Española de Protección de Datos (AEPD) ha resuelto varios expedientes sancionando con multas importantes a particulares que grababan sistemáticamente la calle o la puerta de enfrente desde un timbre inteligente. Ten en cuenta que este artículo tiene carácter informativo técnico y no sustituye asesoramiento legal específico para tu municipio o país."
+      ],
+      "table": {
+        "caption": "Configuración habitual frente a cumplimiento de privacidad en fachada a calle",
+        "headers": [
+          "Práctica con el timbre cámara",
+          "¿Alineada con la normativa?",
+          "Riesgo principal",
+          "Ajuste correcto"
+        ],
+        "rows": [
+          [
+            "Grabación 24/7 enfocando acera y coches",
+            "No (prohibido)",
+            "Sanción AEPD / reclamación vecinal",
+            "Limitar a umbral privado + eventos"
+          ],
+          [
+            "Cuña 30°–45° apuntando a tu puerta",
+            "Sí (recomendada)",
+            "Mínimo si corta la vía pública",
+            "Combinar con máscaras negras"
+          ],
+          [
+            "Solo 'zona de detección' sin máscara",
+            "Insuficiente",
+            "Sigue captando calle en directo",
+            "Activar 'Privacy Zones' opacas"
+          ],
+          [
+            "Audio ambiente grabado continuo",
+            "No (desproporcionado)",
+            "Intromisión en conversaciones ajenas",
+            "Usar audio solo al pulsar/hablar"
+          ],
+          [
+            "Subir vídeos de peatones a redes",
+            "No (ilegal)",
+            "Infracción grave protección datos",
+            "Uso estrictamente privado/policial"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-zona-movimiento-vs-mascara",
+      "heading": "El fallo técnico que delata a muchos propietarios: movimiento frente a máscara",
+      "paragraphs": [
+        "Casi todas las aplicaciones de timbres ofrecen 'Zonas de actividad' para evitar notificaciones cuando pasan coches. Eso ahorra batería, pero NO elimina la captación de la vía pública: en cuanto llamas o revisas un evento activado por un repartidor, el vídeo sigue mostrando matrículas, peatones y el portal del vecino de enfrente.",
+        "La medida válida para el principio de minimización consiste en instalar una cuña física de ángulo (de 15° a 45° hacia el interior de tu entrada o hacia abajo) y activar 'Zonas de privacidad' (máscaras negras opacas superpuestas por software que tapan definitivamente la calzada incluso en la vista en directo)."
+      ]
+    },
+    {
+      "id": "pasos-configuracion-legal-fachada",
+      "heading": "Cinco pasos prácticos para instalarlo bien en una puerta a pie de acera",
+      "paragraphs": [
+        "Si tu puerta coincide con el borde de la acera y no existe jardín ni porche delantero, aplica estas medidas antes de dejar el equipo operativo:"
+      ],
+      "bullets": [
+        "Gira físicamente la cámara con un soporte angular hacia tu marco de puerta y el suelo del escalón (120–130 cm de altura), evitando encuadrar acera opuesta o ventanas vecinas.",
+        "Configura grabación por evento o pulsación en lugar de grabación continua 24/7.",
+        "Dibuja zonas de privacidad negras sobre cualquier porción inevitable de calle, carretera o puertas colindantes.",
+        "Desactiva la grabación permanente de audio y conserva el sonido únicamente durante la conversación bidireccional en vivo.",
+        "Si pese a la cuña resulta técnicamente imposible evitar una franja mínima de paso pegada a tu fachada (por seguridad propia), coloca el cartel homologado informativo de zona videovigilada indicando el responsable y conserva los clips un plazo máximo breve (hasta 30 días en España salvo incidente)."
+      ]
+    },
+    {
+      "id": "latinoamerica-y-estados-unidos",
+      "heading": "Qué cambia en Estados Unidos y Latinoamérica",
+      "paragraphs": [
+        "El criterio jurídico varía por jurisdicción. En Estados Unidos, grabar la vía pública visible desde tu fachada suele ser legal en la mayoría de estados (bajo el concepto de 'expectativa razonable de privacidad'), aunque existen leyes estrictas de consentimiento en dos partes (two-party consent) para la grabación secreta de audio en estados específicos.",
+        "En países latinoamericanos como México, Colombia, Perú o Argentina, las leyes de protección de datos personales y reglamentos de propiedad horizontal suelen seguir una lógica cercana al principio de proporcionalidad europeo: vigilar tu puerta es válido, pero apuntar deliberadamente al acceso del vecino, grabar audio de la calle sin aviso o difundir rostros en grupos vecinales de WhatsApp puede acarrear multas o demandas civiles."
+      ],
+      "callout": {
+        "label": "Alternativa cuando no hay margen en el marco",
+        "text": "En viviendas adosadas muy estrechas, un videoportero clásico que solo activa la cámara al pulsar el timbre (sin sensor PIR ni grabación continua) reduce enormemente los roces con vecinos e inspectores."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito poner cartel de cámara de seguridad si solo uso un timbre inteligente?",
+      "answer": "En España, si el ángulo capta únicamente el interior de tu finca o parcela privada no es obligatorio. Si inevitablemente alcanza una franja mínima de acceso desde la calle o zona común autorizada, sí debes colocar cartel informativo visible."
+    },
+    {
+      "question": "¿Puedo compartir el vídeo de alguien sospechoso en el grupo de vecinos o en redes?",
+      "answer": "No es recomendable ni legal en la mayoría de países bajo protección de datos. Difundir imágenes identificables de terceros sin base legal puede costarte una sanción superior a cualquier daño; entrega la grabación únicamente a las fuerzas de seguridad."
+    },
+    {
+      "question": "¿Es legal grabar con un timbre cuando la puerta está dentro de un portal comunitario?",
+      "answer": "El rellano es una zona común de la comunidad. Antes de instalar un timbre con cámara que enfoque hacia el pasillo o el ascensor necesitas autorización formal en junta de propietarios y priorizar modelos sin grabación continua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

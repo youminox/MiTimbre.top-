@@ -1,0 +1,164 @@
+{
+  "id": 71,
+  "slug": "como-comunicar-dos-plantas-o-anexo-sin-internet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Comunicar Dos Plantas o Talleres sin Internet",
+  "metaDescription": "Guía práctica sobre intercomunicador dos plantas sin wifi: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "intercomunicador dos plantas sin wifi",
+  "secondaryKeywords": [
+    "guia intercomunicador dos plantas sin wifi",
+    "intercomunicador dos plantas sin wifi paso a paso",
+    "solucion intercomunicador dos plantas sin wifi"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre intercomunicador dos plantas sin wifi, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe 5V DC / Batería",
+    "connectivitySpec": "FM / UHF / DECT (sin WiFi)",
+    "storageSpec": "Comunicación local cifrada/RF",
+    "installSpec": "Casa 2 plantas / Nave / Anexo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 928,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comunicar dos plantas, un garaje o un taller anexo sin depender de internet ni del router WiFi, los intercomunicadores de radiofrecuencia dedicada en banda FM/UHF (como Wuloo WL666 o Hosmart) atraviesan forjados de hormigón y cubren de 300 a 1.500 metros abiertos con latencia cero. Para hablar con ambas manos libres como en una llamada telefónica (full-duplex), elige sistemas DECT 1,9 GHz o modelos específicos full-duplex; para avisos rápidos y coste mínimo, un sistema half-duplex push-to-talk (PTT) basta.",
+  "products": [
+    {
+      "name": "Wuloo WL666 Intercomunicador Multicanal",
+      "badge": "Opción Directa sin WiFi",
+      "bestFor": "Casas de dos o tres plantas, bodegas, talleres anexos y pequeñas clínicas",
+      "powerSpec": "Adaptador 5V/1A USB (admite power bank)",
+      "connectivitySpec": "FM inalámbrica · 10 canales + 3 códigos A/B/C",
+      "storageSpec": "No requiere app ni nube",
+      "priceRange": "59–119 € / 59–129 $ (según pack 2–4 uds.)",
+      "keySpecs": [
+        "Alcance declarado hasta 1,6 km en espacio abierto",
+        "Modo Monitor (escucha), VOX, llamada selectiva y Grupo",
+        "Compatible con alimentación portátil 5V/1A"
+      ],
+      "pros": [
+        "Funciona al instante al enchufar, incluso en sótanos sin red móvil ni WiFi",
+        "Escalable fácilmente añadiendo estaciones con el mismo código digital"
+      ],
+      "cons": [
+        "Audio half-duplex (pulsar para hablar), no permite hablar a la vez que escuchas"
+      ],
+      "analysis": "En edificios donde un teléfono móvil se queda sin cobertura en el sótano o un anexo metálico bloquea el WiFi del salón, los intercomunicadores dedicados FM/UHF como el Wuloo WL666 devuelven la comunicación instantánea pulsando un solo botón numérico.",
+      "queryES": "Wuloo WL666 intercomunicador inalambrico",
+      "queryUS": "Wuloo WL666 wireless intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-depender-de-wifi-ni-alexa",
+      "heading": "Por qué un intercomunicador RF gana al WiFi en talleres y plantas separadas",
+      "paragraphs": [
+        "Muchos usuarios intentan improvisar la comunicación entre el salón y un taller o anexo usando altavoces Alexa Drop In o llamadas de WhatsApp. Esa fórmula falla en el peor momento: cuando cae la fibra, cuando el WiFi no llega al sótano metálico o cuando la persona en la planta superior tiene las manos ocupadas y necesita pulsar un botón físico sin desbloquear el móvil.",
+        "Los sistemas autónomos por radiofrecuencia (UHF, FM dedicada o DECT) crean su propio enlace directo punto a punto entre estaciones. No necesitan router, no piden cuentas en la nube, consumen vatios mínimos y no sufren los cortes típicos de las actualizaciones de firmware."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tecnologias-sin-internet",
+      "heading": "Qué tecnología elegir según el obstáculo entre ambas estancias",
+      "paragraphs": [
+        "No rinde igual una losa de hormigón armado que dos casas separadas por un patio abierto. Compara las cuatro soluciones habituales sin internet antes de comprar:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica de sistemas de intercomunicación local sin WiFi",
+        "headers": [
+          "Tecnología",
+          "Tipo de audio",
+          "Penetración muros/forjados",
+          "Alcance exterior típico",
+          "¿Sirve si se va la luz?"
+        ],
+        "rows": [
+          [
+            "RF FM/UHF (ej. Wuloo WL666)",
+            "Half-duplex (PTT / VOX)",
+            "Muy alta",
+            "800–1.600 m abiertos",
+            "Solo con power bank 5V"
+          ],
+          [
+            "DECT / 1,9 GHz (ej. Hosmart UltraSpeak)",
+            "Full-duplex (simultáneo)",
+            "Media-alta",
+            "200–450 m abiertos",
+            "Según batería interna"
+          ],
+          [
+            "Walkie-talkie PMR446",
+            "Half-duplex (PTT)",
+            "Alta",
+            "1–5 km (terreno libre)",
+            "Sí (batería integrada)"
+          ],
+          [
+            "Corriente portadora (PLC intercom)",
+            "Half-duplex",
+            "Depende de fase eléctrica",
+            "Solo misma acometida",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-multiples-plantas-y-anexos",
+      "heading": "Cómo organizar canales, códigos digitales y llamadas grupales",
+      "paragraphs": [
+        "Cuando colocas tres o cuatro unidades —por ejemplo cocina, despacho arriba, garaje y caseta del jardín— el secreto para evitar confusiones es asignar el mismo código digital de privacidad (A, B o C) a todas las estaciones de tu propiedad y otorgar un número de canal distinto a cada habitación.",
+        "Así cualquiera puede llamar directamente a un cuarto concreto marcando su dígito, o emitir un aviso general a la cena utilizando el botón GROUP. Si vas a probar las unidades sobre la misma mesa antes de distribuirlas, sepáralas al menos cinco metros entre sí; de lo contrario el transmisor satura el micrófono cercano generando acoples agudos."
+      ],
+      "callout": {
+        "label": "Nota clave sobre cuadros eléctricos bifásicos o trifásicos",
+        "text": "Los viejos intercomunicadores que viajaban por el enchufe eléctrico (corriente portadora) suelen fallar en casas grandes con anexos en subcuadros o fases distintas. Los equipos modernos por radiofrecuencia FM o DECT evitan ese problema por completo."
+      }
+    },
+    {
+      "id": "errores-en-naves-metalicas-y-garajes",
+      "heading": "Cómo lidiar con naves metálicas, sótanos y motores ruidosos",
+      "paragraphs": [
+        "La chapa corrugada tipo sándwich de un taller anexo actúa como jaula de Faraday parcial y reduce el alcance nominal hasta en un 70 %. Si vas a instalar la estación dentro de un cobertizo metálico, ubícala lo más cerca posible de una ventana de vidrio o plástico orientada hacia la vivienda principal y despliega la antena verticalmente.",
+        "En garajes o carpinterías con sierras y compresores encendidos evita activar el modo VOX (activación por voz automática), porque el ruido de fondo abriría el canal constantemente bloqueando la recepción. Utiliza en su lugar pulsación manual TALK o un sistema full-duplex con botón físico."
+      ]
+    },
+    {
+      "id": "cuando-conviene-dect-o-full-duplex",
+      "heading": "Cuándo dar el salto a un intercomunicador full-duplex manos libres",
+      "paragraphs": [
+        "Para decir mensajes breves tipo «baja a ayudar con las bolsas» o «llegó un cliente al almacén», un equipo PTT económico como Wuloo WL666 sobra. Ahora bien, en mostradores de clínica, recepción con cocina o cuidado continuo de personas mayores donde se requiere conversación fluida sin pulsar ningún botón al contestar, conviene invertir en un par full-duplex (como Hosmart UltraSpeak Pro), que funciona igual que un teléfono abierto en ambas direcciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los vecinos con el mismo intercomunicador pueden escuchar mis conversaciones?",
+      "answer": "En modelos antiguos de un solo canal sí ocurría. Los equipos multicanal actuales combinan hasta 10 o 22 canales con códigos digitales (por ejemplo A/B/C), reduciendo drásticamente cualquier cruce accidental; aun así, no son comunicaciones cifradas de grado militar."
+    },
+    {
+      "question": "¿Se puede usar un intercomunicador FM en un sótano dos pisos por debajo?",
+      "answer": "En viviendas unifamiliares convencionales atraviesa sin dificultad dos forjados de hormigón. Si existen losas muy gruesas con láminas metálicas o dos plantas de garaje subterráneo comunitario, conviene comprobar alcance real con prueba de devolución."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el modo Monitor y el modo VOX?",
+      "answer": "El modo Monitor mantiene abierto el micrófono de una unidad de forma continua (ideal como vigilabebés o para escuchar a un mayor en otra planta, normalmente hasta 10 horas antes de reiniciarse). El modo VOX solo transmite cuando detecta voz sobre cierto umbral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

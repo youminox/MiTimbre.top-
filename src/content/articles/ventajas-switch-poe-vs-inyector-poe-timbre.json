@@ -1,0 +1,159 @@
+{
+  "id": 208,
+  "slug": "ventajas-switch-poe-vs-inyector-poe-timbre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Switch PoE vs Inyector PoE para un Solo Timbre",
+  "metaDescription": "Guía práctica sobre switch poe vs inyector poe timbre: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "switch poe vs inyector poe timbre",
+  "secondaryKeywords": [
+    "guia switch poe vs inyector poe timbre",
+    "switch poe vs inyector poe timbre paso a paso",
+    "solucion switch poe vs inyector poe timbre"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre switch poe vs inyector poe timbre, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "IEEE 802.3af/at (48V DC hasta 15,4/30W)",
+    "connectivitySpec": "Ethernet Cat5e / Cat6 hasta 100 m",
+    "storageSpec": "Solo red y alimentación eléctrica",
+    "installSpec": "Armario de red / cuadro comunicaciones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 948,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alimentar únicamente un videotimbre PoE (como el Reolink D340P) junto a tu router doméstico, un inyector PoE activo IEEE 802.3af resulta más barato, silencioso y fácil de alojar (15–25 €). En cambio, un switch PoE de 4 a 8 puertos compensa desde el minuto uno si prevés añadir cámaras IP, puntos de acceso WiFi o un NVR, o si deseas reiniciar el timbre remotamente desde un switch gestionable.",
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P (Switch PoE+ 5 Puertos)",
+      "badge": "Mejor si Ampliarás Cámaras",
+      "bestFor": "Hogares con un videotimbre PoE que planean sumar 2 o 3 cámaras o un punto de acceso WiFi",
+      "powerSpec": "4 puertos PoE+ 802.3af/at (65W totales)",
+      "connectivitySpec": "5 × Gigabit RJ45 (sin ventilador)",
+      "storageSpec": "Plug & Play no gestionable",
+      "priceRange": "42–59 € / 45–60 $",
+      "keySpecs": [
+        "Presupuesto PoE total de 65 W",
+        "Carcasa metálica silenciosa fanless",
+        "Detección automática IEEE 802.3af/at segura"
+      ],
+      "pros": [
+        "Alimentación sobrada para un timbre + tres cámaras IP o un AP de techo",
+        "Cero ruido al carecer de ventilador, ideal para salones o armarios domésticos"
+      ],
+      "cons": [
+        "No permite reiniciar un puerto por software como los switches gestionables"
+      ],
+      "analysis": "Aunque para un solo timbre basta un inyector de 20 euros, la diferencia de precio hacia un TP-Link TL-SG1005P ronda apenas los 25 €. Te evita acumular múltiples adaptadores en la regleta y deja listos otros tres puertos Gigabit PoE+ para cuando decidas añadir una cámara en el jardín o el garaje.",
+      "queryES": "TP-Link TL-SG1005P switch PoE",
+      "queryUS": "TP-Link TL-SG1005P PoE switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-switch-vs-inyector",
+      "heading": "Diferencias prácticas entre inyector PoE y switch PoE en casa",
+      "paragraphs": [
+        "Al decidir switch poe vs inyector poe timbre la duda casi siempre nace del mismo escenario: ya tienes el router de tu operadora con puertos Ethernet normales (sin energía), has pasado un cable Cat6 hasta la puerta de la calle y ahora necesitas inyectar 48V de forma segura por ese mismo cable.",
+        "Ambos dispositivos entregan exactamente la misma tensión estándar IEEE 802.3af/at y negocian la potencia antes de encender el timbre, por lo que no queman equipos no compatibles. Lo que cambia es la escalabilidad, el orden de cables y el mantenimiento:"
+      ],
+      "table": {
+        "caption": "Inyector PoE frente a switch PoE doméstico para videotimbres",
+        "headers": [
+          "Criterio",
+          "Inyector PoE activo (802.3af)",
+          "Switch PoE no gestionable (4–8 p.)",
+          "Switch PoE gestionable"
+        ],
+        "rows": [
+          [
+            "Precio orientativo",
+            "15–25 € / $",
+            "39–69 € / $",
+            "65–140 € / $"
+          ],
+          [
+            "Equipos PoE alimentados",
+            "Solo 1 dispositivo",
+            "4 a 8 dispositivos",
+            "4 a 16+ dispositivos"
+          ],
+          [
+            "Tomas de enchufe ocupadas",
+            "1 enchufe por cada timbre/cámara",
+            "1 solo enchufe para todo",
+            "1 solo enchufe para todo"
+          ],
+          [
+            "Soporte VLAN y reinicio remoto",
+            "No",
+            "No",
+            "Sí (ideal Home Assistant)"
+          ],
+          [
+            "Tamaño físico",
+            "Muy compacto (caben en caja PAU)",
+            "Carcasa sobremesa pequeña",
+            "Sobremesa o rack"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-gana-inyector-poe",
+      "heading": "Cuándo basta un simple inyector PoE (y qué dato técnico debes exigir)",
+      "paragraphs": [
+        "El inyector es la solución más limpia cuando tienes certeza absoluta de que no añadirás más dispositivos PoE en los próximos años: por ejemplo, en un apartamento donde solo cableaste el videotimbre o en una caja de registro de telecomunicaciones (PAU) estrecha donde no cabe un switch de 5 puertos.",
+        "Cuidado con los inyectores «PoE pasivos» de 12V o 24V usados antiguamente en antenas de radio: envían voltaje fijo sin negociar y pueden freír el puerto Ethernet del router o de un timbre moderno. Asegúrate siempre de que en la ficha figure literalmente «PoE activo IEEE 802.3af» (15,4 W) o «IEEE 802.3at / PoE+» (30 W)."
+      ]
+    },
+    {
+      "id": "cuando-compensa-switch-poe",
+      "heading": "Por qué un switch PoE se paga solo a la segunda cámara",
+      "paragraphs": [
+        "Con dos inyectores individuales ya habrás gastado casi lo mismo que un switch PoE de 5 puertos, pero ocupando el doble de enchufes en la regleta y enredando cuatro latiguillos extra. Además, al usar un switch conectado a un pequeño SAI (sistema de alimentación ininterrumpida) junto al router, el timbre y todas las cámaras siguen grabando durante un corte eléctrico.",
+        "Si además manejas Home Assistant o Frigate y eliges un switch gestionable (managed), ganas una herramienta muy práctica: poder cortar y devolver la energía del puerto del timbre desde una app o automatización si el equipo se quedara bloqueado, sin necesidad de salir con destornillador a desmontar la placa exterior."
+      ],
+      "callout": {
+        "label": "No confundas velocidad y presupuesto PoE",
+        "text": "Un videotimbre suele consumir solo 4–8 W y enlazar a 100 Mbps, pero al comprar switch verifica el «PoE budget» total (al menos 60 W para 4 puertos) para evitar reinicios cuando los LED infrarrojos se encienden a la vez."
+      }
+    },
+    {
+      "id": "cableado-y-proteccion-exterior",
+      "heading": "Consejos de cableado Cat5e/Cat6 para evitar fallos intermitentes",
+      "paragraphs": [
+        "Tanto con inyector como con switch, evita los cables etiquetados como CCA (aluminio bañado en cobre): su mayor resistencia eléctrica provoca caídas de voltaje en tiradas largas, genera calor extra bajo carga PoE y se oxida con rapidez cerca del exterior. Emplea siempre conductor de cobre puro 100 % (Cat5e o Cat6, calibre 23 o 24 AWG con cubierta exterior resistente a radiación ultravioleta si va grapado en fachada).",
+        "Respeta un límite práctico de 80–90 metros totales incluyendo latiguillos, protege el empalme RJ45 detrás del timbre con el prensaestopas impermeable incluido y añade un protector contra sobretensiones Ethernet correctamente conectado a tierra dentro de la vivienda si el cable recorre una valla metálica o muro expuesto a descargas atmosféricas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un inyector PoE o switch PoE pierde calidad de vídeo o mete latencia?",
+      "answer": "No. La transferencia de datos sigue siendo digital Gigabit o Fast Ethernet idéntica a la de un switch normal; la inyección de 48V DC viaja por los pares de cable sin añadir retraso alguno."
+    },
+    {
+      "question": "¿Se puede conectar el puerto «PoE Out» del inyector al router por error?",
+      "answer": "Si el inyector es activo IEEE 802.3af/at, detectará que el router no pide PoE y simplemente no enviará voltaje, evitando daños. Aun así, conecta siempre el puerto LAN/Data In al router y PoE Out únicamente al cable del timbre."
+    },
+    {
+      "question": "¿Cuántos vatios consume un videotimbre PoE típico como el Reolink D340P?",
+      "answer": "En reposo ronda los 3–4 W y con infrarrojos nocturnos y audio activo suele mantenerse por debajo de los 8 W, muy dentro del margen de 15,4 W del estándar 802.3af."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

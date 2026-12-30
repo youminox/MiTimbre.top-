@@ -1,0 +1,222 @@
+{
+  "id": 64,
+  "slug": "ring-video-doorbell-wired-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Ring Video Doorbell Wired: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Ring Video Doorbell Wired en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "ring video doorbell wired analisis",
+  "secondaryKeywords": [
+    "ring video doorbell wired opiniones",
+    "ring video doorbell wired precio amazon",
+    "ring video doorbell wired especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ring Video Doorbell Wired) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ring Video Doorbell Wired"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Cableado 8–24V AC o 24V DC Ring",
+    "connectivitySpec": "WiFi 2.4 GHz (b/g/n)",
+    "storageSpec": "Solo nube (Ring Home de pago)",
+    "installSpec": "Sustituye pulsador (bypass chime)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1396,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ring Video Doorbell Wired es el videotimbre cableado más barato y compacto para entrar en el ecosistema Alexa: suele costar entre 49 y 65 €/$ (menos en ofertas), prescinde de baterías, ofrece vídeo 1080p con Advanced Pre-Roll de hasta 6 segundos y respuesta casi inmediata. A cambio exige puentear tu campanilla mecánica antigua (debes usar Alexa o un Ring Chime), solo admite WiFi 2.4 GHz y requiere suscripción Ring Home para guardar grabaciones.",
+  "comparisonTable": {
+    "caption": "Ring Video Doorbell Wired frente a sus dos alternativas cableadas clave",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Pre-Roll / Local",
+      "Chime mecánico",
+      "WiFi / Red",
+      "Suscripción"
+    ],
+    "rows": [
+      [
+        "Ring Video Doorbell Wired",
+        "1080p HD (155° H × 90° V)",
+        "Sí (nube Ring Home)",
+        "No (requiere bypass)",
+        "WiFi 2.4 GHz",
+        "Sí (Ring Home)"
+      ],
+      [
+        "Reolink WiFi (D340W)",
+        "2K+ 5MP (180° diag.)",
+        "Sí (microSD / NVR)",
+        "No (incluye Chime)",
+        "WiFi 2.4 / 5 GHz",
+        "No (gratis)"
+      ],
+      [
+        "Ring Wired Pro",
+        "1536p HD+ cuadrada",
+        "Sí + Radar 3D",
+        "Sí (kits compatibles)",
+        "WiFi doble banda",
+        "Sí (Ring Home)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Video Doorbell Wired",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Usuarios de Alexa con cables de timbre existentes que buscan el diseño más pequeño y barato posible",
+      "powerSpec": "8–24V AC (10–40 VA) o fuente DC oficial Ring 24V (DIN/enchufe)",
+      "connectivitySpec": "WiFi 2.4 GHz (IEEE 802.11 b/g/n)",
+      "storageSpec": "Nube Ring Home (sin almacenamiento local)",
+      "priceRange": "49–65 € / 49–65 $",
+      "keySpecs": [
+        "Cuerpo ultracompacto: 101 × 45,7 × 22 mm (ideal para marcos estrechos)",
+        "Vídeo 1080p HD con 155° horizontal × 90° vertical y visión nocturna IR",
+        "Advanced Pre-Roll previo al evento (con plan Ring Home activo)",
+        "Zonas de movimiento personalizables y audio bidireccional con cancelación de ruido",
+        "Compatibilidad nativa con Echo Show, Echo Dot y Fire TV"
+      ],
+      "pros": [
+        "Precio de entrada imbatible dentro de la gama cableada de Ring",
+        "Tamaño muy discreto que cabe en molduras de madera o piedra estrechas",
+        "Sin recargas de batería nunca y latencia claramente inferior a modelos inalámbricos",
+        "Incluye cable puente (jumper) para hacer bypass rápido de la campanilla interior"
+      ],
+      "cons": [
+        "Anula el timbre ding-dong tradicional de pared (necesitas Alexa o Ring Chime aparte)",
+        "Sin suscripción Ring Home no guarda clips ni fotos previas en las notificaciones",
+        "Solo 2.4 GHz, encuadre panorámico 16:9 (no muestra paquetes pegados al suelo) y sin color nocturno"
+      ],
+      "analysis": "El Ring Video Doorbell Wired cumple exactamente su promesa: ofrecer una puerta de entrada asequible, diminuta y permanentemente alimentada al universo Alexa. Donde otros modelos de batería abultan el doble y te obligan a desmontar pilas cada pocos meses, el Wired se atornilla sobre los dos cables existentes y trabaja sin descanso con Pre-Roll incluido. Ahora bien, calcula siempre el coste total a tres años si planeas pagar Ring Home: en ese horizonte el Reolink D340W ofrece resolución muy superior y cero cuotas.",
+      "queryES": "Ring Video Doorbell Wired",
+      "queryUS": "Ring Video Doorbell Wired"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Alternativa sin suscripción",
+      "bestFor": "Quienes prefieren pagar una sola vez por vídeo 2K+ 5MP, Chime incluido y almacenamiento local",
+      "powerSpec": "12–24V AC o 24V DC",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz",
+      "storageSpec": "microSD hasta 256 GB + NVR / RTSP",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Sensor 5MP 2K+",
+        "Chime enchufable incluido",
+        "RTSP y ONVIF nativos"
+      ],
+      "pros": [
+        "Cero cuotas anuales y mejor resolución que 1080p",
+        "Incluye la campanilla interior en la caja"
+      ],
+      "cons": [
+        "Inversión inicial prácticamente el doble y cuerpo ligeramente más grande"
+      ],
+      "analysis": "En una comparativa a tres años, el Reolink D340W sale más barato que el Ring Wired con suscripción mensual y además suma doble banda WiFi, campanilla incluida y protocolos abiertos para domótica local.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Ring Wired Doorbell Pro",
+      "badge": "Alternativa gama alta Ring",
+      "bestFor": "Usuarios Ring que exigen cuerpo entero 1536p, radar 3D y WiFi 5 GHz",
+      "powerSpec": "16–24V AC (10–40 VA) o transformador DIN Ring",
+      "connectivitySpec": "WiFi doble banda 2.4 y 5 GHz",
+      "storageSpec": "Nube Ring Home",
+      "priceRange": "199–249 € / 229–249 $",
+      "keySpecs": [
+        "1536p cuadrada (150°×150°)",
+        "Radar 3D y vista aérea",
+        "Color nocturno"
+      ],
+      "pros": [
+        "Salto grande en ángulo vertical y precisión de alertas en jardines abiertos"
+      ],
+      "cons": [
+        "Cuesta entre tres y cuatro veces más que el Wired básico"
+      ],
+      "analysis": "Si quieres quedarte en Ring pero echas en falta ver paquetes en el suelo, visión nocturna en color o el radar 3D para evitar avisos falsos en la calle, el Pro justifica el salto cuando baja de precio en promociones.",
+      "queryES": "Ring Wired Doorbell Pro",
+      "queryUS": "Ring Wired Doorbell Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-compacto-y-calidad-1080p",
+      "heading": "Diseño minúsculo y límites reales de su óptica 1080p",
+      "paragraphs": [
+        "Con apenas 101 mm de alto, 45,7 mm de ancho y 22 mm de fondo, el Ring Video Doorbell Wired encaja en marcos estrechos de madera o piedra donde un videotimbre de batería grueso no cabe o sobresale demasiado. En el frontal se mantiene el icónico anillo LED azul y un acabado negro sobrio que pasa bastante desapercibido en fachadas clásicas.",
+        "En vídeo ofrece resolución 1080p HD con 155° de ángulo horizontal y 90° vertical. De día los rostros a 1–3 metros se distinguen correctamente y el sonido con cancelación de ruido cumple bien, pero su relación panorámica 16:9 no alcanza a ver cajas apoyadas pegadas al zócalo de la puerta, y por la noche recurre únicamente a infrarrojos en blanco y negro."
+      ]
+    },
+    {
+      "id": "requisitos-electricos-y-bypass",
+      "heading": "Voltaje requerido (8–24V AC o 24V DC) y el bypass obligatorio del chime",
+      "paragraphs": [
+        "Para instalarse sobre cableado previo necesita un transformador de timbre de entre 8 y 24V AC (50/60 Hz, 10–40 VA; en revisiones antiguas se indicaba 10–24V AC). Si no dispones de transformador AC o tu vivienda solo tenía un antiguo pulsador directo a 230V, Ring ofrece dos accesorios oficiales: el Transformador Carril DIN de 24V DC (0,42 A, 10 W) para el cuadro eléctrico o el Adaptador Enchufable de 24V DC (0,5 A, 12 W) con cable de 6 metros.",
+        "El detalle más importante antes de comprar: este modelo no hace sonar tu campanilla mecánica de pared. Durante la instalación hay que colocar el pequeño cable puente (jumper) incluido dentro de la caja del chime antiguo para puentearlo. Después oirás las llamadas únicamente en el móvil, en tus altavoces Amazon Echo o en un Ring Chime comprado aparte."
+      ],
+      "callout": {
+        "label": "Precaución eléctrica con fuentes externas",
+        "text": "Nunca conectes el Ring Video Doorbell Wired a transformadores de iluminación halógena o luces de jardín ni a cargadores DC genéricos de terceros. Si vas a usar corriente continua (DC), emplea únicamente fuentes homologadas por Ring."
+      }
+    },
+    {
+      "id": "advanced-pre-roll-y-zonas-movimiento",
+      "heading": "Ventaja frente a baterías: Advanced Pre-Roll y respuesta instantánea",
+      "paragraphs": [
+        "Como permanece conectado a corriente continua todo el tiempo, el Wired no sufre el letargo de despertar desde sueño profundo de los modelos a batería. Al combinarlo con zonas de movimiento personalizables y Advanced Pre-Roll (que conserva los segundos anteriores a la detección), ves la llegada del mensajero completa desde el inicio."
+      ],
+      "bullets": [
+        "Velocidad de subida recomendada por Ring: mínimo 2 Mbps estables junto a la puerta.",
+        "Conectividad exclusiva en banda WiFi 2.4 GHz (802.11 b/g/n) para mejorar alcance tras muros.",
+        "Integración instantánea con rutinas de Alexa (por ejemplo encender la luz del porche al detectar persona de noche o abrir vídeo automáticamente en un Echo Show)."
+      ]
+    },
+    {
+      "id": "coste-real-a-3-anos",
+      "heading": "El cálculo real del precio: hardware barato frente a cuota mensual",
+      "paragraphs": [
+        "El atractivo principal del Ring Wired es su etiqueta de entrada (a menudo rebajado a 39–49 €/$). Sin embargo, para acceder a las grabaciones pasadas y al Pre-Roll hay que sumar Ring Home Basic (unos 3,99–4,99 €/$ al mes por dispositivo, o pago anual con descuento). Al cabo de tres años habrás desembolsado alrededor de 170–220 € en total —más que un Reolink D340W o D340P en propiedad sin cuotas—.",
+        "Si en cambio ya tienes contratado el plan multi-dispositivo de Ring porque proteges tu hogar con varias cámaras exteriores y sensores Ring Alarm, añadir el Wired como timbre de una puerta secundaria no incrementa tu factura mensual ni un céntimo y se vuelve extraordinariamente rentable."
+      ]
+    },
+    {
+      "id": "veredicto-ring-wired",
+      "heading": "¿Para quién merece la pena el Ring Video Doorbell Wired?",
+      "paragraphs": [
+        "Encaja como un guante en hogares ya suscritos a Ring Home o llenos de altavoces Echo que buscan un timbre cableado diminuto, rápido y muy barato para reemplazar un pulsador exterior sin meterse en configuraciones técnicas.",
+        "En cambio, si quieres conservar tu timbre mecánico de pared, evitar cuotas mensuales de nube o disfrutar de mayor nitidez 2K+ y visión de suelo para paquetes, invierte directamente en el Reolink Video Doorbell WiFi (D340W) o PoE (D340P)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Ring Video Doorbell Wired funciona si ya no quiero pagar suscripción?",
+      "answer": "Sí sigue avisándote al móvil y a tus altavoces Alexa cuando pulsan el botón, permitiéndote hablar en directo. Sin embargo, perderás el historial de grabaciones, el Pre-Roll y las capturas en las notificaciones."
+    },
+    {
+      "question": "¿Puedo instalarlo si en mi casa hay un timbre ding-dong de 8V AC antiguo?",
+      "answer": "Las especificaciones más recientes de Ring contemplan 8–24V AC (10–40 VA), pero muchos transformadores europeos antiguos de 8V apenas entregan 4–8 VA y se quedan cortos. Si notas reinicios o caídas de WiFi, actualízalo al Ring Transformador Carril DIN 24V o a un transformador de 16–24V AC con al menos 15–20 VA."
+    },
+    {
+      "question": "¿Cabe el Ring Video Doorbell Wired en el marco de una puerta estrecha?",
+      "answer": "Sí, es uno de sus puntos fuertes. Con solo 45,7 mm de ancho resulta mucho más delgado que la gama de batería y suele encajar sin problemas donde modelos más voluminosos chocan con la hoja o la moldura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 200,
+  "slug": "como-configurar-horarios-apertura-automatica-en-recepcion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Configurar Horarios de Apertura en Recepción",
+  "metaDescription": "Guía práctica sobre horarios apertura automatica videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "horarios apertura automatica videoportero",
+  "secondaryKeywords": [
+    "guia horarios apertura automatica videoportero",
+    "horarios apertura automatica videoportero paso a paso",
+    "solucion horarios apertura automatica videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre horarios apertura automatica videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Relé contacto seco NO/NC + 12V DC",
+    "connectivitySpec": "IP / TCP / SIP / Bus 2 hilos",
+    "storageSpec": "Registro local de aperturas",
+    "installSpec": "Recepciones, clínicas y oficinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1114,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar horarios de apertura automática en un videoportero de recepción permite desactivar el cierre eléctrico durante la jornada comercial o autorizar que la puerta se abra automáticamente al pulsar el botón de llamada (modo estudio profesional). Se programa desde el menú horario del monitor interior, la plataforma web del terminal IP o un temporizador de carril DIN cableado al relé de la cerradura.",
+  "products": [
+    {
+      "name": "Hikvision DS-KIS603-P (Kit Videoportero IP)",
+      "badge": "Recomendado Oficina",
+      "bestFor": "Recepciones de pymes y clínicas que necesitan gestión horaria IP, app Hik-Connect y dos relés",
+      "powerSpec": "PoE IEEE 802.3af (switch/inyector) o 12V DC",
+      "connectivitySpec": "Ethernet RJ45 + WiFi monitor",
+      "storageSpec": "microSD hasta 32 GB en monitor interior",
+      "priceRange": "249–329 € / 259–339 $",
+      "keySpecs": [
+        "Placa exterior IP65 con lector RFID Mifare",
+        "Monitor táctil de 7 pulgadas DS-KH6320-WTE1",
+        "Programación de franjas mediante iVMS-4200"
+      ],
+      "pros": [
+        "Permite fijar calendarios distintos por día laboral, festivo y turno de guardia",
+        "Compatible con apertura por tarjeta para empleados fuera del horario comercial"
+      ],
+      "cons": [
+        "La interfaz de calendarios avanzados requiere el software gratuito iVMS-4200 en PC"
+      ],
+      "analysis": "Cuando una clínica dental, gestoría o coworking quiere automatizar el paso en horas de atención al público sin dejar la puerta abierta en plena madrugada, el DS-KIS603-P resuelve el reto con precisión de control de acceso. Su placa exterior lee tarjetas Mifare y gestiona perfiles horarios desde la red local sin depender de suscripciones mensuales.",
+      "queryES": "Hikvision DS-KIS603-P kit videoportero IP",
+      "queryUS": "Hikvision DS-KIS603-P IP video intercom kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-modo-libre-vs-autoapertura",
+      "heading": "Puerta en paso libre frente a apertura automática tras llamada: qué elegir",
+      "paragraphs": [
+        "En control de accesos de recepción existen dos mecanismos distintos que suelen confundirse al programar horarios apertura automatica videoportero. El primero es el modo de paso libre (franja desbloqueada), donde el relé mantiene el cerradero o el electroimán liberado de 09:00 a 14:00 para que cualquier persona empuje la hoja sin llamar.",
+        "El segundo mecanismo es la apertura tras llamada —muy popular como función «Estudio Profesional» en consultas médicas y despachos—: el pestillo permanece bloqueado frente a intrusiones o corrientes de aire, pero en cuanto un cliente pulsa el timbre exterior, la placa espera entre 1 y 3 segundos y dispara la apertura sin que el recepcionista tenga que descolgar.",
+        "La tabla siguiente compara ambos enfoques junto a la opción electromecánica clásica con reloj horario en cuadro eléctrico:"
+      ],
+      "table": {
+        "caption": "Modos de automatización horaria habituales en entradas comerciales",
+        "headers": [
+          "Modo de operación",
+          "Cómo actúa la cerradura",
+          "Exigencia de hardware",
+          "Nivel de seguridad",
+          "Escenario típico"
+        ],
+        "rows": [
+          [
+            "Paso libre programado",
+            "Permanece liberada toda la franja horaria",
+            "Cerradero fail-safe o motor continuo",
+            "Bajo durante el horario activo",
+            "Comercios, cafeterías y recepciones con vigilante"
+          ],
+          [
+            "Estudio profesional (auto-open)",
+            "Solo abre 3–5 s tras pulsar la llamada",
+            "Monitor con función nativa (Tegui, Fermax, IP)",
+            "Medio (evita puertas abiertas sin aviso)",
+            "Clínicas, notarías y asesorías en planta piso"
+          ],
+          [
+            "Reloj de carril DIN externo",
+            "Conmuta alimentación al cerradero por hora",
+            "Interruptor horario + fuente 12V DC",
+            "Medio-bajo (sin registro digital)",
+            "Porteros analógicos 4+N antiguos"
+          ],
+          [
+            "Calendario IP + RFID",
+            "Abre por franja y exige tarjeta fuera de hora",
+            "Terminal SIP / Hikvision / 2N + cerradura",
+            "Alto (auditoría de eventos)",
+            "Oficinas corporativas y espacios coworking"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-por-tipo-sistema",
+      "heading": "Configuración paso a paso en videoporteros IP, de 2 hilos y analógicos",
+      "paragraphs": [
+        "El procedimiento exacto depende de la electrónica instalada en el mostrador. En equipos profesionales de 2 hilos (como BTicino/Tegui Classe 100X16E o Fermax Duox), basta activar la tecla dedicada «Estudio» en el monitor o crear una regla horaria desde su app móvil. El propio monitor intercepta la llamada de la calle y devuelve la orden de apertura por el bus.",
+        "En sistemas IP conectados por Ethernet, entra al software de administración (por ejemplo iVMS-4200 en Hikvision o la consola web en terminales 2N y Fanvil) y sigue esta secuencia ordenada:"
+      ],
+      "bullets": [
+        "Sincroniza primero el reloj interno mediante servidor NTP y zona horaria correcta con cambio de verano/invierno automático.",
+        "Crea una plantilla semanal en el apartado «Control de acceso / Horarios» separando jornada de mañana, pausa de comida, tarde y fines de semana.",
+        "Añade un calendario de festivos anuales para impedir que la puerta se desbloquee un lunes festivo en el que no habrá personal dentro.",
+        "Asigna la franja creada al relé de la puerta principal (Door 1) indicando si deseas estado «Normalmente abierto» o «Disparo por llamada».",
+        "Verifica físicamente a las horas frontera que el cerradero no quede emitiendo un zumbido continuo ni recalentándose por falta de diodo supresor."
+      ]
+    },
+    {
+      "id": "cuidado-cerradero-electrico-continuo",
+      "heading": "Riesgos eléctricos: por qué un cerradero estándar se quema en paso libre",
+      "paragraphs": [
+        "El fallo más costoso al cablear un reloj horario a un abrepuertas convencional es mantener alimentada durante ocho horas una bobina de corriente alterna (12V AC) pensada exclusivamente para impulsos de 3 a 5 segundos. Esos cerraderos normales se sobrecalientan, deforman el marco de aluminio y pueden llegar a fundir el transformador antes del cierre vespertino.",
+        "Si tu recepción necesita realmente el modo de puerta libre sin pulsar el timbre, debes sustituir la mecánica por un cerradero de funcionamiento continuo (bobina de baja corriente en 12V DC o 24V DC, marcados como 100% ED o «duty cycle continuo») o por una ventosa electromagnética con batería de respaldo para cortes de luz."
+      ],
+      "callout": {
+        "label": "Regla de seguridad y evacuación",
+        "text": "Comprueba siempre si la puerta del local es vía de evacuación. En salidas de emergencia el cerradero debe ser de tipo fail-safe (se desbloquea al cortarse la electricidad) o incorporar manilla antipánico mecánica independiente del horario electrónico."
+      }
+    },
+    {
+      "id": "errores-frecuentes-recepcion",
+      "heading": "Cuatro fallos habituales que bloquean al personal o dejan abierto el local",
+      "paragraphs": [
+        "El descuido número uno ocurre tras un cambio de hora estacional: equipos sin sincronización NTP retrasan o adelantan una hora el paso libre, dejando a los primeros clientes esperando fuera o desprotegiendo el local al anochecer. Revisa la configuración de DST (Daylight Saving Time) dos veces al año si el equipo está aislado sin salida a internet.",
+        "También conviene no compartir el mismo calendario entre la entrada de clientes y el acceso a almacenes internos, ni olvidar una copia de seguridad del archivo de configuración antes de actualizar firmware. Por último, evita dejar el modo «Estudio Profesional» conectado sin límite cuando solo trabaja una persona al fondo de la oficina: vincular la apertura automática a un aviso sonoro suave en recepción evita visitas inesperadas justo al lado del mostrador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo desactivar la apertura automática puntualmente si salgo a comer?",
+      "answer": "Sí. Casi todos los monitores de 2 hilos con modo Estudio y los terminales IP permiten anular el horario temporalmente mediante un botón físico de pausa o desde la app del responsable, sin borrar la programación semanal."
+    },
+    {
+      "question": "¿Un cerradero mecánico con pestillo de día sirve como alternativa sin electricidad?",
+      "answer": "Para comercios pequeños sí resulta muy práctico: la palanca de desbloqueo mecánico deja la hoja abierta en horario laboral y la bloquea al cerrar, reservando el videoportero únicamente para llamadas fuera de turno."
+    },
+    {
+      "question": "¿Qué ocurre con la puerta si hay un corte eléctrico en plena jornada?",
+      "answer": "Depende del tipo de cerradura. Un cerradero fail-secure permanece cerrado (exigiendo llave mecánica desde fuera), mientras que un fail-safe o una ventosa electromagnética se liberan para permitir la evacuación segura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

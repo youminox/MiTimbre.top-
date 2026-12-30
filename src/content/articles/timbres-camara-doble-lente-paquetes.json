@@ -1,0 +1,224 @@
+{
+  "id": 258,
+  "slug": "timbres-camara-doble-lente-paquetes",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Mejores Timbres con Doble Cámara para Ver Paquetes",
+  "metaDescription": "Comparativa de timbres con doble camara paquetes en Amazon: analizamos Eufy E340 y Eufy S330 con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbres con doble camara paquetes",
+  "secondaryKeywords": [
+    "timbres con doble camara paquetes amazon",
+    "mejores opciones eufy e340"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Eufy E340",
+    "Eufy S330",
+    "Ezviz EP3x Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / Solar / 8–24V AC",
+    "connectivitySpec": "WiFi 2.4 GHz / HomeBase",
+    "storageSpec": "8–32 GB eMMC local (0 €/mes)",
+    "installSpec": "Casas y chalets con entregas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1515,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los timbres con doble cámara eliminan el punto ciego del suelo dedicando un segundo sensor de 1080p exclusivamente a vigilar los paquetes junto al felpudo. El ganador global en 2026 sin cuotas es el Eufy Video Doorbell E340 (149–179 €) por su batería extraíble y doble LED nocturno en color. El Eufy S330 (159–199 €) destaca en seguridad física gracias a la HomeBase 2 interior y doble sensor PIR+radar. Si buscas el precio más bajo y panel solar, el Ezviz EP3x Pro (89–129 €) suma 32 GB integrados eMMC.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores videotimbres de doble lente sin cuota mensual",
+    "headers": [
+      "Modelo",
+      "Lente superior / inferior",
+      "Alimentación",
+      "Almacenamiento local",
+      "Visión nocturna",
+      "Precio habitual"
+    ],
+    "rows": [
+      [
+        "Eufy Video Doorbell E340",
+        "2K + 1080p suelo",
+        "Batería extraíble / 16–24V AC",
+        "8 GB eMMC (+ HomeBase 3)",
+        "Color con doble LED (5 m)",
+        "149–179 € / 149–179 $"
+      ],
+      [
+        "Eufy Video Doorbell S330",
+        "2K HDR 160° + 1080p 120–130°",
+        "Batería fija / 16–24V AC",
+        "16 GB en HomeBase 2 incluida",
+        "Infrarrojo limpio",
+        "159–199 € / 149–199 $"
+      ],
+      [
+        "Ezviz EP3x Pro",
+        "2K (162°) + 1080p (155°)",
+        "Batería 5.200 mAh / Solar / 8–24V",
+        "32 GB eMMC integrada",
+        "Color LED + IR (6 m)",
+        "89–129 € / 99–139 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Ganador Global Doble Lente",
+      "bestFor": "Hogares con paquetería frecuente que quieren batería de cambio rápido, color nocturno y 0 €/mes",
+      "powerSpec": "Batería extraíble / 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / compatible HomeBase S380",
+      "storageSpec": "8 GB eMMC integrada (ampliable con HomeBase 3)",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Cámara principal 2K + inferior 1080p al suelo",
+        "Doble foco LED para visión nocturna a color (5 m)",
+        "Batería desmontable de liberación rápida USB-C",
+        "Funciona solo por WiFi o ampliable a HomeBase S380"
+      ],
+      "pros": [
+        "No exige comprar hub el primer día gracias a sus 8 GB eMMC integrados",
+        "Batería extraíble que evita desatornillar el chasis cada pocos meses",
+        "Visión nocturna en color excelente para distinguir mensajeros y cajas",
+        "Compatible con HomeBase S380 para añadir reconocimiento facial y SSD"
+      ],
+      "cons": [
+        "Solo WiFi de 2,4 GHz",
+        "Para cableado continuo requiere transformador de 16–24V AC y 30 VA",
+        "Sin HomeBase, los clips residen en la memoria interna exterior"
+      ],
+      "analysis": "El Eufy E340 acierta en el aspecto práctico donde más tropezaban los primeros timbres de doble cámara: el mantenimiento diario. Su batería extraíble de clip se sustituye en segundos y su doble foco LED frontal ofrece una imagen nocturna en color sorprendentemente natural al identificar ropa, logotipos de mensajería y paquetes pequeños en el umbral. Además, funciona directamente sin base obligatoria o se enlaza con la HomeBase S380 si más adelante quieres trasladar la copia cifrada dentro de casa y sumar terabytes en disco SSD.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "Eufy Video Doorbell S330 Dual Cam (T8213)",
+      "badge": "Máxima Seguridad y Radar",
+      "bestFor": "Entradas expuestas a la calle donde priorizas guardar el vídeo dentro de casa y evitar falsas alertas",
+      "powerSpec": "Batería interna fija o cableado 16–24V AC",
+      "connectivitySpec": "Enlace propietario 2.4 GHz con HomeBase 2 incluida",
+      "storageSpec": "16 GB eMMC cifrados (dentro de HomeBase 2)",
+      "priceRange": "159–199 € / 149–199 $",
+      "keySpecs": [
+        "Frontal 2K (2560×1920) HDR · 160° diag.",
+        "Inferior 1080p (1600×1200) · 120°–130°",
+        "Doble detección PIR + radar de microondas",
+        "HomeBase 2 (T8010X) con 16 GB y sirena interior"
+      ],
+      "pros": [
+        "Copia cifrada AES-256 dentro de la vivienda: inmune al robo del timbre",
+        "La combinación PIR + radar clava la detección eliminando coches y ramas",
+        "Función Delivery Guard que alerta si alguien se acerca a un paquete depositado"
+      ],
+      "cons": [
+        "Batería integrada fija (micro-USB): requiere desmontar la placa al cargar",
+        "Tamaño grande (165 × 53 × 28 mm) poco amigo de marcos estrechos",
+        "Sin Apple HomeKit nativo ni visión nocturna en color"
+      ],
+      "analysis": "Aunque es un modelo veterano frente al E340, el Eufy S330 (T8213) mantiene dos armas muy fuertes en el día a día: incluye de serie la HomeBase 2 (que actúa como sirena interior y caja fuerte de 16 GB dentro del salón) y añade un radar de microondas junto al sensor PIR para disparar alertas prácticamente solo cuando hay personas reales. Su modo Delivery Guard envía recordatorios si una caja lleva rato fuera y avisa de inmediato si un desconocido se aproxima a ella.",
+      "queryES": "Eufy Video Doorbell S330 T8213",
+      "queryUS": "Eufy Video Doorbell S330 Dual Cam"
+    },
+    {
+      "name": "Ezviz EP3x Pro Dual-Lens",
+      "badge": "Mejor Calidad-Precio Solar",
+      "bestFor": "Presupuestos ajustados que quieren 32 GB locales, doble cámara y carga solar opcional/en kit",
+      "powerSpec": "Batería 5.200 mAh / Panel solar / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz (802.11 b/g/n) + H.265",
+      "storageSpec": "32 GB eMMC integrada + CloudPlay opcional",
+      "priceRange": "89–129 € / 99–139 $",
+      "keySpecs": [
+        "Superior 2K (2048×1296) · 162° diagonal",
+        "Inferior 1080p (1920×1080) · 155° diagonal",
+        "32 GB de almacenamiento eMMC gratuito integrado",
+        "Certificación IP65 (166 × 50 × 31 mm) + compatibilidad solar"
+      ],
+      "pros": [
+        "El más barato de la comparativa manteniendo 2K + 1080p y 32 GB locales",
+        "Admite un amplio rango de cableado (8–24V AC) y panel solar compatible",
+        "Buen campo visual inferior (155° diag.) con alertas IA de personas y paquetes"
+      ],
+      "cons": [
+        "Batería interna de 5.200 mAh más pequeña que en modelos grandes (mejor con solar o cable)",
+        "Sin Apple HomeKit nativo y la memoria de 32 GB reside en el propio timbre"
+      ],
+      "analysis": "El Ezviz EP3x Pro acerca el concepto de doble óptica a precios mucho más accesibles, especialmente cuando aparece en oferta solo o en kit con panel solar y campanilla CH1. Sus 32 GB eMMC internos superan en capacidad a los 8 GB del E340 y 16 GB del S330, y su óptica inferior ultra ancha de 155° cubre muy bien escalones estrechos. Es la opción inteligente si tienes sol directo en el porche o cables antiguos de 8–24V AC.",
+      "queryES": "Ezviz EP3x Pro doble camara",
+      "queryUS": "EZVIZ EP3x Pro Dual Lens Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-doble-lente-supera-a-ojo-de-pez",
+      "heading": "Doble cámara dedicada frente a lentes ultra angulares 1:1 o 180°",
+      "paragraphs": [
+        "Muchos fabricantes intentan vigilar el suelo usando una sola lente ojo de pez de 180° o formato cuadrado 1:1. Eso funciona razonablemente bien si el felpudo está a medio metro de distancia, pero suele deformar mucho las esquinas y reduce la densidad de píxeles justo sobre el texto de la etiqueta del paquete.",
+        "La arquitectura de doble sensor (Eufy E340, S330 y Ezviz EP3x Pro) reparte el trabajo óptico sin compromisos: la cámara superior de 2K mira de frente a la altura de la cara de la visita con distorsión mínima, mientras el segundo sensor de 1080p apunta inclinado hacia abajo para mostrar sin deformación exactamente qué dejó el repartidor pegado al zócalo de la puerta."
+      ]
+    },
+    {
+      "id": "altura-montaje-paquetes",
+      "heading": "Altura de instalación crítica y reflejos nocturnos",
+      "paragraphs": [
+        "Incluso con doble lente, montar el timbre demasiado bajo (por ejemplo a 90 cm) reduce la perspectiva superior sobre las cajas, y colocarlo demasiado alto (por encima de 155 cm) complica el encuadre de rostros cercanos. El punto óptimo en modelos duales se sitúa entre 120 y 140 cm respecto al suelo.",
+        "También conviene vigilar la repisa o moldura del marco de piedra: si la lente inferior queda remetida en un hueco estrecho, la luz infrarroja nocturna rebotará contra el lateral blanco de la pared y cegará la imagen de los paquetes. En esos casos resulta imprescindible montar la cuña inclinada o el soporte extensor incluido en la caja."
+      ],
+      "callout": {
+        "label": "Seguridad de grabaciones en entregas robadas",
+        "text": "Si un ladrón solo se lleva la caja, los 8 GB o 32 GB internos de E340 y EP3x Pro conservan perfectamente la prueba. Si temes además que arranque el propio timbre, elige el S330 (con HomeBase 2) o añade una HomeBase S380 al E340."
+      }
+    },
+    {
+      "id": "consumo-bateria-y-cableado",
+      "heading": "Consumo eléctrico: por qué dos sensores exigen mejor alimentación",
+      "paragraphs": [
+        "Mover dos sensores de vídeo, algoritmos de detección de paquetes y luces LED nocturnas consume bastante más energía que un timbre sencillo de 1080p. En entradas con tráfico elevado, la batería de 5.200 mAh del Ezviz EP3x Pro o la fija del S330 agradecen enormemente un panel solar bien orientado o alimentación cableada continua.",
+        "Fíjate muy bien en el voltaje exigido si planeas aprovechar cables existentes: el Ezviz EP3x Pro admite el amplio rango europeo de 8–24V AC, mientras que tanto Eufy E340 como S330 piden 16–24V AC (con 30 VA recomendados en el E340) para recargar la celda sin cortes durante el invierno."
+      ]
+    },
+    {
+      "id": "sin-cuota-y-privacidad-vecinos",
+      "heading": "Cero cuotas mensuales y zonas de privacidad",
+      "paragraphs": [
+        "Una ventaja clara de los tres equipos seleccionados es que ninguno obliga a pagar una suscripción mensual para recibir alertas de paquetes o revisar el historial. Además, en las apps de Eufy y Ezviz puedes definir zonas de exclusión independientes para la cámara frontal (por ejemplo, ignorar la acera pública) dejando totalmente activa la lente inferior que solo enfoca tu propio felpudo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál de los tres timbres de doble cámara comprar",
+    "paragraphs": [
+      "Elige el Eufy E340 si buscas el equilibrio más cómodo para uso diario: batería extraíble de clip, color nocturno con doble LED y posibilidad de añadir HomeBase 3 más adelante.",
+      "Elige el Eufy S330 si prefieres que las grabaciones vivan desde el primer día dentro de casa en la HomeBase 2 con radar anti-falsas alarmas; elige el Ezviz EP3x Pro si quieres ahorrar entre 50 y 70 € con 32 GB eMMC incluidos y opción de panel solar o cableado de 8–24V AC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los timbres de doble cámara muestran ambas vistas a la vez en el móvil?",
+      "answer": "Sí. Tanto la app de Eufy como la de Ezviz muestran una vista dividida (pantalla superior con la visita y pantalla inferior con el felpudo) o modo Picture-in-Picture en directo y en las grabaciones."
+    },
+    {
+      "question": "¿Puedo conectar el Eufy E340 a un transformador antiguo de 8V AC en España?",
+      "answer": "No es recomendable. Eufy especifica 16–24V AC (30 VA) para el E340 y 16–24V AC para el S330; con 8V AC la batería puede seguir descargándose o reiniciarse. Para aprovechar 8–12V AC sin cambiar transformador conviene el Ezviz EP3x Pro o actualizar el transformador en carril DIN."
+    },
+    {
+      "question": "¿Funcionan las alertas de paquetes sin pagar nube en estos modelos?",
+      "answer": "Sí. Los tres realizan la detección de personas y paquetes de forma gratuita sin exigir suscripción mensual de pago."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

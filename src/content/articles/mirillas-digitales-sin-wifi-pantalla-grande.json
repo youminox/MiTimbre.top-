@@ -1,0 +1,227 @@
+{
+  "id": 163,
+  "slug": "mirillas-digitales-sin-wifi-pantalla-grande",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mejores Mirillas Digitales Sin WiFi para Mayores",
+  "metaDescription": "Comparativa de mirilla digital sin wifi mayores en Amazon: analizamos Yale Standard Viewer y AYR 752 con tabla técnica y guía de compra.",
+  "primaryKeyword": "mirilla digital sin wifi mayores",
+  "secondaryKeywords": [
+    "mirilla digital sin wifi mayores amazon",
+    "mejores opciones yale standard viewer"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Yale Standard Viewer",
+    "AYR 752",
+    "AYR 754"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "2–4 pilas AAA estándar",
+    "connectivitySpec": "Sin WiFi · Sin app · Sin cuotas",
+    "storageSpec": "Visión en directo instantánea",
+    "installSpec": "Agujero Ø 14–26 mm · Puerta 38–110 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores mirillas digitales sin WiFi para personas mayores sustituyen el tubo óptico clásico por una pantalla LCD brillante de 3,2 a 4 pulgadas que se enciende con un solo botón, sin móviles, contraseñas ni avisos confusos. La AYR 754 encabeza la lista por su pantalla de 4,0 pulgadas con mejor visibilidad a distancia; la Yale Standard Viewer (3,2\") y la AYR 752 destacan por fiabilidad, bajo precio y compatibilidad con puertas de 38 a 110 mm.",
+  "comparisonTable": {
+    "caption": "Comparativa de mirillas digitales autónomas sin WiFi con pantalla amplia",
+    "headers": [
+      "Modelo",
+      "Pantalla LCD",
+      "Sensor / Ángulo",
+      "Agujero puerta",
+      "Grosor puerta",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "AYR 754",
+        "4,0\" TFT (480×320)",
+        "CMOS baja luz",
+        "14–22 mm",
+        "38–110 mm",
+        "Pilas AAA"
+      ],
+      [
+        "Yale Standard Viewer",
+        "3,2\" LCD",
+        "0,3 MP · 105°",
+        "14 mm estándar",
+        "38–110 mm",
+        "2 pilas AAA (según kit)"
+      ],
+      [
+        "AYR 752",
+        "3,2\" TFT (320×240)",
+        "0,3 MP · 105°–110°",
+        "14–26 mm",
+        "38–110 mm",
+        "Pilas AAA"
+      ],
+      [
+        "Ezviz DP2C (con WiFi)*",
+        "4,3\" color + app",
+        "1080p · 155°",
+        "16,5–50 mm",
+        "35–105 mm",
+        "Batería 4.600 mAh"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AYR 754 Mirilla Digital Pantalla 4\"",
+      "badge": "Mejor Pantalla para Mayores",
+      "bestFor": "Personas mayores, con baja visión o niños que necesitan una pantalla amplia de un vistazo sin acercarse a la puerta",
+      "powerSpec": "Pilas AAA (sustitución fácil sin cables)",
+      "connectivitySpec": "100% autónoma (sin WiFi ni app)",
+      "storageSpec": "No graba (cumplimiento total en rellano)",
+      "priceRange": "75–99 € / 85–110 $",
+      "keySpecs": [
+        "Pantalla LCD TFT de 4,0 pulgadas (480 × 320 px)",
+        "Botón único de encendido táctil de respuesta rápida",
+        "Buena sensibilidad en rellanos con poca luz",
+        "Compatible con puertas de 38 a 110 mm (blindadas y acorazadas)"
+      ],
+      "pros": [
+        "Diagonal de 4\" claramente más cómoda que las pantallas de 3,2\"",
+        "No requiere configuración digital, router ni recargas por USB",
+        "Disponible en acabados cromado y latonado para integrarse en la comunidad"
+      ],
+      "cons": [
+        "No guarda fotos ni vídeo en caso de visita ausente",
+        "Sin LED infrarrojo si el pasillo carece por completo de bombilla"
+      ],
+      "analysis": "En una casa donde la prioridad es que una persona de 80 años pueda identificar con total seguridad quién llama sin ponerse las gafas de cerca ni pegar la frente al metal frío de la puerta, esas ocho décimas de pulgada extra de la AYR 754 marcan una diferencia tangible frente a las mirillas básicas. Se pulsa el único botón frontal, la imagen nítida permanece encendida unos diez segundos y se apaga sola para conservar pilas. Además, al no almacenar imágenes ni enviar señal a internet, evita cualquier roce legal en comunidades de vecinos.",
+      "queryES": "AYR 754 mirilla digital pantalla 4 pulgadas",
+      "queryUS": "digital door viewer 4 inch screen no WiFi seniors"
+    },
+    {
+      "name": "Yale Standard Digital Door Viewer (Serie 500)",
+      "badge": "Mejor Fiabilidad Clásica",
+      "bestFor": "Reemplazo directo y sencillo de mirillas mecánicas estándar de 14 mm con respaldo de marca cerrajera",
+      "powerSpec": "2 pilas AAA (algunas regiones usan 4 AAA)",
+      "connectivitySpec": "Sin WiFi · Sin Bluetooth",
+      "storageSpec": "Solo visión en vivo",
+      "priceRange": "55–79 € / 59–85 $",
+      "keySpecs": [
+        "Pantalla LCD de 3,2 pulgadas",
+        "Cámara 0,3 MP con ángulo de visión de 105°",
+        "Cuerpo compacto de 128 × 68 × 15 mm",
+        "Se ajusta al agujero estándar de 14 mm"
+      ],
+      "pros": [
+        "Instalación en cinco minutos sin taladrar la madera ni el acero",
+        "Elimina la deformación ojo de pez y la luz trasera que delata al ocupante",
+        "Marca Yale con larga disponibilidad en ferreterías y Amazon"
+      ],
+      "cons": [
+        "Pantalla más pequeña que la AYR 754",
+        "Ángulo de 105° algo justo si el visitante se aparta mucho hacia la pared"
+      ],
+      "analysis": "La Yale Standard Viewer lleva años siendo la opción más recomendada por cerrajeros cuando no hace falta grabar ni conectar el teléfono. Desmontas la mirilla tradicional de latón girando con una moneda, metes la óptica por el mismo taladro de 14 mm y roscas el soporte interior. Como funciona con pilas AAA convencionales, dura meses y no obliga a nadie a descolgar pantallas para enchufar cables USB.",
+      "queryES": "Yale Standard Digital Door Viewer mirilla digital",
+      "queryUS": "Yale Standard Digital Door Viewer 3.2 inch"
+    },
+    {
+      "name": "AYR 752 Mirilla Digital 3,2\"",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Presupuestos ajustados o puertas de aluminio/PVC con agujeros más anchos (hasta 26 mm)",
+      "powerSpec": "Pilas AAA estándar",
+      "connectivitySpec": "Autónoma sin red",
+      "storageSpec": "Solo visión en directo",
+      "priceRange": "45–65 € / 49–69 $",
+      "keySpecs": [
+        "Pantalla TFT LCD de 3,2 pulgadas (320 × 240 px)",
+        "Sensor CMOS 0,3 MP con ángulo de 105° a 110°",
+        "Compatible con perforaciones de 14 a 26 mm y grosores 38–110 mm"
+      ],
+      "pros": [
+        "Suele costar entre 15 y 25 € menos que alternativas con grabación",
+        "Amplia tolerancia de diámetro para reutilizar agujeros irregulares"
+      ],
+      "cons": [
+        "Resolución QVGA básica, justa para distinguir detalles pequeños en rellanos oscuros"
+      ],
+      "analysis": "La AYR 752 comparte sencillez radical con la Yale pero añade mayor margen de diámetro en el casquillo (14 a 26 mm), un salvavidas habitual cuando cambias una mirilla antigua en una puerta metálica ya agrandada. Para identificar familiares, vecinos y mensajeros conocidos a menos de dos metros ofrece todo lo necesario por unos cincuenta euros.",
+      "queryES": "AYR 752 mirilla digital 3.2",
+      "queryUS": "digital peephole viewer 3.2 inch LCD no WiFi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-wifi-en-mayores",
+      "heading": "Por qué una mirilla sin WiFi suele ser mejor regalo para personas mayores",
+      "paragraphs": [
+        "Muchas familias compran directamente una mirilla con cámara WiFi pensando en proteger mejor a sus padres o abuelos, y al cabo de dos meses el equipo termina apagado en la puerta. Las baterías de litio integradas exigen acordarse de desmontar la pantalla y cargarla por USB cada pocas semanas, las apps cierran sesión tras actualizaciones del router y un corte de internet genera frustración innecesaria.",
+        "En cambio, un modelo autónomo con pilas AAA funciona exactamente igual que un interruptor de la luz: pulsas un botón grande, ves quién está fuera a tamaño real y la pantalla se apaga sola. Desde el exterior es completamente opaca, por lo que nadie en el pasillo puede adivinar si hay alguien mirando ni aprovechar una mirilla clásica con visor inverso para curiosear hacia el recibidor."
+      ]
+    },
+    {
+      "id": "tamano-pantalla-y-altura",
+      "heading": "3,2 pulgadas frente a 4,0–4,3 pulgadas: legibilidad real y altura",
+      "paragraphs": [
+        "La resolución nominal de los sensores de 0,3 MP (VGA) importa menos de lo que parece a dos metros de distancia en un rellano iluminado; lo que realmente ayuda a la vista cansada es el tamaño físico de la pantalla LCD y el contraste de la luz de fondo. Pasar de 3,2\" a 4,0\" incrementa la superficie útil en más de un 50%.",
+        "Además, las pantallas TFT modernas permiten ver la imagen con claridad desde un ángulo inclinado hacia abajo: esto resulta valiosísimo para personas que utilizan silla de ruedas o niños pequeños que jamás alcanzaban la lente óptica situada a 1,60 m del suelo."
+      ],
+      "callout": {
+        "label": "Sin conflicto con la comunidad de propietarios",
+        "text": "Al no grabar ni guardar imágenes en tarjetas microSD ni servidores en la nube, las mirillas sin WiFi de solo visión en directo (AYR 752, AYR 754, Yale Standard) equivalen legalmente a una mirilla tradicional de cristal y no requieren autorización de la junta de vecinos."
+      }
+    },
+    {
+      "id": "verificar-puerta-antes-compra",
+      "heading": "Cómo comprobar el grosor y el diámetro de tu puerta antes de pedir",
+      "paragraphs": [
+        "Los tres modelos de esta comparativa cubren grosores de hoja desde 38 mm hasta 110 mm, lo cual abarca tanto puertas de madera hueca de pisos antiguos como puertas acorazadas con doble tablero. Aun así, mide siempre la puerta con cinta métrica en el canto lateral si tienes un modelo blindado especial de más de 10 cm o una cancela de aluminio estrecha de menos de 38 mm.",
+        "Desenrosca la mirilla vieja y mide también el diámetro interior del agujero: 14 mm es la medida estándar más extendida y encaja con Yale Standard, AYR 752 y AYR 754 sin necesidad de pasar broca."
+      ]
+    },
+    {
+      "id": "iluminacion-rellano-y-accesibilidad",
+      "heading": "Ojo a los rellanos a oscuras: cuándo necesitas un sensor baja luz o LED",
+      "paragraphs": [
+        "La única debilidad real de las mirillas digitales económicas sin WiFi aparece en edificios antiguos con pulsador temporizado de luz en el pasillo: si el visitante toca el timbre a oscuras y la bombilla del rellano está fundida, un sensor CMOS de 0,3 MP sin infrarrojos devolverá una imagen oscura o con mucho grano.",
+        "Si el descansillo suele estar en penumbra, prioriza la AYR 754 (optimizada para poca luz) o considera subir a una mirilla autónoma con LED infrarrojo integrado si no te importa cambiar pilas con algo más de frecuencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir en 30 segundos entre Yale Standard, AYR 752 y AYR 754",
+    "paragraphs": [
+      "Elige la AYR 754 si el presupuesto ronda los 80–95 € y la persona que la usará tiene dificultad para enfocar pantallas pequeñas o el rellano recibe poca luz. La diferencia de diagonal y nitidez frente a 3,2\" justifica los euros extra.",
+      "Quédate con la Yale Standard Viewer si buscas la sencillez y garantía de una marca cerrajera tradicional en un agujero de 14 mm, o con la AYR 752 si necesitas adaptar un orificio más ancho (hasta 26 mm) gastando lo mínimo posible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto duran las pilas AAA en una mirilla digital sin WiFi?",
+      "answer": "Al permanecer apagadas por completo hasta que se pulsa el botón y desconectarse automáticamente a los 10–15 segundos, un juego de pilas alcalinas de buena calidad suele durar entre 6 y 12 meses en un hogar con tráfico habitual."
+    },
+    {
+      "question": "¿Sirven para puertas blindadas o acorazadas con lámina de acero interior?",
+      "answer": "Sí, siempre que sustituyan una mirilla existente cuyo tubo atraviese ya la puerta y el grosor total esté comprendido entre 38 y 110 mm. No necesitarás taladrar el acero."
+    },
+    {
+      "question": "¿Se puede saber desde el pasillo si alguien está mirando la pantalla interior?",
+      "answer": "No. A diferencia de los visores de vidrio tradicionales donde se percibe una sombra al acercar el ojo, la lente digital exterior permanece completamente opaca en todo momento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

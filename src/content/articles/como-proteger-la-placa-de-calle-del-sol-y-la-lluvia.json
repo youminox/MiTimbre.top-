@@ -1,0 +1,169 @@
+{
+  "id": 145,
+  "slug": "como-proteger-la-placa-de-calle-del-sol-y-la-lluvia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Cómo Proteger la Placa de Calle de Sol y Lluvia",
+  "metaDescription": "Guía práctica sobre proteger placa exterior videoportero: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "proteger placa exterior videoportero",
+  "secondaryKeywords": [
+    "guia proteger placa exterior videoportero",
+    "proteger placa exterior videoportero paso a paso",
+    "solucion proteger placa exterior videoportero"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre proteger placa exterior videoportero, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Accesorio pasivo sin energía",
+    "connectivitySpec": "Visera metálica o policarbonato",
+    "storageSpec": "IP44–IP66 + drenaje inferior",
+    "installSpec": "Fachadas sur/oeste expuestas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1063,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque una placa de videoportero anuncie certificación IP65 o IP66, la combinación de radiación UV directa, lluvia ácida frontal y condensación nocturna termina empañando la lente y agrietando la membrana del pulsador en dos o tres años. La protección eficaz combina una visera superior opaca (metal o policarbonato con filtro UV), sellado superior y lateral con silicona neutra dejando libre el drenaje inferior, y mantenimiento semestral de juntas y prensaestopas.",
+  "products": [
+    {
+      "name": "Visera Metálica Universal Antilluvia y Antisol",
+      "badge": "Protección exterior clave",
+      "bestFor": "Placas de calle, teclados RFID y videotimbres expuestos a sol de tarde o tormentas",
+      "powerSpec": "No requiere alimentación",
+      "connectivitySpec": "No bloquea frontalmente lentes gran angular",
+      "storageSpec": "Aluminio o chapa galvanizada pintada",
+      "priceRange": "14–28 € / 15–30 $",
+      "keySpecs": [
+        "Tejadillo inclinado de 60–80 mm de vuelo",
+        "Acabado anticorrosivo exterior",
+        "Compatible con placas de 80–120 mm de ancho"
+      ],
+      "pros": [
+        "Reduce entre 8 y 12 °C la temperatura interna en fachadas orientadas al oeste",
+        "Impide que las gotas de lluvia queden adheridas sobre el cristal de la óptica"
+      ],
+      "cons": [
+        "Con lentes de 170°–180° los laterales muy profundos pueden viñetear la imagen"
+      ],
+      "analysis": "Antes de comprar una visera genérica comprueba el ángulo horizontal de tu cámara. En placas modulares tipo Hikvision DS-KV6113 o Ezviz HP7, usar la visera oficial recortada a medida evita reflejos nocturnos de los LEDs infrarrojos sobre las paredes internas del tejadillo.",
+      "queryES": "visera protectora lluvia sol videoportero",
+      "queryUS": "video doorbell rain cover shield metal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mueren-placas-ip65-al-sol",
+      "heading": "Los tres enemigos reales de una placa exterior: calor UV, gotas y condensación",
+      "paragraphs": [
+        "El grado IP (por ejemplo IP65) certifica resistencia en laboratorio frente a chorros de agua y polvo, pero no mide la degradación solar acumulada. En fachadas orientadas al sur o al oeste en España o zonas tropicales de Latinoamérica, un frontal negro al sol de verano supera fácilmente los 65 °C internos, disparando apagados térmicos en baterías de litio y acelerando el amarilleo del policarbonato sobre la cámara.",
+        "El segundo fallo silencioso es la condensación térmica: cuando cae una tormenta fría sobre una placa caliente, la humedad penetra en forma de vapor por el pequeño orificio del micrófono o del altavoz y se condensa dentro del cristal de la lente, nublando el vídeo durante horas o sulfatando lentamente la placa base."
+      ]
+    },
+    {
+      "id": "tabla-proteccion-segun-exposicion",
+      "heading": "Qué medidas aplicar según la orientación de tu fachada y clima",
+      "paragraphs": [
+        "No requiere el mismo blindaje un timbre bajo un porche de dos metros que una placa montada en la pilastra de una cancela a la intemperie. Esta matriz te guía en el nivel adecuado de protección:"
+      ],
+      "table": {
+        "caption": "Nivel de protección recomendado para placas de calle según exposición climática",
+        "headers": [
+          "Escenario de montaje",
+          "Riesgo principal",
+          "Protección física",
+          "Sellado recomendado",
+          "Grado IP mínimo"
+        ],
+        "rows": [
+          [
+            "Bajo porche o alero (> 1 m)",
+            "Polvo y humedad nocturna",
+            "Ninguna o junta de espuma EVA",
+            "Sin silicona (ventilación libre)",
+            "IP44 – IP54"
+          ],
+          [
+            "Fachada sur/oeste con sol directo",
+            "Sobrecalentamiento y UV",
+            "Visera metálica clara/reflectante",
+            "Cordón fino superior",
+            "IP55 – IP65"
+          ],
+          [
+            "Pilastra exterior sin techo",
+            "Lluvia frontal e infiltración",
+            "Visera oficial + prensaestopas",
+            "Silicona neutra arriba y lados",
+            "IP65 – IP66"
+          ],
+          [
+            "Zona costera o salitre",
+            "Corrosión en bornes y tornillos",
+            "Placa aluminio/acero AISI 316",
+            "Gel dieléctrico en bornes + silicona",
+            "IP65 + IK08"
+          ],
+          [
+            "Clima frío (< 0 °C / nieve)",
+            "Hielo en botón y caída de batería",
+            "Visera honda + cableado fijo",
+            "Bucle antigoteo en cable",
+            "IP65 (-20 °C)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-drenaje-y-bucle-antigoteo",
+      "heading": "Sellado correcto: deja siempre abierto el borde inferior",
+      "paragraphs": [
+        "El error más frecuente incluso entre instaladores domésticos cuidadosos es rodear los cuatro lados de la placa de calle con un cordón grueso de silicona. Cuando una sola gota entra por un tornillo superior o se condensa humedad interna, el sellado total convierte la placa en una piscina cerrada que pudre los contactos en cuestión de semanas.",
+        "La técnica correcta consiste en aplicar silicona neutra resistente a exteriores (nunca acética, porque sus vapores corroen el cobre de las pistas electrónicas) únicamente en el borde superior y los dos laterales, dejando siempre completamente libre el borde inferior para que el vapor y el agua puedan drenar por gravedad."
+      ],
+      "bullets": [
+        "Haz un bucle antigoteo (forma de U invertida) en el cable Ethernet o de 2 hilos antes de pasarlo por el taladro trasero para que el agua de lluvia no resbale hacia la regleta de bornes.",
+        "Utiliza silicona neutra o polímero MS en lugar de silicona sanitaria ácida, y evita tapar nunca el orificio de ventilación del altavoz ni el desagüe de la base.",
+        "Si el equipo tiene cámara infrarroja nocturna, pinta o elige el interior de la visera en negro mate (o usa una visera corta) para evitar que el LED IR rebote y queme la imagen de noche.",
+        "Limpia el policarbonato del objetivo con paño de microfibra y agua destilada cada seis meses; jamás uses disolventes ni alcohol agresivo que micro-rayan el recubrimiento antirreflejo."
+      ]
+    },
+    {
+      "id": "proteccion-contra-sobretensiones-y-rayos",
+      "heading": "Bonus clave en chalets: cuidado con la humedad en el cable y los picos de tensión",
+      "paragraphs": [
+        "En placas exteriores fijadas a verjas metálicas o muros de piedra largos, una tormenta eléctrica puede inducir picos de tensión sobre el cable de datos o de 2 hilos incluso sin impacto directo de rayo. Utilizar cable Ethernet Cat6 de cubierta PE apta para exteriores cuando el tramo va enterrado o por tubo al sol, añadir una regleta o protector contra sobretensiones en el lado del switch PoE, y aplicar grasa dieléctrica en los terminales de tornillo evita averías costosas tras el primer temporal de otoño."
+      ],
+      "callout": {
+        "label": "Evita las fundas transparentes de plástico blando",
+        "text": "Las cubiertas de acrílico o PVC transparente baratas se vuelven opacas por la radiación UV en menos de un año, generan efecto invernadero que eleva el calor en lugar de bajarlo y provocan reflejos blancos insoportables al encenderse el infrarrojo nocturno."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una visera metálica puede arruinar la visión nocturna de mi videoportero?",
+      "answer": "Sí, si el tejadillo es demasiado estrecho o tiene la parte inferior pintada en blanco brillante. Los LEDs infrarrojos rebotan contra la chapa cercana y dejan el centro de la imagen oscuro. Elige una visera holgada, de borde corto y preferiblemente con interior oscuro mate."
+    },
+    {
+      "question": "¿Qué tipo de silicona debo usar para sellar una placa exterior?",
+      "answer": "Utiliza siempre silicona neutra para exteriores (oxi-curado o polímero MS resistente a UV). Nunca uses silicona acética (la de olor fuerte a vinagre), ya que desprende ácido acético durante el curado y oxida rápidamente los bornes de cobre y la tornillería."
+    },
+    {
+      "question": "¿Cómo quitar el vaho que ya se metió dentro de la lente de la placa?",
+      "answer": "Corta la corriente, desmonta la unidad, seca la placa en un lugar templado y ventilado durante 24 horas (puedes meterla en una bolsa hermética con sobrecitos de gel de sílice), revisa el estado de la junta perimetral trasera y vuelve a montarla dejando libre el drenaje inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

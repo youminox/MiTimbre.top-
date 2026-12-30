@@ -1,0 +1,161 @@
+{
+  "id": 231,
+  "slug": "como-usar-un-pulsador-de-salida-no-touch-con-videoportero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Botón de Salida No-Touch con Videoportero IP",
+  "metaDescription": "Guía práctica sobre pulsador salida no touch control acceso: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "pulsador salida no touch control acceso",
+  "secondaryKeywords": [
+    "guia pulsador salida no touch control acceso",
+    "pulsador salida no touch control acceso paso a paso",
+    "solucion pulsador salida no touch control acceso"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre pulsador salida no touch control acceso, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "12V DC constante (sensor IR)",
+    "connectivitySpec": "Relé contacto seco NO / NC / COM",
+    "storageSpec": "No aplica (hardware acceso)",
+    "installSpec": "Oficinas, clínicas y portales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un pulsador de salida sin contacto (no-touch) a un videoportero IP necesitas alimentación fija de 12V DC para su sensor infrarrojo y llevar sus bornes de contacto seco (COM y NO para cerraderos eléctricos estándar, o COM y NC para electroimanes) hacia la entrada REX (Request to Exit) del videoportero o del controlador de acceso, nunca en serie sin diodo protector sobre una cerradura de alto consumo.",
+  "products": [
+    {
+      "name": "Grandstream GDS3710 Videoportero IP",
+      "badge": "Entrada REX dedicada",
+      "bestFor": "Oficinas, clínicas y portales que integran botón de salida no-touch y lector RFID",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet RJ45 + SIP/ONVIF",
+      "storageSpec": "NVR / FTP / GDS Manager",
+      "priceRange": "329–399 € / 319–379 $",
+      "keySpecs": [
+        "2 entradas de alarma / REX independientes",
+        "2 salidas de relé para cerradero o electroimán",
+        "Carcasa metálica IP66 e IK09",
+        "Lector RFID y teclado numérico integrado"
+      ],
+      "pros": [
+        "Admite pulsadores no-touch conectados directamente a sus bornes Alarm In",
+        "Registra cada salida en el historial de eventos sin depender de suscripciones",
+        "Soporta cerraduras fail-safe y fail-secure desde software"
+      ],
+      "cons": [
+        "Requiere fuente de 12V DC aparte si el switch PoE no alimenta el pulsador y cerradura",
+        "Puesta en marcha orientada a técnicos de redes o SIP"
+      ],
+      "analysis": "A diferencia de los timbres domésticos, el Grandstream GDS3710 incluye dos entradas digitales (Alarm In) pensadas precisamente para conectar botones de salida sin contacto o contactos magnéticos de puerta. Al cablear el relé del botón infrarrojo a esa entrada, el propio videoportero dispara el tiempo exacto de apertura configurado en software y guarda constancia de la salida.",
+      "queryES": "Grandstream GDS3710 videoportero IP",
+      "queryUS": "Grandstream GDS3710 IP intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sensor-no-touch",
+      "heading": "Cómo funciona un pulsador infrarrojo sin contacto y qué bornes incluye",
+      "paragraphs": [
+        "Un botón no-touch sustituye el resorte mecánico por un emisor y un receptor infrarrojo de corto alcance (habitualmente regulable entre 3 y 15 cm). Cuando acercas la palma de la mano, el haz se refleja y el circuito interno cambia de estado durante un tiempo ajustable de 0,5 a 30 segundos mediante un pequeño potenciómetro trasero.",
+        "A diferencia de un timbre mecánico de dos cables, este dispositivo es activo: necesita alimentación continua de 12V DC (algunos modelos admiten 24V) para encender el sensor óptico y el anillo LED bicolor (rojo en reposo, verde al activar). En la regleta trasera encontrarás cinco terminales típicos: +12V, GND, COM (común), NO (normalmente abierto) y NC (normalmente cerrado)."
+      ]
+    },
+    {
+      "id": "esquema-conexion-rex-vs-directo",
+      "heading": "Dónde cablear el pulsador: entrada REX del videoportero frente a corte directo",
+      "paragraphs": [
+        "Existen dos topologías de instalación. La más profesional es llevar los terminales COM y NO a la entrada de botón de salida (EXIT / REX / Alarm In) del videoportero IP (como en Hikvision DS-KV6113 o Grandstream GDS3710). De esta manera el videoportero decide el retardo, gestiona la alarma de puerta forzada y mantiene el aislamiento eléctrico entre el botón y la cerradura.",
+        "La alternativa directa —cortar el positivo del electroimán usando el borne NC del propio pulsador no-touch— solo es recomendable si la puerta no dispone de control de acceso centralizado y el relé del botón soporta como mínimo 3 A. Aun así, en puertas con control de acceso IP conviene usar la entrada REX para evitar que el sistema registre cada salida normal como una intrusión."
+      ],
+      "table": {
+        "caption": "Configuración de bornes según el tipo de cerradura eléctrica",
+        "headers": [
+          "Tipo de cerradura",
+          "Comportamiento sin corriente",
+          "Bornes del pulsador no-touch",
+          "Alimentación requerida",
+          "Nota de seguridad"
+        ],
+        "rows": [
+          [
+            "Cerradero estándar (fail-secure)",
+            "Permanece cerrada",
+            "COM + NO hacia entrada REX",
+            "12V DC constante (sensor) + pulso 12V",
+            "Añadir diodo 1N4007 si es bobina DC"
+          ],
+          [
+            "Electroimán (fail-safe)",
+            "Libera la puerta",
+            "COM + NC (si corta directo) o NO (si va a REX)",
+            "12V DC con batería tampón",
+            "Ideal para salidas de evacuación"
+          ],
+          [
+            "Perno eléctrico (drop bolt)",
+            "Según modelo (generalmente fail-safe)",
+            "COM + NO hacia controlador/videoportero",
+            "12V DC 1,5 A mínimo en arranque",
+            "Calibrar retardo de 3 a 5 segundos"
+          ],
+          [
+            "Puerta corredera motorizada",
+            "En espera",
+            "COM + NO hacia entrada pulsador del cuadro",
+            "12V DC en sensor no-touch",
+            "No mezclar masa con 230V AC"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-instalacion-y-ajuste",
+      "heading": "Procedimiento paso a paso para cablear y calibrar el alcance",
+      "paragraphs": [
+        "Antes de energizar nada, comprueba el consumo total de la instalación: un pulsador infrarrojo consume entre 30 y 80 mA en reposo, pero un electroimán de 280 kg absorbe entre 450 y 550 mA continuos y un cerradero de golpe supera 1 A en el instante de apertura. Nunca intentes alimentar el pulsador ni la cerradura robando corriente del puerto auxiliar de un monitor interior de videoportero salvo que el fabricante lo indique expresamente.",
+        "Usa cable apantallado de 4 a 6 hilos (mínimo 0,5 mm² para los 12V y 0,25 mm² para la señal seca NO/COM), coloca el pulsador entre 1,10 y 1,25 metros de altura y ajusta el potenciómetro de sensibilidad (Sens) al mínimo útil (5 a 8 cm). Si lo dejas en el rango máximo de 15 cm, alguien que pase cerca de la pared con un abrigo claro o la luz solar reflejada en un cristal puede abrir la puerta accidentalmente."
+      ],
+      "callout": {
+        "label": "Error típico con luz infrarroja",
+        "text": "No instales un botón no-touch infrarrojo justo frente a una ventana con sol directo ni frente a un espejo o puerta de vidrio pulido. La radiación solar y los reflejos saturan el fotodiodo y bloquean la lectura o provocan aperturas fantasma."
+      }
+    },
+    {
+      "id": "mantenimiento-y-alternativas-emergencia",
+      "heading": "Qué añadir en puertas de evacuación y fallos habituales",
+      "paragraphs": [
+        "En clínicas, oficinas y comunidades con puertas cortafuegos o vías de evacuación, un botón electrónico no-touch jamás debe ser el único medio de salida. La normativa de seguridad exige acompañar los electroimanes de un pulsador verde de emergencia de rearme manual conectado directamente en serie con la bobina de alimentación, de forma que si se cuelga el software del videoportero o falla el sensor infrarrojo siempre se pueda salir.",
+        "Cuando un pulsador recién instalado se queda con el LED fijo en verde, revisa primero tres causas: el potenciómetro de distancia está demasiado alto y detecta el marco contrario, hay condensación o película protectora transparente todavía pegada sobre la ventana negra del sensor, o el voltaje en los bornes ha caído por debajo de 10,5V DC por usar un cable excesivamente largo y fino."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un pulsador de salida no-touch usando solo 2 hilos?",
+      "answer": "No si es infrarrojo o capacitivo electrónico, porque necesita dos hilos para recibir alimentación de 12V DC (+ y -) y otros dos hilos adicionales para enviar la señal de contacto seco (COM y NO) al videoportero. Si solo tienes 2 hilos disponibles, necesitarás un pulsador mecánico convencional."
+    },
+    {
+      "question": "¿Por qué no se apaga el LED verde ni se cierra la puerta tras pasar la mano?",
+      "answer": "Suele ocurrir por tres motivos: el ajuste de retardo (Time) está girado al máximo de 30 segundos, la sensibilidad infrarroja está rebotando contra un cristal o superficie brillante cercana, o has conectado el cable en el borne NC en lugar de NO cuando el videoportero espera una señal normalmente abierta."
+    },
+    {
+      "question": "¿Es mejor un botón no-touch infrarrojo o un pulsador mecánico en exteriores?",
+      "answer": "En exteriores expuestos a lluvia intensa, polvo o sol directo es más fiable un pulsador mecánico antivandálico de acero inoxidable IP66 o un modelo capacitivo IP68 específico, ya que las gotas de agua o el sol pueden activar falsamente un sensor infrarrojo barato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

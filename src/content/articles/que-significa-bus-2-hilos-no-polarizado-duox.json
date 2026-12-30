@@ -1,0 +1,163 @@
+{
+  "id": 54,
+  "slug": "que-significa-bus-2-hilos-no-polarizado-duox",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Qué es un Bus de 2 Hilos No Polarizado (DUOX)",
+  "metaDescription": "Guía práctica sobre bus 2 hilos no polarizado que es: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "bus 2 hilos no polarizado que es",
+  "secondaryKeywords": [
+    "videoportero 2 hilos no polarizado ventajas",
+    "diferencia 4+n y duox 2 hilos",
+    "cambiar telefonillo antiguo por 2 hilos wifi"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre bus 2 hilos no polarizado que es, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "DC 18–28V superpuesto al bus",
+    "connectivitySpec": "Datos + audio + vídeo en 2 hilos",
+    "storageSpec": "Depende del monitor / app WiFi",
+    "installSpec": "Reutiliza cable timbre existente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1053,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un bus de 2 hilos no polarizado (como DUOX/DUOX Plus de Fermax, SCS de Bticino o los kits modernos de 2 hilos residenciales) transporta alimentación eléctrica, audio bidireccional, vídeo digital y órdenes de apertura de puerta a través de solo dos conductores de cobre, y permite conectarlos en cualquier orden sin distinguir positivo y negativo. Es la arquitectura favorita en reformas porque reutiliza los cables del timbre antiguo sin picar paredes.",
+  "products": [
+    {
+      "name": "EZVIZ HP7 Videoportero 2K WiFi",
+      "badge": "Kit 2 hilos WiFi destacado",
+      "bestFor": "Renovar una vivienda unifamiliar con dos hilos existentes añadiendo pantalla de 7 pulgadas y apertura desde el móvil",
+      "powerSpec": "Bus de 2 hilos alimentado 24V DC (fuente incluida)",
+      "connectivitySpec": "WiFi doble banda 2.4/5 GHz en monitor interior",
+      "storageSpec": "microSD hasta 512 GB en monitor interior",
+      "priceRange": "199–259 € / 219–279 $",
+      "keySpecs": [
+        "Resolución 2K (2048×1296) con apertura por llavero RFID y app",
+        "Monitor táctil a color de 7 pulgadas con conexión WiFi",
+        "Compatible con cableado de 2 hilos o 4 hilos heredado"
+      ],
+      "pros": [
+        "Aprovecha el par de cables antiguo entre la verja y el salón",
+        "Control directo de cerradero eléctrico y portón sin hardware extra"
+      ],
+      "cons": [
+        "No interoperable con monitores de comunidad Fermax o Bticino"
+      ],
+      "analysis": "En casas individuales donde hay únicamente dos cables entre el pilar de entrada y el vestíbulo, un kit digital completo de 2 hilos como el EZVIZ HP7 ofrece apertura remota, vídeo 2K y grabación local sin tender manguera Ethernet.",
+      "queryES": "EZVIZ HP7 videoportero 2 hilos",
+      "queryUS": "EZVIZ HP7 smart video doorphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-bus-no-polarizado",
+      "heading": "Cómo viajan corriente, vídeo y apertura por un par de cables sin polaridad",
+      "paragraphs": [
+        "En un portero analógico veterano (4+N), cada función exigía un conductor separado: un cable para el micrófono, otro para el altavoz, otro para el zumbador, masa común y un retorno de llamada por vivienda. En un bus digital de 2 hilos, toda esa información se modula como paquetes de alta frecuencia montados encima de una tensión continua (habitualmente entre 18 y 28 V DC).",
+        "Que además sea «no polarizado» significa que el monitor interior incorpora un puente rectificador o etapa de desacoplo electrónico en sus bornes. Da exactamente igual conectar el cable rojo a la izquierda y el negro a la derecha o al revés: el equipo se autopolariza y comunica sin riesgo de avería por cruce de cables durante el montaje."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre sistemas de portero y videoportero habituales",
+        "headers": [
+          "Arquitectura",
+          "Cables requeridos",
+          "¿No polarizado?",
+          "Longitud típica",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "Analógico 4+N",
+            "5 o más hilos",
+            "No (estricto)",
+            "50–100 m",
+            "Fincas antiguas sin vídeo"
+          ],
+          [
+            "Digital VDS / 3 hilos",
+            "3 hilos o coaxial",
+            "No (polarizado)",
+            "100–200 m",
+            "Reformas comunitarias previas"
+          ],
+          [
+            "Bus 2 hilos (DUOX / SCS)",
+            "2 hilos",
+            "Sí (indiferente)",
+            "Hasta 200–300 m*",
+            "Comunidades modernas y chalets"
+          ],
+          [
+            "IP Ethernet (PoE)",
+            "8 hilos (Cat5e/6)",
+            "Estándar RJ45",
+            "100 m por tramo",
+            "Obra nueva e integración abierta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mitos-compatibilidad-entre-marcas",
+      "heading": "Cuidado con el error más caro: 2 hilos no significa universal entre marcas",
+      "paragraphs": [
+        "Un equívoco muy extendido es pensar que si el edificio ya tiene un bus de 2 hilos no polarizado puedes comprar en Amazon un monitor WiFi de otra marca (por ejemplo Bticino, Tegui, Golmar, Hikvision o EZVIZ) y empalmarlo en los mismos dos bornes. En la práctica, el estándar físico se comparte (dos cables), pero el protocolo digital que viaja por dentro es estrictamente propietario de cada fabricante.",
+        "Así, un monitor DUOX Plus de Fermax únicamente habla con placas y fuentes Fermax DUOX Plus; un equipo Bticino/Tegui SCS de 2 hilos solo funciona con su gama hermana; y un kit residencial como EZVIZ HP7 sustituye tanto la placa de calle como la fuente de alimentación y el monitor interior, motivo por el que solo sirve en viviendas unifamiliares salvo obra completa de comunidad."
+      ]
+    },
+    {
+      "id": "seccion-cable-distancias-y-topologias",
+      "heading": "Sección del cable, trenzado y errores típicos en tiradas largas",
+      "paragraphs": [
+        "Aunque los fabricantes permiten aprovechar cableado viejo, la calidad y el grosor del cobre deciden si la imagen llega limpia o con cortes al abrir el cerradero eléctrico:"
+      ],
+      "bullets": [
+        "Para distancias de hasta 50 metros suele bastar un par de 0,5 mm²; entre 50 y 120 metros es muy recomendable subir a 1,0 o 1,5 mm² (par trenzado sin apantallar mejor que hilos sueltos paralelos a la red de 230V).",
+        "Nunca compartas el mismo tubo corrugado con cables de fuerza de motores de garaje o iluminación halógena: las inducciones degradan la señal digital del bus.",
+        "En comunidades con derivaciones en cascada respeta siempre los filtros finales de línea o resistencias terminadoras que indique el manual para evitar ecos y pérdidas de vídeo.",
+        "Antes de comprar un monitor nuevo en comunidad, confirma si la instalación es de tipo DUOX (primera generación) o DUOX Plus, ya que no siempre se comportan igual en programación de dirección."
+      ]
+    },
+    {
+      "id": "ventaja-frente-a-timbres-wifi-normales",
+      "heading": "Bus de 2 hilos frente a un videotimbre WiFi clásico en un chalet",
+      "paragraphs": [
+        "Si vives en una vivienda unifamiliar con muro exterior a 30 metros de la casa, el bus de 2 hilos tiene una baza enorme frente a los videotimbres WiFi alimentados a 12–24V AC: el módulo que se conecta al router WiFi no va en la calle detrás de una cancela metálica sin cobertura, sino dentro del salón en el monitor táctil. El cable de dos hilos transporta el vídeo protegido hasta el interior y el monitor entrega la señal a tu WiFi doméstico con total estabilidad.",
+        "Además, casi todos los kits de videoportero de 2 hilos integran relé directo para activar el abrepuertas peatonal e incluso un segundo contacto seco para el motor del portón vehicular."
+      ],
+      "callout": {
+        "label": "Regla rápida antes de comprar",
+        "text": "Si vives en un piso con comunidad, solo sustituye tu monitor interior por un modelo exacto de la misma serie de bus (o añade un adaptador compatible como Ring Intercom o Nuki Opener). Si vives en un chalet independiente, puedes reemplazar placa + monitor por un kit de 2 hilos WiFi completo aprovechando los mismos dos cables."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo equivocarme de orden al conectar los dos cables en un sistema no polarizado?",
+      "answer": "No. Precisamente la característica de no polarizado garantiza que el equipo funciona igual sin importar cuál de los dos hilos conectes en cada borne de bus. Eso sí, jamás confundas el bus de 24V con cables de 230V."
+    },
+    {
+      "question": "¿Sirve un cable Ethernet Cat6 para un videoportero de 2 hilos?",
+      "answer": "Sí, aunque es habitual unir varios hilos en paralelo (por ejemplo dos pares agrupados para cada polo) para aumentar la sección efectiva y reducir la caída de tensión en distancias largas."
+    },
+    {
+      "question": "¿Puedo aprovechar los dos hilos de mi antiguo timbre ding-dong para un kit DUOX o EZVIZ HP7?",
+      "answer": "En una vivienda unifamiliar sí, siempre que esos dos hilos discurran directamente desde la puerta hasta el lugar del monitor interior (desconectando antes el transformador antiguo y la campanilla mecánica)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 217,
+  "slug": "avantek-d3b-vs-honeywell-dc915n",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "AVANTEK D-3B vs Honeywell Home DC915N: Alcance",
+  "metaDescription": "Duelo directo entre AVANTEK D-3B y Honeywell Home DC915N: tabla parámetro por parámetro, imagen, alimentación, cuotas mensuales y cuál comprar según tu caso.",
+  "primaryKeyword": "avantek d-3b vs honeywell dc915n",
+  "secondaryKeywords": [
+    "diferencias avantek d-3b vs honeywell dc915n",
+    "avantek d-3b o honeywell home dc915n"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara entre AVANTEK D-3B y Honeywell Home DC915N.",
+  "amazonBrandsModels": [
+    "AVANTEK D-3B",
+    "Honeywell Home DC915N"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Enchufe AC vs 4 pilas LR14 (C)",
+    "connectivitySpec": "RF 433,92 MHz vs 868 MHz ActivLink",
+    "storageSpec": "Sin cámara · 0 €/mes",
+    "installSpec": "Exteriores IP55 · Sin WiFi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AVANTEK D-3B gana en precio, potencia sonora (hasta 115 dB), variedad de 52 melodías y alcance teórico en campo abierto (400 m a 433,92 MHz) usando un receptor de enchufe. El Honeywell Home DC915N cuesta bastante más, pero triunfa en fiabilidad RF con su protocolo ActivLink a 868 MHz (hasta 200 m, repetible a 400 m), receptor portátil a pilas de hasta 5 años, halo LED de 6 colores y función Secret Knock.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: AVANTEK D-3B frente a Honeywell Home DC915N",
+    "headers": [
+      "Parámetro",
+      "AVANTEK D-3B",
+      "Honeywell Home DC915N"
+    ],
+    "rows": [
+      [
+        "Frecuencia de radio",
+        "433,92 MHz estándar",
+        "868 MHz (protocolo ActivLink)"
+      ],
+      [
+        "Alcance nominal campo abierto",
+        "Hasta 400 m (1.300 pies)",
+        "Hasta 200 m (enlazable a 400 m)"
+      ],
+      [
+        "Alimentación del receptor",
+        "Enchufe AC 110–260 V",
+        "Portátil · 4 pilas LR14 (C) 1,5 V"
+      ],
+      [
+        "Pila del pulsador exterior",
+        "CR2032 3V (hasta 3 años)",
+        "CR2032 3V incluida (hasta 5 años)"
+      ],
+      [
+        "Volumen máximo",
+        "0–115 dB (5 niveles)",
+        "Hasta 90 dB (audible a 100 m)"
+      ],
+      [
+        "Melodías integradas",
+        "52 melodías polifónicas",
+        "8 a 11 melodías según lote"
+      ],
+      [
+        "Alerta visual LED",
+        "Indicador LED azul pequeño",
+        "Halo LED 360° de 6 colores + luz nocturna"
+      ],
+      [
+        "Protección exterior pulsador",
+        "IP55 (-20 °C a 60 °C)",
+        "IP55 (temperatura exterior estándar)"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "20–35 € / 20–35 $",
+        "70–95 € / 75–99 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AVANTEK D-3B",
+      "badge": "Ganador en precio y volumen",
+      "bestFor": "Casas y oficinas que quieren un timbre de enchufe muy sonoro y económico sin cambiar pilas interiores",
+      "powerSpec": "Receptor AC 110–260V / Pulsador CR2032",
+      "connectivitySpec": "RF 433,92 MHz",
+      "storageSpec": "No aplica (timbre acústico sin WiFi)",
+      "priceRange": "20–35 € / 20–35 $",
+      "keySpecs": [
+        "Alcance de hasta 400 metros en línea recta sin obstáculos",
+        "52 tonos seleccionables con memoria tras corte de luz",
+        "Potencia ajustable en 5 niveles hasta 115 dB",
+        "Botón exterior IP55 con pila de botón CR2032 (hasta 3 años)"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que Honeywell y a menudo incluye dos receptores enchufables",
+        "Al ir enchufado nunca te quedas sin pilas en el salón",
+        "Volumen pico elevadísimo para talleres, almacenes o pisos ruidosos",
+        "Emparejamiento rápido y ampliación sencilla con botones adicionales compatibles"
+      ],
+      "cons": [
+        "Banda de 433,92 MHz más propensa a interferencias en urbanizaciones saturadas",
+        "Si se corta la electricidad en casa, el receptor deja de sonar al instante",
+        "Estética básica en plástico brillante y aviso luminoso discreto"
+      ],
+      "analysis": "El AVANTEK D-3B domina la lista de más vendidos en Amazon porque resuelve el problema inmediato con mínima inversión. Su receptor trabaja con cualquier toma de corriente de 110 a 260 V —válido tanto en Europa como en América— y alcanza picos de 115 dB capaces de escucharse por encima de un televisor alto o herramientas ligeras. La memoria interna conserva tu melodía favorita tras un apagón, y su pulsador exterior IP55 aguanta lluvia directa y temperaturas extremas de -20 °C a 60 °C alimentado por una simple pila de botón CR2032 fácil de comprar en cualquier ferretería. Su única debilidad real aparece en urbanizaciones llenas de mandos de garaje o estaciones meteorológicas en 433 MHz, donde ocasionalmente la señal sufre atenuación o falsas interferencias frente a protocolos dedicados.",
+      "queryES": "AVANTEK D-3B timbre inalambrico",
+      "queryUS": "AVANTEK D-3B wireless doorbell"
+    },
+    {
+      "name": "Honeywell Home DC915N (Serie 9)",
+      "badge": "Ganador en fiabilidad RF",
+      "bestFor": "Chalets grandes, personas mayores y usuarios que valoran cero fallos, movilidad y aviso luminoso Halo",
+      "powerSpec": "Receptor portátil 4× LR14 (C) / Pulsador CR2032",
+      "connectivitySpec": "RF 868 MHz ActivLink",
+      "storageSpec": "No aplica (timbre acústico sin WiFi)",
+      "priceRange": "70–95 € / 75–99 $",
+      "keySpecs": [
+        "Protocolo Honeywell ActivLink en banda europea de 868 MHz",
+        "Alcance de 200 m ampliable a 400 m enlazando dos unidades",
+        "Anillo luminoso Halo de 6 colores y modo silencio Sleep",
+        "Función Secret Knock con melodía distinta para familiares"
+      ],
+      "pros": [
+        "Banda de 868 MHz mucho más limpia frente a mandos y sensores vecinales",
+        "Portátil: lo llevas al jardín, la buhardilla o la terraza y funciona sin luz",
+        "Halo LED muy brillante ideal para personas con pérdida auditiva o despachos en silencio",
+        "Autonomía líder de hasta 5 años y calidad de sonido digital mucho más cálida"
+      ],
+      "cons": [
+        "No incluye las 4 pilas medianas LR14 (tipo C) en el paquete",
+        "El coste duplica o triplica al de un kit AVANTEK D-3B",
+        "Solo ofrece entre 8 y 11 tonos según la revisión comercializada"
+      ],
+      "analysis": "El Honeywell Home DC915N (actualmente bajo la marca Resideo) está diseñado en otra categoría de ingeniería acústica y radiofrecuencia. En lugar de emplear un zumbador agudo estándar, reproduce campanadas digitales con resonancia equilibrada hasta 90 dB que se perciben con nitidez hasta 100 metros sin resultar estridentes. Su gran baza técnica es la tecnología ActivLink sobre 868 MHz, una frecuencia con menor ocupación doméstica y regulación más estricta del ciclo de trabajo que atraviesa paredes gruesas de ladrillo con extraordinaria consistencia. Además, funciones exclusivas como el modo descanso con silencio programable (3, 6, 9 o 12 horas), la luz Halo de 6 colores asociable a cada puerta y la llamada secreta para familiares (tres pulsaciones seguidas disparan otra melodía) justifican su precio en viviendas exigentes.",
+      "queryES": "Honeywell Home DC915N timbre inalambrico",
+      "queryUS": "Honeywell Home Series 9 portable doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frecuencia-433-vs-868",
+      "heading": "433,92 MHz frente a 868 MHz ActivLink: qué atraviesa mejor tus muros",
+      "paragraphs": [
+        "Los números de alcance en caja (400 m frente a 200 m) siempre se miden en campo abierto sin vegetación ni estructuras metálicas. En la práctica, la diferencia real dentro de una casa de dos plantas viene marcada por la congestión de la banda de radiofrecuencia y la calidad del receptor superheterodino.",
+        "AVANTEK D-3B emite en 433,92 MHz, una frecuencia libre donde conviven termómetros exteriores, mandos de persianas, enchufes baratos y puertas de garaje. En pisos céntricos o parcelas rodeadas de casas vecinas es más probable que un transmisor cercano bloquee puntualmente la señal. El protocolo ActivLink a 868 MHz de Honeywell emplea paquetes digitales codificados en un espectro mucho más despejado en Europa, entregando mayor consistencia tras muros de hormigón o verjas de hierro (nota: en Estados Unidos las variantes Honeywell Serie 9 equivalentes operan en la banda regional de 915 MHz)."
+      ],
+      "callout": {
+        "label": "Realidad de los metros prometidos",
+        "text": "Divide siempre el alcance de catálogo entre tres o cuatro cuando atraviesas dos muros de ladrillo o una puerta metálica de jardín. Así, 200 m reales de ActivLink suelen equivaler a 45–65 metros domésticos estables, mientras que un modelo de 400 m en 433 MHz rinde entre 50 y 85 metros según el ruido eléctrico."
+      }
+    },
+    {
+      "id": "enchufe-vs-portatil-pilas",
+      "heading": "Receptor de enchufe frente a portátil a pilas en la rutina diaria",
+      "paragraphs": [
+        "El diseño físico cambia cómo convives con el timbre. El AVANTEK D-3B se enchufa en una toma libre del pasillo o la cocina y te olvidas de comprar baterías durante años para el receptor interior. El único inconveniente es que ocupa el enchufe y queda atado a una estancia fija; si sales al huerto o trabajas en el garaje, debes añadir un segundo receptor en otro enchufe.",
+        "Honeywell plantea una aproximación portátil mediante cuatro pilas medianas LR14 (tipo C). Puedes apoyarlo sobre la mesa del despacho mientras tienes una reunión, llevarlo al sótano cuando bricoleas o dejarlo en la mesita junto a la cama por la noche usando solo el destello Halo. También sigue funcionando si salta el diferencial o se corta la luz del barrio."
+      ]
+    },
+    {
+      "id": "acustica-halo-y-secret-knock",
+      "heading": "Calidad sonora, modo silencio y alertas visuales inclusivas",
+      "paragraphs": [
+        "Quien busca únicamente volumen bruto tiene un ganador evidente en los 115 dB del AVANTEK D-3B. Sus 52 melodías cubren desde tonos clásicos tipo Westminster hasta canciones festivas, aunque en los niveles más altos el altavoz pequeño puede sonar ligeramente metálico.",
+        "Honeywell prioriza fidelidad acústica y usabilidad avanzada: los 90 dB de la Serie 9 resultan suaves para el oído y mucho más audibles a través de puertas cerradas gracias a su rango de frecuencias medias. Además, el anillo LED perimetral de seis colores permite saber visualmente si alguien tocó la cancela exterior, la puerta trasera o la llamada interna desde una habitación ruidosa, convirtiéndolo en una referencia excelente para personas con hipoacusia."
+      ]
+    },
+    {
+      "id": "ampliacion-y-durabilidad-exterior",
+      "heading": "Resistencia IP55 y expansión del sistema",
+      "paragraphs": [
+        "Ambos pulsadores ofrecen IP55 con una sola pila CR2032, aunque la electrónica Honeywell estira la duración hasta cinco años frente a los tres estimados en AVANTEK.",
+        "La gama ActivLink permite enlazar dos receptores DC915N (hasta 400 m) o añadir convertidores cable-a-radio para reutilizar el pulsador clásico de la fachada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu vivienda",
+    "paragraphs": [
+      "Elige AVANTEK D-3B para un piso o consulta donde busques precio bajo, volumen máximo y cero pilas interiores.",
+      "Elige Honeywell Home DC915N si hay muros gruesos, ruido RF vecinal en 433 MHz o necesitas alerta visual Halo portátil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Honeywell Home DC915N incluye las pilas en la caja?",
+      "answer": "Incluye la pila de botón CR2032 para el pulsador exterior, pero normalmente las 4 pilas medianas LR14 (tipo C) para el receptor portátil se compran por separado."
+    },
+    {
+      "question": "¿Pueden sonar dos timbres AVANTEK D-3B vecinos por accidente?",
+      "answer": "Los kits actuales de AVANTEK utilizan códigos de aprendizaje internos para evitar cruces, aunque al compartir banda de 433,92 MHz en comunidades muy densas el canal puede saturarse momentáneamente si coinciden varias emisiones."
+    },
+    {
+      "question": "¿Puedo distinguir si pulsan la puerta delantera o la trasera?",
+      "answer": "Sí en ambos modelos: emparejando dos pulsadores distintos puedes asignar una melodía diferente a cada puerta (y en el Honeywell DC915N añadir además un color distinto en su anillo Halo LED)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

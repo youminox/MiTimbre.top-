@@ -1,0 +1,164 @@
+{
+  "id": 89,
+  "slug": "como-expandir-almacenamiento-ssd-en-eufy-homebase-3",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "monitores-pantallas-campanillas",
+  "title": "Cómo Instalar un SSD en Eufy HomeBase S380",
+  "metaDescription": "Guía práctica sobre instalar ssd eufy homebase 3: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "instalar ssd eufy homebase 3",
+  "secondaryKeywords": [
+    "guia instalar ssd eufy homebase 3",
+    "instalar ssd eufy homebase 3 paso a paso",
+    "solucion instalar ssd eufy homebase 3"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre instalar ssd eufy homebase 3, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bahía SATA 2,5\" (5V interno)",
+    "connectivitySpec": "SATA III hasta 16 TB",
+    "storageSpec": "SSD o HDD de 2,5 pulgadas",
+    "installSpec": "5 minutos con destornillador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ampliar la memoria de una Eufy HomeBase S380 (HomeBase 3) necesitas un disco SSD o HDD interno de 2,5 pulgadas con interfaz SATA (hasta 16 TB de capacidad, nunca discos M.2 NVMe ni de 3,5\"). La instalación se completa en cinco minutos quitando la tapa superior, atornillando la unidad al carro metálico, reinsertándola firme en el puerto SATA y formateándola desde la app Eufy Security.",
+  "products": [
+    {
+      "name": "Samsung 870 EVO 2 TB SATA 2,5\" (SSD)",
+      "badge": "Disco recomendado",
+      "bestFor": "Silencio absoluto, baja temperatura y durabilidad alta en grabación por eventos o 24/7",
+      "powerSpec": "Alimentación interna 5V SATA",
+      "connectivitySpec": "SATA III 6 Gb/s · formato 2,5\" (7 mm)",
+      "storageSpec": "2 TB (hasta 2.400 TBW)",
+      "priceRange": "139–179 € / 149–189 $",
+      "keySpecs": [
+        "Formato universal 2,5 pulgadas SATA de 7 mm",
+        "Sin partes móviles ni vibraciones",
+        "Alta resistencia de escritura (TBW)"
+      ],
+      "pros": [
+        "Ahorra ruido y calor frente a discos mecánicos de 5400 RPM",
+        "Navegación mucho más rápida por la línea de tiempo en la app"
+      ],
+      "cons": [
+        "Cuesta más por terabyte que un HDD mecánico para almacenamiento masivo"
+      ],
+      "analysis": "Aunque un HDD barato de portátil funciona sin problemas para clips ocasionales de un timbre, cuando instalas varias cámaras Eufy o grabas en continuo, un SSD 2,5\" SATA sólido como el Samsung 870 EVO (o un Kingston A400 en 960 GB/1 TB para presupuestos ajustados) aporta silencio total, menor consumo y respuesta instantánea al revisar eventos.",
+      "queryES": "Samsung 870 EVO 2TB SSD SATA 2.5",
+      "queryUS": "Samsung 870 EVO 2TB 2.5 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-disco-compatible",
+      "heading": "Qué disco acepta exactamente la bahía de la HomeBase S380",
+      "paragraphs": [
+        "No cualquier unidad etiquetada como 'SSD' entra o funciona en la base de Eufy. El puerto interno es SATA estándar de 2,5 pulgadas y 5 voltios, exactamente el mismo que llevaban los portátiles clásicos. Los discos M.2/NVMe, los HDD de sobremesa de 3,5 pulgadas (exigen 12V) y los discos USB externos conectados a la parte trasera no sirven para ampliar la grabación principal de la misma forma que la bahía SATA interna."
+      ],
+      "table": {
+        "caption": "SSD frente a HDD de 2,5 pulgadas en la Eufy HomeBase S380",
+        "headers": [
+          "Tipo de unidad",
+          "Capacidad habitual",
+          "Ruido / calor",
+          "Resistencia 24/7",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "SSD SATA 2,5\" TLC (ej. 870 EVO)",
+            "500 GB – 4 TB",
+            "Silencio total / bajo",
+            "Muy alta (según TBW)",
+            "1 timbre + 2–6 cámaras / salón"
+          ],
+          [
+            "SSD SATA 2,5\" económico",
+            "480 GB – 2 TB",
+            "Silencio total / bajo",
+            "Media (solo eventos)",
+            "Clips por movimiento (sin 24/7)"
+          ],
+          [
+            "HDD SATA 2,5\" (5400 RPM)",
+            "1 TB – 5 TB",
+            "Leve zumbido / medio",
+            "Buena en eventos",
+            "Muchos TB con bajo presupuesto"
+          ],
+          [
+            "NVMe M.2 / HDD 3,5\" / USB",
+            "N/A",
+            "Incompatible",
+            "No soportado en bahía",
+            "No comprar para ampliación interna"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-instalacion-homebase-3",
+      "heading": "Instalación física y formateo en la app paso a paso",
+      "paragraphs": [
+        "Antes de tocar la tapa superior, asegúrate de realizar este proceso en el orden correcto para evitar errores de lectura o pérdida de clips recientes en los 16 GB eMMC internos:"
+      ],
+      "bullets": [
+        "Desenchufa por completo el adaptador de corriente y el cable Ethernet de la HomeBase S380 (nunca insertes un disco en caliente).",
+        "Presiona suavemente la tapa superior plástica hacia atrás siguiendo la muesca trasera y levántala para dejar al descubierto el soporte metálico del disco.",
+        "Afloja el tornillo superior de fijación del carro, extráelo con cuidado y coloca tu SSD o HDD de 2,5 pulgadas con la etiqueta hacia arriba y los conectores SATA apuntando hacia abajo.",
+        "Atornilla los cuatro tornillos laterales incluidos en la caja de la HomeBase para que la unidad no vibre ni se desalinee al encajar.",
+        "Introduce el carro hasta notar un tope firme en el conector inferior SATA, recoloca el tornillo superior y cierra la tapa plástica.",
+        "Conecta de nuevo corriente y red; espera a que el LED quede en azul fijo, abre la app Eufy Security, entra en Configuración de HomeBase > Almacenamiento > Gestión de almacenamiento y pulsa Formatear."
+      ]
+    },
+    {
+      "id": "que-pasa-con-16gb-emmc-y-cifrado",
+      "heading": "Dónde van los vídeos tras instalar el SSD y cómo funciona el cifrado",
+      "paragraphs": [
+        "Una vez formateada en el formato propietario cifrado de Eufy (AES-128 + RSA-1024), todas las grabaciones nuevas pasan automáticamente a guardarse en el SSD de expansión, dejando los 16 GB eMMC internos en reserva o para el sistema. Por esa misma razón, si algún día retiras el disco y lo conectas a un PC Windows o Mac, no podrás reproducir los archivos MP4 directamente: las grabaciones están ligadas por seguridad a esa HomeBase.",
+        "Si necesitas conservar un clip concreto de un incidente, expórtalo primero desde la app al teléfono o usa la función de copia de seguridad USB en los puertos traseros USB-A de la base."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-no-detecta-disco",
+      "heading": "Por qué la HomeBase 3 a veces no detecta el disco nuevo",
+      "paragraphs": [
+        "El fallo más común en las reseñas de usuarios tiene que ver con el encaje mecánico o con discos reciclados. Si la unidad proviene de un portátil viejo y conserva particiones NTFS, BitLocker o tablas dañadas, la app puede quedarse bloqueada al intentar formatear; conviene borrar las particiones desde un ordenador antes de montarla.",
+        "También ocurre con SSD ultrafinos mal alineados sin los cuatro tornillos laterales: al deslizar el soporte verticalmente, el borde SATA no termina de entrar en los pines y queda flotando un milímetro. Verifica siempre que el disco quede paralelo y completamente asentado en el fondo."
+      ],
+      "callout": {
+        "label": "Calcula cuánta capacidad necesitas",
+        "text": "Un único videotimbre 2K grabando solo eventos consume unos 10–30 GB al mes. Con un SSD de 1 TB tienes espacio para años de clips de un hogar entero, e incluso varias semanas de grabación continua 24/7 si añades cámaras cableadas compatibles."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo las grabaciones anteriores al instalar un SSD en la HomeBase 3?",
+      "answer": "Al formatear únicamente se borra el contenido del disco SATA recién instalado; los clips que ya existían en los 16 GB eMMC internos suelen mantenerse accesibles hasta que se sobrescriban, aunque siempre conviene descargar antes cualquier vídeo importante."
+    },
+    {
+      "question": "¿Merece la pena comprar un SSD de 16 TB para una vivienda normal?",
+      "answer": "No. 16 TB es el límite técnico anunciado por Eufy, pero para un timbre y dos o tres cámaras de batería operando por eventos, entre 1 TB y 2 TB cubre años de historial gastando una fracción del dinero."
+    },
+    {
+      "question": "¿Sirve un disco duro de 2,5\" de 15 mm de altura?",
+      "answer": "No. La bahía interna de la HomeBase S380 está diseñada para unidades estándar de 7 mm (SSD y HDD finos) hasta 9,5 mm. Los discos gruesos de 15 mm de 4–5 TB mecánicos no siempre encajan correctamente en el carro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pantallas-inteligentes-monitores-videotimbres",
+    "mejores-campanillas-wifi-chimes-hubs-almacenamiento",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

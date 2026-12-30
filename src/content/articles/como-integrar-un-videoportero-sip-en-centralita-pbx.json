@@ -1,0 +1,164 @@
+{
+  "id": 28,
+  "slug": "como-integrar-un-videoportero-sip-en-centralita-pbx",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Cómo Conectar un Videoportero SIP a una Centralita",
+  "metaDescription": "Guía práctica sobre videoportero sip centralita pbx: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "videoportero sip centralita pbx",
+  "secondaryKeywords": [
+    "guia videoportero sip centralita pbx",
+    "videoportero sip centralita pbx paso a paso",
+    "solucion videoportero sip centralita pbx"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre videoportero sip centralita pbx, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE IEEE 802.3af / 12V DC",
+    "connectivitySpec": "SIP RFC 3261 · RTP · H.264",
+    "storageSpec": "PBX FreePBX / 3CX / Grandstream",
+    "installSpec": "Oficinas, clínicas y edificios IP"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para integrar un videoportero SIP en una centralita PBX (FreePBX, Asterisk, 3CX o Yeastar) crea una extensión SIP para la placa exterior, regístrala mediante IP fija, usuario y contraseña, habilita los códecs de audio (G.711/Opus) y vídeo (H.264), asigna el botón a un grupo de timbre (Ring Group) y configura el código DTMF (por ejemplo # o 1234#) para disparar el relé de apertura.",
+  "products": [
+    {
+      "name": "Grandstream GDS3710 Videoportero IP SIP",
+      "badge": "Estándar SIP para Oficinas",
+      "bestFor": "Despachos, clínicas y naves con centralita IP que desean llamadas de vídeo a teléfonos y móvil más acceso RFID",
+      "powerSpec": "PoE IEEE 802.3af Clase 3 o 12V DC/1A",
+      "connectivitySpec": "Ethernet 10/100 + SIP/VoIP (TLS/SRTP)",
+      "storageSpec": "ONVIF / RTSP para NVR externo",
+      "priceRange": "289–369 € / 299–389 $",
+      "keySpecs": [
+        "Cámara hemisférica 1080p con 180°×150°",
+        "2 relés NO/NC independientes y lector RFID 125 kHz",
+        "Protección IP66 y antivandálica IK09"
+      ],
+      "pros": [
+        "Hasta 4 cuentas SIP y compatibilidad probada con Asterisk, FreePBX y 3CX",
+        "Permite abrir la puerta pulsando DTMF desde cualquier extensión autorizada"
+      ],
+      "cons": [
+        "Requiere conocimientos básicos de redes y telefonía IP para el despliegue inicial"
+      ],
+      "analysis": "El Grandstream GDS3710 sigue siendo un estándar de referencia en oficinas porque combina chasis metálico antivandálico IK09, PoE, doble relé, lectura RFID para empleados y flujo secundario 720p específico para llamadas SIP estables.",
+      "queryES": "Grandstream GDS3710",
+      "queryUS": "Grandstream GDS3710"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-requisitos",
+      "heading": "Requisitos previos en red, VLAN y puertos de la centralita PBX",
+      "paragraphs": [
+        "Un videoportero SIP se comporta ante la centralita exactamente como un teléfono IP de sobremesa con cámara incorporada. Para evitar audio unidireccional, pantallas en negro o desconexiones aleatorias, conviene situar la placa exterior y los teléfonos en una VLAN de voz/seguridad dedicada y asignar una reserva DHCP o IP estática al equipo.",
+        "Desactiva siempre la función SIP ALG en el router de la oficina: en la mayoría de firewalls domésticos y routers de operador, SIP ALG reescribe mal las cabeceras SDP e impide abrir el flujo de vídeo o recibir la pulsación DTMF de apertura."
+      ],
+      "table": {
+        "caption": "Parámetros clave al registrar una placa SIP en Asterisk / FreePBX, 3CX o UCM",
+        "headers": [
+          "Parámetro de configuración",
+          "Valor recomendado",
+          "Función práctica",
+          "Error frecuente"
+        ],
+        "rows": [
+          [
+            "Protocolo de transporte",
+            "UDP (LAN) / TLS (nube)",
+            "Cifrado y registro de extensión",
+            "Desajuste de puerto 5060 vs 5061"
+          ],
+          [
+            "Códecs de audio",
+            "PCMU / PCMA (G.711) o G.722",
+            "Voz clara y lectura fiable DTMF",
+            "Usar códecs raros sin soporte en PBX"
+          ],
+          [
+            "Códec de vídeo",
+            "H.264 (Baseline/Main 720p)",
+            "Vista previa en teléfono IP y app",
+            "Enviar 1080p alto a teléfonos antiguos"
+          ],
+          [
+            "Modo DTMF",
+            "RFC 2833 / RFC 4733",
+            "Detectar código de apertura (# / *)",
+            "Usar In-Band con compresión de voz"
+          ],
+          [
+            "Redirección Early Media",
+            "Activado si el teléfono lo soporta",
+            "Ver la cara antes de descolgar",
+            "No ver imagen hasta contestar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-integracion-pbx",
+      "heading": "Cinco pasos para registrar el videoportero y abrir la puerta por DTMF",
+      "paragraphs": [
+        "El orden de puesta en marcha ahorra horas de depuración. Primero da de alta una extensión PJSIP (por ejemplo, 200) en tu centralita con una contraseña alfanumérica robusta y habilita explícitamente soporte de vídeo (H.264) tanto en la extensión de la placa como en las extensiones de los puestos de recepción.",
+        "Después accede a la interfaz web HTTPS del videoportero para introducir la IP o dominio de la PBX, el usuario (200) y la contraseña. Una vez aparezca como «Registrado», configura un grupo de timbre (Ring Group 600) que haga sonar simultáneamente dos despachos y el móvil de guardia (mediante softphone SIP), asigna ese número 600 al botón físico exterior y define la cadena DTMF de apertura (por ejemplo, 4 o 5 dígitos en lugar de un único dígito para mayor seguridad)."
+      ],
+      "bullets": [
+        "Establece un límite de duración de llamada (ej. 90 segundos) para que una llamada sin colgar no bloquee la puerta.",
+        "Si el cerradero exterior es compartido, programa horarios de desvío: recepción en horario laboral y móvil o buzón fuera de turno.",
+        "Cambia de inmediato el usuario y contraseña web por defecto del videoportero."
+      ]
+    },
+    {
+      "id": "seguridad-fisica-y-red",
+      "heading": "Seguridad eléctrica de los cables del relé en accesos exteriores",
+      "paragraphs": [
+        "El error de seguridad más grave en instalaciones SIP es dejar el relé de apertura conectado dentro de la propia placa accesible desde la calle: un atacante podría arrancar la carcasa con una palanca y puentear manualmente los dos hilos del cerradero para abrir la puerta.",
+        "Cuando el riesgo lo justifique (clínicas, almacenes o entradas con material valioso), utiliza un módulo de relé IP remoto colocado dentro del rack interior o un controlador Wiegand/RS485 seguro, de modo que la placa de calle solo transmita red cifrada (HTTPS/TLS) y nunca tenga acceso directo a la alimentación de la cerradura."
+      ],
+      "callout": {
+        "label": "Prueba recomendada de Early Video",
+        "text": "Muchos teléfonos de escritorio Grandstream, Yealink y Fanvil pueden mostrar la cámara en pantalla antes de descolgar (Early Media). Comprueba que la PBX permita el paso del flujo RTP saliente y que la resolución del stream secundario SIP sea 720p o VGA para acelerar el arranque."
+      }
+    },
+    {
+      "id": "alternativa-sin-pbx-peer-to-peer",
+      "heading": "Llamada directa Peer-to-Peer si solo tienes una oficina pequeña",
+      "paragraphs": [
+        "Si únicamente necesitas enlazar la placa exterior con uno o dos teléfonos IP o monitores interiores dentro de la misma LAN y no utilizas telefonía en la nube, ni siquiera hace falta mantener un servidor FreePBX encendido. La mayoría de videoporteros SIP admiten modo Direct IP / Peer-to-Peer, llamando directamente a la dirección IP local de la pantalla o teléfono de recepción.",
+        "Esta alternativa simplifica mucho el mantenimiento eléctrico, aunque sacrifica desvío a móviles fuera del WiFi, grabación de historial de llamadas y colas de atención multi-sede."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué escucho voz pero no veo vídeo al contestar desde un teléfono IP?",
+      "answer": "Suele ocurrir por tres causas: el códec H.264 no está activado en la configuración global de la PBX o en la extensión, la placa exterior está enviando un perfil/resolución superior al admitido por el teléfono, o la red está filtrando puertos RTP dinámicos (10000–20000 UDP)."
+    },
+    {
+      "question": "¿Por qué no se abre la puerta al pulsar el código DTMF en la llamada?",
+      "answer": "Verifica que tanto la centralita PBX como el videoportero utilicen el mismo método DTMF (RFC 2833 / RFC 4733 es el más fiable) y comprueba si el código configurado en la placa coincide exactamente con la tecla pulsada, incluyendo el carácter # si está activado como terminador."
+    },
+    {
+      "question": "¿Se puede grabar el vídeo del videoportero SIP en un NVR al mismo tiempo?",
+      "answer": "Sí. Equipos como Grandstream GDS3710, Akuvox o Fanvil emiten simultáneamente un flujo RTSP/ONVIF principal (1080p) hacia tu NVR o Synology Surveillance Station mientras reservan el flujo secundario (720p o 480p) para las llamadas de la centralita SIP."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 41,
+  "slug": "diferencia-videoportero-2-hilos-vs-4-n-vs-ip",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Videoportero 2 Hilos vs 4+N vs IP: Diferencias",
+  "metaDescription": "Guía práctica sobre videoportero 2 hilos vs 4+n vs ip: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "videoportero 2 hilos vs 4+n vs ip",
+  "secondaryKeywords": [
+    "guia videoportero 2 hilos vs 4+n vs ip",
+    "videoportero 2 hilos vs 4+n vs ip paso a paso",
+    "solucion videoportero 2 hilos vs 4+n vs ip"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre videoportero 2 hilos vs 4+n vs ip, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "24V–32V DC / PoE 48V",
+    "connectivitySpec": "Par de cobre / Coaxial / Cat6",
+    "storageSpec": "Reforma o nueva obra",
+    "installSpec": "Casa, chalet y edificio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 949,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El videoportero de 2 hilos digitales es la mejor opción para reformas y chalets porque reutiliza el par de cables del timbre antiguo hasta 100–120 metros con vídeo HD y apertura de puerta. El sistema 4+N / 4 hilos analógico quedó prácticamente relegado a sustituciones heredadas con ruido en distancias largas. El videoportero IP (PoE Cat5e/Cat6) ofrece la máxima escalabilidad, resolución 2K/4K e integración domótica para obra nueva y oficinas.",
+  "products": [
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Referencia 2 hilos",
+      "bestFor": "Modernizar una vivienda unifamiliar o chalet aprovechando el par de cables existente con monitor de 7\"",
+      "powerSpec": "24V DC en monitor interior (placa alimentada por 2 hilos)",
+      "connectivitySpec": "2 hilos digital + WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + nube opcional",
+      "priceRange": "199–259 € / 219–279 $",
+      "keySpecs": [
+        "Cámara 2K con monitor táctil de 7 pulgadas",
+        "Apertura de peatonal y cancela motorizada",
+        "Incluye 3 llaveros RFID para entrada sin llave"
+      ],
+      "pros": [
+        "Aprovecha cableado de 2 o 4 hilos ya empotrado sin picar paredes",
+        "Graba localmente en microSD de hasta 512 GB sin cuota obligatoria"
+      ],
+      "cons": [
+        "No habla protocolo abierto ONVIF ni PoE directo para NVR corporativos"
+      ],
+      "analysis": "El HP7 ejemplifica perfectamente por qué los sistemas de 2 hilos digitales dominan hoy la renovación residencial: evita rozas, alimenta la placa de calle y el monitor desde una sola fuente e incorpora desvío al móvil y control de doble puerta.",
+      "queryES": "Ezviz HP7 videoportero 2K",
+      "queryUS": "EZVIZ HP7 2K Video Doorphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-cableado-videoportero",
+      "heading": "De los mazos analógicos al cable único digital o Ethernet",
+      "paragraphs": [
+        "Elegir el cableado equivocado antes de cerrar los muros o comprar un kit de Amazon obliga a devolver el equipo o tender canaleta vista por toda la fachada. Aunque por fuera todas las placas de calle parecen similares, internamente manejan topologías eléctricas incompatibles entre sí.",
+        "En residencias y pequeños edificios conviven tres estándares claramente diferenciados: los antiguos sistemas analógicos de 4 hilos (o 4+N más cable coaxial de vídeo en comunidades), los modernos kits digitales de 2 hilos y los videoporteros IP basados en red Ethernet."
+      ]
+    },
+    {
+      "id": "tabla-2hilos-vs-4n-vs-ip",
+      "heading": "Comparativa directa entre 2 hilos, 4+N analógico e IP PoE",
+      "paragraphs": [
+        "Esta tabla contrapone los parámetros decisivos al planificar una reforma doméstica, una sustitución o un proyecto de oficina:"
+      ],
+      "table": {
+        "caption": "Arquitecturas de cableado para videoportero frente a frente",
+        "headers": [
+          "Característica",
+          "2 Hilos Digital",
+          "4+N / 4 Hilos Analógico",
+          "IP (Ethernet PoE)"
+        ],
+        "rows": [
+          [
+            "Cable requerido",
+            "Par cobre 0,75–1,5 mm²",
+            "4–5 hilos + coaxial (>30 m)",
+            "Cat5e / Cat6 (8 hilos)"
+          ],
+          [
+            "Distancia máxima típica",
+            "100–120 m sin repetidor",
+            "30–50 m sin interferencias",
+            "100 m por tramo (+ switch)"
+          ],
+          [
+            "Resolución de vídeo",
+            "1080p a 2K fluida",
+            "CVBS baja definición",
+            "1080p, 2K y hasta 4K"
+          ],
+          [
+            "Escalabilidad monitores",
+            "Limitada (2–4 unidades)",
+            "Compleja y con ruido",
+            "Prácticamente ilimitada"
+          ],
+          [
+            "Integración RTSP / SIP",
+            "Solo por app del fabricante",
+            "Ninguna",
+            "Nativa (NVR, Home Assistant)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-gana-cada-sistema",
+      "heading": "Qué sistema encaja realmente con tu tipo de obra o reforma",
+      "paragraphs": [
+        "Antes de fijarte en el tamaño de la pantalla interior, decide la arquitectura partiendo del tubo que ya atraviesa tu pared hasta el portal o la verja exterior:"
+      ],
+      "bullets": [
+        "Elige 2 hilos digital si ya tienes un timbre clásico o telefonillo antiguo empotrado y no puedes pasar un cable grueso de red por el tubo existente. Permite vídeo 2K limpio y apertura de puerta incluso reutilizando hilos sin polaridad.",
+        "Elige 4+N / 4 hilos únicamente cuando tengas que reponer una avería puntual dentro de un edificio antiguo cuya comunidad no desea renovar la centralita ni la placa principal.",
+        "Elige IP PoE en obra nueva, reformas integrales, despachos con centralita telefónica SIP o chalets con varias cámaras NVR ya desplegadas en rack."
+      ]
+    },
+    {
+      "id": "distancia-y-seccion-de-cobre",
+      "heading": "Caída de tensión e interferencias: el punto débil del cable existente",
+      "paragraphs": [
+        "Muchos propietarios compran un kit de 2 hilos esperando reutilizar un fino cable telefónico paralelo de 0,25 mm² que lleva treinta años enterrado en el jardín. Cuando la distancia supera los 25–30 metros, la resistencia de ese conductor fino provoca que la placa de calle se reinicie justo al activar los infrarrojos nocturnos o el cerradero eléctrico.",
+        "En tiradas de hasta 50 metros conviene asegurar al menos 0,75 mm² de sección de cobre puro (evitando aluminio cobreado CCA); entre 50 y 100 metros se recomienda subir a 1,0–1,5 mm² o par trenzado apantallado si corre paralelo a un cable de 230V."
+      ],
+      "callout": {
+        "label": "Regla para tiradas junto a electricidad",
+        "text": "En el sistema analógico 4+N el vídeo y el audio sufren rayas y zumbidos si comparten tubo con líneas de alumbrado o motores de garaje. Aunque los kits de 2 hilos digitales e IP toleran mejor el ruido, nunca compartas el mismo corrugado con cables de potencia de 120V/230V por normativa de seguridad."
+      }
+    },
+    {
+      "id": "coste-total-y-mantenimiento",
+      "heading": "Coste real de instalación y facilidad de reparación futura",
+      "paragraphs": [
+        "A igualdad de prestaciones, un kit WiFi de 2 hilos como Ezviz HP5 o CP7 ofrece la mejor relación coste-beneficio para un particular porque trae monitor, placa, fuente y bornes en una sola caja. Los sistemas IP profesionales (Hikvision, Dahua, Axis) suelen costar algo más una vez sumas el switch PoE, la configuración de VLANs y los módulos opcionales, pero ofrecen repuestos intercambiables por piezas y compatibilidad estándar a diez años vista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un videoportero de 2 hilos en una instalación que hoy tiene 4 hilos?",
+      "answer": "Sí. Simplemente eliges los dos conductores en mejor estado (o los dos pares unidos en paralelo para doblar la sección útil y reducir la caída de tensión) y dejas los otros dos aislados y sin uso en ambos extremos."
+    },
+    {
+      "question": "¿El videoportero IP sigue funcionando si se cae el servicio de internet del operador?",
+      "answer": "Sí. Mientras el switch PoE y el router local tengan corriente eléctrica, el monitor interior y la placa de calle hablan directamente por tu red LAN local (y un NVR sigue grabando). Solo perderás las llamadas remotas al móvil fuera de casa."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 4 hilos residencial y 4+N comunitario?",
+      "answer": "En una casa unifamiliar de 4 hilos (VCC, GND, audio y vídeo) todo va directo entre placa y pantalla. En edificios 4+N existen cuatro hilos comunes para todo el bloque más un hilo N individual de llamada para cada vivienda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

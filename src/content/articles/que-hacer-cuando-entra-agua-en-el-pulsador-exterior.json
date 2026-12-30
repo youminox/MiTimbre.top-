@@ -1,0 +1,162 @@
+{
+  "id": 213,
+  "slug": "que-hacer-cuando-entra-agua-en-el-pulsador-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-inalambricos-sin-wifi",
+  "title": "Entró Agua al Pulsador del Timbre: Qué Hacer",
+  "metaDescription": "Guía práctica sobre entro agua en pulsador timbre solucion: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "entro agua en pulsador timbre solucion",
+  "secondaryKeywords": [
+    "guia entro agua en pulsador timbre solucion",
+    "entro agua en pulsador timbre solucion paso a paso",
+    "solucion entro agua en pulsador timbre solucion"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre entro agua en pulsador timbre solucion, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Desconectar pila / 8–24V AC primero",
+    "connectivitySpec": "Secado, limpieza y sellado IP",
+    "storageSpec": "Recuperación PCB y prevención",
+    "installSpec": "Pulsadores inalámbricos y cableados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 968,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si entró agua en el pulsador exterior del timbre, corta de inmediato la alimentación (retira la pila CR2032/A23 o baja el magnetotérmico en timbres cableados) para frenar la electrólisis en la placa. Ábrelo, limpia los restos de agua y óxido verde con alcohol isopropílico al 99 % o limpiacontactos residuo cero, déjalo secar 24–48 horas con aire templado y cambia la junta o añade una visera protectora antes de volver a encenderlo.",
+  "products": [
+    {
+      "name": "Avantek D-3B Timbre Inalámbrico IP55",
+      "badge": "Recambio Impermeable Fiable",
+      "bestFor": "Sustituir un pulsador dañado por lluvia sin obras con alcance largo y protección exterior",
+      "powerSpec": "Pila CR2032 (hasta 3 años) + receptores AC",
+      "connectivitySpec": "Radiofrecuencia 433 MHz hasta 400 m",
+      "storageSpec": "Sin cuotas ni WiFi",
+      "priceRange": "19–29 € / 19–29 $",
+      "keySpecs": [
+        "Pulsador sellado IP55 (-20 °C a 60 °C)",
+        "52 melodías y hasta 115 dB con LED",
+        "Emparejamiento fácil con múltiples receptores"
+      ],
+      "pros": [
+        "Sellado de goma perimetral sólido y muy económico frente a reparar una PCB oxidada",
+        "Resistente a heladas y lluvia habitual de exteriores"
+      ],
+      "cons": [
+        "En verjas totalmente desprotegidas conviene añadir igualmente una pequeña visera plástica"
+      ],
+      "analysis": "Cuando un pulsador inalámbrico económico sufre un cortocircuito por agua de lluvia y presenta pistas de cobre corroídas o se queda sonando solo en mitad de la noche, intentar resoldarlo sale más caro que reemplazarlo. El kit Avantek D-3B aporta un sellado IP55 muy consistente y una pila CR2032 accesible con excelente autonomía.",
+      "queryES": "Avantek D-3B timbre inalambrico exterior IP55",
+      "queryUS": "Avantek D-3B wireless doorbell waterproof"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-auxilios-por-tipo-pulsador",
+      "heading": "Qué hacer en los primeros diez minutos según tu tipo de timbre",
+      "paragraphs": [
+        "Cuando buscas entro agua en pulsador timbre solucion, el enemigo más destructivo no es el agua limpia del cielo sino la corriente eléctrica atravesando el líquido: en cuestión de horas provoca electrólisis, corroe las pistas de cobre de la placa y forma sulfatación verdosa irreversible. De hecho, ese es el motivo típico por el que un timbre mojado empieza a sonar solo a las tres de la madrugada.",
+        "Sigue la acción correcta dependiendo de la tecnología instalada en tu puerta:"
+      ],
+      "table": {
+        "caption": "Protocolo inmediato de actuación tras entrada de agua en el pulsador exterior",
+        "headers": [
+          "Tipo de pulsador",
+          "Primer paso urgente",
+          "¿Se puede recuperar?",
+          "Limpieza interna",
+          "Riesgo si lo dejas conectado"
+        ],
+        "rows": [
+          [
+            "Inalámbrico a pilas (433 MHz)",
+            "Abrir carcasa y sacar pila",
+            "Sí (si no hay óxido grave)",
+            "Alcohol isopropílico + secado 24 h",
+            "Se queda enviando señal y vacía la pila"
+          ],
+          [
+            "Cinético sin pilas",
+            "Desmontar y agitar boca abajo",
+            "Alta (sin batería activa)",
+            "Secado al aire + revisar muelle",
+            "Óxido en contactos de la microbobina"
+          ],
+          [
+            "Cableado 8–24V AC clásico",
+            "Bajar magnetotérmico en cuadro",
+            "Muy alta (es un interruptor simple)",
+            "Limpiacontactos + cambiar tornillos",
+            "Recalienta el transformador y el gong"
+          ],
+          [
+            "Videotimbre WiFi / PoE",
+            "Retirar batería o desconectar PoE",
+            "Media (según daño en CMOS)",
+            "Servicio técnico o alcohol en bornes",
+            "Cortocircuito en placa base o puerto USB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-limpieza-y-secado",
+      "heading": "Recuperación paso a paso de la electrónica (y por qué el arroz no sirve)",
+      "paragraphs": [
+        "El mito doméstico de enterrar un pulsador en un cuenco de arroz crudo es contraproducente: apenas extrae la humedad atrapada bajo el microinterruptor, suelta almidón fino dentro del muelle y no disuelve los minerales ni sales que deja el agua de lluvia al evaporarse. Aplica en su lugar este procedimiento técnico:"
+      ],
+      "bullets": [
+        "Desmonta completamente la tapa y extrae la placa PCB verde fuera de la carcasa plástica.",
+        "Cepilla con delicadeza las zonas con espuma blanca o pátina verdosa usando un cepillo dental limpio impregnado en alcohol isopropílico al 99 % (o spray limpiacontactos de residuo cero).",
+        "Sopla suavemente con aire templado —nunca secador de pelo al máximo, que deforma las gomas de silicona— y deja secar todas las piezas durante al menos 24 a 48 horas junto a una fuente de aire seco o sobres de gel de sílice.",
+        "Antes de volver a fijarlo en la pared, coloca una pila nueva y comprueba fuera que el LED enciende solo cuando presionas el botón, nunca de forma continua."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-entrar",
+      "heading": "Cómo sellar definitivamente el pulsador para la próxima tormenta",
+      "paragraphs": [
+        "La entrada de agua suele repetirse en cuestión de semanas si no corriges la causa mecánica. Revisa que la junta tórica trasera no haya quedado pellizcada al apretar los tornillos, haz un bucle descendente («goterón») en los cables que llegan desde el tubo corrugado y coloca una cubierta protectora de lluvia en L de policarbonato transparente sobre la parte superior.",
+        "Si sellas el contorno contra la pared con silicona neutra para exteriores, deja siempre el borde inferior abierto unos milímetros para que cualquier condensación térmica pueda evacuar por gravedad en vez de inundar la electrónica."
+      ],
+      "callout": {
+        "label": "Alternativa muy resistente para verjas",
+        "text": "Si tu verja metálica está totalmente expuesta sin alero, un pulsador cinético sin pilas (sellado IP65 o IP66 y sin batería química que se sulfate) o un timbre cableado en caja estanca industrial con visera de aluminio ofrecen mucha mayor longevidad."
+      }
+    },
+    {
+      "id": "cuando-tirar-y-sustituir",
+      "heading": "Señales claras de que el pulsador ya no tiene arreglo seguro",
+      "paragraphs": [
+        "Tras limpiar y secar, descarta el equipo y reemplázalo si observas pistas de cobre levantadas o quemadas en negro, olor persistente a componente frito, el muelle metálico del botón partido por corrosión o disparos aleatorios durante días secos. En pulsadores cableados de 8–24V AC un contacto defectuoso puede mantener zumbando el timbre interior y sobrecalentar el transformador del cuadro eléctrico; cambiar el pulsador por un modelo estanco cuesta menos que sustituir la bobina del cuadro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi timbre inalámbrico suena solo de madrugada tras llover?",
+      "answer": "La humedad acumulada sobre el microinterruptor cierra parcialmente el circuito eléctrico igual que si un dedo mantuviera apretado el botón, enviando ráfagas de radio de 433 MHz al receptor interior hasta que la pila se agota."
+    },
+    {
+      "question": "¿Sirve el alcohol de farmacia de 70° para limpiar la placa mojada?",
+      "answer": "No es lo ideal porque contiene un 30 % de agua y excipientes. Usa siempre alcohol isopropílico (IPA) al 99 % o un spray limpiacontactos electrónico de secado rápido sin residuo."
+    },
+    {
+      "question": "¿Un timbre con protección IP55 aguanta lluvia directa todo el invierno sin techo?",
+      "answer": "Resiste chubascos moderados, pero en fachadas azotadas por viento horizontal durante años acaba cediendo la goma. Añadir una visera económica de lluvia multiplica por tres la vida útil del pulsador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inalambricos-exterior-impermeables-largo-alcance",
+    "mejores-timbres-inalambricos-sin-pilas-cineticos",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 210,
+  "slug": "reolink-battery-doorbell-2k-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Reolink Battery Doorbell 2K: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de Reolink Battery Doorbell 2K en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "reolink battery doorbell 2k analisis",
+  "secondaryKeywords": [
+    "reolink battery doorbell 2k opiniones",
+    "reolink battery doorbell 2k precio amazon",
+    "reolink battery doorbell 2k especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Reolink Battery Doorbell 2K) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Reolink Battery Doorbell 2K"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 7.000 mAh / 8–24V AC",
+    "connectivitySpec": "WiFi doble banda 2.4 / 5 GHz",
+    "storageSpec": "microSD 256 GB + Reolink Home Hub",
+    "installSpec": "Sin cables o timbre mecánico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1417,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Reolink Battery Doorbell 2K combina encuadre cuadrado 1:1 (2048×2048, 150°×150° de cabeza a pies), WiFi de doble banda 2,4/5 GHz, batería de 7.000 mAh y grabación local gratuita en microSD de hasta 256 GB o Reolink Home Hub sin suscripción. A diferencia de los Reolink PoE y WiFi cableados, sí puede hacer sonar tu campanilla mecánica clásica, aunque no graba de forma continua 24/7 ni ofrece RTSP directo sin el hub.",
+  "comparisonTable": {
+    "caption": "Reolink Battery Doorbell 2K frente a sus tres rivales directos sin suscripción obligatoria",
+    "headers": [
+      "Modelo",
+      "Resolución y formato",
+      "Batería",
+      "Grabación local",
+      "Campanilla mecánica",
+      "WiFi"
+    ],
+    "rows": [
+      [
+        "Reolink Battery Doorbell 2K",
+        "2K 4 MP (2048×2048, 1:1)",
+        "7.000 mAh integrada",
+        "microSD 256 GB / Home Hub",
+        "Sí (cableado 8–24V)",
+        "2.4 y 5 GHz"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5 MP (180° diag.)",
+        "10.000 mAh integrada",
+        "microSD 512 GB",
+        "No (incluye chime)",
+        "Solo 2.4 GHz"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "2K Dual Cam (rostro+suelo)",
+        "Extraíble rápida",
+        "8 GB eMMC / HomeBase 3",
+        "Sí (16–24V AC)",
+        "Solo 2.4 GHz"
+      ],
+      [
+        "Reolink WiFi (D340W)",
+        "2K+ 5 MP (180° diag.)",
+        "No (solo cableado)",
+        "microSD 256 GB + RTSP",
+        "No (incluye chime)",
+        "2.4 y 5 GHz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Battery Doorbell 2K (WiFi Dual Band)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Viviendas que quieren encuadre 1:1, WiFi 5 GHz y cero cuotas sin obras ni cable Ethernet",
+      "powerSpec": "Batería 7.000 mAh USB-C o 8–24V AC / 24V DC",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz (WPA/WPA2)",
+      "storageSpec": "microSD hasta 256 GB + Reolink Home Hub",
+      "priceRange": "119–149 € / 129–149 $",
+      "keySpecs": [
+        "Sensor 4 MP 2048×2048 (1:1) a 15 fps con HDR",
+        "Campo visual 150° H × 150° V × 180° D",
+        "Detección IA local: personas, vehículos y paquetes",
+        "Certificación IP65 (-10 °C a 55 °C), 160 × 48 × 29,5 mm"
+      ],
+      "pros": [
+        "Formato cuadrado perfecto para ver simultáneamente la cara del visitante y paquetes en el suelo",
+        "Doble banda WiFi 2,4 y 5 GHz poco frecuente en timbres a batería",
+        "Cero suscripción para detección IA local y almacenamiento en microSD o Home Hub",
+        "Compatible con campanillas mecánicas clásicas, Reolink Chime, Alexa y Google Home"
+      ],
+      "cons": [
+        "Batería integrada no extraíble: obliga a desmontar la unidad para recargar por USB-C",
+        "No permite grabación continua 24/7 ni pre-roll largo incluso si se cablea para carga lenta",
+        "Sin RTSP/ONVIF nativo en la propia cámara a batería (exige Home Hub para integración LAN)"
+      ],
+      "analysis": "Con el lanzamiento del Battery Doorbell 2K, Reolink corrigió las dos limitaciones que echaban para atrás a muchos compradores de sus modelos cableados: no depender de un transformador ni perder la campanilla mecánica interior, y ofrecer por fin un ángulo vertical de 150° reales con proporción cuadrada 1:1. En la práctica entrega una nitidez sobresaliente en HDR, alertas de paquetes sin pagar un euro al mes y conexión WiFi de 5 GHz que evita la saturación de los pisos urbanos. Su única concesión frente al D340W cableado es el comportamiento en reposo: aunque lo conectes a un par de hilos de 8–24V AC, funciona por detección de eventos para preservar la batería y no sustituye a una cámara PoE de grabación continua.",
+      "queryES": "Reolink Battery Doorbell 2K",
+      "queryUS": "Reolink Video Doorbell Battery 2K"
+    },
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Alternativa Mayor Autonomía",
+      "bestFor": "Quienes prefieren batería más grande (10.000 mAh), IP66 y microSD de hasta 512 GB por menos dinero",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 2K 5 MP con ángulo 180°",
+        "Certificación IP66 reforzada",
+        "Visión nocturna en color con foco"
+      ],
+      "pros": [
+        "Batería superior (10.000 frente a 7.000 mAh) y mejor sellado exterior IP66",
+        "Grabación 24/7 habilitada si se cablea a corriente fija"
+      ],
+      "cons": [
+        "Carece de banda WiFi de 5 GHz y tampoco tiene batería extraíble"
+      ],
+      "analysis": "Frente al Reolink de batería, el Tapo D235 resulta más económico, aguanta algo más entre recargas gracias a sus 10.000 mAh y aporta visión nocturna en color junto a sellado IP66. Reolink responde con doble banda WiFi 5 GHz, compatibilidad con timbres mecánicos y el ecosistema abierto Reolink Home Hub.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    },
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Alternativa Batería Extraíble",
+      "bestFor": "Entradas donde sacar el timbre entero para cargar resulta incómodo o se desea doble lente",
+      "powerSpec": "Batería extraíble / 16–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase 3",
+      "storageSpec": "8 GB eMMC + HomeBase 3 opcional",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble cámara 2K frontal + 1080p inferior",
+        "Batería intercambiable de liberación rápida",
+        "Doble foco LED nocturno en color"
+      ],
+      "pros": [
+        "No deja la puerta sin timbre mientras se recarga la batería en casa",
+        "Visión de paquetes sin deformación de ojo de pez gracias al segundo sensor"
+      ],
+      "cons": [
+        "Precio ligeramente superior y exige 16–24V AC si decides cablearlo"
+      ],
+      "analysis": "Si vives en una casa con tráfico intenso donde tocará cargar el timbre cada tres meses, la batería extraíble del Eufy E340 es mucho más cómoda que desmontar todo el Reolink Battery Doorbell. También supera al Reolink en geometría óptica sobre el felpudo gracias a su lente inferior dedicada.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-encuadre-1-1",
+      "heading": "Diseño exterior, tamaño y ventaja real del vídeo cuadrado 1:1",
+      "paragraphs": [
+        "Con 160 × 48 × 29,5 mm y un peso de 231 gramos, el Reolink Battery Doorbell es algo más alto y grueso que el modelo D340P cableado para poder alojar la batería interna de 7.000 mAh. Su chasis mantiene un acabado minimalista negro mate con certificación IP65 y rango térmico oficial de -10 °C a 55 °C, suficiente para inviernos europeos y veranos cálidos bajo una pequeña visera.",
+        "La gran estrella del equipo está en su sensor CMOS 1/3,11\" de 4 megapíxeles (2048 × 2048 a 15 fps). El campo de visión de 150° horizontal por 150° vertical elimina por fin el dilema entre encuadrar la cara de un adulto alto o ver la caja de mensajería apoyada justo al pie de la puerta. El procesado HDR controla correctamente cielos despejados, mientras que por la noche emplea LEDs infrarrojos nítidos en blanco y negro."
+      ]
+    },
+    {
+      "id": "autonomia-y-carga-cableada",
+      "heading": "Autonomía real de 7.000 mAh y qué ocurre si lo conectas a 8–24V AC",
+      "paragraphs": [
+        "Reolink cifra la autonomía en hasta 5 meses en uso típico (y hasta 6 meses al enlazarlo con el Reolink Home Hub, que asume parte del tráfico de red y ahorro energético). En entradas residenciales tranquilas con 10 a 15 activaciones diarias esa cifra es realista; en puertas que dan directamente a una acera peatonal con decenas de detecciones al día, conviene esperar entre 6 y 10 semanas por carga.",
+        "Una ventaja notable es su compatibilidad amplia de cableado existente: acepta entre 8 y 24V AC (o 24V DC) para realizar carga lenta continua (trickle charge) y además hacer sonar el timbre mecánico de pared. Aun cableado, recuerda que la cámara sigue operando bajo lógica de batería —despierta por PIR/pulsación y no graba 24/7 continuos—."
+      ],
+      "callout": {
+        "label": "Aclaración importante para usuarios de Home Assistant",
+        "text": "Si compras este modelo pensando en integrarlo directo en Frigate o Blue Iris por RTSP igual que el Reolink PoE D340P, ten cuidado: la versión de batería no mantiene un servidor RTSP encendido permanentemente por ahorro energético. Para domótica continua en LAN, elige el D340P o el D340W."
+      }
+    },
+    {
+      "id": "almacenamiento-y-notificaciones",
+      "heading": "Almacenamiento local sin cuotas, detección IA y notificaciones con imagen",
+      "paragraphs": [
+        "La ranura trasera admite tarjetas microSD de hasta 256 GB para almacenar clips activados por movimiento, personas, vehículos o paquetes directamente en el equipo. Si te preocupa que un ladrón arranque el timbre llevándose la tarjeta, puedes vincularlo al Reolink Home Hub interior, donde el vídeo se guarda cifrado dentro de la vivienda (hasta 8 cámaras y dos ranuras microSD de 512 GB).",
+        "Todas las categorías de detección inteligente y las respuestas rápidas de voz vienen incluidas gratis. Lo único que exige suscripción a Reolink Cloud son las notificaciones enriquecidas con miniatura fotográfica en el móvil (Rich Notifications) en las regiones donde opera su nube."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-es",
+      "heading": "¿Para quién compensa comprar el Reolink Battery Doorbell 2K?",
+      "paragraphs": [
+        "Es una compra acertadísima si vives en un piso o chalet sin cable de red ni posibilidad de obra, recibes paquetes a menudo y deseas un ángulo completo de cabeza a pies con doble banda WiFi de 5 GHz y cero cuotas mensuales. También brilla para quienes quieren conservar su timbre ding-dong tradicional sin instalar relés complicados.",
+        "En cambio, descártalo si priorizas extracción rápida de batería para no dejar la entrada descubierta (mejor Eufy E340), si deseas la mayor batería absoluta y sellado IP66 (mejor Tapo D235) o si exiges grabación continua 24/7 y RTSP nativo (mejor Reolink D340P PoE o D340W WiFi)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Reolink Battery Doorbell 2K incluye el Chime interior en todas las cajas?",
+      "answer": "Depende del pack elegido en Amazon: existen versiones independientes (pensadas para enlazarse a un timbre mecánico existente, Alexa, Google Home o Home Hub) y paquetes en kit que ya incluyen el Reolink Chime enchufable."
+    },
+    {
+      "question": "¿Si lo cableo al transformador de 8–24V AC puedo grabar las 24 horas?",
+      "answer": "No. Incluso conectado a corriente alterna para carga de mantenimiento, el firmware del modelo a batería únicamente graba clips desencadenados por movimiento o pulsación. Para grabación continua 24/7 necesitas los modelos D340P (PoE) o D340W (WiFi cableado)."
+    },
+    {
+      "question": "¿Las notificaciones con foto en la pantalla bloqueada son gratis?",
+      "answer": "Las alertas de texto y de llamada son totalmente gratuitas. Las vistas previas con imagen (Rich Notifications) dependen de Reolink Cloud y, salvo promociones puntuales de nivel básico, requieren suscripción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

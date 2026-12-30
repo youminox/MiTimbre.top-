@@ -1,0 +1,227 @@
+{
+  "id": 188,
+  "slug": "ezviz-ep3x-pro-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Ezviz EP3x Pro: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Review técnica completa del Ezviz EP3x Pro en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto honesto.",
+  "primaryKeyword": "ezviz ep3x pro analisis",
+  "secondaryKeywords": [
+    "ezviz ep3x pro opiniones",
+    "ezviz ep3x pro precio amazon",
+    "ezviz ep3x pro especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (Ezviz EP3x Pro) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "Ezviz EP3x Pro"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería 5.200 mAh + Solar / 8–24V AC",
+    "connectivitySpec": "WiFi 2,4 GHz + Chime CH1 (en kit)",
+    "storageSpec": "32 GB eMMC integrados (sin cuota)",
+    "installSpec": "Puerta exterior / Chalet sin cables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ezviz EP3x Pro destaca entre los videotimbres a batería sin suscripción por integrar doble cámara (2K frontal de 162° + 1080p inferior de 155° para paquetes), 32 GB de memoria interna eMMC gratuita y un pequeño panel solar incluido en la caja para olvidarte de recargas si le da el sol. Es ideal para casas con entregas frecuentes que no quieren pagar cuotas, aunque su batería no es extraíble y trabaja solo en WiFi de 2,4 GHz.",
+  "comparisonTable": {
+    "caption": "Ezviz EP3x Pro frente a sus tres rivales directos a batería en Amazon",
+    "headers": [
+      "Modelo",
+      "Cámaras / resolución",
+      "Batería y recarga",
+      "Memoria sin cuota",
+      "Panel solar incluido",
+      "WiFi"
+    ],
+    "rows": [
+      [
+        "Ezviz EP3x Pro",
+        "Dual: 2K (3MP) + 1080p (2MP)",
+        "5.200 mAh fija / 8–24V / solar",
+        "32 GB eMMC interna",
+        "Sí (1,2 W en caja)",
+        "2,4 GHz"
+      ],
+      [
+        "Eufy E340 Dual Cam",
+        "Dual: 2K + 1080p suelo",
+        "Extraíble / 16–24V AC",
+        "8 GB eMMC + HomeBase",
+        "No (se compra aparte)",
+        "2,4 GHz"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "Simple: 2K 5MP · 180°",
+        "10.000 mAh fija / 8–24V AC",
+        "microSD hasta 512 GB",
+        "No",
+        "2,4 GHz"
+      ],
+      [
+        "Ring Battery Plus",
+        "Simple: 1536p · 150°×150°",
+        "Extraíble / 8–24V AC",
+        "No (requiere Ring Home)",
+        "No",
+        "2,4 GHz (según revisión)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz EP3x Pro",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Chalet o vivienda con sol parcial que quiere doble lente, 32 GB sin cuota y panel solar incluido",
+      "powerSpec": "Batería 5.200 mAh / Panel solar 1,2 W / 8–24V AC",
+      "connectivitySpec": "WiFi 2,4 GHz (802.11 b/g/n)",
+      "storageSpec": "32 GB eMMC interna (sin suscripción obligatoria)",
+      "priceRange": "119–149 € / 129–159 $",
+      "keySpecs": [
+        "Lente principal 2K (2048×1296, 162° diagonal) a 15 fps",
+        "Lente inferior 1080p (1920×1080, 155° diagonal) para paquetes",
+        "32 GB de memoria eMMC integrada + opción CloudPlay",
+        "Visión nocturna en color con LED integrado hasta 6 m",
+        "Protección IP65 + alarma antisabotaje"
+      ],
+      "pros": [
+        "Incluye panel solar de 1,2 W (240 mA) y cuña angular en la caja",
+        "32 GB internos dan para varios meses de clips sin pagar cuotas ni comprar microSD",
+        "Doble óptica que cubre rostros y cajas apoyadas en el felpudo sin puntos ciegos",
+        "Cambiador de voz y alarma acústica antisabotaje integrados"
+      ],
+      "cons": [
+        "Batería integrada de 5.200 mAh no extraíble si no hay sol ni cableado",
+        "Sin soporte para WiFi 5 GHz ni Apple HomeKit nativo",
+        "Si arrancan el timbre de la pared se llevan la memoria eMMC integrada"
+      ],
+      "analysis": "La apuesta del Ezviz EP3x Pro resulta muy inteligente frente a los kits que obligan a sumar accesorios por separado. En lugar de vender un timbre a batería desnudo con 8 GB, Ezviz entrega en un único paquete la doble cámara (2K superior más 1080p mirando al suelo), 32 GB eMMC listos para grabar nada más vincular la app y un panel solar compacto de 1,2 W con su plantilla de montaje. En la práctica, si la fachada recibe dos horas diarias de sol directo o muy buena claridad, la batería de 5.200 mAh se mantiene estable sin necesidad de descolgarlo para cargar por USB-C. La nitidez diurna es sólida en ambas lentes y la detección IA diferencia personas y paquetes reduciendo falsas alarmas. El principal compromiso está en la seguridad del dato frente a robo físico: al ir la memoria soldada en el cuerpo exterior, conviene valorar el kit con CloudPlay opcional o instalarlo bien alto con tornillería segura.",
+      "queryES": "Ezviz EP3x Pro",
+      "queryUS": "EZVIZ EP3x Pro"
+    },
+    {
+      "name": "Eufy Video Doorbell E340 Dual Cam",
+      "badge": "Alternativa con batería extraíble",
+      "bestFor": "Portales sin sol donde prefieres cambiar la batería en segundos y guardar en HomeBase interior",
+      "powerSpec": "Batería extraíble / 16–24V AC",
+      "connectivitySpec": "WiFi 2,4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC + HomeBase opcional en el interior",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Doble cámara 2K frontal + 1080p inferior",
+        "Batería de liberación rápida",
+        "Compatible con base Eufy S380"
+      ],
+      "pros": [
+        "La batería se extrae sin desmontar el soporte del marco",
+        "Ampliable a grabación segura dentro de casa con HomeBase S380"
+      ],
+      "cons": [
+        "Más caro y no trae panel solar en la caja"
+      ],
+      "analysis": "Si tu entrada da a un rellano interior o porche sombrío donde el panel solar del Ezviz EP3x Pro no rendirá, el Eufy E340 ofrece una experiencia diaria más cómoda gracias a su celda intercambiable y a la posibilidad futura de blindar tus vídeos dentro de una HomeBase.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Alternativa mayor batería",
+      "bestFor": "Quienes prefieren una sola lente de 180° y 10.000 mAh con ranura microSD de hasta 512 GB",
+      "powerSpec": "Batería 10.000 mAh / 8–24V AC",
+      "connectivitySpec": "WiFi 2,4 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 2K 5MP de 180° diagonal",
+        "Batería integrada de 10.000 mAh",
+        "Certificación IP66"
+      ],
+      "pros": [
+        "Casi el doble de capacidad de batería que el Ezviz EP3x Pro",
+        "Admite tarjetas microSD grandes y suele ser más económico"
+      ],
+      "cons": [
+        "No incorpora segunda lente inferior dedicada ni panel solar incluido"
+      ],
+      "analysis": "El Tapo D235 sacrifica la doble cámara y el panel solar para ofrecer una batería de 10.000 mAh capaz de aguantar medio año largo por carga y un sellado IP66 superior en zonas muy lluviosas.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-camara-y-calidad-imagen",
+      "heading": "Rendimiento real de la doble óptica: 2K frontal y 1080p al felpudo",
+      "paragraphs": [
+        "El Ezviz EP3x Pro (modelo CS-EP3x) monta un cuerpo plateado y negro de 166,6 × 50,2 × 31,6 mm (276 g) que alberga dos sensores CMOS independientes trabajando a 15 fps con compresión H.265/H.264. El superior, de 3 MP (2048×1296, óptica f/2.2 con 162° en diagonal), encuadra con holgura a visitantes de cualquier estatura. El inferior, de 2 MP (1920×1080, 155° en diagonal), apunta en picado hacia el umbral para confirmar exactamente dónde apoya el mensajero la caja.",
+        "Por la noche entra en juego el LED blanco integrado de visión nocturna en color con alcance útil de hasta 6 metros. Aunque no sustituye a un foco de fachada potente, evita el típico rostro quemado por infrarrojos a menos de un metro y permite distinguir el color de una chaqueta o logotipo de mensajería. En interiores muy oscuros puedes alternar entre modo infrarrojo discreto y luz blanca."
+      ]
+    },
+    {
+      "id": "bateria-panel-solar-cableado",
+      "heading": "Batería de 5.200 mAh, panel solar incluido y opción cableada 8–24V AC",
+      "paragraphs": [
+        "Uno de los atractivos decisivos del EP3x Pro frente al Eufy E340 es que la propia caja incluye un pequeño panel solar fotovoltaico IP65 (126 × 56 × 44 mm, 1,2 W, 240 mA a 8,1 V) con cable y plantilla de taladro. Colocado en una fachada orientada al sur o al este con insolación directa parcial, resulta suficiente para compensar el consumo de reposo y 8–12 detecciones diarias.",
+        "Ahora bien, si vives en un piso con rellano techado o bajo un porche norteño sin sol, la celda interna de litio de 5.200 mAh exigirá desmontar el equipo entero mediante el pin de extracción para recargarlo por puerto USB-C cada 2 o 3 meses dependiendo del tráfico. La alternativa más robusta en ese caso es aprovechar dos hilos existentes de 8 a 24V AC (el EP3x Pro los admite con los terminales en U incluidos en el paquete) para mantener carga permanente."
+      ],
+      "callout": {
+        "label": "Vigila la versión del kit",
+        "text": "En Amazon conviven anuncios del Ezviz EP3x Pro solo (timbre + panel solar) y del kit EP3x Pro + CH1 (añade la campanilla enchufable CH1 de 72 dB con 20 tonos y función de ayuda de señal WiFi). Comprueba el contenido antes de finalizar el pedido."
+      }
+    },
+    {
+      "id": "almacenamiento-emmc-y-privacidad",
+      "heading": "32 GB eMMC integrados: ventajas y riesgo ante robo",
+      "paragraphs": [
+        "La memoria eMMC de 32 GB evita comprar tarjetas microSD o suscripciones, guardando hasta seis meses de eventos (10 minutos diarios en H.265).",
+        "Al ir soldada dentro de la unidad exterior, un robo físico se llevaría los clips; Ezviz lo mitiga con alarma antisabotaje, bloqueo por cuenta y zonas de privacidad."
+      ]
+    },
+    {
+      "id": "deteccion-ia-chime-y-asistentes",
+      "heading": "Sensor PIR, paquetes y compatibilidad Alexa/Google",
+      "paragraphs": [
+        "El sensor PIR (120°, hasta 5 m) despierta el equipo y la IA diferencia personas y paquetes; incluye también cambiador de voz para mayor privacidad.",
+        "Ofrece vista en directo en Alexa y Google Assistant, pero no incluye Apple HomeKit nativo ni RTSP/ONVIF para grabadores NVR (mejor Reolink D340P en ese caso)."
+      ]
+    },
+    {
+      "id": "veredicto-ezviz-ep3x-pro",
+      "heading": "¿Para quién vale la pena el Ezviz EP3x Pro?",
+      "paragraphs": [
+        "Encaja en chalets o portales con algo de sol diario que buscan doble cámara, panel solar y 32 GB gratis en una sola caja bajo 150 €.",
+        "Descártalo en rellanos sombríos donde necesites batería extraíble, redes solo 5 GHz o respaldo local dentro de casa mediante hub/NVR."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Ezviz EP3x Pro funciona sin suscripción mensual CloudPlay?",
+      "answer": "Sí. Gracias a los 32 GB de memoria eMMC integrados en el propio timbre puedes ver eventos pasados, alertas de personas y detección de paquetes sin pagar ninguna cuota mensual. La nube CloudPlay es totalmente opcional."
+    },
+    {
+      "question": "¿El panel solar incluido mantiene la batería cargada en invierno o días nublados?",
+      "answer": "En fachadas con exposición directa al sol al menos 2 horas al día suele compensar sobradamente un uso doméstico moderado. En semanas muy nubladas o zonas con mucho tránsito peatonal la carga puede bajar gradualmente, obligando a una recarga puntual mediante USB-C o a conectarlo a un transformador de 8–24V AC."
+    },
+    {
+      "question": "¿Necesito el timbre interior Ezviz CH1 para escuchar las llamadas dentro de casa?",
+      "answer": "Solo si no quieres depender exclusivamente de las notificaciones del móvil o de un altavoz Alexa/Google. Si compras el kit EP3x Pro + CH1, además de escuchar melodías de hasta 72 dB dentro de la vivienda, la campanilla CH1 actúa como apoyo para estabilizar la señal WiFi del timbre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

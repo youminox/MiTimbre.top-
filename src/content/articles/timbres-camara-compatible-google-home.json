@@ -1,0 +1,223 @@
+{
+  "id": 264,
+  "slug": "timbres-camara-compatible-google-home",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videotimbres-inteligentes-bateria",
+  "title": "Mejores Timbres Compatibles con Google Home y Nest Hub",
+  "metaDescription": "Comparativa de timbres compatibles google home en Amazon: analizamos Google Nest Doorbell y TP-Link Tapo D235 con tabla técnica y guía de compra.",
+  "primaryKeyword": "timbres compatibles google home",
+  "secondaryKeywords": [
+    "timbres compatibles google home amazon",
+    "mejores opciones google nest doorbell"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Google Nest Doorbell",
+    "TP-Link Tapo D235",
+    "Eufy E340"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería / 8–24V AC",
+    "connectivitySpec": "WiFi 2.4/5 GHz + Google Home",
+    "storageSpec": "3 h gratis / microSD / eMMC",
+    "installSpec": "Hogares Android y Nest Hub"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1344,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Google Nest Doorbell (Batería) es la opción más integrada con Google Home, Nest Hub y Android gracias a sus avisos nativos, doble banda WiFi y tres horas de historial gratuito. Si buscas mayor nitidez 2K y grabación local en microSD sin cuotas, gana el TP-Link Tapo D235. Para vigilar paquetes en el suelo con doble cámara y 0 €/mes destaca el Eufy E340.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de timbres compatibles con Google Home y Nest Hub",
+    "headers": [
+      "Modelo",
+      "Resolución y relación",
+      "Integración Nest Hub",
+      "Alimentación",
+      "Almacenamiento",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Google Nest Doorbell",
+        "960×1280 HDR · 3:4",
+        "Nativa instantánea",
+        "Batería o 8–24V AC",
+        "3 h gratis + Nest Aware",
+        "Android y Nest Hub"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP (2560×1920) · 180°",
+        "Vía Google Assistant",
+        "10.000 mAh o 8–24V AC",
+        "microSD 512 GB (0 €/mes)",
+        "Calidad-precio 0 €"
+      ],
+      [
+        "Eufy E340",
+        "Dual Cam 2K + 1080p",
+        "Vía Google Assistant",
+        "Batería o 16–24V AC",
+        "8 GB local + HomeBase",
+        "Doble cámara 0 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Google Nest Doorbell (Batería)",
+      "badge": "Mejor Integración Nativa",
+      "bestFor": "Usuarios de Google Home, teléfonos Android y pantallas Nest Hub que priorizan sencillez total",
+      "powerSpec": "Batería sellada USB-C o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 y 5 GHz",
+      "storageSpec": "3 h gratis + Nest Aware opcional",
+      "priceRange": "149–199 € / 149–179 $",
+      "keySpecs": [
+        "Encuadre vertical 3:4 con HDR equilibrado",
+        "IA local de personas, paquetes y vehículos",
+        "Memoria interna temporal ante cortes WiFi",
+        "Gestión directa dentro de Google Home"
+      ],
+      "pros": [
+        "Sin apps adicionales: historial, ajustes y respuesta en Google Home",
+        "Tres horas de eventos recientes gratis sin suscripción",
+        "El mejor HDR del segmento cuando hay sol fuerte a contraluz",
+        "Doble banda WiFi 2.4/5 GHz más estable en pisos densos"
+      ],
+      "cons": [
+        "Menor detalle al ampliar detalles lejanos frente a un sensor 2K",
+        "Batería sellada: se desmonta entero para cargar por USB-C"
+      ],
+      "analysis": "Dentro de los timbres compatibles google home, Nest juega con ventaja absoluta en software. Proyecta llamadas en Nest Hub o Chromecast con retardo mínimo, envía vistas previas animadas a Android y relojes Wear OS y equilibra contraluces muy fuertes gracias a su HDR vertical 3:4. Además incluye tres horas de clips por evento sin coste mensual y memoria temporal si el router se reinicia. Si necesitas 30 o 60 días de historial, Nest Aware tiene la ventaja de cubrir todas tus cámaras del domicilio bajo una única cuota por vivienda.",
+      "queryES": "Google Nest Doorbell Bateria",
+      "queryUS": "Google Nest Doorbell Battery"
+    },
+    {
+      "name": "TP-Link Tapo D235 2K",
+      "badge": "Mejor Calidad-Precio Sin Cuota",
+      "bestFor": "Hogares con Google Home que buscan vídeo 2K, IP66 y microSD sin pagar cuotas recurrentes",
+      "powerSpec": "Batería 10.000 mAh o 8–24V AC",
+      "connectivitySpec": "WiFi 2.4 GHz (chime incluido)",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "95–129 € / 99–139 $",
+      "keySpecs": [
+        "Sensor 2K 5MP (2560×1920) con 180°",
+        "Visión nocturna en color y sellado IP66",
+        "Grabación continua 24/7 si se cablea a 8–24V AC",
+        "Campanilla interior enchufable incluida"
+      ],
+      "pros": [
+        "Precio bajo de partida y cero suscripción obligatoria",
+        "Gran nitidez real y batería de 10.000 mAh de larga autonomía",
+        "Protección exterior IP66 frente a lluvia intensa y polvo"
+      ],
+      "cons": [
+        "Sin WiFi 5 GHz ni batería extraíble",
+        "Historial microSD y audio bidireccional se gestionan en app Tapo"
+      ],
+      "analysis": "Por menos de 130 €, el Tapo D235 supera al Nest Doorbell en resolución bruta (5 MP frente a 1,2 MP), ángulo de 180°, sellado IP66 y autonomía en batería pura. Enlazándolo a Google Home podrás decir 'Ok Google, muéstrame la puerta principal' para lanzar el directo en tu Nest Hub o Google TV; el único compromiso consiste en abrir la app Tapo cuando quieras consultar la línea temporal de la tarjeta microSD de hasta 512 GB o responder con voz rápida sin cortes.",
+      "queryES": "TP-Link Tapo D235",
+      "queryUS": "TP-Link Tapo D235"
+    },
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "Mejor Doble Lente Sin Cuota",
+      "bestFor": "Casas con entregas frecuentes que exigen batería extraíble y 8 GB locales listos de serie",
+      "powerSpec": "Batería extraíble o 16–24V AC (30 VA)",
+      "connectivitySpec": "WiFi 2.4 GHz / HomeBase S380",
+      "storageSpec": "8 GB eMMC sin cuota",
+      "priceRange": "149–179 € / 149–179 $",
+      "keySpecs": [
+        "Dual Cam: frontal 2K + inferior 1080p",
+        "Doble foco LED nocturno en color hasta 5 m",
+        "Batería intercambiable de liberación rápida",
+        "Ampliable con Eufy HomeBase S380"
+      ],
+      "pros": [
+        "Vigila el suelo y las entregas sin ángulo ciego",
+        "8 GB internos cifrados incluidos sin comprar microSD",
+        "Batería desmontable muy cómoda para recargas"
+      ],
+      "cons": [
+        "Carga en Nest Hub más lenta que el Nest nativo",
+        "Sin audio bidireccional directo desde la pantalla Nest Hub"
+      ],
+      "analysis": "El Eufy E340 elimina el ángulo ciego típico de los porches profundos gracias a su cámara inferior dedicada exclusivamente a paquetería, suma doble foco LED frontal para obtener color real de noche e integra 8 GB internos sin ninguna suscripción. Funciona con Google Assistant para anuncios de timbre y visualización bajo demanda en pantallas Nest Hub, sacrificando únicamente la experiencia integrada todo-en-uno propia de Google.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-nativo-vs-asistente-google",
+      "heading": "Integración nativa frente a cuenta externa en Google Home",
+      "paragraphs": [
+        "El detalle decisivo que no siempre destaca la ficha de Amazon es la profundidad real de integración. Solo el Google Nest Doorbell es nativo al cien por cien: permite hablar desde el Nest Hub, consultar la cronología en la pestaña Actividad de Google Home y recibir notificaciones enriquecidas con miniatura directamente en el sistema.",
+        "Las marcas de terceros (TP-Link Tapo y Eufy) se vinculan con 'Funciona con Google' para proyectar vídeo bajo demanda y anunciar visitas en tus altavoces, manteniendo la reproducción histórica, el ajuste de zonas de movimiento y el audio bidireccional dentro de sus aplicaciones propias."
+      ]
+    },
+    {
+      "id": "nest-aware-vs-microsd-en-google-home",
+      "heading": "Nest Aware por hogar frente a almacenamiento local microSD o eMMC",
+      "paragraphs": [
+        "A diferencia de Ring —que cobra su plan básico por cada cámara individual—, Nest Aware factura por dirección completa (~6–10 €/$ al mes según país y modalidad de 30 o 60 días de eventos). Eso significa que una sola cuota cubre simultáneamente el timbre y todas las cámaras Nest adicionales de la vivienda.",
+        "Si únicamente vas a instalar un timbre en tu entrada y no prevés ampliar el ecosistema con más cámaras, un equipo local como el Tapo D235 o el Eufy E340 recupera la diferencia económica en menos de año y medio gracias a la ausencia de pagos fijos."
+      ],
+      "callout": {
+        "label": "Prueba antes de pagar cuota",
+        "text": "Evalúa el Nest Doorbell sin plan durante las primeras semanas: sus 3 horas de clips gratuitos por evento suelen bastar en pisos para comprobar quién llamó mientras estabas fuera haciendo un recado."
+      }
+    },
+    {
+      "id": "anuncios-nest-hub-y-android",
+      "heading": "Anuncios de visitantes en Nest Mini, Nest Hub y Google TV",
+      "paragraphs": [
+        "Activar la opción 'Anuncios de visitantes' convierte tus altavoces Google repartidos por habitaciones y plantas en campanillas interiores inalámbricas, al tiempo que muestra la imagen en directo en la pantalla de la cocina o en un televisor con Google TV y Chromecast.",
+        "Para quienes trabajan desde casa o tienen niños pequeños, combinar estos anuncios con horarios de silencio en cada altavoz concreto mantiene el descanso intacto sin detener la grabación en la línea temporal."
+      ]
+    },
+    {
+      "id": "wifi-5ghz-contraluz-y-bateria",
+      "heading": "WiFi de doble banda, luz frontal y comportamiento en frío",
+      "paragraphs": [
+        "El Google Nest Doorbell (Batería) añade soporte WiFi de doble banda (2.4 y 5 GHz), muy valioso en edificios urbanos con la banda de 2.4 GHz congestionada y un router relativamente cerca del recibidor.",
+        "En climas fríos durante el invierno, recuerda que tanto el Nest Doorbell como el Tapo D235 llevan batería interna sellada: si no se cablean a un transformador de 8–24V AC, las bajas temperaturas reducen temporalmente la autonomía de las celdas de litio y obligan a retirar toda la unidad para cargarla dentro de casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo comprar para Google Home según tu vivienda",
+    "paragraphs": [
+      "Elige Google Nest Doorbell (Batería) si valoras una experiencia sin fricción dentro de una sola aplicación, sufres contraluz fuerte en el portal, utilizas Android y pantallas Nest Hub a diario y te encajan sus tres horas gratis o el plan Nest Aware por hogar.",
+      "Compra el TP-Link Tapo D235 si prefieres mayor resolución 2K, resistencia exterior IP66, chime incluido y cero cuotas mensuales. Si los paquetes apoyados en el suelo y la comodidad de una batería extraíble mandan en tu decisión, quédate con el Eufy Video Doorbell E340."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hablar desde un Nest Hub con un Tapo D235 o Eufy E340?",
+      "answer": "Habitualmente solo permiten visualizar la transmisión de vídeo en la pantalla del Nest Hub; la conversación bidireccional integrada directamente en la interfaz de Nest Hub suele quedar reservada al Google Nest Doorbell nativo."
+    },
+    {
+      "question": "¿El Nest Doorbell a batería graba 24/7 si lo cableo?",
+      "answer": "No. El cableado de 8–24V AC mantiene cargada la batería interna pero sigue grabando únicamente por eventos. La grabación continua 24/7 en la nube exige el modelo Nest Doorbell con cable y Nest Aware Plus."
+    },
+    {
+      "question": "¿Funciona bien Google Home con un iPhone?",
+      "answer": "Sí, la app de Google Home en iOS ofrece alertas push, vídeo en directo e historial completo, aunque las vistas previas animadas en pantalla de bloqueo y la integración con reloj inteligente lucen mejor en Android y Wear OS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-camara-calidad-precio",
+    "mejores-videotimbres-bateria-sin-cables",
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual"
+  ]
+}

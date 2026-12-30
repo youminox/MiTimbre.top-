@@ -1,0 +1,158 @@
+{
+  "id": 285,
+  "slug": "como-asignar-extensiones-sip-para-desvio-a-fijo-o-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Desvío SIP del Videoportero a Teléfono Fijo o Móvil",
+  "metaDescription": "Guía práctica sobre extension sip videoportero desvio: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "extension sip videoportero desvio",
+  "secondaryKeywords": [
+    "guia extension sip videoportero desvio",
+    "extension sip videoportero desvio paso a paso",
+    "solucion extension sip videoportero desvio"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre extension sip videoportero desvio, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE IEEE 802.3af o 12V DC",
+    "connectivitySpec": "Ethernet SIP + PBX / Softphone",
+    "storageSpec": "TF / NVR / registro de centralita",
+    "installSpec": "Oficinas, clínicas y naves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desviar un videoportero SIP a un teléfono fijo o móvil debes registrarlo como una extensión independiente en tu centralita IP (Asterisk/FreePBX, 3CX, Grandstream UCM o router VoIP), hacer que el botón marque un grupo de timbrado interno (ring group) con teléfonos IP y app softphone, activar el códec G.711/H.264 con DTMF RFC 2833 para abrir la puerta con tecla y configurar un desvío automático al número móvil si nadie responde en 15–20 segundos.",
+  "products": [
+    {
+      "name": "Fanvil i16SV SIP Video Intercom",
+      "badge": "Estación SIP Profesional",
+      "bestFor": "Oficinas, almacenes y despachos que integran el acceso en su centralita VoIP existente",
+      "powerSpec": "PoE IEEE 802.3af o 12V DC",
+      "connectivitySpec": "Ethernet 10/100 + 2 líneas SIP + ONVIF/RTSP",
+      "storageSpec": "Ranura TF interna + NVR externo",
+      "priceRange": "199–259 € / 215–269 $",
+      "keySpecs": [
+        "Soporte estándar SIP 2.0 (2 cuentas simultáneas)",
+        "Carcasa antivandálica de aluminio fundido IP65 / IK10",
+        "2 relés de control de puerta con apertura DTMF"
+      ],
+      "pros": [
+        "Compatible con 3CX, Asterisk, Grandstream, Yeastar y routers con servidor SIP",
+        "Audio limpio de 3W con cancelación de eco y vídeo H.264"
+      ],
+      "cons": [
+        "Requiere conocimientos básicos de redes VoIP para ajustar NAT y códigos DTMF"
+      ],
+      "analysis": "Al soportar dos cuentas SIP y envío directo de vídeo H.264 junto a DTMF RFC 2833, el Fanvil i16SV se integra sin licencias cerradas en cualquier centralita local o en la nube para desviar llamadas de recepción hacia fijos o móviles.",
+      "queryES": "Fanvil i16SV SIP",
+      "queryUS": "Fanvil i16SV SIP intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plan-de-numeracion-sip",
+      "heading": "Estructura recomendada de extensiones y grupos de llamada",
+      "paragraphs": [
+        "El error más frecuente en oficinas pequeñas consiste en programar el botón exterior para que marque directamente el número de teléfono del responsable. Ese enfoque rompe la redundancia cuando esa persona está comunicando, de viaje o fuera de horario. Lo correcto es crear una arquitectura modular dentro de tu PBX (centralita):"
+      ],
+      "table": {
+        "caption": "Esquema práctico de numeración SIP para acceso de oficina con desvío",
+        "headers": [
+          "Elemento en PBX",
+          "Extensión sugerida",
+          "Función concreta",
+          "Configuración clave"
+        ],
+        "rows": [
+          [
+            "Videoportero exterior",
+            "201",
+            "Origina la llamada al pulsar el botón",
+            "Sin permisos de marcación externa (solo internos)"
+          ],
+          [
+            "Teléfonos fijos recepción",
+            "101, 102, 103",
+            "Atienden llamadas locales con vídeo/audio",
+            "Audio G.711 + vídeo H.264"
+          ],
+          [
+            "Móvil por app softphone",
+            "110",
+            "Recibe llamada VoIP por WiFi o 4G/5G",
+            "Push notifications (Linphone / Wave / 3CX)"
+          ],
+          [
+            "Grupo de timbrado (Ring Group)",
+            "600",
+            "El botón marca 600; suenan 101–103 y 110",
+            "Estrategia ringall; timeout 18 segundos"
+          ],
+          [
+            "Desvío a móvil / fijo GSM",
+            "Troncal SIP / FXO",
+            "Respaldo si nadie responde el grupo 600",
+            "Activar solo en horario comercial o guardia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-dtmf-y-codecs",
+      "heading": "Códecs de vídeo, audio temprano y tonos DTMF para abrir la puerta",
+      "paragraphs": [
+        "Una vez creadas las credenciales de la extensión 201 (usuario, contraseña aleatoria larga e IP de la centralita), introduce esos datos en la interfaz web del videoportero. Activa los códecs G.711 A-law (PCMA en Europa) o µ-law (PCMU en América) en primera prioridad, junto con H.264 en perfil Baseline para asegurar que los teléfonos fijos de recepción puedan previsualizar la imagen antes incluso de descolgar (early media).",
+        "Para que el usuario pueda abrir la cerradura eléctrica pulsando una tecla (por ejemplo # o 00*) durante la conversación —incluso desde un teléfono móvil desviado por la red celular—, ajusta el modo DTMF en ambos extremos a RFC 2833 (o RFC 4733). Evita el modo «In-Band», ya que la compresión de voz de las operadoras móviles suele deformar el tono y el relé del portero no lo reconoce."
+      ]
+    },
+    {
+      "id": "desvio-voip-vs-pstn",
+      "heading": "App softphone frente a desvío a línea móvil tradicional: qué conviene",
+      "paragraphs": [
+        "Cuando atiendes la llamada fuera de la oficina mediante un softphone registrado en la extensión 110 (por ejemplo 3CX, Grandstream Wave o Linphone conectado por VPN), mantienes el vídeo de la puerta, no pagas tarificación de llamada saliente y las teclas de apertura funcionan con total fiabilidad.",
+        "El desvío clásico hacia un número móvil o fijo convencional a través del troncal SIP/GSM solo debería usarse como respaldo final tras 15–20 segundos sin respuesta (failover). Ten presente que con un desvío telefónico pierdes la señal de vídeo y dependes de que tu operadora VoIP permita presentar el identificador de llamada correcto (CLI spoofing/passthrough) o aplicar el identificador propio de la empresa."
+      ],
+      "callout": {
+        "label": "Seguridad imprescindible en SIP",
+        "text": "Jamás expongas el puerto UDP 5060 del videoportero ni de la centralita abierto directamente a todo internet. Restringe el tráfico por VPN WireGuard/OpenVPN o lista blanca de IP y bloquea en la extensión 201 cualquier ruta hacia llamadas internacionales o tarificación especial."
+      }
+    },
+    {
+      "id": "fallos-de-nat-y-pruebas",
+      "heading": "Cómo evitar llamadas sin audio y cortes tras 30 segundos",
+      "paragraphs": [
+        "Si el teléfono fijo o móvil suena bien pero al descolgar no hay audio —o la llamada se corta exactamente a los 30 segundos—, el culpable habitual es una mala gestión de NAT en el router o la función SIP ALG activada de fábrica. Desactiva SIP ALG en el router principal, declara correctamente las subredes locales y la IP pública en los ajustes NAT de tu centralita y reenvía únicamente los puertos necesarios si no utilizas un túnel VPN.",
+        "Antes de dar la instalación por cerrada, realiza tres pruebas completas: contestar en un fijo interior, contestar en un móvil conectado únicamente a datos 4G/5G (sin WiFi de oficina) y accionar el relé de apertura verificando el cierre automático de la puerta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito una centralita física para desviar un videoportero SIP a un teléfono fijo?",
+      "answer": "No obligatoriamente. Algunos routers domésticos y de oficina (como los AVM Fritz!Box) incorporan un servidor SIP básico, y también puedes usar una centralita ligera en Raspberry Pi, servidor local o en la nube (3CX, Yeastar Cloud)."
+    },
+    {
+      "question": "¿Se puede ver vídeo en un teléfono móvil cuando entra la llamada por desvío GSM normal?",
+      "answer": "No. La red telefónica tradicional solo transporta voz. Para ver la cámara en directo fuera de la oficina necesitas contestar mediante una app softphone SIP conectada a internet o mediante la app en nube del fabricante."
+    },
+    {
+      "question": "¿Qué código DTMF es más seguro para abrir el cerradero eléctrico?",
+      "answer": "Conviene asignar un código de dos a cuatro dígitos más almohadilla (por ejemplo 45# o 2580#) en lugar de un único número simple, evitando aperturas accidentales por ruido ambiente o pulsaciones en el bolsillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

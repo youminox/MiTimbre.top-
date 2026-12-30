@@ -1,0 +1,225 @@
+{
+  "id": 190,
+  "slug": "timbres-reolink-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "videotimbres-cableados-poe",
+  "title": "Timbres Reolink: PoE D340P, WiFi D340W y Batería",
+  "metaDescription": "Por qué Reolink lidera en grabación local RTSP/ONVIF, NVR y Home Assistant sin cuotas mensuales. Diferencias entre sus 3 versiones.",
+  "primaryKeyword": "timbres reolink comparativa",
+  "secondaryKeywords": [
+    "timbres reolink comparativa amazon",
+    "cual elegir reolink d340p poe"
+  ],
+  "searchIntentSummary": "Guía de gama por marca comparando los modelos actuales disponibles en Amazon.",
+  "amazonBrandsModels": [
+    "Reolink D340P PoE",
+    "Reolink D340W WiFi",
+    "Reolink Battery 2K"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "PoE / 12–24V AC / Batería 7.000 mAh",
+    "connectivitySpec": "Ethernet RJ45 o WiFi doble banda",
+    "storageSpec": "microSD 256 GB + NVR / Home Hub",
+    "installSpec": "Viviendas unifamiliares y reformas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1394,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo actual de Reolink, el D340P PoE es la opción más fiable si puedes llevar cable Ethernet Cat5e/Cat6 hasta la puerta; el D340W WiFi conserva exactamente el mismo sensor 5 MP, pre-roll y protocolos RTSP/ONVIF aprovechando dos hilos de 12–24V AC; y el Reolink Battery (D340B) encaja en viviendas sin cables gracias a su batería de 7.000 mAh y encuadre cuadrado 1:1 de cabeza a pies.",
+  "comparisonTable": {
+    "caption": "Gama de videotimbres Reolink disponibles en Amazon: diferencias técnicas clave",
+    "headers": [
+      "Modelo",
+      "Resolución y encuadre",
+      "Alimentación",
+      "Grabación 24/7 / Pre-roll",
+      "RTSP / ONVIF nativo",
+      "Campanilla"
+    ],
+    "rows": [
+      [
+        "Reolink D340P PoE",
+        "2K+ 5MP (4:3 o 3:4 blanco)",
+        "PoE IEEE 802.3af (48V)",
+        "Sí (24/7 + 6 s pre-roll)",
+        "Sí (nativo + Home Assistant)",
+        "Chime RF incluido"
+      ],
+      [
+        "Reolink D340W WiFi",
+        "2K+ 5MP (4:3 o 3:4 blanco)",
+        "12–24V AC / 24V DC",
+        "Sí (24/7 + 6 s pre-roll)",
+        "Sí (nativo + Home Assistant)",
+        "Chime RF incluido"
+      ],
+      [
+        "Reolink Battery (D340B)",
+        "2K 4MP (2048×2048, 1:1)",
+        "Batería 7.000 mAh / 8–24V AC",
+        "No (solo por eventos)",
+        "No directo (requiere Home Hub)",
+        "Opcional / mecánico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE (D340P)",
+      "badge": "Máxima estabilidad",
+      "bestFor": "Obra nueva, reformas o entradas donde se puede tender cable de red RJ45 hasta el exterior",
+      "powerSpec": "PoE IEEE 802.3af (48V) desde switch o inyector",
+      "connectivitySpec": "Ethernet RJ45 10/100 Mbps cableado",
+      "storageSpec": "microSD hasta 256 GB + NVR / FTP / NAS",
+      "priceRange": "95–119 € / 99–119 $",
+      "keySpecs": [
+        "Sensor CMOS 1/2.7\" de 5 MP (2560×1920)",
+        "Versión negra (encuadre 4:3) o blanca (encuadre 3:4)",
+        "Grabación continua 24/7 y pre-roll de 6 segundos",
+        "RTSP, ONVIF, RTMP, HTTPS sin suscripción",
+        "Chime RF enchufable y cuña de 15° incluidos"
+      ],
+      "pros": [
+        "Inmune a caídas de WiFi, muros gruesos e inhibidores de señal",
+        "Un solo cable aporta energía y datos con latencia mínima",
+        "Integración oficial sobresaliente en Home Assistant, Frigate y Synology",
+        "Sin cuotas mensuales obligatorias para IA de personas ni historial largo"
+      ],
+      "cons": [
+        "No acciona carillones electromecánicos clásicos de pared",
+        "No ofrece soporte nativo Apple HomeKit (requiere Scrypted o Homebridge)"
+      ],
+      "analysis": "El D340P es el pilar sobre el que se ha construido la fama de Reolink entre instaladores y entusiastas de la domótica local. Al transportar vídeo y alimentación de 48V sobre un único cable de par trenzado, las alertas al pulsar el botón llegan casi al instante y puedes grabar de forma ininterrumpida 24/7 sobre un NVR o una microSD High Endurance sin preocuparte nunca por baterías ni congestión inalámbrica. Es además uno de los pocos videotimbres de su precio que permite bloquear totalmente la salida a internet y seguir operando en red local por RTSP y ONVIF.",
+      "queryES": "Reolink Video Doorbell PoE D340P",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi (D340W)",
+      "badge": "Mejor si ya tienes 2 hilos",
+      "bestFor": "Viviendas que conservan cables de timbre 12–24V AC pero no pueden pasar cable Ethernet",
+      "powerSpec": "12–24V AC 50/60 Hz o 24V DC (adaptador incluido)",
+      "connectivitySpec": "WiFi doble banda 2,4 y 5 GHz (802.11a/b/g/n)",
+      "storageSpec": "microSD hasta 256 GB + NVR / FTP / NAS",
+      "priceRange": "99–129 € / 99–129 $",
+      "keySpecs": [
+        "Misma óptica 5 MP (2560×1920) a 20 fps",
+        "Doble banda WiFi 2,4 GHz y 5 GHz",
+        "Pre-grabación (pre-roll) y grabación continua 24/7",
+        "Chime RF incluido en la caja",
+        "RTSP / ONVIF nativos para NAS o Home Assistant"
+      ],
+      "pros": [
+        "Reutiliza el cableado de timbre existente sin obra pesada",
+        "Incluye adaptador de corriente DC de 24V y puente para chime viejo",
+        "Conserva al 100 % los protocolos locales y el modo sin nube"
+      ],
+      "cons": [
+        "Sensible a fachadas de hormigón armado si el router está lejos",
+        "Tampoco hace sonar el timbre ding-dong mecánico anterior"
+      ],
+      "analysis": "El D340W existe para resolver el caso más frecuente en casas ya terminadas: aprovechar el par de cables del timbre clásico sin sacrificar ni un ápice de las ventajas del modelo PoE. Mantiene el mismo cuerpo IP65, el sensor 2K+ de 5 MP, la campanilla RF enchufable y la compatibilidad abierta con NVR y Home Assistant. Su única precaución previa es revisar la potencia del transformador (ideal ≥ 16V AC, 30 VA o usar directamente el adaptador enchufable de 24V DC incluido) y medir la intensidad WiFi junto a la puerta.",
+      "queryES": "Reolink Video Doorbell WiFi D340W",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Reolink Video Doorbell Battery (D340B)",
+      "badge": "Sin cables y encuadre 1:1",
+      "bestFor": "Portales sin electricidad ni red Ethernet que buscan ángulo vertical de cabeza a pies sin cuota",
+      "powerSpec": "Batería recargable 7.000 mAh / 8–24V AC o 24V DC",
+      "connectivitySpec": "WiFi doble banda 2,4 y 5 GHz",
+      "storageSpec": "microSD hasta 256 GB + Reolink Home Hub",
+      "priceRange": "119–149 € / 129–149 $",
+      "keySpecs": [
+        "Sensor 2K 4 MP cuadrado (2048×2048) a 15 fps",
+        "Ángulo 150° H × 150° V (180° diagonal)",
+        "Detección local de personas, vehículos y paquetes",
+        "Compatible con timbre mecánico existente al cablear"
+      ],
+      "pros": [
+        "Instalación en minutos sin obras ni cable Ethernet",
+        "Relación de aspecto 1:1 ideal para ver paquetes apoyados bajo la puerta",
+        "Puede conectarse al carillón ding-dong clásico de casa si se cablea"
+      ],
+      "cons": [
+        "No expone RTSP/ONVIF directamente (requiere Reolink Home Hub para integraciones locales)",
+        "Sin grabación continua 24/7 ni pre-roll en modo batería"
+      ],
+      "analysis": "La llegada del modelo a batería D340B cubrió el único hueco que tenía Reolink frente a Eufy y Ring. A cambio de renunciar a la grabación continua 24/7 para preservar su batería sellada de 7.000 mAh, introduce una relación de aspecto cuadrada de 2048×2048 píxeles perfecta para entradas estrechas y compatibilidad con timbres mecánicos clásicos si decides alimentarlo por cable de 8–24V AC. Eso sí: los usuarios avanzados de Frigate o Home Assistant deben saber que este modelo duerme para ahorrar energía y necesita un Reolink Home Hub intermedio para exponer streams locales.",
+      "queryES": "Reolink Video Doorbell Battery 2K",
+      "queryUS": "Reolink Battery Video Doorbell 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-color-negro-vs-blanco",
+      "heading": "Un detalle poco conocido: Reolink negro (4:3) frente a Reolink blanco (3:4)",
+      "paragraphs": [
+        "Al navegar por Amazon en los modelos D340P y D340W no solo estás eligiendo un color estético para combinar con la fachada. La versión negra tradicional monta el sensor en orientación apaisada 4:3 (134° horizontal × 97° vertical), excelente para jardines amplios, entradas de garaje y aceras donde interesa vigilar el movimiento lateral.",
+        "La edición blanca se diseñó pensando en pisos, adosados y rellanos estrechos: gira el encuadre a formato vertical 3:4 para ofrecer mayor cobertura desde la cabeza del visitante hasta los paquetes situados en el felpudo, además de incorporar en muchos lotes detección de paquetería afinada y menor calentamiento bajo el sol de verano."
+      ],
+      "callout": {
+        "label": "No confundas D340P/W con Battery en domótica",
+        "text": "Si tu objetivo es conectar el timbre a Frigate, Blue Iris, Synology Surveillance Station o Home Assistant sin accesorios extra, compra D340P o D340W. El modelo Battery solo entrega flujos RTSP a través de un Reolink Home Hub."
+      }
+    },
+    {
+      "id": "chimes-y-compatibilidad-mecanica",
+      "heading": "Campanillas incluidas y qué pasa con tu timbre ding-dong de pared",
+      "paragraphs": [
+        "En las cajas del D340P PoE y el D340W WiFi viene incluido el Chime enchufable de Reolink, que enlaza por radiofrecuencia directa con el timbre exterior (evitando depender del WiFi para sonar si cae internet). Dispone de diez melodías y buen nivel de volumen, aunque el soporte oficial para activar el viejo timbre mecánico de la pared está reservado exclusivamente al modelo de batería cuando se instala cableado.",
+        "Si necesitas cubrir dos plantas grandes con un D340P o D340W, puedes añadir chimes adicionales de Reolink emparejados al mismo pulsador o aprovechar automatizaciones en Alexa, Google Home y altavoces domésticos vía Home Assistant para anunciar las visitas en cada estancia."
+      ]
+    },
+    {
+      "id": "grabacion-local-home-hub-nvr",
+      "heading": "Almacenamiento sin cuotas: microSD, NVR o Home Hub",
+      "paragraphs": [
+        "Los tres modelos admiten microSD de hasta 256 GB sin cuota mensual. En grabación continua 24/7 (D340P/D340W) usa tarjetas High Endurance.",
+        "Frente a robo físico, D340P y D340W envían vídeo a FTP, NAS Synology o NVR; el D340B respalda clips dentro de casa mediante un Reolink Home Hub."
+      ]
+    },
+    {
+      "id": "requisitos-electricos-y-instalacion",
+      "heading": "Cableado requerido por cada versión antes de instalar",
+      "paragraphs": [
+        "El D340P exige cable Cat5e/Cat6 desde un switch o inyector PoE IEEE 802.3af (48V), previendo espacio detrás para la cápsula RJ45 estanca.",
+        "El D340W acepta 12–24V AC o 24V DC e incluye puente para anular la bobina del carillón viejo. El D340B opera con batería (USB-C) o carga por 8–24V AC."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar entre los tres timbres Reolink",
+    "paragraphs": [
+      "Si puedes pasar cable Cat6 hasta la puerta, el D340P PoE es el más estable de su precio. Si conservas dos hilos sin Ethernet, el D340W mantiene sensor, pre-roll y protocolos locales.",
+      "Elige el Battery (D340B) para pisos sin electricidad o si quieres encuadre 1:1 compatible con tu timbre mecánico cableado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las notificaciones con foto (Rich Notifications) en Reolink requieren suscripción?",
+      "answer": "En la app oficial de Reolink, las notificaciones con miniatura instantánea suelen vincularse al plan opcional Reolink Cloud. Sin embargo, si integras un D340P o D340W en Home Assistant o envías alertas por SMTP/Telegram desde la propia cámara, puedes recibir capturas instantáneas gratis."
+    },
+    {
+      "question": "¿Funcionan los timbres Reolink con Echo Show y Google Nest Hub?",
+      "answer": "Sí, los tres modelos son compatibles con Amazon Alexa y Google Assistant para ver el vídeo en directo bajo demanda y emitir anuncios al pulsar el timbre, aunque las cargas de imagen son más ágiles en las versiones cableadas PoE y WiFi que en la de batería."
+    },
+    {
+      "question": "¿Puedo alimentar el Reolink D340P PoE con un transformador antiguo de 16V AC?",
+      "answer": "No. La variante PoE está diseñada para recibir alimentación 48V IEEE 802.3af sobre el cable Ethernet RJ45 (aunque existen inyectores específicos para PoE). Si solo tienes 16V AC sin Ethernet, elige la variante D340W WiFi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-inteligentes-sin-suscripcion-mensual",
+    "mejores-videotimbres-cableados-poe",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

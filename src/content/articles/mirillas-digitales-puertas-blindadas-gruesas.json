@@ -1,0 +1,258 @@
+{
+  "id": 148,
+  "slug": "mirillas-digitales-puertas-blindadas-gruesas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "departamentos-mirillas-telefonillos",
+  "title": "Mejores Mirillas Digitales para Puertas Blindadas",
+  "metaDescription": "Comparativa de mirilla digital puertas blindadas acorazadas en Amazon: analizamos Ezviz DP2C y Ezviz CP4 con tabla técnica y guía de compra.",
+  "primaryKeyword": "mirilla digital puertas blindadas acorazadas",
+  "secondaryKeywords": [
+    "mirilla digital puertas blindadas acorazadas amazon",
+    "mejores opciones ezviz dp2c"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Ezviz DP2C",
+    "Ezviz CP4",
+    "AYR 760 WiFi"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Batería interna recargable / pilas",
+    "connectivitySpec": "WiFi 2.4 GHz (antena interior)",
+    "storageSpec": "microSD local sin cuota",
+    "installSpec": "Hojas gruesas 35–110 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una puerta blindada o acorazada gruesa (55 a 110 mm), la Ezviz DP2C ofrece la mejor relación calidad-precio global con batería de 4.600 mAh, pantalla de 4,3 pulgadas y microSD local siempre que el agujero mida entre 16,5 y 50 mm. Si prefieres pantalla táctil y compatibilidad USB-C desde 14 mm de diámetro, elige la Ezviz CP4. Cuando tu prioridad es un diseño exterior idéntico a una mirilla tradicional en acabado latón o níquel, la AYR 760 WiFi encaja directamente en puertas de 38 a 110 mm y 14 mm de perforación.",
+  "comparisonTable": {
+    "caption": "Comparativa de mirillas digitales compatibles con puertas blindadas y acorazadas",
+    "headers": [
+      "Modelo",
+      "Grosor de puerta",
+      "Diámetro mirilla",
+      "Pantalla interior",
+      "Resolución y ángulo",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Ezviz DP2C",
+        "35 – 105 mm",
+        "16,5 – 50 mm",
+        "4,3\" LCD (botón)",
+        "1080p · 155° D",
+        "4.600 mAh (Micro-USB)"
+      ],
+      [
+        "Ezviz CP4",
+        "35 – 105 mm",
+        "14 – 50 mm (rev. USB-C)*",
+        "4,3\" táctil color",
+        "1080p · 155° D",
+        "4.600 mAh (USB-C / Micro)"
+      ],
+      [
+        "AYR 760 WiFi",
+        "38 – 110 mm",
+        "14 mm estándar",
+        "2,8\" LCD compacta",
+        "HD · gran angular",
+        "Batería recargable"
+      ],
+      [
+        "Ezviz HP4",
+        "35 – 105 mm",
+        "14 – 50 mm",
+        "4,3\" color (botón)",
+        "1080p · 155° D",
+        "4.600 mAh (hasta 150 días)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz DP2C Mirilla Digital",
+      "badge": "Ganadora Calidad-Precio",
+      "bestFor": "Puertas blindadas con orificio de 16,5 mm o mayor que buscan pantalla amplia y cero cuotas",
+      "powerSpec": "Batería litio recargable 4.600 mAh (5V DC)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 256/512 GB + CloudPlay opcional",
+      "priceRange": "99–125 € / 109–139 $",
+      "keySpecs": [
+        "Puertas de 35 a 105 mm / agujero 16,5–50 mm",
+        "Pantalla LCD de 4,3 pulgadas",
+        "Cámara 1080p (155° diagonal) + IR 5 m",
+        "Sensor PIR 110° hasta 6 metros"
+      ],
+      "pros": [
+        "Tornillería multipaso sólida que abraza puertas blindadas pesadas sin holgura",
+        "Tarjeta microSD segura en el monitor interior (inaccesible desde el rellano)",
+        "Autonomía real de 60 a 90 días en descansillos con paso moderado",
+        "Audio bidireccional claro y aviso inmediato en el móvil al pulsar el timbre"
+      ],
+      "cons": [
+        "No encaja en orificios europeos de 14 mm sin ensanchar la chapa 2,5 mm",
+        "Pantalla no táctil y puerto Micro-USB en lugar de USB-C"
+      ],
+      "analysis": "La Ezviz DP2C es el superventas indiscutible en Amazon porque equilibra precio, fiabilidad WiFi y sujeción mecánica robusta para puertas blindadas. Al incluir distintos largos de tornillo roscado directamente al cabezal exterior de aleación metálica, queda firmemente aplomada en puertas de madera y acero de hasta 105 mm. Como la electrónica WiFi reside dentro del piso, supera con holgura la barrera de la chapa acorazada. Su único freno técnico es exigir 16,5 mm de diámetro mínimo, algo a revisar antes de comprar si vives en un bloque con mirillas clásicas de 14 mm.",
+      "queryES": "Ezviz DP2C mirilla digital",
+      "queryUS": "EZVIZ DP2C Peephole Doorbell"
+    },
+    {
+      "name": "Ezviz CP4 Mirilla Táctil",
+      "badge": "Mejor Pantalla Táctil",
+      "bestFor": "Familias con niños o mayores que quieren manejar la pantalla tocándola y prefieren USB-C",
+      "powerSpec": "Batería litio recargable 4.600 mAh",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD local hasta 512 GB + CloudPlay",
+      "priceRange": "129–159 € / 139–169 $",
+      "keySpecs": [
+        "Pantalla táctil a color de 4,3 pulgadas",
+        "Cámara 1080p con 155° + visión nocturna IR",
+        "Grosor puerta 35–105 mm / 14–50 mm (ver. Type-C)",
+        "Botón físico exterior con timbre integrado"
+      ],
+      "pros": [
+        "Manejo mucho más intuitivo mediante pantalla táctil a color",
+        "La revisión Type-C admite agujeros desde 14 mm sin taladrar",
+        "Cuerpo interior más fino (115,5 × 85,5 × 24,5 mm) con diseño sobrio"
+      ],
+      "cons": [
+        "Cuesta entre 30 y 40 € más que la DP2C ofreciendo el mismo sensor 1080p",
+        "Comprueba en la caja que compras la revisión actualizada USB-C (14 mm)"
+      ],
+      "analysis": "La Ezviz CP4 toma toda la plataforma óptica y de batería de la DP2C y la eleva con una pantalla táctil capacitiva mucho más agradable de usar en el día a día. Para hogares con personas mayores que agradecen tocar directamente la pantalla en lugar de navegar por menús con botones laterales, la mejora de ergonomía justifica el sobreprecio. En puertas blindadas con agujero de 14 mm, su revisión moderna Type-C evita sacar el taladro.",
+      "queryES": "Ezviz CP4 mirilla digital",
+      "queryUS": "EZVIZ CP4 Peephole Doorbell"
+    },
+    {
+      "name": "AYR 760 WiFi",
+      "badge": "Más Discreta (Acabado Clásico)",
+      "bestFor": "Comunidades de propietarios estrictas que no admiten cabezales exteriores llamativos",
+      "powerSpec": "Batería de litio recargable",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "Memoria/app según configuración",
+      "priceRange": "135–169 € / 149–185 $",
+      "keySpecs": [
+        "Compatible con puertas de 38 a 110 mm",
+        "Diámetro de perforación estándar de 14 mm",
+        "Acabados en latón satinado o níquel mate",
+        "Pantalla interior compacta de 2,8 pulgadas"
+      ],
+      "pros": [
+        "Soporta puertas acorazadas de hasta 110 mm sin accesorios extra",
+        "Aspecto exterior muy cercano a una mirilla tradicional de ferretería",
+        "Montaje directo en taladros de 14 mm habituales en España"
+      ],
+      "cons": [
+        "Pantalla interior bastante más pequeña (2,8\") que las de 4,3\" de Ezviz",
+        "App móvil y detección inteligente menos refinadas que el ecosistema Ezviz"
+      ],
+      "analysis": "AYR es un especialista español en herrajes de seguridad, y eso se nota en la parte mecánica de la 760 WiFi: entra sin retocar en taladros de 14 mm y abraza puertas blindadas y acorazadas de hasta 110 mm con acabados que no desentonan en fincas clásicas ni despiertan quejas vecinales. A cambio, sacrificas tamaño de pantalla interior (2,8 pulgadas frente a las 4,3 pulgadas de Ezviz) y menor madurez de software frente a DP2C o CP4.",
+      "queryES": "AYR 760 WiFi mirilla digital",
+      "queryUS": "AYR 760 WiFi digital peephole"
+    },
+    {
+      "name": "Ezviz HP4 Mirilla Digital",
+      "badge": "Mejor Autonomía en Reposición",
+      "bestFor": "Segundas residencias o pisos con tráfico bajo que buscan espaciar recargas",
+      "powerSpec": "Batería recargable 4.600 mAh (hasta 150 días)",
+      "connectivitySpec": "WiFi 2.4 GHz",
+      "storageSpec": "microSD hasta 512 GB + CloudPlay",
+      "priceRange": "115–145 € / 125–155 $",
+      "keySpecs": [
+        "Puertas de 35–105 mm y mirilla 14–50 mm",
+        "Monitor de 4,3\" con visión en directo",
+        "Cámara 1080p con gran angular de 155°"
+      ],
+      "pros": [
+        "Optimización energética pensada para estirar la batería hasta 5 meses",
+        "Compatible de fábrica con agujeros de 14 mm"
+      ],
+      "cons": [
+        "Carece de algunas funciones táctiles directas de la gama CP4/DP2"
+      ],
+      "analysis": "Si dudas entre la DP2C y la CP4 pero quieres un punto intermedio compatible con orificios de 14 mm y mayor eficiencia energética en espera, la HP4 completa el catálogo de Ezviz con una propuesta muy equilibrada para puertas acorazadas.",
+      "queryES": "Ezviz HP4 mirilla digital",
+      "queryUS": "EZVIZ HP4 Peephole Doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-puerta-hueca-vs-blindada",
+      "heading": "Por qué una puerta blindada exige revisar el espesor real",
+      "paragraphs": [
+        "En puertas huecas o de madera estándar (35–45 mm) vale casi cualquier mirilla. Al sumar chapas de acero y aislamiento, una blindada mide 55–85 mm y una acorazada alcanza 90–110 mm.",
+        "Muchos kits baratos traen tornillos cortos válidos solo hasta 65 mm y cables planos demasiado justos. Confirma siempre en ficha el grosor máximo real antes de pedir."
+      ]
+    },
+    {
+      "id": "el-dilema-14-mm-vs-16-5-mm",
+      "heading": "Diámetro del agujero: 14 mm frente a 16,5 mm",
+      "paragraphs": [
+        "La mayoría de pisos españoles y latinoamericanos montan mirillas clásicas de 14 mm. La Ezviz DP2C pide 16,5 mm mínimo, obligando a agrandar el paso en acero si no quieres cambiar de modelo.",
+        "Para evitar el taladro ve directo a referencias nativas desde 14 mm: AYR 760 WiFi, Ezviz HP4 o la revisión USB-C de la Ezviz CP4 (verifica 14–50 mm en el anuncio)."
+      ],
+      "callout": {
+        "label": "Seguridad y privacidad en el rellano",
+        "text": "Todas guardan la microSD en la pantalla interior: nadie puede extraer tus vídeos desde el pasillo."
+      }
+    },
+    {
+      "id": "senal-wifi-y-pir-en-descansillos",
+      "heading": "WiFi y sensor de movimiento en rellanos",
+      "paragraphs": [
+        "Como el chip WiFi de 2,4 GHz va dentro del monitor interior, la chapa metálica no bloquea el router. Las llamadas llegan más rápido y la batería rinde mejor.",
+        "En rellanos muy transitados o frente al ascensor, baja la sensibilidad PIR o activa grabación solo tras pulsación para no agotar los 4.600 mAh en semanas."
+      ]
+    },
+    {
+      "id": "cuando-recurrir-a-ayr-762-o-120mm",
+      "heading": "Si tu puerta supera los 110 mm",
+      "paragraphs": [
+        "Las acorazadas con doble panel decorativo de 115–120 mm exceden el tope Ezviz (105 mm). Valora la AYR 762 (hasta 120 mm) o un videotimbre cableado en el marco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra",
+    "paragraphs": [
+      "Mide grosor de hoja y diámetro del hueco sin el tubo óptico.",
+      "Con 16,5 mm o más compra la Ezviz DP2C; con 14 mm y pantalla grande elige Ezviz CP4 (USB-C) o HP4; para máxima discreción clásica, la AYR 760 WiFi."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Ezviz DP2C para una puerta acorazada de 95 mm?",
+      "answer": "Sí, siempre que el diámetro del agujero sea al menos de 16,5 mm. Su rango oficial de espesor compatible abarca desde 35 hasta 105 mm e incluye tornillería larga para puertas blindadas y acorazadas."
+    },
+    {
+      "question": "¿Es obligatorio pagar suscripción CloudPlay en las mirillas Ezviz?",
+      "answer": "No. Tanto la DP2C como la CP4 y la HP4 incluyen ranura microSD en la propia pantalla interior (hasta 256 o 512 GB según revisión), lo que permite consultar el historial completo sin pagar cuotas mensuales."
+    },
+    {
+      "question": "¿Cómo se ve la pantalla de la AYR 760 frente a la Ezviz CP4?",
+      "answer": "La AYR 760 monta un display compacto de 2,8 pulgadas orientado a ocupar poco en puertas discretas, mientras que la Ezviz CP4 ofrece una pantalla táctil a color de 4,3 pulgadas mucho más cómoda para personas mayores."
+    },
+    {
+      "question": "¿Se puede apagar el aviso de movimiento para no grabar a los vecinos?",
+      "answer": "Sí. En la configuración de la app puedes desactivar la detección automática PIR y dejar el sistema en modo bajo demanda, activándose únicamente cuando alguien pulsa el timbre o cuando tú miras desde dentro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mirillas-digitales-camara-wifi-departamentos",
+    "mejores-adaptadores-inteligentes-telefonillos-universales",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

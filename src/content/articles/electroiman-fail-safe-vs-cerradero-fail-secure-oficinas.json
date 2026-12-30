@@ -1,0 +1,163 @@
+{
+  "id": 42,
+  "slug": "electroiman-fail-safe-vs-cerradero-fail-secure-oficinas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Fail-Safe vs Fail-Secure en Control de Accesos",
+  "metaDescription": "Guía práctica sobre fail safe vs fail secure control acceso: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "fail safe vs fail secure control acceso",
+  "secondaryKeywords": [
+    "guia fail safe vs fail secure control acceso",
+    "fail safe vs fail secure control acceso paso a paso",
+    "solucion fail safe vs fail secure control acceso"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre fail safe vs fail secure control acceso, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "12V / 24V DC continuo o pulso",
+    "connectivitySpec": "Relé NC / NO contacto seco",
+    "storageSpec": "Seguridad y evacuación",
+    "installSpec": "Oficinas, clínicas y locales"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 956,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En control de accesos, un sistema Fail-Safe (como un electroimán) se desbloquea automáticamente al cortarse la electricidad, priorizando la evacuación rápida de personas en caso de incendio. Uno Fail-Secure (como la mayoría de cerraderos eléctricos de 12V) permanece bloqueado desde fuera sin corriente, priorizando la seguridad antirrobo del local mientras permite salir desde dentro con la manilla mecánica.",
+  "products": [
+    {
+      "name": "SECO-LARM Enforcer E-941SA-600PQ",
+      "badge": "Electroimán Fail-Safe UL",
+      "bestFor": "Puertas de cristal, aluminio o rutas de evacuación en oficinas que deban liberarse ante un corte de luz",
+      "powerSpec": "12V DC (500 mA) o 24V DC (250 mA) continuo",
+      "connectivitySpec": "Sensor de cierre (bond) + relé 3 A + LED estado",
+      "storageSpec": "No aplica (cerradura electromagnética)",
+      "priceRange": "85–119 € / 89–119 $",
+      "keySpecs": [
+        "Fuerza de retención de 272 kg (600 lb)",
+        "Cuerpo de aluminio anodizado con LED bicolor",
+        "Certificaciones UL 294 / UL 864 / UL 10C"
+      ],
+      "pros": [
+        "Sin magnetismo residual: la hoja se libera limpia al cortar la alimentación",
+        "Incluye protección MOV frente a picos inductivos en la bobina"
+      ],
+      "cons": [
+        "Requiere fuente continua con batería de respaldo (SAI) si no quieres puertas abiertas en un apagón"
+      ],
+      "analysis": "En oficinas modernas con mamparas de vidrio o doble hoja donde no cabe un cerradero empotrado, el E-941SA-600PQ ofrece retención sólida y cumplimiento claro de la lógica Fail-Safe cuando se combina con pulsador de salida y corte de emergencia.",
+      "queryES": "electroiman 280 kg 12V 24V control acceso",
+      "queryUS": "SECO-LARM Enforcer E-941SA-600PQ Maglock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "logica-electrica-nc-no",
+      "heading": "La diferencia real al caerse la luz: Fail-Safe frente a Fail-Secure",
+      "paragraphs": [
+        "Elegir mal entre una cerradura Fail-Safe y una Fail-Secure no solo genera problemas operativos tras un simple apagón: puede incumplir la normativa contra incendios de tu oficina o dejar atrapado al personal en una emergencia. Ambos términos describen qué hace la puerta en ausencia de energía eléctrica.",
+        "Un electroimán Fail-Safe necesita alimentación permanente (habitualmente 12V o 24V DC) para mantener sujeta la placa metálica; en cuanto se interrumpe la corriente en la borna NC (Normalmente Cerrado), la puerta queda libre de inmediato. Por el contrario, un cerradero eléctrico Fail-Secure recibe solo un pulso breve de apertura en la borna NO (Normalmente Abierto): si se va la luz, la pestaña sigue trabada desde la calle."
+      ]
+    },
+    {
+      "id": "tabla-fail-safe-vs-fail-secure",
+      "heading": "Comparativa técnica de seguridad, consumo y montaje",
+      "paragraphs": [
+        "Esta tabla ayuda a decidir la solución exacta según el tipo de acceso, la normativa local y la estructura física del marco:"
+      ],
+      "table": {
+        "caption": "Electroimán Fail-Safe frente a cerradero eléctrico Fail-Secure",
+        "headers": [
+          "Criterio",
+          "Electroimán (Fail-Safe)",
+          "Cerradero eléctrico (Fail-Secure)"
+        ],
+        "rows": [
+          [
+            "Estado sin electricidad",
+            "Desbloqueado (paso libre)",
+            "Bloqueado desde el exterior"
+          ],
+          [
+            "Salida desde el interior",
+            "Pulsador salida + emergencia verde",
+            "Manilla antipánico / mecánica libre"
+          ],
+          [
+            "Consumo eléctrico",
+            "Continuo (0,25–0,5 A por puerta)",
+            "Solo pulso al abrir (1–5 s)"
+          ],
+          [
+            "Tipo de puerta ideal",
+            "Cristal, aluminio, doble hoja",
+            "Madera, acero o blindada con resbalón"
+          ],
+          [
+            "Fallo sin batería SAI",
+            "Vulnerable a intrusión en apagón",
+            "Mantiene el cierre físico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-incendios-evacuacion",
+      "heading": "Evacuación y pulsador verde de emergencia: lo que nunca debe faltar",
+      "paragraphs": [
+        "En locales públicos, despachos y pasillos clasificados como vías de evacuación, las normativas europeas y americanas exigen salida franca sin necesidad de llave ni lector de tarjetas. Si instalas un electroimán Fail-Safe en esa puerta, debe cumplir tres requisitos obligatorios de seguridad:"
+      ],
+      "bullets": [
+        "Conectar un pulsador manual de emergencia (caja verde rearmable) que corte físicamente el cable de alimentación del electroimán en serie, sin depender del software del videoportero.",
+        "Integrar un relé de la central de detección de incendios para liberar instantáneamente el magnetismo al sonar la alarma de humos.",
+        "Añadir una fuente de alimentación con batería de plomo/litio (tipo SAI 12V) si quieres impedir que un ladrón abra el acceso principal simplemente bajando el diferencial exterior."
+      ]
+    },
+    {
+      "id": "puertas-exteriores-y-servidores",
+      "heading": "Cuándo el cerradero Fail-Secure es la elección correcta",
+      "paragraphs": [
+        "En puertas perimetrales que dan a la calle, trasteros, despachos con documentación sensible y salas de servidores no conviene dejar el acceso abierto durante cada corte de suministro eléctrico de madrugada. Un cerradero eléctrico Fail-Secure combinado con una cerradura mecánica de función paso libre interior (manilla o barra antipánico) resuelve ambas exigencias: nadie entra sin credencial ni energía, pero cualquier empleado dentro sale al instante girando la manilla."
+      ],
+      "callout": {
+        "label": "Protege el relé de tu videoportero IP",
+        "text": "Muchos videoporteros alimentan la bobina directamente desde un contacto seco interno limitado a 1 A o 2 A. Instala siempre un diodo flyback (1N4007 en antiparalelo sobre la bobina DC) o un relé intermedio con fuente externa dedicada para que los picos de retorno electromagnético no quemen la placa del portero."
+      }
+    },
+    {
+      "id": "calor-ruido-y-mantenimiento",
+      "heading": "Detalles de instalación que evitan averías en el primer año",
+      "paragraphs": [
+        "Un electroimán permanentemente energizado suele templarse al tacto (35–45 °C), algo normal dentro de sus márgenes de diseño, pero exige un cierrapuertas hidráulico bien regulado y soportes en L o ZL firmemente atornillados: si la puerta golpea torcida o deja apenas medio milímetro de separación respecto a la placa de hierro, la fuerza real de retención cae a menos de la mitad y podría ceder con un empujón.",
+        "En cerraderos Fail-Secure conviene comprobar la precarga mecánica del resbalón: si la junta de goma del marco empuja la puerta hacia fuera con demasiada presión, el pestillo quedará bloqueado y solo zumbando sin llegar a liberar la hoja. Deja siempre 1–2 mm de holgura limpia y verifica el funcionamiento con la puerta cerrada antes de entregar las tarjetas de acceso a los empleados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cerradero eléctrico Fail-Secure suena al abrir y un electroimán no?",
+      "answer": "Sí en corriente alterna (AC), donde el cerradero produce el clásico zumbido. En corriente continua (DC) el cerradero hace un clic seco silencioso, mientras que el electroimán es completamente silencioso salvo el golpe de la hoja al soltarse."
+    },
+    {
+      "question": "¿Existen cerraderos eléctricos en versión Fail-Safe?",
+      "answer": "Sí. Muchos cerraderos profesionales de marcas como Dorcas, Jis o Effeff se fabrican en versión inversa (normalmente abierta sin tensión) para combinar estética empotrada con lógica Fail-Safe en puertas de evacuación."
+    },
+    {
+      "question": "¿Puedo conectar un electroimán de 12V directamente a la salida del timbre Ezviz o Reolink?",
+      "answer": "En Reolink PoE no existe salida de relé. En Ezviz HP5/HP7 la salida de cerradero está diseñada para pulsos breves y no soporta alimentación continua de un electroimán; debes intercalar obligatoriamente una fuente de 12V DC externa con control por contacto seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 97,
+  "slug": "bticino-tegui-classe-100x16e-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "BTicino / Tegui Classe 100X16E: Análisis, Opiniones y Pros/Contras",
+  "metaDescription": "Análisis de BTicino / Tegui Classe 100X16E en Amazon: especificaciones reales, instalación, almacenamiento, comparativa frente a rivales y veredicto.",
+  "primaryKeyword": "bticino tegui classe 100x16e analisis",
+  "secondaryKeywords": [
+    "bticino / tegui classe 100x16e opiniones",
+    "bticino / tegui classe 100x16e precio amazon",
+    "bticino / tegui classe 100x16e especificaciones"
+  ],
+  "searchIntentSummary": "Análisis profundo de un modelo exacto de Amazon (BTicino / Tegui Classe 100X16E) comparado frente a 2-3 rivales.",
+  "amazonBrandsModels": [
+    "BTicino / Tegui Classe 100X16E"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos SCS (18–27V DC)",
+    "connectivitySpec": "WiFi 2.4 GHz + App Home + Security",
+    "storageSpec": "Nube básica (eventos / sin cuotas)",
+    "installSpec": "Sustitución directa BTicino/Tegui"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BTicino / Tegui Classe 100X16E (ref. 344682 / 344786) es la actualización inteligente más fiable cuando tu vivienda o comunidad ya dispone de un sistema de videoportero de 2 hilos digitales SCS de BTicino o Tegui. Permite sustituir el monitor antiguo sin cambiar el cableado ni tocar la placa de la calle, añadiendo pantalla LCD de 5 pulgadas, WiFi integrado, llamada al móvil en la app Home + Security, bucle inductivo para audífonos y 4 teclas táctiles configurables sin cuotas mensuales.",
+  "comparisonTable": {
+    "caption": "Classe 100X16E frente a otros monitores conectados de 2 hilos y kits completos",
+    "headers": [
+      "Modelo",
+      "Compatibilidad bus",
+      "Pantalla",
+      "App / Conectividad",
+      "Reemplaza placa exterior",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "BTicino/Tegui Classe 100X16E",
+        "2 hilos SCS (BTicino/Tegui)",
+        "5\" LCD color (no táctil)",
+        "WiFi · Home + Security",
+        "No (solo monitor)",
+        "295–385 € / Solo EU"
+      ],
+      [
+        "BTicino Classe 300EOS",
+        "2 hilos SCS",
+        "5\" táctil vertical",
+        "WiFi · Alexa integrada",
+        "No (solo monitor)",
+        "440–540 € / Solo EU"
+      ],
+      [
+        "Fermax VEO-XS WiFi",
+        "DUOX / DUOX Plus",
+        "4,3\" color",
+        "WiFi · Blue app",
+        "No (solo monitor)",
+        "240–310 € / Solo EU"
+      ],
+      [
+        "Ezviz HP7 (Kit completo)",
+        "2 hilos propios Ezviz",
+        "7\" táctil color",
+        "WiFi dual · Ezviz app",
+        "Sí (incluye placa 2K)",
+        "259–329 € / 279–349 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BTicino / Tegui Classe 100X16E WiFi (344682)",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Pisos en comunidades BTicino/Tegui de 2 hilos o chalets que quieren desviar llamadas al móvil sin cambiar placa",
+      "powerSpec": "Alimentación desde BUS SCS 18–27V DC",
+      "connectivitySpec": "WiFi 2.4 GHz + Bluetooth inicial",
+      "storageSpec": "Registro de llamadas/fotos en app (sin microSD)",
+      "priceRange": "295–385 €",
+      "keySpecs": [
+        "Monitor manos libres con pantalla LCD color de 5 pulgadas",
+        "2 teclas físicas (colgar/descolgar) + 3 táctiles + 4 programables",
+        "Joystick lateral para brillo, contraste, color y volumen",
+        "Bucle inductivo integrado y modo Estudio Profesional"
+      ],
+      "pros": [
+        "Actualización real en comunidades (hasta 22 viviendas sin fuente extra)",
+        "No requiere cuotas mensuales para desviar llamadas y abrir el portal desde el móvil",
+        "Conserva los configuradores N/M estándar de BTicino/Tegui y bornes extraíbles SCS"
+      ],
+      "cons": [
+        "La pantalla de 5 pulgadas no es táctil y su resolución resulta discreta frente a kits IP",
+        "Solo funciona sobre sistemas digitales 2 hilos BTicino/Tegui, no en 4+N ni Fermax",
+        "Los soportes de sobremesa (2× ref. 344692) se venden aparte"
+      ],
+      "analysis": "Dentro de la gama profesional de Legrand (BTicino y Tegui comparten arquitectura en España y Latinoamérica), el Classe 100X16E ocupa el punto óptimo entre fiabilidad de electricista y conectividad moderna. Se fija sobre la pared con la pletina metálica suministrada, hereda los mismos dos cables no polarizados del bus SCS y añade desvío WiFi hacia la app Home + Security. La combinación de dos pulsadores físicos bien diferenciados junto a controles táctiles resulta muy agradecida para personas mayores que no quieren navegar por menús complejos.",
+      "queryES": "BTicino Tegui Classe 100X16E 344682",
+      "queryUS": "BTicino Classe 100X16E"
+    },
+    {
+      "name": "BTicino Classe 300EOS with Netatmo",
+      "badge": "Gama alta del mismo bus",
+      "bestFor": "Usuarios de BTicino/Tegui 2 hilos que quieren pantalla vertical táctil y Alexa integrada",
+      "powerSpec": "Bus 2 hilos SCS",
+      "connectivitySpec": "WiFi + Alexa nativa",
+      "storageSpec": "App Home + Security",
+      "priceRange": "440–540 €",
+      "keySpecs": [
+        "Pantalla LCD vertical táctil de 5 pulgadas",
+        "Reconocimiento de voz Alexa integrado",
+        "Control ampliado de cámaras y cerraduras Netatmo"
+      ],
+      "pros": [
+        "Acabado de mayor nivel y control táctil más moderno"
+      ],
+      "cons": [
+        "Supera fácilmente en 150–180 € el precio del Classe 100X16E"
+      ],
+      "analysis": "Si tu instalación SCS admite la sustitución y valoras controlar luces o persianas Netatmo desde el propio monitor con voz Alexa, el 300EOS añade ergonomía táctil; para recibir llamadas de portal y abrir desde fuera de casa, el 100X16E hace exactamente lo esencial.",
+      "queryES": "BTicino Classe 300EOS with Netatmo",
+      "queryUS": "BTicino Classe 300EOS"
+    },
+    {
+      "name": "Ezviz HP7 Videoportero 2K WiFi",
+      "badge": "Kit completo para chalets",
+      "bestFor": "Viviendas unifamiliares que pueden cambiar tanto la placa exterior como el monitor interior por un sistema 2K",
+      "powerSpec": "2 hilos 24V DC (fuente incluida)",
+      "connectivitySpec": "WiFi doble banda 2.4/5 GHz",
+      "storageSpec": "microSD hasta 512 GB",
+      "priceRange": "259–329 € / 279–349 $",
+      "keySpecs": [
+        "Kit completo con placa 2K y monitor táctil de 7 pulgadas",
+        "Apertura de puerta peatonal y cancela de garaje",
+        "Llaveros RFID incluidos"
+      ],
+      "pros": [
+        "Cuesta menos que un solo monitor BTicino e incluye cámara 2K nueva"
+      ],
+      "cons": [
+        "No sirve para sustituir únicamente el monitor dentro de una comunidad de vecinos"
+      ],
+      "analysis": "El HP7 gana por goleada en resolución, tamaño de pantalla y grabación local si eres propietario de un chalet o casa independiente. Sin embargo, si compartes portal comunitario con decenas de vecinos en BTicino o Tegui, el Classe 100X16E es legal y técnicamente el único camino limpio.",
+      "queryES": "Ezviz HP7 Videoportero 2K WiFi",
+      "queryUS": "Ezviz HP7 video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-bticino-tegui",
+      "heading": "Antes de comprar: confirma si tu vivienda usa Bus 2 hilos SCS",
+      "paragraphs": [
+        "El error más costoso al adquirir el Classe 100X16E es asumir que vale para cualquier portero antiguo de dos cables. Aunque BTicino y Tegui comercializan las variantes con referencias 344682 (BTicino) y 344786/344782 (Tegui), el monitor únicamente funciona en instalaciones digitales BUS SCS de 2 hilos operando entre 18V y 27V DC.",
+        "Si al retirar tu unidad actual ves bornes marcados como BUS, configuradores verdes físicos numerados (N y M) o microinterruptores de terminación de línea, estás en el ecosistema correcto. Por el contrario, si encuentras cinco o seis cables de colores (instalación analógica 4+N) o un bus Fermax DUOX, necesitarás otro equipo o un adaptador universal."
+      ],
+      "callout": {
+        "label": "Configuradores N y M heredados",
+        "text": "Antes de desconectar tu viejo monitor Tegui o BTicino, fotografía qué números hay insertados en los zócalos N (número de vivienda), M (modo de teclas programables) y P. Colocar los mismos configuradores en el Classe 100X16E hará que suene en tu piso al primer intento."
+      }
+    },
+    {
+      "id": "controles-pantalla-y-ergonomia",
+      "heading": "Pantalla LCD de 5 pulgadas, botones físicos/táctiles y joystick lateral",
+      "paragraphs": [
+        "A diferencia de monitores modernos basados en paneles capacitivos baratos, el Classe 100X16E prioriza la respuesta táctil fiable: dos grandes botones físicos responden y cuelgan la llamada con clic mecánico claro, tres áreas táctiles frontales abren la cerradura principal, encienden la luz de escalera o activan la cámara de la calle (autoencendido), y otras cuatro teclas táctiles aceptan funciones adicionales mediante configurador M (intercomunicación, segundo portón o activación genérica).",
+        "En el costado derecho incorpora un joystick de regulación rápida que controla volumen de voz, tono de llamada, brillo, contraste y color, acompañado de LEDs discretos que avisan si la llamada está silenciada o si el WiFi perdió enlace con el router. También integra bucle inductivo para usuarios con audífono en posición T."
+      ]
+    },
+    {
+      "id": "app-home-security-wifi",
+      "heading": "Experiencia en la app Home + Security: llamadas fuera de casa y límites",
+      "paragraphs": [
+        "El enlace al router utiliza WiFi de 2.4 GHz (no conecta a redes exclusivas de 5 GHz). Una vez emparejado con la app gratuita Home + Security (Android e iOS, bajo ecosistema Netatmo/Legrand), cualquier timbre entrante activa simultáneamente el monitor de pared y una notificación con llamada de vídeo en tu smartphone. Desde ahí puedes hablar, abrir la puerta o activar el encendido manual de la placa exterior para comprobar el portal.",
+        "Conviene tener expectativas realistas sobre la calidad de vídeo: el monitor reproduce exactamente la señal analógica/digital modulada de tu placa de calle existente. Si el portal tiene una cámara antigua de baja resolución, el 100X16E no la convertirá en 2K, aunque sí mejora sustancialmente la fluidez de audio y la fiabilidad respecto a monitores de hace una década."
+      ]
+    },
+    {
+      "id": "instalacion-alimentacion-y-comunidad",
+      "heading": "Detalles de instalación: terminación de línea, alimentador extra y sobremesa",
+      "paragraphs": [
+        "En la parte trasera del monitor se encuentran los bornes extraíbles del BUS SCS, terminales para pulsador de timbre de rellano (evita perder llamadas desde la puerta del piso), salida para campanilla adicional y un puerto mini-USB reservado a actualizaciones de firmware mediante PC. También dispone de microinterruptor físico para 'cerradura segura' (safe door lock), evitando aperturas indebidas.",
+        "Según el catálogo oficial de BTicino, en comunidades de hasta 22 viviendas suele alimentarse directamente del bus común sin añadir fuente auxiliar, aunque en edificios muy grandes con WiFi constante en varios pisos puede requerir un alimentador suplementario en los bornes 2–1 o consultar al instalador comunitario para no superar la carga de la fuente central."
+      ]
+    },
+    {
+      "id": "para-quien-compensa-100x16e",
+      "heading": "Veredicto honesto: ¿compensa pagar más de 300 € por un solo monitor?",
+      "paragraphs": [
+        "Para el propietario de un piso con instalación BTicino o Tegui 2 hilos que desea recibir avisos en el móvil y abrir el portal a los repartidores sin pedir permiso de obra en la fachada, el Classe 100X16E es una compra redonda: mantiene soporte oficial, cero cuotas anuales y no degrada el bus comunitario.",
+        "Sin embargo, en viviendas unifamiliares donde eres dueño de todo el cableado, resulta difícil justificar pagar alrededor de 340 € únicamente por el monitor cuando kits completos como Ezviz HP7 ofrecen placa exterior 2K, monitor táctil de 7 pulgadas y grabación microSD por menos dinero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el BTicino Classe 100X16E para sustituir un telefonillo de audio Tegui 2 hilos?",
+      "answer": "Sí, siempre que la comunidad ya cuente con placa exterior con cámara y fuente compatible de bus 2 hilos SCS. Si la placa de la calle es solo de audio, el monitor funcionará únicamente como intercomunicador sin imagen."
+    },
+    {
+      "question": "¿Hay que pagar suscripción para recibir llamadas en la app Home + Security?",
+      "answer": "No. Todas las funciones de videoportero (recepción de llamada en directo, apertura de puerta, consulta de la placa y aviso de silencio) son gratuitas sin cuota mensual."
+    },
+    {
+      "question": "¿Puedo conectar el Classe 100X16E a una red WiFi de 5 GHz?",
+      "answer": "No directamente. El módulo inalámbrico trabaja en 2.4 GHz; asegúrate de mantener activa la banda de 2.4 GHz en el router (separada o con band steering compatible) durante la vinculación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

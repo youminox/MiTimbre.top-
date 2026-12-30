@@ -1,0 +1,224 @@
+{
+  "id": 224,
+  "slug": "videoporteros-dos-monitores-dos-plantas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "videoporteros-casas-2-hilos",
+  "title": "Mejores Videoporteros con 2 Monitores para Dos Plantas",
+  "metaDescription": "Comparativa de videoportero 2 monitores doble planta en Amazon: analizamos Ezviz HP7 Pack y Fermax Way-Fi Plus con tabla técnica y guía de compra.",
+  "primaryKeyword": "videoportero 2 monitores doble planta",
+  "secondaryKeywords": [
+    "videoportero 2 monitores doble planta amazon",
+    "mejores opciones ezviz hp7 pack"
+  ],
+  "searchIntentSummary": "Subcategoría comercial específica por tecnología, vivienda o presupuesto.",
+  "amazonBrandsModels": [
+    "Ezviz HP7 Pack",
+    "Fermax Way-Fi Plus",
+    "BTicino EasyKit Ampliable"
+  ],
+  "doorbellSpecBadge": {
+    "powerSpec": "Bus 2 hilos (24–30V DC)",
+    "connectivitySpec": "Cableado 2 hilos + WiFi móvil",
+    "storageSpec": "microSD / foto interna (0 €/mes)",
+    "installSpec": "Chalets y casas de 2 o 3 plantas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1476,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una vivienda de dos plantas con apertura de puerta y portón sin pasar nuevos cables, el Ezviz HP7 Pack (2 monitores de 7\") lidera en nitidez 2K, microSD de hasta 512 GB y apertura por código QR o RFID. El Fermax Way-Fi Plus (kit 1571 + monitor adicional 1572) destaca en repuestos profesionales, intercomunicación entre plantas y compatibilidad con Alexa/Google Home. Si buscas una alternativa ampliable hasta 3 pantallas con placa de aluminio IK07, elige BTicino EasyKit Ampliable.",
+  "comparisonTable": {
+    "caption": "Comparativa de los tres mejores videoporteros ampliables a 2 monitores por 2 hilos",
+    "headers": [
+      "Sistema / Pack",
+      "Cámaras y ángulo",
+      "Monitores soportados",
+      "Cableado y distancia",
+      "Intercomunicación interna",
+      "Apertura 2.ª puerta / portón"
+    ],
+    "rows": [
+      [
+        "Ezviz HP7 Pack (2 pantallas)",
+        "2K 3MP · 162° diag.",
+        "2 monitores 7\" táctiles",
+        "2 hilos · hasta 100 m (1,5 mm²)",
+        "Sí (ver versión 1F vs 2F)",
+        "Sí (cerradero + relé garaje)"
+      ],
+      [
+        "Fermax Way-Fi Plus + 1572",
+        "CMOS 900 TVL · 120° H",
+        "Hasta 2–3 monitores 7\"",
+        "2 hilos no polarizados",
+        "Sí (entre pantallas)",
+        "Sí (12V DC + relé libre)"
+      ],
+      [
+        "BTicino EasyKit Ampliable",
+        "CMOS color · 105°",
+        "Hasta 3 monitores 7\"",
+        "2 hilos · hasta 100 m (0,5 mm²)",
+        "Sí (intercom integrado)",
+        "Sí (puerta + portón)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ezviz HP7 Pack (2 Monitores 7\" 2K)",
+      "badge": "Ganador en cámara 2K y RFID",
+      "bestFor": "Chalets y adosados modernos que exigen gran resolución, WiFi doble banda, RFID y microSD sin cuotas",
+      "powerSpec": "DC 24V / 1A (fuente incluida)",
+      "connectivitySpec": "2 hilos digitales + WiFi 2.4 / 5 GHz",
+      "storageSpec": "microSD hasta 512 GB + nube opcional",
+      "priceRange": "320–420 € / 330–440 $",
+      "keySpecs": [
+        "Dos pantallas táctiles finas de 7\" (180 × 111 × 15 mm)",
+        "Óptica exterior 2K 1/2,7\" con ángulo diagonal de 162°",
+        "Control de peatonal + portón motorizado de garaje",
+        "Apertura con llaveros RFID, código QR temporal y app móvil"
+      ],
+      "pros": [
+        "Claridad de vídeo muy superior a los videoporteros clásicos analógicos de 900 TVL",
+        "Admite cables existentes de 2×0,75 mm² (50 m) o 2×1,5 mm² (100 m)",
+        "WiFi doble banda 2,4 y 5 GHz integrado en el monitor principal",
+        "Sin cuotas mensuales gracias a ranura microSD de hasta 512 GB"
+      ],
+      "cons": [
+        "Asegúrate de distinguir entre el kit para 1 vivienda ampliada y el kit bifamiliar (CS-HP7-R200) de dos pulsadores",
+        "Las placas exteriores no se integran en ecosistemas SIP de oficina"
+      ],
+      "analysis": "El ecosistema Ezviz HP7 ha revolucionado los videoporteros de 2 hilos al llevar resolución 2K, doble banda WiFi y desbloqueo por RFID/QR al precio de un kit tradicional básico. En el catálogo encontrarás tanto el HP7 2-Family Kit (CS-HP7-R200-1W2TFC, pensado para dos casas independientes con dos pulsadores en la calle) como packs con dos monitores de 7 pulgadas orientados a planta baja y dormitorio principal. Si compras para un único chalet de dos plantas, revisa con lupa el código de referencia del anuncio en Amazon para confirmar si la placa trae uno o dos botones de llamada y así evitar pulsar el piso equivocado.",
+      "queryES": "Ezviz HP7 2 monitores",
+      "queryUS": "Ezviz HP7 video intercom dual monitor"
+    },
+    {
+      "name": "Fermax Way-Fi Plus (Kit 1571 + Monitor 1572)",
+      "badge": "Ganador en repuestos y servicio",
+      "bestFor": "Viviendas en España y Europa que priorizan marca profesional de telecomunicaciones, Alexa y servicio técnico local",
+      "powerSpec": "Fuente 2 hilos no polarizados",
+      "connectivitySpec": "2 hilos + WiFi en monitor",
+      "storageSpec": "Foto/vídeo interno en monitor y app",
+      "priceRange": "360–460 € / N/A (principalmente EU)",
+      "keySpecs": [
+        "Kit base 1571 + monitor adicional táctil 1572 de 7\"",
+        "Bus de 2 hilos sin polaridad (imposible invertir cables)",
+        "Compatible con Alexa y Google Home (incluye orden de apertura con código)",
+        "Salida 12V DC 250 mA + relé libre de potencial para garaje"
+      ],
+      "pros": [
+        "Excelente soporte técnico, manuales en español y disponibilidad de recambios a años vista",
+        "Intercomunicación real entre el monitor de planta baja y el de la planta alta",
+        "Sin límite de usuarios gratuitos en la aplicación móvil",
+        "Función No molestar programable y hasta 16 melodías"
+      ],
+      "cons": [
+        "Óptica CMOS de 900 TVL menos nítida que los 3 MP digitales del Ezviz HP7",
+        "No resulta tan fácil de encontrar en Amazon Estados Unidos"
+      ],
+      "analysis": "Fermax es el nombre de referencia entre los electricistas residenciales, y la generación Way-Fi Plus (ref. 1571 más monitor supletorio 1572) combina fiabilidad de bus de dos hilos sin polaridad con pasarela WiFi directa. El punto fuerte frente a marcas puramente chinas de domótica está en el uso cotidiano: comunicación fluida entre los dos monitores sin pasar por la nube, hasta dieciséis tonos, acceso rápido por widget en el móvil y apertura de puerta con código PIN de seguridad mediante Alexa o Google Home. Además, sustituye directamente un telefonillo de dos cables antiguo sin obra.",
+      "queryES": "Fermax Way-Fi Plus monitor 1572",
+      "queryUS": "Fermax Way-Fi Plus video intercom"
+    },
+    {
+      "name": "BTicino EasyKit Ampliable (WiFi 2 hilos 7\")",
+      "badge": "Más fácil de ampliar a 3 plantas",
+      "bestFor": "Casas unifamiliares de 2 o 3 plantas que quieren un kit enchufable DIY de aluminio IK07",
+      "powerSpec": "Alimentador enchufable 30V DC / 30 W",
+      "connectivitySpec": "2 hilos + WiFi App Easykit",
+      "storageSpec": "Sin cuota en app Easykit",
+      "priceRange": "290–390 € / 310–410 $",
+      "keySpecs": [
+        "Monitor panorámico 7\" (16:9, 800×480) manos libres con botones táctiles",
+        "Ampliable hasta 3 pantallas dentro de la misma vivienda",
+        "Placa exterior metálica de aluminio con protección IP54 / IK07",
+        "Distancia máxima de hasta 100 metros con cable de 2×0,5 mm²"
+      ],
+      "pros": [
+        "Fuente de alimentación enchufable (no obliga a abrir el cuadro DIN eléctrico)",
+        "Cuerpo metálico resistente IK07 con visera antilluvia integrada",
+        "Compatible con cámaras Netatmo exteriores e interiores en la misma app",
+        "Intercomunicación directa incluida entre todos los monitores añadidos"
+      ],
+      "cons": [
+        "Resolución de pantalla (800×480) y ángulo de cámara (105°) algo justos",
+        "Al añadir un segundo monitor adicional hay que adquirir el módulo compatible aparte"
+      ],
+      "analysis": "La familia EasyKit de BTicino (grupo Legrand) destaca cuando el usuario desea hacer la instalación por sí mismo sin manipular magnetotérmicos de 230 V: su alimentador de 30 W se enchufa a una toma normal cerca del primer monitor y reparte energía hacia la placa exterior de aluminio y la segunda planta. Admite tiradas largas de hasta 100 metros incluso sobre secciones moderadas de 0,5 mm² y permite expandir la casa hasta tres pantallas internas con llamada entre habitaciones.",
+      "queryES": "BTicino EasyKit videoportero WiFi 2 hilos",
+      "queryUS": "BTicino EasyKit 2 wire video intercom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "topologia-cascada-vs-estrella",
+      "heading": "Topología en cascada frente a estrella al añadir un segundo monitor",
+      "paragraphs": [
+        "Antes de tirar cable hacia el piso superior conviene verificar cómo enlaza el fabricante las dos pantallas interiores. En una topología en cascada (bus daisy-chain), el par de hilos sube desde la placa exterior al monitor de la planta baja y desde los bornes de salida de ese monitor continúa hacia la habitación de arriba.",
+        "En una topología en estrella, en cambio, ambas pantallas convergen en un distribuidor pasivo o en los bornes paralelos del alimentador. Los sistemas modernos de 2 hilos no polarizados permiten reutilizar la canalización vertical existente casi siempre, aunque debes vigilar la caída de tensión cuando ambos monitores se encienden a la vez y se activa la bobina del cerradero eléctrico."
+      ],
+      "callout": {
+        "label": "Potencia del alimentador en dos plantas",
+        "text": "Si tu tirada total supera los 40 metros o utilizas un cable fino de 0,5 mm², pasa a sección de 1 mm² o 1,5 mm² de cobre puro y verifica que el transformador de 24–30 V suministre al menos 24–30 W reales para evitar parpadeos al sonar ambos monitores."
+      }
+    },
+    {
+      "id": "kit-unifamiliar-vs-bifamiliar",
+      "heading": "No confundas pack de 2 monitores unifamiliar con kit bifamiliar",
+      "paragraphs": [
+        "Este es el error número uno en compras online: muchos kits anunciados con \"2 pantallas\" en Amazon pertenecen en realidad a la serie bifamiliar (pensada para un adosado con dos casas distintas). La placa exterior trae dos botones independientes —A y B— y al pulsar el de arriba solo suena un monitor mientras el otro permanece en silencio.",
+        "Si necesitas que ambos monitores de tu chalet suenen a la vez cuando llega una visita y permitan comunicarse entre la cocina y el dormitorio superior, exige siempre un kit unifamiliar ampliable (o añadir el monitor secundario exacto al kit base) configurando direcciones distintas en sus microinterruptores o menú."
+      ]
+    },
+    {
+      "id": "apertura-porton-y-wifi-app",
+      "heading": "Control de dos puertas (peatonal + garaje) y papel del WiFi",
+      "paragraphs": [
+        "Ezviz HP7, Fermax Way-Fi Plus y BTicino EasyKit incorporan doble salida de apertura: bornes para el cerradero peatonal (12 V) y un segundo relé libre de potencial para la cancela del garaje.",
+        "Solo el monitor principal requiere buena cobertura WiFi; la pantalla de la planta superior recibe audio y vídeo por el bus de dos hilos aunque no tenga señal inalámbrica."
+      ]
+    },
+    {
+      "id": "intercomunicacion-y-modo-noche",
+      "heading": "Intercomunicación entre plantas y silencio programado",
+      "paragraphs": [
+        "Contar con dos pantallas permite hablar entre la cocina y el dormitorio sin activar el micrófono de la calle y silenciar el monitor del cuarto infantil por la noche mientras el salón sigue sonando con normalidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué videoportero de dos monitores encaja en tu casa",
+    "paragraphs": [
+      "Elige Ezviz HP7 Pack si priorizas cámara 2K, microSD de 512 GB y RFID/QR (verificando la variante de 1 botón para vivienda unifamiliar).",
+      "Elige Fermax Way-Fi Plus (+ 1572) por servicio técnico europeo e integración Alexa, o BTicino EasyKit Ampliable para montaje enchufable de hasta tres pantallas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los dos monitores necesitan estar conectados al WiFi para sonar a la vez?",
+      "answer": "No. La comunicación entre la placa de calle y las dos pantallas interiores viaja por el bus cableado de 2 hilos. El WiFi solo se emplea para reenviar la llamada a tu teléfono móvil cuando estás fuera de casa."
+    },
+    {
+      "question": "¿Puedo mezclar un monitor adicional de otra marca si ya tengo Fermax o Ezviz?",
+      "answer": "No. Cada sistema de 2 hilos digitales usa su propio protocolo de modulación de datos y energía sobre el par de cobre; el monitor secundario debe ser exactamente de la misma serie y revisión del fabricante."
+    },
+    {
+      "question": "¿Se puede usar la pantalla del dormitorio sin encender la del salón?",
+      "answer": "Sí. Ambas pantallas permiten ajustar volumen independiente, horarios de silencio (No molestar) y contestar la llamada desde cualquiera de las dos plantas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-videoporteros-wifi-2-hilos-casas-chalets",
+    "mejores-videoporteros-viviendas-unifamiliares-apertura-puerta",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}

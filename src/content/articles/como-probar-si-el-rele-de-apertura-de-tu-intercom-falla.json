@@ -1,0 +1,180 @@
+{
+  "id": 298,
+  "slug": "como-probar-si-el-rele-de-apertura-de-tu-intercom-falla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "intercomunicadores-oficinas-hogar",
+  "title": "Cómo Testear el Relé de Apertura de un Intercom",
+  "metaDescription": "Guía práctica sobre rele apertura videoportero no conmuta: explicación clara paso a paso, tabla de referencia, errores a evitar y equipo recomendado.",
+  "primaryKeyword": "rele apertura videoportero no conmuta",
+  "secondaryKeywords": [
+    "guia rele apertura videoportero no conmuta",
+    "rele apertura videoportero no conmuta paso a paso",
+    "solucion rele apertura videoportero no conmuta"
+  ],
+  "searchIntentSummary": "Guía educativa y de tendencia en español sobre rele apertura videoportero no conmuta, sin canibalizar reseñas comerciales.",
+  "amazonBrandsModels": [],
+  "doorbellSpecBadge": {
+    "powerSpec": "Contacto seco COM/NO o 12V DC",
+    "connectivitySpec": "Multímetro en Ω, continuidad y V",
+    "storageSpec": "Protección diodo 1N4007 / MOV",
+    "installSpec": "Diagnóstico de relé y cerradero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si el relé de apertura de tu videoportero o intercomunicador falla, desconecta los cables del cerradero, coloca un multímetro en continuidad o resistencia (Ω) entre los bornes COM y NO, y pulsa «Abrir» en la pantalla o app. En reposo debe marcar circuito abierto (OL) y al pulsar debe caer por debajo de 1 Ω durante 1–5 segundos; si suena el clic pero sigue marcando OL o más de 5 Ω, el contacto interno está quemado.",
+  "products": [
+    {
+      "name": "KAIWEETS HT118A Multímetro Digital True RMS",
+      "badge": "Diagnóstico de Relés y Bobinas",
+      "bestFor": "Verificar continuidad de relés COM/NO, resistencia de cerraderos eléctricos y caídas de tensión 12V/24V",
+      "powerSpec": "6.000 cuentas · Auto-rango · AC/DC V, Ω y continuidad",
+      "connectivitySpec": "Puntas con protección doble fusible cerámico",
+      "storageSpec": "Seguridad IEC CAT III 1000V / CAT IV 600V",
+      "priceRange": "35–49 € / 36–49 $",
+      "keySpecs": [
+        "Zumbador rápido de continuidad audible para pruebas de relé",
+        "Medición de resistencia para comprobar bobinas de cerraderos",
+        "Pantalla retroiluminada que alerta en naranja por encima de 80V",
+        "Detector de tensión sin contacto (NCV) y sonda de temperatura"
+      ],
+      "pros": [
+        "Permite separar fallos de relé, cableado o cerradero en minutos",
+        "Categoría de seguridad amplia para trabajar junto a cuadros eléctricos"
+      ],
+      "cons": [
+        "Más voluminoso que un lápiz buscapolos básico",
+        "Incluye pilas AA estándar que conviene revisar si pasa meses guardado"
+      ],
+      "analysis": "Cambiar una placa exterior de 180 euros cuando solo se había cortado el cable del cerradero es un error frecuente. Con un multímetro True RMS como el KAIWEETS HT118A compruebas en dos minutos si el relé cierra a menos de 1 ohmio y cuánta tensión llega realmente al marco de la puerta.",
+      "queryES": "KAIWEETS HT118A multimetro digital",
+      "queryUS": "KAIWEETS HT118A digital multimeter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "contacto-seco-vs-salida-alimentada",
+      "heading": "Antes de medir: diferencia contacto seco (COM/NO) de salida 12V",
+      "paragraphs": [
+        "No todos los videoporteros e intercomunicadores activan la puerta igual. Los modelos orientados a oficinas y cancelas motorizadas ofrecen bornes de contacto seco (etiquetados COM, NO y a veces NC): por dentro es simplemente el interruptor mecánico de un relé sin voltaje propio, encargado de cerrar un circuito externo de 12V, 24V o la entrada de maniobra del motor.",
+        "En cambio, muchos kits domésticos entregan tensión directa en bornes LOCK+ y LOCK− (por ejemplo 12V DC limitados a 0,5–1,1 A). Tratar una salida alimentada como si fuera contacto seco —midiendo continuidad con corriente puesta— puede falsear la lectura o fundir el fusible del multímetro. Revisa siempre la serigrafía trasera y el manual."
+      ]
+    },
+    {
+      "id": "prueba-en-cinco-pasos",
+      "heading": "Secuencia práctica en 5 pasos para aislar la avería",
+      "paragraphs": [
+        "Para saber sin adivinar si la culpa es del relé de apertura, del cable de la verja o del propio cerradero eléctrico, ejecuta estas comprobaciones en orden:"
+      ],
+      "bullets": [
+        "1. Prueba el puente manual (solo en contacto seco COM/NO): con la fuente del cerradero encendida, toca un segundo COM y NO usando un trozo de cable aislado. Si la puerta abre, el cerradero y los cables están sanos: la avería vive dentro del intercomunicador.",
+        "2. Escucha y siente el clic mecánico: suelta los cables del cerradero para aislar el relé y pulsa abrir. Si no se oye ningún chasquido ni sientes vibración, puede fallar la bobina interna del relé, el transistor controlador o la orden desde el monitor.",
+        "3. Mide continuidad y ohmios entre COM y NO (sin corriente externa): en reposo la pantalla debe mostrar OL (circuito abierto). Durante la orden de apertura debe bajar a <1 Ω con pitido continuo. Valores de 10 Ω o 50 Ω delatan contactos carbonizados incapaces de conducir amperios.",
+        "4. Comprueba la tensión bajo carga en salidas LOCK+/LOCK−: mide en paralelo con el cerradero conectado mientras alguien pulsa abrir. Si los 12V caen a 6V o menos, revisa la fuente o la sección del cable.",
+        "5. Mide la bobina del cerradero desconectado: un abridor eléctrico típico de 12V marca entre 8 y 40 Ω aproximadamente (según consumo). Si marca OL, la bobina está cortada; si marca casi 0 Ω, está en cortocircuito y fue la culpable de quemar el relé."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-rele",
+      "heading": "Tabla de lectura: qué componente cambiar según los resultados",
+      "paragraphs": [
+        "Cruza el sonido del relé, el comportamiento del puente manual y la lectura del polímetro para ir directo a la pieza defectuosa:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de relé de apertura en videoporteros e intercomunicadores",
+        "headers": [
+          "Sonido del relé",
+          "Prueba COM–NO / LOCK",
+          "¿Abre con puente manual?",
+          "Causa probable",
+          "Solución"
+        ],
+        "rows": [
+          [
+            "Sí hace clic",
+            "OL o >5 Ω al pulsar",
+            "Sí abre",
+            "Contactos internos quemados o soldados",
+            "Cambiar relé SMD/THT o placa exterior"
+          ],
+          [
+            "No hace clic",
+            "Permanece en OL",
+            "Sí abre",
+            "Bobina de relé, transistor driver o software",
+            "Revisar configuración app y alimentación 12/24V"
+          ],
+          [
+            "Sí hace clic",
+            "<1 Ω correcto",
+            "No abre",
+            "Cable cortado, fuente muerta o cerradero abierto",
+            "Medir ohmios en bobina del pestillo y continuidad de línea"
+          ],
+          [
+            "Zumba o reinicia el equipo",
+            "Tensión cae <7V bajo carga",
+            "Zumbea sin soltar",
+            "Sobrecarga >1,1 A o cerradero en corto",
+            "Instalar transformador dedicado + relé auxiliar"
+          ],
+          [
+            "Se queda pegado abierto",
+            "<1 Ω incluso en reposo",
+            "No aplica (puerta siempre libre)",
+            "Láminas soldadas por pico inductivo",
+            "Reemplazar relé y añadir diodo flyback o varistor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-diodo-varistor",
+      "heading": "Por qué se quema un relé sano a los pocos meses (y cómo blindarlo)",
+      "paragraphs": [
+        "Los cerraderos son cargas inductivas: al cortar corriente devuelven picos inversos que carbonizan o sueldan las láminas del relé en pocos meses.",
+        "En corriente continua (12/24V DC) monta un diodo 1N4007 en antiparalelo sobre la bobina (banda plateada al positivo). En alterna (12V AC) usa un varistor MOV o red snubber RC."
+      ],
+      "callout": {
+        "label": "Relé auxiliar para cerraduras exigentes",
+        "text": "Si la cerradura supera 1 A, intercala un relé auxiliar DIN o automotriz de 12V/10 A para proteger la placa del intercom."
+      }
+    },
+    {
+      "id": "falso-fallo-software",
+      "heading": "Revisa el tiempo de pulso y la salida NC/NO",
+      "paragraphs": [
+        "En intercomunicadores IP (Hikvision, Dahua, Akuvox) un pulso de 0,5 s o cablear por error el borne NC simula una avería de hardware.",
+        "Sube el tiempo a 2–3 segundos y prueba si la segunda salida auxiliar (Door 2) conmuta antes de desmontar la placa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que el relé de mi videoportero haga clic pero no abra la puerta?",
+      "answer": "Sí ocurre con frecuencia. El clic solo demuestra que la bobina interna se energiza y mueve el brazo; si los contactos metálicos internos están quemados o el cerradero no recibe corriente externa, la puerta seguirá cerrada."
+    },
+    {
+      "question": "¿Puedo medir continuidad en los bornes del relé mientras el cerradero está conectado?",
+      "answer": "No. Primero desconecta la alimentación y retira al menos uno de los cables de la bobina externa; de lo contrario el multímetro medirá el camino alternativo del cerradero o de la fuente y podría dañarse si existe tensión."
+    },
+    {
+      "question": "¿Qué diodo sirve para proteger el relé de un cerradero de 12V DC?",
+      "answer": "Un diodo 1N4007 conectado en antiparalelo sobre los bornes de la cerradura (franja gris/plateada mirando al positivo +) absorbe el pico inductivo cada vez que se libera el botón de apertura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-intercomunicadores-inalambricos-casa-oficina",
+    "mejores-videoporteros-ip-control-acceso-oficinas",
+    "mejores-timbres-inteligentes-camara-calidad-precio"
+  ]
+}
