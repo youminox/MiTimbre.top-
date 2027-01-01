@@ -1,8 +1,25 @@
 import Link from "next/link";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
-import AmazonProductCard from "./AmazonProductCard";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+import AmazonLiveComparisonBlock from "./AmazonLiveComparisonBlock";
 import ReadingProgress from "./ReadingProgress";
+
+const STATIC_PRICE_HEADER_RE = /\b(precio|rango\s+precio)\b/i;
+
+function sanitizeComparisonTable(table?: ArticleTable): ArticleTable | null {
+  if (!table || !Array.isArray(table.headers) || !Array.isArray(table.rows) || table.rows.length === 0) {
+    return null;
+  }
+  const keepIndices = table.headers
+    .map((h, i) => (STATIC_PRICE_HEADER_RE.test(h) ? -1 : i))
+    .filter((i) => i >= 0);
+  if (keepIndices.length === 0) return null;
+  return {
+    caption: table.caption,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 interface Props {
   article: ArticleData;
@@ -31,8 +48,10 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
     id: s.id || slugifyHeading(s.heading, idx),
   }));
 
+  const cleanComparisonTable = sanitizeComparisonTable(article.comparisonTable);
+
   const tocItems: { id: string; label: string }[] = [];
-  if (isTx && article.comparisonTable?.rows?.length) {
+  if (isTx && cleanComparisonTable?.rows?.length) {
     tocItems.push({ id: "tabla-comparativa", label: "Tabla comparativa rápida" });
   }
   if (isTx && article.products?.length) {
@@ -256,22 +275,22 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
             </nav>
           )}
 
-          {/* Above-the-fold Comparison Table for Transactional pages */}
-          {isTx && article.comparisonTable?.rows?.length ? (
+          {/* Above-the-fold Comparison Table for Transactional pages (strictly without static prices) */}
+          {isTx && cleanComparisonTable?.rows?.length ? (
             <section id="tabla-comparativa" className="mb-12 scroll-mt-24">
               <h2 className="ravel-h mb-4 text-[clamp(26px,3.6vw,38px)]">
                 Comparativa rápida de modelos
               </h2>
               <div className="overflow-x-auto rounded-3xl border border-[#100d0c]/12 bg-white shadow-sm">
                 <table className="w-full min-w-[640px] border-collapse text-left text-[14px]">
-                  {article.comparisonTable.caption && (
+                  {cleanComparisonTable.caption && (
                     <caption className="px-5 pt-4 text-left font-mono text-[11px] font-bold uppercase text-[#100d0c]/60">
-                      {article.comparisonTable.caption}
+                      {cleanComparisonTable.caption}
                     </caption>
                   )}
                   <thead>
                     <tr className="border-b-2 border-[#100d0c] bg-[#f6efe9]">
-                      {article.comparisonTable.headers.map((h, i) => (
+                      {cleanComparisonTable.headers.map((h, i) => (
                         <th key={i} className="px-4 py-3 font-black text-[#100d0c]">
                           {h}
                         </th>
@@ -279,7 +298,7 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
                     </tr>
                   </thead>
                   <tbody>
-                    {article.comparisonTable.rows.map((row, ri) => (
+                    {cleanComparisonTable.rows.map((row, ri) => (
                       <tr key={ri} className="border-b border-[#100d0c]/10 last:border-b-0">
                         {row.map((cell, ci) => (
                           <td
@@ -297,7 +316,7 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
             </section>
           ) : null}
 
-          {/* Transactional Products Analysis */}
+          {/* Transactional Products Analysis with Live Amazon ES Creators API + Tarjetas/Tabla Toggle */}
           {isTx && article.products?.length ? (
             <section id="analisis-modelos" className="mb-12 scroll-mt-24 space-y-6">
               <h2 className="ravel-h text-[clamp(26px,3.6vw,38px)]">
@@ -305,9 +324,7 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
                   ? "Ficha técnica y veredicto del modelo"
                   : "Análisis detallado de los equipos seleccionados"}
               </h2>
-              {article.products.map((prod, idx) => (
-                <AmazonProductCard key={prod.name} product={prod} rank={idx + 1} />
-              ))}
+              <AmazonLiveComparisonBlock products={article.products} showRank />
             </section>
           ) : null}
 
@@ -353,37 +370,41 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
                   </div>
                 )}
 
-                {sec.table?.rows?.length ? (
-                  <div className="overflow-x-auto rounded-2xl border border-[#100d0c]/12 bg-white">
-                    <table className="w-full min-w-[560px] border-collapse text-left text-[14px]">
-                      {sec.table.caption && (
-                        <caption className="px-4 pt-3 text-left font-mono text-[11px] font-bold uppercase text-[#100d0c]/60">
-                          {sec.table.caption}
-                        </caption>
-                      )}
-                      <thead>
-                        <tr className="border-b-2 border-[#100d0c] bg-[#f6efe9]">
-                          {sec.table.headers.map((h, hi) => (
-                            <th key={hi} className="px-4 py-3 font-black">
-                              {h}
-                            </th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {sec.table.rows.map((row, ri) => (
-                          <tr key={ri} className="border-b border-[#100d0c]/10 last:border-b-0">
-                            {row.map((cell, ci) => (
-                              <td key={ci} className={`px-4 py-3 ${ci === 0 ? "font-bold" : ""}`}>
-                                {cell}
-                              </td>
+                {(() => {
+                  const cleanSecTable = sanitizeComparisonTable(sec.table);
+                  if (!cleanSecTable) return null;
+                  return (
+                    <div className="overflow-x-auto rounded-2xl border border-[#100d0c]/12 bg-white">
+                      <table className="w-full min-w-[560px] border-collapse text-left text-[14px]">
+                        {cleanSecTable.caption && (
+                          <caption className="px-4 pt-3 text-left font-mono text-[11px] font-bold uppercase text-[#100d0c]/60">
+                            {cleanSecTable.caption}
+                          </caption>
+                        )}
+                        <thead>
+                          <tr className="border-b-2 border-[#100d0c] bg-[#f6efe9]">
+                            {cleanSecTable.headers.map((h, hi) => (
+                              <th key={hi} className="px-4 py-3 font-black">
+                                {h}
+                              </th>
                             ))}
                           </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                ) : null}
+                        </thead>
+                        <tbody>
+                          {cleanSecTable.rows.map((row, ri) => (
+                            <tr key={ri} className="border-b border-[#100d0c]/10 last:border-b-0">
+                              {row.map((cell, ci) => (
+                                <td key={ci} className={`px-4 py-3 ${ci === 0 ? "font-bold" : ""}`}>
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                })()}
               </section>
             ))}
           </div>
@@ -394,9 +415,11 @@ export default function ArticleLayout({ article, related, isPublished }: Props) 
               <h2 className="ravel-h text-[clamp(24px,3.2vw,34px)]">
                 Equipo recomendado en Amazon para este caso
               </h2>
-              {article.products.map((prod) => (
-                <AmazonProductCard key={prod.name} product={prod} compact />
-              ))}
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                compact
+                showRank={false}
+              />
             </section>
           ) : null}
 

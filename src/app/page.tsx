@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelDoorbellScrollFilm from "@/components/home/RavelDoorbellScrollFilm";
 import RavelDoorbellShowcaseSection from "@/components/home/RavelDoorbellShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import DoorbellToolsSuite from "@/components/DoorbellToolsSuite";
 
 export const revalidate = 86400;
@@ -94,6 +95,7 @@ export default function HomePage() {
       <RavelDoorbellScrollFilm />
       <RavelDoorbellShowcaseSection />
       <DoorbellToolsSuite publishedSlugs={publishedSlugs} />
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* Featured Visual Gallery: STRICTLY transactional articles with verified local WebP (< 100 KB) */}
       {featuredWithPhotos.length > 0 && (

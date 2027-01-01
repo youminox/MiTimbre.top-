@@ -273,13 +273,10 @@ export default function DoorbellToolsSuite({
                         <span className="rounded-md bg-white px-2.5 py-1 text-[#100d0c]">
                           {product.resolution}
                         </span>
-                        <span className="rounded-md bg-white px-2.5 py-1 text-[#7a4a00]">
-                          {region === "ES" ? product.priceRangeES : product.priceRangeUS}
-                        </span>
                         <span className="rounded-md bg-white px-2.5 py-1 text-[#0a2a9c]">
                           {product.monthlyFeeUsd === 0
-                            ? "0 €/mes"
-                            : `~$${product.monthlyFeeUsd}/mes nube`}
+                            ? "Sin cuota mensual"
+                            : "Nube opcional"}
                         </span>
                       </div>
                     </div>
@@ -287,7 +284,7 @@ export default function DoorbellToolsSuite({
                     <div className="mt-5 flex flex-wrap items-center gap-3">
                       <a
                         href={primaryUrl}
-                        rel="nofollow sponsored"
+                        rel="nofollow sponsored noopener noreferrer"
                         target="_blank"
                         className="inline-flex min-h-[42px] items-center rounded-full bg-[#c8101a] px-4 text-[14px] font-black text-white hover:bg-[#a90c15]"
                       >
@@ -295,7 +292,7 @@ export default function DoorbellToolsSuite({
                       </a>
                       <a
                         href={secondaryUrl}
-                        rel="nofollow sponsored"
+                        rel="nofollow sponsored noopener noreferrer"
                         target="_blank"
                         className="inline-flex min-h-[42px] items-center rounded-full border border-[#100d0c]/25 bg-white px-4 text-[13px] font-bold text-[#100d0c] hover:border-[#c8101a]"
                       >
@@ -405,7 +402,7 @@ export default function DoorbellToolsSuite({
                       { queryES: "transformador carril DIN 24V timbre", queryUS: "24V 40VA doorbell transformer" },
                       region
                     )}
-                    rel="nofollow sponsored"
+                    rel="nofollow sponsored noopener noreferrer"
                     target="_blank"
                     className="inline-flex min-h-[44px] items-center rounded-full bg-[#c8101a] px-5 text-[14px] font-black text-white hover:bg-[#a90c15]"
                   >
@@ -416,7 +413,7 @@ export default function DoorbellToolsSuite({
                       { queryES: "cable paralelo 2x1.5mm videoportero", queryUS: "18/2 doorbell wire pure copper" },
                       region
                     )}
-                    rel="nofollow sponsored"
+                    rel="nofollow sponsored noopener noreferrer"
                     target="_blank"
                     className="inline-flex min-h-[44px] items-center rounded-full border border-[#ece0d8]/30 px-4 text-[13px] font-bold text-[#ece0d8] hover:border-[#ece0d8]"
                   >
