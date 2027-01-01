@@ -780,21 +780,25 @@ IMPORTANTE: No inventes ni escribas cifras de precios exactas en tu respuesta po
         : pTok * 0.00000015 + cTok * 0.0000006;
 
     if (sessionId) {
-      await supabase.from("mitimbre_chat_messages").insert([
-        { session_id: sessionId, role: "user", content: message, model },
-        {
-          session_id: sessionId,
-          role: "assistant",
-          content: reply,
-          model,
-          suggested_options: options,
-          recommended_products: recommendedProducts,
-          prompt_tokens: pTok,
-          completion_tokens: cTok,
-          total_tokens: tTok,
-          cost_usd: costUsd,
-        },
-      ]);
+      await supabase.from("mitimbre_chat_messages").insert({
+        session_id: sessionId,
+        role: "user",
+        content: message,
+        model,
+      });
+
+      await supabase.from("mitimbre_chat_messages").insert({
+        session_id: sessionId,
+        role: "assistant",
+        content: reply,
+        model,
+        suggested_options: options,
+        recommended_products: recommendedProducts,
+        prompt_tokens: pTok,
+        completion_tokens: cTok,
+        total_tokens: tTok,
+        cost_usd: costUsd,
+      });
 
       const { data: curr } = await supabase
         .from("mitimbre_chat_sessions")
